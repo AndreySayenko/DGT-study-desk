@@ -4,3 +4,6 @@ __pycache__/
 .DS_Store
 # where earlier versions saved study progress (see README)
 progress/
+# the accounts database (server/db.js) and local settings with secrets (.env.example shows what goes in)
+data/
+.env

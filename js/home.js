@@ -19,7 +19,13 @@
       xferLocal: 'Progress is kept in this browser only: clearing its site data, or switching to another browser, starts you from zero. Export now and then to keep a backup.',
       exported: 'Progress exported to {f}. Look in your Downloads folder.',
       imported: 'Imported progress from {d} (topics: {k}, questions: {n}, finished tests: {m}) and merged it with the progress here.',
-      importBad: 'That file is not a DGT Study Desk progress file, so nothing was changed.'
+      importBad: 'That file is not a DGT Study Desk progress file, so nothing was changed.',
+      xferAccount: 'With an account, your progress is saved for you and follows you to every device where you sign in, with no files to move.',
+      xferSignIn: 'Sign in', xferRegister: 'Create an account',
+      locked: 'Topic 1 is open to everyone. Sign in to open the other topics. An account is free and keeps your progress on every device.',
+      lockedStatic: 'Topic 1 is a free demo. The other topics are for registered users of the full site.', fullSite: 'Open the full site',
+      signInChip: 'Sign in', accountOnly: 'Account only',
+      xferSynced: 'Signed in as {n}: your progress is saved to your account and is there on every device where you sign in. Export still makes an extra copy.'
     },
     es: {
       eyebrow: 'Teoría del permiso de conducir · Examen de la DGT', chooseH: 'Elige tu permiso',
@@ -33,7 +39,13 @@
       xferLocal: 'El progreso se guarda solo en este navegador: si borras sus datos de sitios o cambias de navegador, empiezas de cero. Exporta de vez en cuando para tener una copia.',
       exported: 'Progreso exportado a {f}. Búscalo en tu carpeta de Descargas.',
       imported: 'Progreso del {d} importado (temas: {k}, preguntas: {n}, tests terminados: {m}) y combinado con el progreso de aquí.',
-      importBad: 'Ese archivo no es un archivo de progreso de DGT Study Desk, así que no se ha cambiado nada.'
+      importBad: 'Ese archivo no es un archivo de progreso de DGT Study Desk, así que no se ha cambiado nada.',
+      xferAccount: 'Con una cuenta, tu progreso queda guardado y te acompaña en todos los dispositivos en los que inicies sesión, sin mover archivos.',
+      xferSignIn: 'Iniciar sesión', xferRegister: 'Crear una cuenta',
+      locked: 'El tema 1 está abierto a todos. Inicia sesión para abrir los demás temas. La cuenta es gratuita y guarda tu progreso en todos tus dispositivos.',
+      lockedStatic: 'El tema 1 es una demo gratuita. Los demás temas son para usuarios registrados del sitio completo.', fullSite: 'Abrir el sitio completo',
+      signInChip: 'Inicia sesión', accountOnly: 'Solo con cuenta',
+      xferSynced: 'Has iniciado sesión como {n}: tu progreso se guarda en tu cuenta y lo tienes en todos los dispositivos en los que inicies sesión. Exportar sigue haciendo una copia adicional.'
     },
     uk: {
       eyebrow: 'Теорія іспиту на посвідчення водія в Іспанії · Іспит DGT', chooseH: 'Оберіть категорію',
@@ -48,7 +60,13 @@
       exported: 'Прогрес експортовано у файл {f}. Шукайте його в папці «Завантаження».',
       imported: 'Імпортовано прогрес від {d} (тем: {k}, питань: {n}, завершених тестів: {m}) і об’єднано з тутешнім.',
       importBad: 'Цей файл не є файлом прогресу DGT Study Desk, тому нічого не змінено.',
-      onlyEnEs: 'Теми цієї категорії поки є лише англійською та іспанською.', enEs: 'англійською та іспанською'
+      onlyEnEs: 'Теми цієї категорії поки є лише англійською та іспанською.', enEs: 'англійською та іспанською',
+      xferAccount: 'З обліковим записом ваш прогрес зберігається автоматично й доступний на кожному пристрої, де ви ввійдете, без перенесення файлів.',
+      xferSignIn: 'Увійти', xferRegister: 'Створити обліковий запис',
+      locked: 'Тема 1 відкрита для всіх. Увійдіть, щоб відкрити інші теми. Обліковий запис безкоштовний і зберігає ваш прогрес на всіх пристроях.',
+      lockedStatic: 'Тема 1 — безкоштовна демоверсія. Інші теми доступні зареєстрованим користувачам повної версії сайту.', fullSite: 'Відкрити повну версію сайту',
+      signInChip: 'Увійдіть', accountOnly: 'Лише з обліковим записом',
+      xferSynced: 'Ви ввійшли як {n}: прогрес зберігається у вашому обліковому записі й доступний на кожному пристрої, де ви ввійдете. Експорт і далі створює додаткову копію.'
     }
   };
 
@@ -97,18 +115,50 @@
     return h + '</div>';
   }
 
+  // Who may open topics 2 to 13 here: null (everything is open: signed in, or opened from disk), 'server'
+  // (a guest on the real site: sign in first) or 'static' (a copy on a static host, without accounts).
+  function locking() {
+    var a = DGT.account();
+    if (a.user || !a.checked || !/^https?:$/.test(location.protocol)) return null;
+    return a.server ? 'server' : 'static';
+  }
+  // The full site's address, for a static copy: <meta name="dgt-full-site"> in index.html, filled in when
+  // GitHub Pages is published (deploy-pages.yml). Only an https:// address is used.
+  function fullSite() {
+    var m = document.querySelector('meta[name="dgt-full-site"]'), v = m && m.getAttribute('content');
+    return v && /^https:\/\/[^\s"<>]+$/.test(v) ? v : '';
+  }
+
   function renderTopics(c) {
     var h = '<a class="back-link" href="#">' + esc(t('allCats')) + '</a>';
     h += band(L(c.sub) + ' · DGT', L(c.name), fmt('topicsLead', { n: c.topics.length }) + (translated(c) ? '' : ' ' + t('onlyEnEs')));
+    // The server opens only Topic 1 of each category to guests (isPrivate in server/static.js); say so before
+    // they click another. On the server the link still works and leads through sign-in. A static copy
+    // (GitHub Pages) has no server and only publishes Topic 1, so the others are not links there.
+    var lock = locking();
+    if (lock === 'server') {
+      var back = encodeURIComponent(location.pathname + location.hash);
+      h += '<p class="note">' + esc(t('locked')) + ' <a href="login.html?return=' + back + '">' + esc(t('xferSignIn')) + '</a> · ' +
+        '<a href="register.html?return=' + back + '">' + esc(t('xferRegister')) + '</a></p>';
+    } else if (lock === 'static') {
+      var full = fullSite();
+      h += '<p class="note">' + esc(t('lockedStatic')) + (full ? ' <a href="' + esc(full) + '">' + esc(t('fullSite')) + '</a>' : '') + '</p>';
+    }
     h += '<ol class="topics">';
     c.topics.forEach(function (tp) {
+      if (tp.page && lock === 'static' && tp.n !== 1) {
+        h += '<li><div class="topic soon"><span class="tn">' + tp.n + '</span><span class="tb"><span class="tt">' + esc(title(tp)) + '</span></span>' +
+          '<span class="chip new">' + esc(t('accountOnly')) + '</span></div></li>';
+        return;
+      }
       if (!tp.page) {
         h += '<li><div class="topic soon"><span class="tn">' + tp.n + '</span><span class="tb"><span class="tt">' + esc(title(tp)) + '</span></span>' +
           '<span class="chip new">' + esc(t('soon')) + '</span></div></li>';
         return;
       }
       var s = DGT.topicSummary(tp.id), n = s ? s.r + s.w : 0, q = tp.questions;
-      var chip = !n ? ['new', 'notStarted'] : s.unfinished ? ['mid', 'unfinished'] : ['go', 'inProgress'];
+      var chip = lock === 'server' && tp.n !== 1 ? ['new', 'signInChip'] :
+        !n ? ['new', 'notStarted'] : s.unfinished ? ['mid', 'unfinished'] : ['go', 'inProgress'];
       var facts = [fmt('qs', { q: q })];
       if (n) {
         facts.push(fmt('seen', { s: Math.min(s.seen, q), q: q }), fmt('acc', { p: pct(s.r, s.w) }));
@@ -126,6 +176,11 @@
     var has = Object.keys(DGT.exportDoc().topics).length > 0;
     var h = '<section class="xfer"><div class="sub">' + esc(t('xfer')) + '</div><p class="note">' + esc(t('xferNote')) + '</p>';
     if (!DGT.probing() && DGT.mode() === 'local' && !window.claude) h += '<p class="note">' + esc(t('xferLocal')) + '</p>';
+    var acct = DGT.account(), back = encodeURIComponent(location.pathname + location.hash);
+    if (acct.server && !acct.user) {
+      h += '<p class="note">' + esc(t('xferAccount')) + ' <a href="login.html?return=' + back + '">' + esc(t('xferSignIn')) + '</a> · ' +
+        '<a href="register.html?return=' + back + '">' + esc(t('xferRegister')) + '</a></p>';
+    } else if (acct.user && DGT.mode() === 'account') h += '<p class="note">' + esc(fmt('xferSynced', { n: acct.user.email })) + '</p>';
     h += '<div class="actions">';
     if (has) h += '<button class="btn" data-act="export">' + esc(t('export')) + '</button>';
     h += '<button class="btn" data-act="import">' + esc(t('import')) + '</button></div>';

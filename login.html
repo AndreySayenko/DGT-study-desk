@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- Sign in: email and password, or Google. Drawn by js/auth.js; needs server.js (npm start) for the accounts API. -->
+<html lang="en" data-lang="en" data-langs="en es uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Sign in · DGT Study Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-auth="login">
+<header class="bar"><div class="bar-in">
+  <a class="brand" href="index.html"><span class="tag">DGT</span><span>Study Desk</span></a>
+  <span class="langsel"><select id="lang-select" aria-label="Language / Idioma / Мова">
+    <option value="en" lang="en">English</option>
+    <option value="es" lang="es">Español</option>
+    <option value="uk" lang="uk">Українська</option>
+  </select></span>
+  <div class="seg" role="group" aria-label="Theme / Tema">
+    <button type="button" id="theme-light" data-theme-btn="light" aria-pressed="true">Light</button>
+    <button type="button" id="theme-dark" data-theme-btn="dark" aria-pressed="false">Dark</button>
+  </div>
+</div></header>
+<main class="auth" id="auth"><noscript><p>This page needs JavaScript. / Esta página necesita JavaScript. / Ця сторінка потребує JavaScript.</p></noscript></main>
+<script src="js/shared.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
