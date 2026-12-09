@@ -1,10 +1,19 @@
-# Publishes DGT Study Desk to GitHub Pages on every push to main (or by hand from the Actions tab).
+# Publishes a demo of DGT Study Desk (Topic 1 of each category) to GitHub Pages on every push to main
+# that changes the pages (or by hand from the Actions tab).
 # One-time setup: repo Settings > Pages > Build and deployment > Source: "GitHub Actions".
 name: Deploy to GitHub Pages
 
 on:
   push:
     branches: [main]
+    # UI only: a server-only change does not republish the site (see deploy-server.yml).
+    paths:
+      - index.html
+      - css/**
+      - js/**
+      - topics/**
+      - tools/**
+      - .github/workflows/deploy-pages.yml
   workflow_dispatch:
 
 # Read the code, write to Pages, and prove to Pages that this run is who it says it is.
@@ -29,11 +38,25 @@ jobs:
       - name: Build topic pages
         run: python3 tools/build_site.py
 
-      # Only what the browser needs. tools/, server.js and pdf/ stay out (the pages don't link the PDFs).
+      # A demo only: Pages has no server, so no sign-in. Topic 1 of each category is published (as the
+      # server opens it to guests, see isPrivate in server/static.js); the other topics, their question
+      # banks, the PDFs, tools/ and the server stay out. The main screen marks the other topics as
+      # account-only and links to the full site when the repo variable FULL_SITE_URL is set
+      # (Settings > Secrets and variables > Actions > Variables, e.g. https://dgt-study-desk.fly.dev).
       - name: Collect site files
+        env:
+          FULL_SITE_URL: ${{ vars.FULL_SITE_URL }}
         run: |
-          mkdir _site
-          cp -R index.html css js topics _site/
+          mkdir -p _site/topics _site/js/topics
+          cp -R index.html css _site/
+          find js -maxdepth 1 -type f -name '*.js' -exec cp {} _site/js/ \;
+          cp topics/*-01.html _site/topics/
+          cp js/topics/*-01.js _site/js/topics/
+          if [ -n "$FULL_SITE_URL" ]; then
+            case "$FULL_SITE_URL" in https://*) ;; *) echo "FULL_SITE_URL must start with https://"; exit 1;; esac
+            URL="$FULL_SITE_URL" python3 -c 'import html,os; p="_site/index.html"; s=open(p).read(); open(p,"w").write(s.replace("<meta name=\"dgt-full-site\" content=\"\">", "<meta name=\"dgt-full-site\" content=\"" + html.escape(os.environ["URL"].rstrip("/") + "/") + "\">"))'
+          fi
+          find _site -type f | sort
 
       - uses: actions/configure-pages@v6
 

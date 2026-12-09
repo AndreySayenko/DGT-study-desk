@@ -95,16 +95,18 @@
   var sampleFn = null;
 
   function save() { DGT.saveTopic(TOPIC, S); }
-  // A newer copy of this topic arrived: an import or an answer in another tab, or the Claude account.
-  function reload() {
+  // A newer copy of this topic arrived: an import or an answer in another tab, or the account. `force`: the
+  // account's copy replaces this browser's even if older (it had another account's progress), or there is none.
+  function reload(force) {
     var st = DGT.loadTopic(TOPIC);
-    if (!st || st.updated <= S.updated) return;
+    if (!st) { if (!force) return; st = DGT.freshTopic(); }
+    else if (!force && st.updated <= S.updated) return;
     S = st; answeredNow = null;
     if (view !== 'run') view = 'home';
     render();
   }
   DGT.on(function (ev) {
-    if (ev.type === 'remote' || ev.type === 'import') { if (ev.topics.indexOf(TOPIC) >= 0) reload(); }
+    if (ev.type === 'remote' || ev.type === 'import') { if (ev.topics.indexOf(TOPIC) >= 0) reload(!!ev.force); }
     else if (ev.type === 'prefs') { var h = document.getElementById('tests-h'); if (h) h.textContent = t('tests'); render(); }
   });
 
