@@ -32,7 +32,17 @@ function redirect(res, location) {
 }
 
 // The request body as a JSON object ({} when empty). Bodies over `limit` bytes are refused unread.
-function readJson(req, limit = 16 * 1024) {
+async function readJson(req, limit = 16 * 1024) {
+  const text = (await readRaw(req, limit)).toString('utf8');
+  if (!text.trim()) return {};
+  let v;
+  try { v = JSON.parse(text); } catch (e) { throw new HttpError(400, 'bad_json'); }
+  if (!v || typeof v !== 'object' || Array.isArray(v)) throw new HttpError(400, 'bad_json');
+  return v;
+}
+
+// The request body as the exact bytes sent (a Buffer): what a webhook signature is computed over.
+function readRaw(req, limit = 16 * 1024) {
   return new Promise((resolve, reject) => {
     if (Number(req.headers['content-length']) > limit) { req.resume(); return reject(new HttpError(413, 'too_large')); }
     const chunks = [];
@@ -46,12 +56,7 @@ function readJson(req, limit = 16 * 1024) {
     req.on('end', () => {
       if (done) return;
       done = true;
-      const text = Buffer.concat(chunks).toString('utf8');
-      if (!text.trim()) return resolve({});
-      let v;
-      try { v = JSON.parse(text); } catch (e) { return reject(new HttpError(400, 'bad_json')); }
-      if (!v || typeof v !== 'object' || Array.isArray(v)) return reject(new HttpError(400, 'bad_json'));
-      resolve(v);
+      resolve(Buffer.concat(chunks));
     });
     req.on('error', (e) => { if (!done) { done = true; reject(e); } });
   });
@@ -121,4 +126,4 @@ function sameOrigin(req, config) {
   try { return new URL(origin).host === req.headers.host; } catch (e) { return false; }
 }
 
-module.exports = { HttpError, sendJson, redirect, readJson, parseCookies, setCookie, securityHeaders, clientIp, sameOrigin, CSP };
+module.exports = { HttpError, sendJson, redirect, readJson, readRaw, parseCookies, setCookie, securityHeaders, clientIp, sameOrigin, CSP };

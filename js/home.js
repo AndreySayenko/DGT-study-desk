@@ -25,6 +25,10 @@
       locked: 'Topic 1 is open to everyone. Sign in to open the other topics. An account is free and keeps your progress on every device.',
       lockedStatic: 'Topic 1 is a free demo. The other topics are for registered users of the full site.', fullSite: 'Open the full site',
       signInChip: 'Sign in', accountOnly: 'Account only',
+      lockedPaid: 'Topic 1 is open to everyone. The other topics of this category need an account and a one-time pass.',
+      lockedBuy: 'Topic 1 is open to everyone. Unlock the other topics of this category with a one-time pass.',
+      pass: 'Pass: {p} for {d}, VAT included. One payment, no subscription.', passNoPrice: 'Pass: {d} of access. One payment, no subscription.',
+      unlock: 'Unlock {c}', lockedChip: 'Locked',
       xferSynced: 'Signed in as {n}: your progress is saved to your account and is there on every device where you sign in. Export still makes an extra copy.'
     },
     es: {
@@ -45,6 +49,10 @@
       locked: 'El tema 1 está abierto a todos. Inicia sesión para abrir los demás temas. La cuenta es gratuita y guarda tu progreso en todos tus dispositivos.',
       lockedStatic: 'El tema 1 es una demo gratuita. Los demás temas son para usuarios registrados del sitio completo.', fullSite: 'Abrir el sitio completo',
       signInChip: 'Inicia sesión', accountOnly: 'Solo con cuenta',
+      lockedPaid: 'El tema 1 está abierto a todos. Los demás temas de este permiso necesitan una cuenta y un pase de pago único.',
+      lockedBuy: 'El tema 1 está abierto a todos. Desbloquea los demás temas de este permiso con un pase de pago único.',
+      pass: 'Pase: {p} por {d}, IVA incluido. Un solo pago, sin suscripción.', passNoPrice: 'Pase: {d} de acceso. Un solo pago, sin suscripción.',
+      unlock: 'Desbloquear {c}', lockedChip: 'Bloqueado',
       xferSynced: 'Has iniciado sesión como {n}: tu progreso se guarda en tu cuenta y lo tienes en todos los dispositivos en los que inicies sesión. Exportar sigue haciendo una copia adicional.'
     },
     uk: {
@@ -66,6 +74,10 @@
       locked: 'Тема 1 відкрита для всіх. Увійдіть, щоб відкрити інші теми. Обліковий запис безкоштовний і зберігає ваш прогрес на всіх пристроях.',
       lockedStatic: 'Тема 1 — безкоштовна демоверсія. Інші теми доступні зареєстрованим користувачам повної версії сайту.', fullSite: 'Відкрити повну версію сайту',
       signInChip: 'Увійдіть', accountOnly: 'Лише з обліковим записом',
+      lockedPaid: 'Тема 1 відкрита для всіх. Для інших тем цієї категорії потрібні обліковий запис і разова оплата доступу.',
+      lockedBuy: 'Тема 1 відкрита для всіх. Відкрийте інші теми цієї категорії разовою оплатою доступу.',
+      pass: 'Доступ: {p} на {d}, ПДВ включено. Один платіж, без підписки.', passNoPrice: 'Доступ на {d}. Один платіж, без підписки.',
+      unlock: 'Відкрити доступ: {c}', lockedChip: 'Закрито',
       xferSynced: 'Ви ввійшли як {n}: прогрес зберігається у вашому обліковому записі й доступний на кожному пристрої, де ви ввійдете. Експорт і далі створює додаткову копію.'
     }
   };
@@ -115,12 +127,21 @@
     return h + '</div>';
   }
 
-  // Who may open topics 2 to 13 here: null (everything is open: signed in, or opened from disk), 'server'
-  // (a guest on the real site: sign in first) or 'static' (a copy on a static host, without accounts).
-  function locking() {
+  // Who may open topics 2 to 13 of category c here: null (everything is open: signed in with access, or
+  // opened from disk), 'server' (a guest on the real site: sign in first), 'paid' (a guest, and the category
+  // also needs a pass), 'buy' (signed in, but the category's pass is not bought) or 'static' (a copy on a
+  // static host, without accounts).
+  function locking(c) {
     var a = DGT.account();
-    if (a.user || !a.checked || !/^https?:$/.test(location.protocol)) return null;
-    return a.server ? 'server' : 'static';
+    if (!a.checked || !/^https?:$/.test(location.protocol)) return null;
+    if (!a.server) return 'static';
+    var pass = a.billing && a.billing.categories[c.id];
+    if (!a.user) return pass ? 'paid' : 'server';
+    return pass && !(pass.until > Date.now()) ? 'buy' : null;
+  }
+  function passText(c) {
+    var b = DGT.account().billing, pass = b.categories[c.id], d = DGT.period(b.accessDays);
+    return pass.price ? fmt('pass', { p: DGT.money(pass.price), d: d }) : fmt('passNoPrice', { d: d });
   }
   // The full site's address, for a static copy: <meta name="dgt-full-site"> in index.html, filled in when
   // GitHub Pages is published (deploy-pages.yml). Only an https:// address is used.
@@ -132,14 +153,19 @@
   function renderTopics(c) {
     var h = '<a class="back-link" href="#">' + esc(t('allCats')) + '</a>';
     h += band(L(c.sub) + ' · DGT', L(c.name), fmt('topicsLead', { n: c.topics.length }) + (translated(c) ? '' : ' ' + t('onlyEnEs')));
-    // The server opens only Topic 1 of each category to guests (isPrivate in server/static.js); say so before
+    // The server opens only Topic 1 of each category to guests (privateCategory in server/static.js); say so before
     // they click another. On the server the link still works and leads through sign-in. A static copy
     // (GitHub Pages) has no server and only publishes Topic 1, so the others are not links there.
-    var lock = locking();
-    if (lock === 'server') {
-      var back = encodeURIComponent(location.pathname + location.hash);
-      h += '<p class="note">' + esc(t('locked')) + ' <a href="login.html?return=' + back + '">' + esc(t('xferSignIn')) + '</a> · ' +
+    // With payments on, a category with a price also needs its pass (server/billing.js); the topics still link,
+    // and the server sends the reader to the account page to buy it.
+    var lock = locking(c), back = encodeURIComponent(location.pathname + location.hash);
+    if (lock === 'server' || lock === 'paid') {
+      h += '<p class="note">' + esc(t(lock === 'paid' ? 'lockedPaid' : 'locked')) + (lock === 'paid' ? ' ' + esc(passText(c)) : '') +
+        ' <a href="login.html?return=' + back + '">' + esc(t('xferSignIn')) + '</a> · ' +
         '<a href="register.html?return=' + back + '">' + esc(t('xferRegister')) + '</a></p>';
+    } else if (lock === 'buy') {
+      h += '<p class="note">' + esc(t('lockedBuy')) + ' ' + esc(passText(c)) + '</p><div class="actions">' +
+        '<a class="btn primary" href="account.html?buy=' + encodeURIComponent(c.id) + '&amp;return=' + back + '">' + esc(fmt('unlock', { c: L(c.name) })) + '</a></div>';
     } else if (lock === 'static') {
       var full = fullSite();
       h += '<p class="note">' + esc(t('lockedStatic')) + (full ? ' <a href="' + esc(full) + '">' + esc(t('fullSite')) + '</a>' : '') + '</p>';
@@ -157,7 +183,7 @@
         return;
       }
       var s = DGT.topicSummary(tp.id), n = s ? s.r + s.w : 0, q = tp.questions;
-      var chip = lock === 'server' && tp.n !== 1 ? ['new', 'signInChip'] :
+      var chip = (lock === 'server' || lock === 'paid') && tp.n !== 1 ? ['new', 'signInChip'] : lock === 'buy' && tp.n !== 1 ? ['new', 'lockedChip'] :
         !n ? ['new', 'notStarted'] : s.unfinished ? ['mid', 'unfinished'] : ['go', 'inProgress'];
       var facts = [fmt('qs', { q: q })];
       if (n) {

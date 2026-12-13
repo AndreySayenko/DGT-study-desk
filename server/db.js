@@ -1,5 +1,5 @@
 'use strict';
-// The SQLite database (Node's built-in node:sqlite): accounts, sign-in sessions and study progress.
+// The SQLite database (Node's built-in node:sqlite): accounts, sign-in sessions, study progress and purchases.
 // The schema grows by appending to MIGRATIONS; PRAGMA user_version records how many have run.
 const fs = require('fs');
 const path = require('path');
@@ -45,6 +45,25 @@ const MIGRATIONS = [
     updated  INTEGER NOT NULL,                  -- the state's own "updated" time, set by the browser
     PRIMARY KEY (user_id, topic_id)
   );
+  `,
+  `
+  ALTER TABLE users ADD COLUMN stripe_customer TEXT;   -- cus_…, made by the first Checkout, reused by the next
+  CREATE TABLE purchases (                      -- one paid Stripe Checkout: access to one category for a while
+    id               INTEGER PRIMARY KEY,
+    user_id          INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    category         TEXT    NOT NULL,          -- catalog id: b, a
+    checkout_session TEXT    NOT NULL UNIQUE,   -- cs_…: Stripe may report a payment more than once, it counts once
+    payment_intent   TEXT,                      -- pi_…: how refunds and disputes find the purchase
+    amount_total     INTEGER,                   -- in the currency's smallest unit (cents), VAT included
+    amount_tax       INTEGER,                   -- the VAT inside amount_total
+    currency         TEXT,
+    status           TEXT    NOT NULL,          -- paid | refunded | disputed; only paid gives access
+    expires_at       INTEGER NOT NULL,          -- access ends then (ms since 1970)
+    created_at       INTEGER NOT NULL,
+    updated_at       INTEGER NOT NULL
+  );
+  CREATE INDEX purchases_user ON purchases(user_id, category);
+  CREATE INDEX purchases_payment ON purchases(payment_intent);
   `
 ];
 
@@ -84,4 +103,4 @@ function isUnique(e) {
   return !!e && /UNIQUE constraint failed/.test(String(e.message));
 }
 
-module.exports = { open, tx, isUnique };
+module.exports = { open, tx, isUnique, MIGRATIONS };

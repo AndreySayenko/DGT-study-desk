@@ -9,7 +9,8 @@
 // whichever copy changed last, and every answer is sent up as well as saved here.
 //
 // Accounts: when the site is served by server.js, the header also shows "Sign in", or the signed-in person's
-// name with a small menu (account page, sign out). Opened from disk or from a static host, there is no API
+// name with a small menu (account page, sign out). With payments on, the server also says which categories
+// are paid for and until when the signed-in person has each (DGT.account().billing). Opened from disk or from a static host, there is no API
 // and that control does not appear.
 (function () {
   'use strict';
@@ -231,7 +232,9 @@
 
   // ------------------------------------------------------------------ account (only with server.js)
   // server: this page can reach the accounts API. user: who is signed in, or null. google: Google sign-in is on.
-  var account = { checked: false, server: false, user: null, google: false };
+  // billing: null, or (payments on) {accessDays, test, categories: {b: {price: {amount, currency} | null, until}}}:
+  // the categories that are paid for, what each costs and, signed in, until when the user has it.
+  var account = { checked: false, server: false, user: null, google: false, billing: null };
 
   // One request to the API. Resolves {status, ok, json, data, retryAfter} for any answer the server gives
   // (errors included); rejects {network: true} when there is no answer at all.
@@ -254,9 +257,9 @@
     var p = API ? withTimeout(call('GET', 'auth/me')) : Promise.reject(new Error('no API'));
     return p.then(function (r) {
       if (!r.ok || !r.json) throw new Error('no accounts here');
-      account = { checked: true, server: true, user: r.data.user || null, google: !!r.data.google };
+      account = { checked: true, server: true, user: r.data.user || null, google: !!r.data.google, billing: r.data.billing || null };
     }).catch(function () {
-      account = { checked: true, server: false, user: null, google: false };
+      account = { checked: true, server: false, user: null, google: false, billing: null };
     }).then(function () { paintAccount(); emit({ type: 'account' }); });
   }
 
@@ -408,6 +411,29 @@
   // The language this page is shown in: the wanted one, or English when the page is not translated into it.
   function lang() { var w = wanted(); return pageLangs().indexOf(w) >= 0 ? w : 'en'; }
   function locale() { return { en: 'en-GB', es: 'es-ES', uk: 'uk-UA' }[lang()]; }
+
+  // A price from the server ({amount in cents, currency}) as the reader writes it: "19,99 €", "€19.99".
+  function money(p) {
+    if (!p) return '';
+    try { return new Intl.NumberFormat(locale(), { style: 'currency', currency: p.currency.toUpperCase(), currencyDisplay: 'narrowSymbol' }).format(p.amount / 100); }
+    catch (e) { return (p.amount / 100).toFixed(2) + ' ' + String(p.currency).toUpperCase(); }
+  }
+  // How long a pass lasts, in whole years or months when it divides evenly: "1 year", "6 meses", "90 днів".
+  var UNITS = {
+    en: { year: { one: '{n} year', other: '{n} years' }, month: { one: '{n} month', other: '{n} months' }, day: { one: '{n} day', other: '{n} days' } },
+    es: { year: { one: '{n} año', other: '{n} años' }, month: { one: '{n} mes', other: '{n} meses' }, day: { one: '{n} día', other: '{n} días' } },
+    uk: {
+      year: { one: '{n} рік', few: '{n} роки', many: '{n} років', other: '{n} року' },
+      month: { one: '{n} місяць', few: '{n} місяці', many: '{n} місяців', other: '{n} місяця' },
+      day: { one: '{n} день', few: '{n} дні', many: '{n} днів', other: '{n} дня' }
+    }
+  };
+  function period(days) {
+    var u = days % 365 === 0 ? ['year', days / 365] : days % 30 === 0 ? ['month', days / 30] : ['day', days];
+    var forms = (UNITS[lang()] || UNITS.en)[u[0]], form = 'other';
+    try { form = new Intl.PluralRules(locale()).select(u[1]); } catch (e) { /* very old browser */ }
+    return (forms[form] || forms.other).replace('{n}', u[1]);
+  }
   function t(k) { return TXT[lang()][k] || TXT.en[k] || k; }
   function theme() {
     if (P.theme) return P.theme;
@@ -497,7 +523,8 @@
     // accounts (js/auth.js): the site root, an API call, who is signed in, and telling other tabs
     root: function () { return ROOT; },
     call: call,
-    account: function () { return { checked: account.checked, server: account.server, user: account.user, google: account.google }; },
+    account: function () { return { checked: account.checked, server: account.server, user: account.user, google: account.google, billing: account.billing }; },
+    money: money, period: period,
     refreshAccount: refreshAccount,
     authChanged: ping,
     signOut: signOut,

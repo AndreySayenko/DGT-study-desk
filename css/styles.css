@@ -253,3 +253,18 @@ a.topic:hover { border-color: var(--accent); background: var(--tint); }
 .switch { margin: 16px 0 0; text-align: center; font-size: 15px; }
 .methods { margin: 0 0 16px 20px; padding: 0; }
 .methods li { margin: 2px 0; }
+/* account page: paid access to each category (js/auth.js, server/billing.js) */
+.card.access { margin-top: 16px; }
+.access .note { margin: 0 0 12px; }
+.access .note:focus { outline: none; }
+.access-list { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 10px; }
+.access-item { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px;
+  padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 10px; }
+.access-item.want { border-color: var(--accent); background: var(--tint); }
+.access-item .cat-tag { margin: 0; font-size: 16px; padding: 1px 10px; }
+.access-b { display: grid; gap: 1px; }
+.access-t { font-weight: 700; }
+.access-s { color: var(--muted); font-size: 14.5px; }
+.access-s.open { color: var(--good); font-weight: 600; }
+.access .fhint + .fhint { margin-top: 6px; }
+@media (max-width: 480px) { .access-item { grid-template-columns: auto minmax(0, 1fr); } .access-item .btn { grid-column: 1 / -1; } }
