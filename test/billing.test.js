@@ -11,7 +11,7 @@ const { DatabaseSync } = require('node:sqlite');
 const { startServer, newUser } = require('./helpers');
 const { load } = require('../server/config');
 const { open, MIGRATIONS } = require('../server/db');
-const { API, VERSION, verifyWebhook, encode } = require('../server/stripe');
+const { API, VERSION, verifyWebhook, encode, createStripe, StripeError } = require('../server/stripe');
 const { INTEGRATION } = require('../server/billing');
 
 const WHSEC = 'whsec_testsecret123';
@@ -21,9 +21,10 @@ const DAY = 24 * 60 * 60 * 1000;
 
 function fakeStripe() {
   const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json' } });
-  const missing = (what) => json({ error: { type: 'invalid_request_error', code: 'resource_missing', message: 'No such ' + what } }, 404);
+  // As Stripe answers: `param` names the request field whose object is missing, when there is one.
+  const missing = (what, param) => json({ error: { type: 'invalid_request_error', code: 'resource_missing', message: 'No such ' + what, param } }, 404);
   const st = {
-    calls: [], sessions: new Map(), n: 0, failCreate: false, goneCustomers: new Set(),
+    calls: [], sessions: new Map(), n: 0, failCreate: false, goneCustomers: new Set(), goneWithoutParam: false,
     prices: {
       price_B1: { object: 'price', id: 'price_B1', active: true, type: 'one_time', unit_amount: 1999, currency: 'eur', tax_behavior: 'inclusive' },
       price_A1: { object: 'price', id: 'price_A1', active: true, type: 'one_time', unit_amount: 2499, currency: 'eur', tax_behavior: 'inclusive' }
@@ -49,7 +50,8 @@ function fakeStripe() {
       }
       if (method === 'POST' && u.pathname === '/v1/checkout/sessions') {
         if (st.failCreate) return json({ error: { type: 'api_error', message: 'Stripe is down' } }, 500);
-        if (form.get('customer') && st.goneCustomers.has(form.get('customer'))) return missing('customer');
+        if (!st.prices[form.get('line_items[0][price]')]) return missing('price', 'line_items[0][price]');
+        if (form.get('customer') && st.goneCustomers.has(form.get('customer'))) return missing('customer', st.goneWithoutParam ? undefined : 'customer');
         const id = 'cs_test_' + (++st.n) + 'x';
         const s = {
           object: 'checkout.session', id, url: 'https://checkout.stripe.com/c/pay/' + id, mode: form.get('mode'), status: 'open',
@@ -136,7 +138,7 @@ test('a database from before payments gains the purchases table and keeps its ac
     old.prepare("INSERT INTO users (email, email_norm, created_at, updated_at) VALUES ('a@b.es', 'a@b.es', 1, 1)").run();
     old.close();
     const db = open(file);
-    assert.equal(db.prepare('PRAGMA user_version').get().user_version, 2);
+    assert.equal(db.prepare('PRAGMA user_version').get().user_version, 3);
     assert.deepEqual(db.prepare('SELECT email, stripe_customer FROM users').all().map((r) => ({ ...r })), [{ email: 'a@b.es', stripe_customer: null }]);
     assert.equal(db.prepare('SELECT COUNT(*) AS n FROM purchases').get().n, 0);
     db.close();
@@ -187,6 +189,19 @@ test('without a purchase, topics 2+ send a signed-in user to unlock their catego
     }
   });
   assert.equal((await guest.get('/api/auth/me')).json.billing.categories.b.price.amount, 1999, 'guests see prices too');
+});
+
+test('/api/auth/me still says who is signed in when the billing summary fails', async (t) => {
+  const { s } = await setup(t);
+  const { c, id } = await signUp(s);
+  s.db.exec('DROP TABLE purchases');   // stands in for any failure while the summary is worked out
+  const errors = [];
+  t.mock.method(console, 'error', (m) => errors.push(String(m)));
+  const r = await c.get('/api/auth/me');
+  assert.equal(r.status, 200);
+  assert.equal(r.json.user.id, id);
+  assert.equal(r.json.billing, null);
+  assert.ok(errors.some((e) => /billing summary/i.test(e)), errors.join('\n'));
 });
 
 test('a category without a price needs only a sign-in', async (t) => {
@@ -320,6 +335,31 @@ test('verifyWebhook accepts any one matching v1 signature, as while a secret is 
   assert.equal(encode({ a: [{ b: 1 }, { b: 2 }], c: { d: 'x y' }, e: undefined }), 'a%5B0%5D%5Bb%5D=1&a%5B1%5D%5Bb%5D=2&c%5Bd%5D=x+y');
 });
 
+test('createCheckoutSession passes on an idempotency key, so a retry with it gets the first session back', async () => {
+  const keys = [];
+  const fetch = async (url, init) => {
+    keys.push(init.headers['Idempotency-Key']);
+    return new Response('{"id":"cs_test_1"}', { status: 200, headers: { 'content-type': 'application/json' } });
+  };
+  const stripe = createStripe({ secretKey: 'rk_test_1', fetch });
+  await stripe.createCheckoutSession({ mode: 'payment' }, { idempotencyKey: 'checkout-1' });
+  await stripe.createCheckoutSession({ mode: 'payment' }, { idempotencyKey: 'checkout-1' });
+  await stripe.createCheckoutSession({ mode: 'payment' });
+  assert.deepEqual(keys.slice(0, 2), ['checkout-1', 'checkout-1']);
+  assert.match(keys[2], /^[0-9a-f-]{36}$/, 'a new key when none is given');
+});
+
+test('an answer from Stripe that breaks off is a network error (it may have been done), not an API error', async () => {
+  const cut = () => new Response(new ReadableStream({
+    start(ctl) { ctl.enqueue(new TextEncoder().encode('{"id":"cs_')); ctl.error(new Error('terminated')); }
+  }), { status: 200, headers: { 'content-type': 'application/json' } });
+  const stripe = createStripe({ secretKey: 'rk_test_1', fetch: async () => cut() });
+  await assert.rejects(stripe.createCheckoutSession({ mode: 'payment' }), (e) => e instanceof StripeError && e.type === 'network' && e.status === 0);
+  // An answer that arrives whole but is not JSON is still Stripe's error, with its HTTP status.
+  const odd = createStripe({ secretKey: 'rk_test_1', fetch: async () => new Response('<html>busy</html>', { status: 503 }) });
+  await assert.rejects(odd.retrievePrice('price_1'), (e) => e instanceof StripeError && e.type === 'api_error' && e.status === 503);
+});
+
 test('a delayed payment (a bank debit) unlocks only when it succeeds', async (t) => {
   const { s, st } = await setup(t);
   const { c } = await signUp(s);
@@ -386,16 +426,33 @@ test('buying again adds the time on top, with the same Stripe customer', async (
 });
 
 test('a customer deleted in Stripe is replaced by a new one at the next checkout', async (t) => {
+  // Stripe's error names the field (param: customer); without it, its message still names the customer.
+  for (const withoutParam of [false, true]) {
+    const { s, st } = await setup(t);
+    st.goneWithoutParam = withoutParam;
+    const { c, id } = await signUp(s);
+    s.db.prepare("UPDATE users SET stripe_customer = 'cus_gone' WHERE id = ?").run(id);
+    st.goneCustomers.add('cus_gone');
+    await startCheckout(c, st);
+    const [a, b] = st.creates().map((x) => Object.fromEntries(x.form));
+    assert.equal(a.customer, 'cus_gone');
+    assert.equal(b.customer, undefined);
+    assert.equal(b.customer_creation, 'always');
+    assert.equal(s.db.prepare('SELECT stripe_customer FROM users WHERE id = ?').get(id).stripe_customer, null);
+  }
+});
+
+test('a price missing in Stripe fails the checkout but keeps the buyer\'s Stripe customer', async (t) => {
   const { s, st } = await setup(t);
   const { c, id } = await signUp(s);
-  s.db.prepare("UPDATE users SET stripe_customer = 'cus_gone' WHERE id = ?").run(id);
-  st.goneCustomers.add('cus_gone');
-  await startCheckout(c, st);
-  const [a, b] = st.creates().map((x) => Object.fromEntries(x.form));
-  assert.equal(a.customer, 'cus_gone');
-  assert.equal(b.customer, undefined);
-  assert.equal(b.customer_creation, 'always');
-  assert.equal(s.db.prepare('SELECT stripe_customer FROM users WHERE id = ?').get(id).stripe_customer, null);
+  s.db.prepare("UPDATE users SET stripe_customer = 'cus_kept' WHERE id = ?").run(id);
+  delete st.prices.price_B1;
+  t.mock.method(console, 'error', () => {});
+  const r = await c.post('/api/billing/checkout', { category: 'b' });
+  assert.equal(r.status, 502);
+  assert.equal(r.json.error, 'checkout_failed');
+  assert.equal(st.creates().length, 1, 'not tried again as a new customer');
+  assert.equal(s.db.prepare('SELECT stripe_customer FROM users WHERE id = ?').get(id).stripe_customer, 'cus_kept');
 });
 
 test('a full refund ends access, a partial one does not; a dispute suspends it until won', async (t) => {
@@ -421,6 +478,27 @@ test('a full refund ends access, a partial one does not; a dispute suspends it u
   await webhook(s, 'checkout.session.completed', paid);
   assert.equal(purchases(s).length, 1);
   assert.equal(await opens(c, '/topics/b-05.html'), 302);
+});
+
+test('a full refund reported before the payment itself still keeps the category closed', async (t) => {
+  const { s, st } = await setup(t);
+  const { c } = await signUp(s);
+  const paid = st.pay(await startCheckout(c, st));
+  await webhook(s, 'charge.refunded', { object: 'charge', id: 'ch_1', payment_intent: paid.payment_intent, refunded: true, amount_refunded: 1999 });
+  // then Stripe's completion event, and the buyer coming back from Checkout
+  await webhook(s, 'checkout.session.completed', paid);
+  const back = await c.post('/api/billing/confirm', { sessionId: paid.id });
+  assert.equal(back.status, 200);
+  assert.equal(back.json.until, null);
+  assert.deepEqual(purchases(s).map((p) => p.status), ['refunded']);
+  assert.equal(await opens(c, '/topics/b-05.html'), 302);
+
+  // a partial refund reported first does not stand in the way
+  const paid2 = st.pay(await startCheckout(c, st));
+  await webhook(s, 'charge.refunded', { object: 'charge', id: 'ch_2', payment_intent: paid2.payment_intent, refunded: false, amount_refunded: 500 });
+  await webhook(s, 'checkout.session.completed', paid2);
+  assert.deepEqual(purchases(s).map((p) => p.status), ['refunded', 'paid']);
+  assert.equal(await opens(c, '/topics/b-05.html'), 200);
 });
 
 test('Checkout Sessions this site did not make, and events it does not use, are acknowledged and ignored', async (t) => {

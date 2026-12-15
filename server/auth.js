@@ -80,7 +80,8 @@ function createAuth(ctx) {
   // category costs and until when this user has it.
   async function me(req, res) {
     const u = sessions.user(req, res);
-    const billing = ctx.billing ? await ctx.billing.summary(u) : null;
+    // Who is signed in matters more than prices: a failure there leaves billing out, not the whole answer.
+    const billing = ctx.billing ? await ctx.billing.summary(u).catch((e) => { console.error('Billing summary: ' + e.message); return null; }) : null;
     sendJson(res, 200, { user: u ? store.publicUser(u) : null, google: !!config.google, billing });
   }
 

@@ -309,6 +309,8 @@
     }).then(function () { return call('POST', 'auth/logout', {}); }).catch(function () { /* signed out on this page anyway */ }).then(function () {
       if (remote && remote.kind === 'account') { remote = null; pending = {}; setMode('local'); }
       account.user = null;
+      // What is left of billing is what a guest gets from the server: the prices, and nobody's access.
+      if (account.billing) Object.keys(account.billing.categories).forEach(function (c) { account.billing.categories[c].until = null; });
       ping();
       paintAccount();
       paintMark();
@@ -563,7 +565,8 @@
     // accounts (js/auth.js): the site root, an API call, who is signed in, and telling other tabs
     root: function () { return ROOT; },
     call: call,
-    account: function () { return { checked: account.checked, server: account.server, user: account.user, google: account.google, billing: account.billing }; },
+    // billing is a copy: a page that changes what it gets cannot change what the next caller sees
+    account: function () { return { checked: account.checked, server: account.server, user: account.user, google: account.google, billing: account.billing && clone(account.billing) }; },
     money: money, period: period,
     refreshAccount: refreshAccount,
     authChanged: ping,
