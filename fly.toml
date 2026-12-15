@@ -1,19 +1,29 @@
-# Change `app` to your Fly app name. PUBLIC_URL must match the address people open.
-app = "dgt-study-desk"
-primary_region = "mad"
+# fly.toml app configuration file generated for dgt-study-desk on 2026-12-15T17:51:48Z
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
 
+app = 'dgt-study-desk'
+primary_region = 'iad'
+
+[build]
 [env]
-  NODE_ENV = "production"
-  PUBLIC_URL = "https://dgt-study-desk.fly.dev"
-  TRUST_PROXY = "fly-client-ip"
+  NODE_ENV = 'production'
+  PUBLIC_URL = 'https://dgt-study-desk.fly.dev'
+  TRUST_PROXY = 'fly-client-ip'
 
-[mounts]
-  source = "dgt_data"
-  destination = "/data"
+[[mounts]]
+  source = 'dgt_data'
+  destination = '/data'
 
 [http_service]
   internal_port = 8080
   force_https = true
-  auto_stop_machines = "stop"
+  auto_stop_machines = 'stop'
   auto_start_machines = true
   min_machines_running = 0
+
+[[vm]]
+  memory = '256mb'
+  cpu_kind = 'shared'
+  cpus = 1
