@@ -4,11 +4,18 @@
 // Where progress lives: this browser's localStorage, one key per topic ("dgt-progress-b-01") and one for
 // preferences ("dgt-prefs"). Export writes every topic to a JSON file; Import merges such a file into
 // localStorage and every open page redraws from it, so progress moves between devices without a server.
-// Only when the page runs as a Claude artifact is there also a remote copy, in the Claude account; then each
-// topic keeps whichever copy changed last.
+// A signed-in person also has a remote copy, in their account: on server.js (sign-in with email and password,
+// or Google), or in the Claude account when the page runs as a Claude artifact. Each topic then keeps
+// whichever copy changed last, and every answer is sent up as well as saved here.
+//
+// Accounts: when the site is served by server.js, the header also shows "Sign in", or the signed-in person's
+// name with a small menu (account page, sign out). Opened from disk or from a static host, there is no API
+// and that control does not appear.
 (function () {
   'use strict';
   var K_PREFS = 'dgt-prefs', K_LAST = 'dgt-last-topic', K_TOPIC = 'dgt-progress-';
+  var K_AUTH_PING = 'dgt-auth-ping';                              // written on sign-in and sign-out, so other tabs notice
+  var K_ACCOUNT = 'dgt-account';                                  // {uid}: the account this browser's progress was last synced with
   var K_V1 = 'dgt-topic1-v1', V1_TOPIC = 'b-01';                  // before topics existed, Topic 1 was the only one
   var TOPIC_ID = /^[a-z]-\d{2}$/;
   // Every page has English and Spanish; a page translated further lists its languages in <html data-langs>.
@@ -16,14 +23,27 @@
   var NAMES = { en: 'English', es: 'Español', uk: 'Українська' };
 
   var TXT = {
-    en: { light: 'Light', dark: 'Dark', saveCloud: 'Progress saved to your account', saveLocal: 'Progress saved in this browser', saveOff: 'Progress is not saved: this browser blocks storage' },
-    es: { light: 'Claro', dark: 'Oscuro', saveCloud: 'Progreso guardado en tu cuenta', saveLocal: 'Progreso guardado en este navegador', saveOff: 'El progreso no se guarda: este navegador bloquea el almacenamiento' },
-    uk: { light: 'Світла', dark: 'Темна', saveCloud: 'Прогрес збережено у вашому обліковому записі', saveLocal: 'Прогрес збережено в цьому браузері', saveOff: 'Прогрес не зберігається: цей браузер блокує сховище' }
+    en: { light: 'Light', dark: 'Dark', saveCloud: 'Progress saved to your account', saveLocal: 'Progress saved in this browser', saveOff: 'Progress is not saved: this browser blocks storage',
+      signIn: 'Sign in', account: 'Account', signOut: 'Sign out', accountMenu: 'Your account' },
+    es: { light: 'Claro', dark: 'Oscuro', saveCloud: 'Progreso guardado en tu cuenta', saveLocal: 'Progreso guardado en este navegador', saveOff: 'El progreso no se guarda: este navegador bloquea el almacenamiento',
+      signIn: 'Iniciar sesión', account: 'Cuenta', signOut: 'Cerrar sesión', accountMenu: 'Tu cuenta' },
+    uk: { light: 'Світла', dark: 'Темна', saveCloud: 'Прогрес збережено у вашому обліковому записі', saveLocal: 'Прогрес збережено в цьому браузері', saveOff: 'Прогрес не зберігається: цей браузер блокує сховище',
+      signIn: 'Увійти', account: 'Обліковий запис', signOut: 'Вийти', accountMenu: 'Ваш обліковий запис' }
   };
   // Shown, in the language the reader chose, on a page that is not translated into it.
   var NOT_HERE = { uk: 'Цю сторінку ще не перекладено українською, тому вона англійською.' };
 
+  // The site's root (where index.html is), worked out from where this script was loaded, so it is right on
+  // the main screen and in topics/. The accounts API lives under it, but only when the page came from a web
+  // server: opened from disk there is none.
+  var ROOT = (function () {
+    var s = document.currentScript && document.currentScript.src;
+    try { return s ? new URL('../', s).href : null; } catch (e) { return null; }
+  })();
+  var API = ROOT && /^https?:$/.test(location.protocol) && new URL(ROOT).origin === location.origin ? ROOT + 'api/' : null;
+
   // ------------------------------------------------------------------ shapes
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function num(x) { return typeof x === 'number' && isFinite(x); }
   function clone(o) { return JSON.parse(JSON.stringify(o)); }
   function freshTopic() { return { v: 1, updated: 0, stats: {}, sessions: [], cur: null, task: null, ai: null }; }
@@ -82,6 +102,10 @@
     mem[id] = clone(st);
     if (!lsSet(K_TOPIC + id, st) && canStore) { canStore = false; paintSync(); }
   }
+  function dropTopic(id) {
+    delete mem[id];
+    try { localStorage.removeItem(K_TOPIC + id); } catch (e) { /* unavailable */ }
+  }
 
   // One-time move of the old single-topic key. The old key is left in place as a fallback copy.
   (function migrate() {
@@ -98,7 +122,7 @@
   function on(fn) { listeners.push(fn); }
   function emit(ev) { listeners.forEach(function (fn) { try { fn(ev); } catch (e) { console.error(e); } }); }
 
-  // ------------------------------------------------------------------ remote copy (Claude artifact only)
+  // ------------------------------------------------------------------ remote copy (a Claude account, or an account on server.js)
   // A remote has kind and put(topicId, state) -> Promise, which rejects with {fatal: true} when retrying cannot help.
   var remote = null, mode = 'local', probing = true;
   var pending = {}, writing = false, timer = null, retryMs = 5000;
@@ -124,7 +148,11 @@
       return r.put(k, clone(data)).catch(function (e) { failed.push(k); if (e && e.fatal) fatal = true; });
     })).then(function () {
       writing = false;
-      if (fatal) { remote = null; setMode('local'); return; }
+      if (fatal) {
+        remote = null; setMode('local');
+        if (r.kind === 'account') checkAccount();   // the session ended (signed out elsewhere, or expired)
+        return;
+      }
       if (failed.length) {
         // Temporary problem (network down): try again later, backing off up to a minute.
         failed.forEach(function (k) { pending[k] = true; });
@@ -136,18 +164,29 @@
       if (Object.keys(pending).length) flush();
     });
   }
-  // Bring browser and remote in line: per topic the newer copy wins; newer local copies are pushed.
-  function reconcile(r, remoteTopics, ids) {
+  // Bring browser and remote in line, topic by topic. how:
+  //   'newer'   (the usual) the copy that changed last wins; newer browser copies are sent up.
+  //   'merge'   this browser's progress has never been in this account (first sign-in here): both are combined
+  //             question by question, as an import does, so nothing answered on either side is lost.
+  //   'replace' this browser's progress was synced with another account: the signed-in account's copy replaces it.
+  function reconcile(r, remoteTopics, ids, how) {
     var changed = [];
     remote = r;
     ids.forEach(function (id) {
       var loc = loadTopic(id), rem = remoteTopics[id];
-      if (rem && (!loc || rem.updated > loc.updated)) { storeTopic(id, rem); changed.push(id); }
+      if (how === 'replace') {
+        if (rem) { storeTopic(id, rem); changed.push(id); }
+        else if (loc) { dropTopic(id); changed.push(id); }
+      } else if (how === 'merge' && loc && rem) {
+        var m = merge(rem, loc);
+        m.updated = Math.max(Date.now(), loc.updated + 1, rem.updated + 1);
+        storeTopic(id, m); changed.push(id); queue(id);
+      } else if (rem && (!loc || rem.updated > loc.updated)) { storeTopic(id, rem); changed.push(id); }
       else if (loc && loc.updated > (rem ? rem.updated : 0)) queue(id);
     });
     flush();
     setMode(r.kind);
-    if (changed.length) emit({ type: 'remote', topics: changed, prefs: false });
+    if (changed.length) emit({ type: 'remote', topics: changed, prefs: false, force: how === 'replace' });
   }
   function withTimeout(p) {
     return Promise.race([p, new Promise(function (_, rej) { setTimeout(function () { rej(new Error('timeout')); }, 10000); })]);
@@ -187,8 +226,112 @@
       emit({ type: 'remote', topics: [id], prefs: false });
     } else if (e.key === K_PREFS) {
       P = sanePrefs(lsGet(K_PREFS)); applyPrefs(); emit({ type: 'remote', topics: [], prefs: true });
-    }
+    } else if (e.key === K_AUTH_PING) refreshAccount();
   });
+
+  // ------------------------------------------------------------------ account (only with server.js)
+  // server: this page can reach the accounts API. user: who is signed in, or null. google: Google sign-in is on.
+  var account = { checked: false, server: false, user: null, google: false };
+
+  // One request to the API. Resolves {status, ok, json, data, retryAfter} for any answer the server gives
+  // (errors included); rejects {network: true} when there is no answer at all.
+  function call(method, path, body) {
+    if (!API) return Promise.reject({ network: true });
+    var init = { method: method, credentials: 'same-origin', headers: { Accept: 'application/json' } };
+    if (body !== undefined) { init.headers['Content-Type'] = 'application/json'; init.body = JSON.stringify(body); }
+    return fetch(API + path, init).then(function (r) {
+      return r.text().then(function (txt) {
+        var data = null;
+        try { data = JSON.parse(txt); } catch (e) { /* not JSON */ }
+        var json = !!data && typeof data === 'object' && /json/.test(r.headers.get('content-type') || '');
+        return { status: r.status, ok: r.ok, json: json, data: json ? data : {}, retryAfter: Number(r.headers.get('Retry-After')) || 0 };
+      });
+    }, function () { throw { network: true }; });
+  }
+
+  // Asks the server who is signed in. A static host answers /api/... with a 404 page, not JSON: no accounts.
+  function checkAccount() {
+    var p = API ? withTimeout(call('GET', 'auth/me')) : Promise.reject(new Error('no API'));
+    return p.then(function (r) {
+      if (!r.ok || !r.json) throw new Error('no accounts here');
+      account = { checked: true, server: true, user: r.data.user || null, google: !!r.data.google };
+    }).catch(function () {
+      account = { checked: true, server: false, user: null, google: false };
+    }).then(function () { paintAccount(); emit({ type: 'account' }); });
+  }
+
+  // Signed in: every topic the account holds, reconciled with this browser's copy, and from then on each
+  // answer is sent up as well as saved here.
+  function connectServer() {
+    var uid = account.user.id;
+    return withTimeout(call('GET', 'progress')).then(function (r) {
+      if (!r.ok || !r.json) throw new Error('progress unavailable');
+      var topics = {};
+      Object.keys(r.data.topics || {}).forEach(function (id) { var st = TOPIC_ID.test(id) && saneTopic(r.data.topics[id]); if (st) topics[id] = st; });
+      var mark = lsGet(K_ACCOUNT);
+      var how = !mark || mark.uid === undefined ? 'merge' : mark.uid === uid ? 'newer' : 'replace';
+      var ids = localIds();
+      Object.keys(topics).forEach(function (id) { if (ids.indexOf(id) < 0) ids.push(id); });
+      reconcile({ kind: 'account', uid: uid, put: putServer }, topics, ids, how);
+      lsSet(K_ACCOUNT, { uid: uid });
+    });
+  }
+  function putServer(id, state) {
+    return call('PUT', 'progress/' + id, { state: state }).then(function (r) {
+      if (r.ok) return;
+      if (r.status === 401 || r.status === 403) throw { fatal: true };     // no longer signed in
+      if (r.status === 400 || r.status === 413) { console.warn('The server did not accept the progress of ' + id + ' (' + r.status + ')'); return; }
+      throw { fatal: false };                                               // busy or down: try again later
+    }, function () { throw { fatal: false }; });
+  }
+
+  // Another tab signed in or out, or the page came back from the browser's back/forward cache.
+  function refreshAccount() {
+    if (window.claude) return Promise.resolve();
+    return checkAccount().then(function () {
+      if (account.user && !(remote && remote.kind === 'account' && remote.uid === account.user.id)) return connectServer().catch(function () { /* stay local */ });
+      if (!account.user && remote && remote.kind === 'account') { remote = null; pending = {}; setMode('local'); }
+    });
+  }
+  window.addEventListener('pageshow', function (e) { if (e.persisted) refreshAccount(); });
+  function ping() { try { localStorage.setItem(K_AUTH_PING, String(Date.now())); } catch (e) { /* unavailable */ } }
+
+  // Progress still on its way to the account goes first (up to 3 s), then the session ends on the server.
+  // This browser keeps its copy of the progress.
+  function signOut() {
+    flush();
+    return new Promise(function (done) {
+      var until = Date.now() + 3000;
+      (function wait() { if ((!writing && !Object.keys(pending).length) || Date.now() > until) done(); else setTimeout(wait, 100); })();
+    }).then(function () { return call('POST', 'auth/logout', {}); }).catch(function () { /* signed out on this page anyway */ }).then(function () {
+      if (remote && remote.kind === 'account') { remote = null; pending = {}; setMode('local'); }
+      account.user = null;
+      ping();
+      paintAccount();
+      emit({ type: 'account' });
+    });
+  }
+
+  function here() { return location.pathname + location.search + location.hash; }
+  // "Sign in", or the person's name opening a small menu. Not on the sign-in pages themselves (<body data-auth>).
+  function paintAccount() {
+    var bar = document.querySelector('.bar-in'); if (!bar) return;
+    var el = document.getElementById('acct');
+    if (!account.server || document.body.hasAttribute('data-auth')) { if (el) el.hidden = true; return; }
+    if (!el) { el = document.createElement('div'); el.id = 'acct'; el.className = 'acct'; bar.appendChild(el); }
+    el.hidden = false;
+    var u = account.user;
+    if (!u) {
+      el.innerHTML = '<a class="btn" href="' + esc(ROOT + 'login.html?return=' + encodeURIComponent(here())) + '">' + esc(t('signIn')) + '</a>';
+      return;
+    }
+    var short = u.firstName || u.email.split('@')[0];
+    var full = (u.firstName + ' ' + u.lastName).trim() || short;
+    el.innerHTML = '<details class="acct-menu"><summary class="btn" aria-label="' + esc(t('accountMenu') + ': ' + full) + '"><span class="nm">' + esc(short) + '</span></summary>' +
+      '<div class="acct-pop"><p class="acct-who"><b>' + esc(full) + '</b><span>' + esc(u.email) + '</span></p>' +
+      '<a href="' + esc(ROOT + 'account.html') + '">' + esc(t('account')) + '</a>' +
+      '<button type="button" data-acct="signout">' + esc(t('signOut')) + '</button></div></details>';
+  }
 
   // ------------------------------------------------------------------ public: topics
   function saveTopic(id, st) {
@@ -278,7 +421,7 @@
   function paintSync() {
     var el = document.getElementById('sync'); if (!el) return;
     el.className = 'sync' + (mode !== 'local' || canStore ? ' on' : '');
-    el.lastChild.textContent = t(mode === 'cloud' ? 'saveCloud' : canStore ? 'saveLocal' : 'saveOff');
+    el.lastChild.textContent = t(mode !== 'local' ? 'saveCloud' : canStore ? 'saveLocal' : 'saveOff');
   }
   function paintNote(lg) {
     var w = wanted(), msg = w !== lg ? NOT_HERE[w] : null, el = document.getElementById('langnote');
@@ -310,11 +453,19 @@
     paintNote(lg);
     ['light', 'dark'].forEach(function (x) { var b = document.getElementById('theme-' + x); if (b) { b.setAttribute('aria-pressed', String(x === th)); b.textContent = t(x); } });
     paintSync();
+    paintAccount();
     emit({ type: 'prefs' });
   }
   // A page may set DGT.beforeLang = function (newLang) { return afterFn; } to keep its scroll position.
   document.addEventListener('click', function (ev) {
     var el = ev.target.closest('[data-theme-btn]'); if (el) setPrefs({ theme: el.getAttribute('data-theme-btn') });
+    if (ev.target.closest('[data-acct="signout"]')) signOut();
+    var menu = document.querySelector('.acct-menu[open]');
+    if (menu && !menu.contains(ev.target)) menu.removeAttribute('open');
+  });
+  document.addEventListener('keydown', function (ev) {
+    var menu = ev.key === 'Escape' && document.querySelector('.acct-menu[open]');
+    if (menu) { menu.removeAttribute('open'); menu.querySelector('summary').focus(); }
   });
   document.addEventListener('change', function (ev) {
     var el = ev.target; if (!el || el.id !== 'lang-select') return;
@@ -328,7 +479,8 @@
   // ids: the topics this page needs from a Claude account.
   function start(ids) {
     applyPrefs();
-    var p = window.claude && typeof window.claude.use === 'function' ? connectCloud(ids || []) : Promise.resolve();
+    var p = window.claude && typeof window.claude.use === 'function' ? connectCloud(ids || [])
+      : checkAccount().then(function () { if (account.user) return connectServer(); });
     return p.catch(function () { /* stay on browser storage */ }).then(function () {
       probing = false; emit({ type: 'ready' });
     });
@@ -342,6 +494,13 @@
     exportDoc: exportDoc, importDoc: importDoc,
     last: function () { try { return localStorage.getItem(K_LAST); } catch (e) { return null; } },
     setLast: function (id) { try { localStorage.setItem(K_LAST, id); } catch (e) { /* unavailable */ } },
+    // accounts (js/auth.js): the site root, an API call, who is signed in, and telling other tabs
+    root: function () { return ROOT; },
+    call: call,
+    account: function () { return { checked: account.checked, server: account.server, user: account.user, google: account.google }; },
+    refreshAccount: refreshAccount,
+    authChanged: ping,
+    signOut: signOut,
     beforeLang: null
   };
   window.DGT = api;

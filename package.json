@@ -3,8 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "Study notes and tests for the Spanish DGT category B theory exam",
+  "engines": {
+    "node": ">=24.7"
+  },
   "scripts": {
-    "start": "node server.js",
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js",
     "build": "python3 tools/build_site.py",
     "build:pdf": "python3 tools/build_pdf.py v1"
   }

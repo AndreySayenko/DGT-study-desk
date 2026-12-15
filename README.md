@@ -9,6 +9,7 @@ The main screen lets you choose a category, then one of its 13 topics. Category 
 - Questions per topic (58 in Topic 1, 92 in Topic 2, 88 in Topic 3, 91 in Topic 4, 137 in Topic 5, 95 in Topic 6, 77 in Topic 7, 196 in Topic 8, 116 in Topic 9, 259 in Topic 10, 107 in Topic 11, 99 in Topic 12, 77 in Topic 13; 60 in A1/A2 Topic 1, 89 in A1/A2 Topic 2, 70 in A1/A2 Topic 3, 60 in A1/A2 Topic 4, 93 in A1/A2 Topic 5, 60 in A1/A2 Topic 6, 62 in A1/A2 Topic 7, 120 in A1/A2 Topic 8, 88 in A1/A2 Topic 9, 89 in A1/A2 Topic 10, 79 in A1/A2 Topic 11, 81 in A1/A2 Topic 12, 63 in A1/A2 Topic 13): exam simulation (30 questions, pass with 3 mistakes or fewer), all questions by section, and practice of your own mistakes
 - Printable PDFs of each topic in English, Spanish and Ukrainian, with a self-test
 - Progress, mistakes, error analysis and a generated study task
+- Accounts (with `npm start`): sign up with name, surname, email and password, or continue with Google, and your progress follows you to every device where you sign in
 
 ## Open it
 
@@ -16,15 +17,18 @@ Open `dgt-study-desk.code-workspace` in VS Code (File > Open Workspace from File
 
 ## Run it
 
-1. **Terminal** (recommended): `npm start`, then open http://localhost:5173. Needs Node.js, no packages.
+1. **Terminal** (recommended): `npm start`, then open http://localhost:5173. Needs Node.js 24.7 or newer, no packages.
 2. **Run and Debug (F5):** "Open in Chrome" starts the same server and opens the main screen with the debugger attached.
 
-Progress is saved in the browser either way (see below), so **Live Server**, any static web host and opening `index.html` straight from disk all work the same.
+Progress is saved in the browser either way (see below), so **Live Server**, any static web host and opening `index.html` straight from disk all work too, only without accounts: the "Sign in" button appears only when `server.js` serves the site.
+
+`npm test` runs the server's tests (Node's built-in test runner, no packages).
 
 ## Pages
 
 - `index.html`: the main screen. Choose a category, then a topic (`index.html#b` lists category B, `index.html#a` lists A1/A2). Each topic shows how far you've got: questions seen, accuracy and open mistakes. **Continue** reopens the last topic you studied. Export and Import are at the bottom.
 - `topics/b-01.html` to `topics/b-13.html`: Topics 1 to 13 of category B; `topics/a-01.html` to `topics/a-13.html`: Topics 1 to 13 of category A1/A2; with their study notes and tests. The arrow at the top left goes back to the topic list.
+- `login.html`, `register.html`, `account.html`: signing in, creating an account, and the account itself (name, how you sign in, sign out). Every page's header links to them: "Sign in", or your name with a small menu once you are signed in.
 
 ## Layout
 
@@ -32,9 +36,15 @@ Progress is saved in the browser either way (see below), so **Live Server**, any
 |---|---|---|
 | `index.html` | Main screen: categories and topics | Yes |
 | `topics/b-01.html` … `b-13.html`, `a-01.html` … `a-13.html` | One page per written topic, in all of its languages | No, generated |
-| `server.js` | Local server: serves the pages (`npm start`) | Yes |
+| `server.js` | The server: serves the pages and the accounts API (`npm start`) | Yes |
+| `server/` | The server's parts: `app.js` (routes), `auth.js` (sign-up, sign-in, sign-out), `google.js` (Google sign-in), `progress.js` (progress in the account), `password.js` (password hashing), `validate.js` (field rules), `sessions.js`, `db.js` (database and its schema), `store.js` (queries), `http.js`, `static.js`, `ratelimit.js`, `config.js` (settings) | Yes |
+| `test/` | Tests for the server (`npm test`) | Yes |
+| `login.html`, `register.html`, `account.html` | The account pages | Yes |
+| `.env.example` | Every setting of the server, explained; copy it to `.env` | Yes |
+| `data/app.db` | The accounts database, created on first start. Not in git | |
 | `css/styles.css` | All styles and the light/dark colour tokens | Yes |
-| `js/shared.js` | Used by every page: saving progress, export/import, language and theme | Yes |
+| `js/shared.js` | Used by every page: saving progress, export/import, language and theme, the account button and keeping progress in the account | Yes |
+| `js/auth.js` | The account pages: forms, checks and messages | Yes |
 | `js/home.js` | The main screen | Yes |
 | `js/app.js` | A topic's tests, error analysis and study task | Yes |
 | `js/catalog.js` | Categories and topics for the main screen | No, generated |
@@ -64,11 +74,47 @@ All 26 topics, in both categories, are also in Ukrainian: study text, figures, q
 - Spanish exam terms stay in Spanish and in *italics*, as in the English text.
 - A new topic without a `uk.py` offers only English and Spanish in its language menu. If Українська was chosen, the page shows in English with a note saying it is not translated yet (`NOT_HERE` in `js/shared.js`), and the main screen marks its category as English and Spanish only. To translate it, add a `uk.py` to its folder and the Ukrainian title to `tools/catalog.py`, then run the build.
 
+## Accounts
+
+With `npm start`, the study materials are for signed-in users only, except Topic 1 of each category (`b-01`, `a-01`), which anyone can open as a demo. The materials are the topic pages, their question banks (`js/topics/`) and the PDFs.
+
+- **Opening a topic while signed out:** the sign-in page opens and then brings you back to the topic.
+- **A topic's script or a PDF while signed out:** the server answers `401`.
+- **Always open:** the main screen and the account pages. For a guest, the topic list says that Topic 1 is open and that the other topics need a sign-in.
+- **Where the rule lives:** `isPrivate` in `server/static.js`.
+- **Opening the files straight from disk (`file://`):** there is no server, so there is no check.
+
+Anyone can create an account: name, surname, email and a password typed twice, or **Continue with Google**. Signed in, every answer is saved in the browser as before and also in the account, so the same progress is there on every device where you sign in. Progress made before signing in is not lost: the first time you sign in on a browser, its progress and the account's are combined question by question, keeping the most recent answer to each, as Import does.
+
+### How passwords and sign-ins are kept safe
+
+- **Passwords are never stored**, not even encrypted (anything encrypted can be decrypted by whoever gets the key). Each one goes through **Argon2id**, a deliberately slow one-way function, with its own random salt (OWASP's settings: 19 MiB, 2 passes). Only the result is stored, and it can only be checked against a password someone types. It is Node's own `crypto.argon2`, no package.
+- **Password rules:** 12 to 128 characters, with no "one capital and one symbol" rules. Passwords that attackers try first are refused: common words and keyboard rows with a few digits (`Password2024!`, `qwertyuiop12`), runs (`123456789012`), and the person's own name or email.
+- **Sign-in:** a wrong password and an unknown email get the same answer, after the same time, so nobody can find out which emails have an account. After 5 failures for one email from one address, that pair waits 15 minutes; one address may fail 50 times an hour and create 20 accounts an hour.
+- **Sessions:** a random token in an `HttpOnly` cookie that page scripts cannot read (`__Host-`, `Secure` over https). The database keeps only the token's SHA-256. A session lasts 30 days from the last visit; signing out ends it on the server.
+- **Requests that change anything** must come from this site's own pages, as JSON, so another site cannot act for a signed-in visitor. Pages are served with a strict Content-Security-Policy.
+- **Google:** the code flow with PKCE, all on the server. The ID token's signature is checked against Google's published keys, and accounts are matched on Google's permanent id, not on the email. If an email-and-password account with the same address exists but its address was never verified, Google sign-in takes it over: its password and sessions are removed, because whoever registered the address first might not own it.
+
+### Setting up Google sign-in
+
+1. In [Google Cloud Console](https://console.cloud.google.com/), create a project, then **APIs & Services > OAuth consent screen**: user type *External*, scopes `openid`, `email` and `profile` only (these need no review by Google), with the app name, a support email, the home page and a privacy policy link.
+2. **Credentials > Create credentials > OAuth client ID > Web application.** Authorised redirect URIs: `http://localhost:5173/api/auth/google/callback`, and the same path on the public address, `https://<your domain>/api/auth/google/callback`.
+3. Copy `.env.example` to `.env` and fill in `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`. Restart `npm start`; it says "Google sign-in is on", and the sign-in pages show the Google button.
+4. While the consent screen is in *Testing*, only the test users listed there can sign in. Publish it (*In production*) before opening the site to everyone.
+
+### Running it for everyone
+
+GitHub Pages cannot run `server.js`, so accounts need a Node host (Fly.io, Render, Railway, a small VPS…) with https and a persistent disk for the database. Set, in that host's environment or in `.env`: `NODE_ENV=production`, `PUBLIC_URL=https://<your domain>`, `SESSION_SECRET` (32+ random characters), `HOST=0.0.0.0`, `DB_PATH` on the persistent disk, `TRUST_PROXY` (the header with the visitor's address, e.g. `fly-client-ip`), and the two Google values. The server refuses to start in production without https or a session secret. Back up the database file. The GitHub Pages copy is a demo with no accounts. It holds only the main screen and Topic 1 of each category, and lists the other topics as account-only. If you set the repo variable `FULL_SITE_URL` (an https:// address), the demo also links to the full site.
+
+Two workflows deploy the parts separately: `.github/workflows/deploy-pages.yml` publishes that demo to GitHub Pages when `index.html`, `css/`, `js/`, `topics/` or `tools/` change, and `.github/workflows/deploy-server.yml` tests and deploys the server to Fly.io (`Dockerfile`, `fly.toml`, database on the `dgt_data` volume) when `server/`, `server.js`, `package.json` or `test/` change. Setup steps are at the top of the server workflow. The Fly app also serves the pages, so accounts work there; the Pages copy cannot reach the server, because the pages call it on their own address only.
+
+Not done yet: confirming email addresses, "forgot my password", changing the password or email, and deleting an account. These need a way to send email.
+
 ## Where progress is stored
 
 Progress is saved in the browser's `localStorage` after every answer: one key per topic (such as `dgt-progress-b-01`) and `dgt-prefs` for language and theme. Close the tab, come back weeks later, and it is still there. The indicator at the top of each page shows a green dot and "Progress saved in this browser". If the browser blocks storage (some private windows, or site data turned off), the dot turns orange and the indicator says so: the page still works, but its progress is gone once you close it.
 
-That storage belongs to one browser and one address: `localhost:5173`, `127.0.0.1:5173`, `file://` and a web host each have their own, and clearing the browser's site data deletes it. Export now and then to keep a backup. Tabs of the same address share it, so an answer or an import in one tab shows up in the others straight away.
+That storage belongs to one browser and one address: `localhost:5173`, `127.0.0.1:5173`, `file://` and a web host each have their own, and clearing the browser's site data deletes it. Export now and then to keep a backup, or sign in: then the account keeps a copy too (`progress` table of `data/app.db`, one row per topic), the indicator says "Progress saved to your account", and for each topic the copy that changed last wins. Signing out leaves the browser's copy in place. If someone else then signs in on that browser, their account's progress replaces it, so one person's progress never ends up in another's account. Tabs of the same address share it, so an answer or an import in one tab shows up in the others straight away.
 
 Progress saved before topics existed (the browser key `dgt-topic1-v1`) becomes Topic 1 of category B automatically. Earlier versions also saved progress to `progress/progress.json` when run with `npm start`. That file is no longer read or written. It has the same format as an export, so if it holds progress you want, load it with **Import progress**, then delete the `progress/` folder.
 

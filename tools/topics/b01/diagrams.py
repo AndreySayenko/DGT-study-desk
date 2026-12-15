@@ -70,7 +70,7 @@ def ladder(lang):
             r=[
                 ("Personal mobility", "vehicle (VMP)", "6 – 25 km/h design speed · electric only"),
                 ("Pedal-assist bicycle", "(EPAC)", "assistance cuts out before 25 km/h · ≤ 250 W"),
-                ("Ciclo de motor", "(EU class L1e-A)", "assistance cuts out at ≤ 25 km/h · ≤ 1,000 W"),
+                ("Motor cycle", "(EU class L1e-A)", "assistance cuts out at ≤ 25 km/h · ≤ 1,000 W"),
                 ("Moped · light", "quadricycle", "≤ 45 km/h by construction · 50 cm³ (4 kW)"),
                 ("Motorcycle and", "other motor vehicles", ["&gt; 45 km/h", "and/or &gt; 50 cm³"]),
             ],
@@ -118,7 +118,7 @@ def ladder(lang):
 def masses(lang):
     T = {
         "en": dict(
-            names=[("Tara", "unladen mass"), ("Masa en orden de marcha", "running-order mass"), ("Masa en carga", "loaded mass")],
+            names=[("Tare", "tara"), ("Mass in running order", "masa en orden de marcha"), ("Laden mass", "masa en carga")],
             seg1=["vehicle + fixed", "equipment + normal", "supplies"],
             seg2="+ driver 75 kg",
             seg3=["+ passengers", "+ luggage / cargo"],
@@ -138,7 +138,7 @@ def masses(lang):
     }[lang]
     p = []
     base = 270
-    cols = [40, 200, 360]
+    cols = [20, 200, 380]   # wide apart: "Маса в спорядженому стані" must clear its neighbour even in wide fonts (DejaVu Sans)
     w = 120
     c_tara, c_drv, c_load = "#1e3a5f", "#3b82f6", "#bfdbfe"
     # tara
@@ -157,13 +157,14 @@ def masses(lang):
     p.append(lines(cols[2] + w / 2, base - 70, T["seg1"], 10.5, 500, "#fff", "middle", 14))
     p.append(lines(cols[2] + w / 2, base - 178, T["seg3"], 11, 600, NAVY, "middle", 15))
     # MMA line
-    p.append(f'<line x1="20" y1="{base-232}" x2="500" y2="{base-232}" stroke="{RED}" stroke-width="2" stroke-dasharray="7 5"/>')
-    p.append(txt(20, base - 240, T["mma"], 11, 700, RED))
+    p.append(f'<line x1="12" y1="{base-232}" x2="510" y2="{base-232}" stroke="{RED}" stroke-width="2" stroke-dasharray="7 5"/>')
+    p.append(txt(12, base - 240, T["mma"], 11, 700, RED))
     # baseline + labels
-    p.append(f'<line x1="20" y1="{base}" x2="500" y2="{base}" stroke="{SLATE}" stroke-width="1.5"/>')
+    p.append(f'<line x1="12" y1="{base}" x2="510" y2="{base}" stroke="{SLATE}" stroke-width="1.5"/>')
     for i, (a, b) in enumerate(T["names"]):
         p.append(txt(cols[i] + w / 2, base + 18, a, 11.5, 700, INK, "middle"))
-        p.append(txt(cols[i] + w / 2, base + 33, b, 10, 400, SLATE, "middle"))
+        # English (and Ukrainian) show the Spanish exam term under the name, in italics as in the text.
+        p.append(txt(cols[i] + w / 2, base + 33, b, 10, 400, SLATE, "middle", italic=lang == "en"))
     # side notes
     p.append(f'<rect x="525" y="60" width="185" height="62" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>')
     p.append(txt(535, 80, T["ax"][0], 11.5, 700, NAVY))
