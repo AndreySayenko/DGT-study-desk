@@ -222,6 +222,11 @@ a.topic:hover { border-color: var(--accent); background: var(--tint); }
   font-size: 14.5px; font-weight: 600; color: var(--ink); text-decoration: none; }
 .acct-pop a:hover, .acct-pop button:hover { background: var(--tint); }
 
+/* the signed-in person's email over a topic that needs an account, so screenshots name the account (js/shared.js, paintMark) */
+.wm { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1000; pointer-events: none; user-select: none; -webkit-user-select: none; }
+.wm text { fill: var(--ink); fill-opacity: .085; font-family: var(--body); font-size: 15px; font-weight: 600; }
+@media print { .wm text { fill: #000; fill-opacity: .14; } }
+
 /* sign-in, registration and account pages (login.html, register.html, account.html; js/auth.js) */
 .auth { max-width: 540px; margin: 0 auto; padding: 22px 16px 80px; }
 .auth .band h1:focus { outline: none; }

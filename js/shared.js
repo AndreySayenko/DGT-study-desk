@@ -260,7 +260,7 @@
       account = { checked: true, server: true, user: r.data.user || null, google: !!r.data.google, billing: r.data.billing || null };
     }).catch(function () {
       account = { checked: true, server: false, user: null, google: false, billing: null };
-    }).then(function () { paintAccount(); emit({ type: 'account' }); });
+    }).then(function () { paintAccount(); paintMark(); emit({ type: 'account' }); });
   }
 
   // Signed in: every topic the account holds, reconciled with this browser's copy, and from then on each
@@ -311,6 +311,7 @@
       account.user = null;
       ping();
       paintAccount();
+      paintMark();
       emit({ type: 'account' });
     });
   }
@@ -334,6 +335,45 @@
       '<div class="acct-pop"><p class="acct-who"><b>' + esc(full) + '</b><span>' + esc(u.email) + '</span></p>' +
       '<a href="' + esc(ROOT + 'account.html') + '">' + esc(t('account')) + '</a>' +
       '<button type="button" data-acct="signout">' + esc(t('signOut')) + '</button></div></details>';
+  }
+
+  // ------------------------------------------------------------------ watermark
+  // No web page can stop screenshots, screen recording or a phone camera. Instead, on a topic that needs an
+  // account (not Topic 1, the free demo; the same rule as privateCategory in server/static.js), the signed-in
+  // person's email and today's date are laid faintly over the whole window. Every screenshot, recording and
+  // printout of the page then shows whose account it came from. It is an SVG, not a CSS background, so that
+  // printing keeps it.
+  var SVG = 'http://www.w3.org/2000/svg';
+  function svgEl(name, attrs) {
+    var el = document.createElementNS(SVG, name);
+    Object.keys(attrs).forEach(function (k) { el.setAttribute(k, attrs[k]); });
+    return el;
+  }
+  function paintMark() {
+    var id = window.DGT_DATA && window.DGT_DATA.topic, u = account.user, old = document.getElementById('wm');
+    var d = new Date(), pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    var lines = u && TOPIC_ID.test(id || '') && !/-01$/.test(id)
+      ? [u.email, 'DGT Study Desk · ' + d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate())] : null;
+    var key = lines ? lines.join('\n') : '';
+    if (old && old.getAttribute('data-for') === key) return;
+    if (old) old.parentNode.removeChild(old);
+    if (!lines) return;
+    // One tile holds the text; the tiles repeat across the window, slanted. The tile is as wide as the longer
+    // line, measured once drawn and again when the web font has loaded (a guess until then).
+    var svg = svgEl('svg', { id: 'wm', 'class': 'wm', 'aria-hidden': 'true', focusable: 'false', 'data-for': key });
+    var pat = svgEl('pattern', { id: 'wm-tile', width: Math.max(lines[0].length, lines[1].length) * 9 + 94, height: 170,
+      patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(-24)' });
+    var texts = lines.map(function (s, i) { var tx = svgEl('text', { x: 24, y: 70 + i * 22 }); tx.textContent = s; pat.appendChild(tx); return tx; });
+    var defs = svgEl('defs', {}); defs.appendChild(pat); svg.appendChild(defs);
+    svg.appendChild(svgEl('rect', { width: '100%', height: '100%', fill: 'url(#wm-tile)' }));
+    document.body.appendChild(svg);
+    function fit() {
+      var n = 0;
+      texts.forEach(function (tx) { try { n = Math.max(n, tx.getComputedTextLength()); } catch (e) { /* not drawn */ } });
+      if (n > 0) pat.setAttribute('width', Math.max(300, Math.ceil(n) + 94));
+    }
+    fit();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
   }
 
   // ------------------------------------------------------------------ public: topics

@@ -44,18 +44,19 @@ function load(env = process.env) {
   };
 }
 
-// Paid access through Stripe (server/billing.js). Off unless STRIPE_SECRET_KEY is set: then every topic but
-// Topic 1 needs only a sign-in, as before. On, a category with a price needs a purchase too; a category
-// without one stays open to every signed-in user.
+// Paid access through Stripe (server/billing.js). Off unless PAYMENTS=on: then the Stripe settings are
+// ignored, even when they are set, and every topic but Topic 1 needs only a sign-in, as before. Turning it
+// off keeps the code, the purchases table and its records. On, a category with a price needs a purchase too;
+// a category without one stays open to every signed-in user.
 function payments(env, prod) {
+  const sw = (env.PAYMENTS || 'off').toLowerCase();
+  if (sw !== 'on' && sw !== 'off') throw new Error('PAYMENTS must be "on" or "off", not "' + env.PAYMENTS + '"');
+  if (sw === 'off') return null;
   const key = env.STRIPE_SECRET_KEY || '', hook = env.STRIPE_WEBHOOK_SECRET || '';
   const prices = {};
   if (env.STRIPE_PRICE_B) prices.b = env.STRIPE_PRICE_B;
   if (env.STRIPE_PRICE_A) prices.a = env.STRIPE_PRICE_A;
-  if (!key) {
-    if (hook || Object.keys(prices).length) throw new Error('STRIPE_WEBHOOK_SECRET and STRIPE_PRICE_* need STRIPE_SECRET_KEY too');
-    return null;
-  }
+  if (!key) throw new Error('PAYMENTS=on needs STRIPE_SECRET_KEY, a Stripe restricted key (rk_…)');
   const m = /^(rk|sk)_(test|live)_[A-Za-z0-9]+$/.exec(key);
   if (!m) throw new Error('STRIPE_SECRET_KEY must be a Stripe restricted key (rk_…) or secret key (sk_…)');
   const live = m[2] === 'live';

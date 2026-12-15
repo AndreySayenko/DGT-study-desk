@@ -15,7 +15,8 @@ const { API, VERSION, verifyWebhook, encode } = require('../server/stripe');
 const { INTEGRATION } = require('../server/billing');
 
 const WHSEC = 'whsec_testsecret123';
-const ENV = { STRIPE_SECRET_KEY: 'rk_test_abc123', STRIPE_WEBHOOK_SECRET: WHSEC, STRIPE_PRICE_B: 'price_B1', STRIPE_PRICE_A: 'price_A1' };
+const KEYS = { STRIPE_SECRET_KEY: 'rk_test_abc123', STRIPE_WEBHOOK_SECRET: WHSEC, STRIPE_PRICE_B: 'price_B1', STRIPE_PRICE_A: 'price_A1' };
+const ENV = Object.assign({ PAYMENTS: 'on' }, KEYS);
 const DAY = 24 * 60 * 60 * 1000;
 
 function fakeStripe() {
@@ -97,12 +98,21 @@ async function webhook(s, type, object, { body, signature, ...opts } = {}) {
 const purchases = (s) => s.db.prepare('SELECT * FROM purchases ORDER BY id').all();
 const opens = async (c, path) => (await c.get(path)).status;
 
-test('settings: payments need a key, a webhook secret and a price; live keys only in production', () => {
+test('settings: payments are off unless PAYMENTS=on, and then the Stripe settings are ignored', () => {
   assert.equal(load({}).payments, null);
-  assert.throws(() => load({ STRIPE_PRICE_B: 'price_1' }), /need STRIPE_SECRET_KEY/);
+  assert.equal(load(KEYS).payments, null);
+  assert.equal(load(Object.assign({ PAYMENTS: 'off' }, KEYS)).payments, null);
+  assert.equal(load({ PAYMENTS: 'OFF', STRIPE_PRICE_B: '20', STRIPE_SECRET_KEY: 'nonsense' }).payments, null, 'not even checked');
+  assert.notEqual(load(Object.assign({}, ENV, { PAYMENTS: 'ON' })).payments, null);
+  assert.throws(() => load(Object.assign({}, ENV, { PAYMENTS: 'true' })), /"on" or "off"/);
+});
+
+test('settings: payments need a key, a webhook secret and a price; live keys only in production', () => {
+  assert.throws(() => load({ PAYMENTS: 'on' }), /needs STRIPE_SECRET_KEY/);
+  assert.throws(() => load({ PAYMENTS: 'on', STRIPE_PRICE_B: 'price_1' }), /needs STRIPE_SECRET_KEY/);
   assert.throws(() => load(Object.assign({}, ENV, { STRIPE_SECRET_KEY: 'pk_test_123' })), /restricted key/);
-  assert.throws(() => load({ STRIPE_SECRET_KEY: 'rk_test_1', STRIPE_PRICE_B: 'price_1' }), /STRIPE_WEBHOOK_SECRET/);
-  assert.throws(() => load({ STRIPE_SECRET_KEY: 'rk_test_1', STRIPE_WEBHOOK_SECRET: WHSEC }), /STRIPE_PRICE_B/);
+  assert.throws(() => load({ PAYMENTS: 'on', STRIPE_SECRET_KEY: 'rk_test_1', STRIPE_PRICE_B: 'price_1' }), /STRIPE_WEBHOOK_SECRET/);
+  assert.throws(() => load({ PAYMENTS: 'on', STRIPE_SECRET_KEY: 'rk_test_1', STRIPE_WEBHOOK_SECRET: WHSEC }), /STRIPE_PRICE_B/);
   assert.throws(() => load(Object.assign({}, ENV, { STRIPE_PRICE_A: 'prod_123' })), /price id/);
   assert.throws(() => load(Object.assign({}, ENV, { STRIPE_SECRET_KEY: 'sk_live_123' })), /live key/);
   assert.throws(() => load(Object.assign({}, ENV, { ACCESS_DAYS: '0' })), /ACCESS_DAYS/);
@@ -136,13 +146,18 @@ test('a database from before payments gains the purchases table and keeps its ac
 });
 
 test('with payments off, nothing changes: no billing in /me and no checkout', async (t) => {
-  const s = await startServer();
-  t.after(s.close);
-  const { c } = await signUp(s);
-  assert.equal((await c.get('/api/auth/me')).json.billing, null);
-  assert.equal(await opens(c, '/topics/b-05.html'), 200);
-  assert.equal((await c.post('/api/billing/checkout', { category: 'b' })).json.error, 'payments_off');
-  assert.equal((await webhook(s, 'checkout.session.completed', {})).status, 404);
+  // without any Stripe settings, and with all of them set but PAYMENTS not "on"
+  for (const env of [{}, KEYS]) {
+    const { s, st } = await setup(t, env);
+    const { c } = await signUp(s);
+    assert.equal((await c.get('/api/auth/me')).json.billing, null);
+    assert.equal(await opens(c, '/topics/b-05.html'), 200);
+    assert.equal(await opens(c, '/pdf/DGT_A_Topic5_Manoeuvres_EN_v1.pdf'), 200);
+    assert.equal((await c.post('/api/billing/checkout', { category: 'b' })).json.error, 'payments_off');
+    assert.equal((await c.post('/api/billing/confirm', { sessionId: 'cs_test_1x' })).json.error, 'payments_off');
+    assert.equal((await webhook(s, 'checkout.session.completed', {})).status, 404);
+    assert.deepEqual(st.calls, [], 'Stripe is never called');
+  }
 });
 
 test('without a purchase, topics 2+ send a signed-in user to unlock their category; Topic 1 stays open', async (t) => {
@@ -175,7 +190,7 @@ test('without a purchase, topics 2+ send a signed-in user to unlock their catego
 });
 
 test('a category without a price needs only a sign-in', async (t) => {
-  const { s } = await setup(t, { STRIPE_SECRET_KEY: 'rk_test_abc123', STRIPE_WEBHOOK_SECRET: WHSEC, STRIPE_PRICE_B: 'price_B1' });
+  const { s } = await setup(t, { PAYMENTS: 'on', STRIPE_SECRET_KEY: 'rk_test_abc123', STRIPE_WEBHOOK_SECRET: WHSEC, STRIPE_PRICE_B: 'price_B1' });
   const { c } = await signUp(s);
   assert.equal(await opens(c, '/topics/a-05.html'), 200);
   assert.equal(await opens(c, '/topics/b-05.html'), 302);
@@ -285,7 +300,8 @@ test('webhooks without a valid, recent signature are refused and change nothing'
   assert.equal((await webhook(s, null, null, { body, signature: '' })).status, 400);
   assert.equal((await webhook(s, null, null, { body, secret: 'whsec_someoneelse' })).status, 400);
   assert.equal((await webhook(s, null, null, { body, t: Math.floor(Date.now() / 1000) - 3600 })).status, 400);
-  assert.equal((await webhook(s, null, null, { body, signature: sign(body).replace(/v1=./, 'v1=0') })).status, 400);
+  // one digit of the signature changed (always to a different one)
+  assert.equal((await webhook(s, null, null, { body, signature: sign(body).replace(/v1=(.)/, (m, d) => 'v1=' + (d === '0' ? '1' : '0')) })).status, 400);
   const forged = body.replace('"paid"', '"paid" ');
   assert.equal((await webhook(s, null, null, { body: forged, signature: sign(body) })).status, 400);
   assert.equal(purchases(s).length, 0);
