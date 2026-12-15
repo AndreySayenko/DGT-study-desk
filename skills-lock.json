@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "stripe-best-practices": {
+      "computedHash": "0711ba03001a408726cf5b318aaeab2d6be9e1e8a1e259f058932a4760933462",
+      "source": "docs.stripe.com",
+      "sourceType": "well-known",
+      "sourceUrl": "https://docs.stripe.com",
+      "wellKnownDigest": "sha256:f8eed5b0c9a1f92320ca989ef4677b85c48e65881b19fcfa9cec849a56e512b1"
+    },
+    "stripe-docs": {
+      "computedHash": "e4d4628efd7efb5558971920fcbf94176691fa279990a9a8b0833c12bf54bc0d",
+      "source": "docs.stripe.com",
+      "sourceType": "well-known",
+      "sourceUrl": "https://docs.stripe.com",
+      "wellKnownDigest": "sha256:354fb04e9c979223bfecabc994fff41c8da5b5ea155684f1b4ade3a6fed07bac"
+    },
+    "stripe-implementation-planner": {
+      "computedHash": "78a73742ae5e09540bfdeede9a86affc302008023f534e57ca8814ff445d6628",
+      "source": "docs.stripe.com",
+      "sourceType": "well-known",
+      "sourceUrl": "https://docs.stripe.com",
+      "wellKnownDigest": "sha256:146631c649f81d4cf0cc942fb1c3b85dca2d4cc395ee013a542352d1d66f3ebe"
+    }
+  },
+  "version": 2
+}

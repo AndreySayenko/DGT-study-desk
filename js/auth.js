@@ -1,5 +1,8 @@
 // Sign-in (login.html), registration (register.html) and the account page (account.html). Which one is
-// drawn comes from <body data-auth="login|register|account">. Talks to the server's /api/ through
+// drawn comes from <body data-auth="login|register|account">. With payments on, the account page also lists
+// the paid categories: until when each is open, and a button that opens Stripe Checkout to buy or extend it.
+// Stripe sends the buyer back to account.html?paid=<category>&session_id=…, and the page asks the server to
+// confirm that payment (server/billing.js). Talks to the server's /api/ through
 // DGT.call (js/shared.js). The server checks everything again; the checks here only give quicker feedback.
 // Error codes from the server (server/validate.js) are turned into text here, in English, Spanish and Ukrainian.
 (function () {
@@ -22,6 +25,15 @@
       toRegister: 'New here?', toRegisterLink: 'Create an account', toLogin: 'Already have an account?', toLoginLink: 'Sign in',
       back: '‹ Back to the topics', methods: 'How you sign in', methodPw: 'Email and password', methodGoogle: 'Google account',
       saved: 'Saved.', checking: 'Checking your account…',
+      accessH: 'Your study access', onlyDemo: 'Topic 1 only', openUntil: 'All topics open until {u}',
+      unlockBtn: 'Unlock', extend: 'Extend',
+      passNote: 'One payment per category opens all of its topics for {d}. Buying again before it ends extends it by {d}. Prices include VAT. There is no subscription: nothing renews by itself. You pay on Stripe’s secure page.',
+      testMode: 'Test mode: no real money is taken. Pay with the test card 4242 4242 4242 4242, any future date and any CVC.',
+      wantBuy: 'Unlock the category below to open the rest of its topics.', cancelled: 'Payment cancelled. Nothing was charged.',
+      paidChecking: 'Confirming your payment…', paidOk: '{c}: all topics open until {u}. Payment received, thank you!',
+      paidPending: '{c}: your payment is being processed. The topics open as soon as it is confirmed, which can take a few days for a bank debit. You can close this page.',
+      paidUnknown: '{c}: we couldn’t confirm the payment yet. If you paid, the topics open within a few minutes; reload this page to check.',
+      cont: 'Continue studying',
       noServer: 'Accounts need the DGT Study Desk server, and this copy of the site runs without it. Your progress is still saved in this browser, and Export and Import on the main screen move it to another device.',
       e: {
         required: 'Fill in this field.', too_long: 'This is too long.',
@@ -40,7 +52,9 @@
         google_cancelled: 'Signing in with Google was cancelled.',
         google_failed: 'Signing in with Google didn’t work. Try again, or use your email and password.',
         google_unverified: 'The email address of that Google account is not verified, so it can’t be used to sign in.',
-        google_off: 'Signing in with Google is not set up on this server yet.'
+        google_off: 'Signing in with Google is not set up on this server yet.',
+        checkout_failed: 'The payment page could not be opened. Please try again in a moment.',
+        payments_off: 'Payments are not available on this server.'
       }
     },
     es: {
@@ -57,6 +71,15 @@
       toRegister: '¿Aún no tienes cuenta?', toRegisterLink: 'Crea una', toLogin: '¿Ya tienes cuenta?', toLoginLink: 'Inicia sesión',
       back: '‹ Volver a los temas', methods: 'Cómo inicias sesión', methodPw: 'Correo y contraseña', methodGoogle: 'Cuenta de Google',
       saved: 'Guardado.', checking: 'Comprobando tu cuenta…',
+      accessH: 'Tu acceso a los temas', onlyDemo: 'Solo el tema 1', openUntil: 'Todos los temas abiertos hasta el {u}',
+      unlockBtn: 'Desbloquear', extend: 'Ampliar',
+      passNote: 'Un solo pago por permiso abre todos sus temas durante {d}. Si vuelves a comprar antes de que termine, se amplía {d} más. Los precios incluyen el IVA. No hay suscripción: nada se renueva solo. El pago se hace en la página segura de Stripe.',
+      testMode: 'Modo de prueba: no se cobra dinero real. Paga con la tarjeta de prueba 4242 4242 4242 4242, cualquier fecha futura y cualquier CVC.',
+      wantBuy: 'Desbloquea el permiso aquí abajo para abrir el resto de sus temas.', cancelled: 'Pago cancelado. No se ha cobrado nada.',
+      paidChecking: 'Confirmando tu pago…', paidOk: '{c}: todos los temas abiertos hasta el {u}. Pago recibido, ¡gracias!',
+      paidPending: '{c}: tu pago se está procesando. Los temas se abrirán en cuanto se confirme, lo que puede tardar unos días con un adeudo bancario. Puedes cerrar esta página.',
+      paidUnknown: '{c}: aún no hemos podido confirmar el pago. Si has pagado, los temas se abrirán en unos minutos; recarga esta página para comprobarlo.',
+      cont: 'Seguir estudiando',
       noServer: 'Las cuentas necesitan el servidor de DGT Study Desk, y esta copia del sitio funciona sin él. Tu progreso se sigue guardando en este navegador, y Exportar e Importar, en la pantalla principal, lo llevan a otro dispositivo.',
       e: {
         required: 'Rellena este campo.', too_long: 'Es demasiado largo.',
@@ -75,7 +98,9 @@
         google_cancelled: 'Se ha cancelado el inicio de sesión con Google.',
         google_failed: 'No se ha podido iniciar sesión con Google. Vuelve a intentarlo o usa tu correo y tu contraseña.',
         google_unverified: 'El correo de esa cuenta de Google no está verificado, así que no sirve para iniciar sesión.',
-        google_off: 'El inicio de sesión con Google aún no está configurado en este servidor.'
+        google_off: 'El inicio de sesión con Google aún no está configurado en este servidor.',
+        checkout_failed: 'No se ha podido abrir la página de pago. Vuelve a intentarlo dentro de un momento.',
+        payments_off: 'Los pagos no están disponibles en este servidor.'
       }
     },
     uk: {
@@ -92,6 +117,15 @@
       toRegister: 'Ще не маєте облікового запису?', toRegisterLink: 'Створіть його', toLogin: 'Уже маєте обліковий запис?', toLoginLink: 'Увійдіть',
       back: '‹ Назад до тем', methods: 'Як ви входите', methodPw: 'Електронна пошта й пароль', methodGoogle: 'Обліковий запис Google',
       saved: 'Збережено.', checking: 'Перевіряємо ваш обліковий запис…',
+      accessH: 'Ваш доступ до тем', onlyDemo: 'Лише тема 1', openUntil: 'Усі теми відкрито до {u}',
+      unlockBtn: 'Розблокувати', extend: 'Продовжити',
+      passNote: 'Один платіж за категорію відкриває всі її теми на {d}. Якщо купити ще раз до завершення, доступ продовжиться ще на {d}. Ціни включають ПДВ. Підписки немає: нічого не поновлюється автоматично. Оплата відбувається на захищеній сторінці Stripe.',
+      testMode: 'Тестовий режим: справжні гроші не списуються. Оплачуйте тестовою карткою 4242 4242 4242 4242, будь-якою майбутньою датою та будь-яким кодом безпеки.',
+      wantBuy: 'Розблокуйте категорію нижче, щоб відкрити решту її тем.', cancelled: 'Оплату скасовано. Кошти не списано.',
+      paidChecking: 'Підтверджуємо оплату…', paidOk: '{c}: усі теми відкрито до {u}. Оплату отримано, дякуємо!',
+      paidPending: '{c}: оплата обробляється. Теми відкриються, щойно її буде підтверджено; для банківського списання це може тривати кілька днів. Цю сторінку можна закрити.',
+      paidUnknown: '{c}: оплату ще не вдалося підтвердити. Якщо ви заплатили, теми відкриються за кілька хвилин; оновіть сторінку, щоб перевірити.',
+      cont: 'Продовжити навчання',
       noServer: 'Для облікових записів потрібен сервер DGT Study Desk, а ця копія сайту працює без нього. Ваш прогрес і далі зберігається в цьому браузері, а експорт та імпорт на головному екрані переносять його на інший пристрій.',
       e: {
         required: 'Заповніть це поле.', too_long: 'Забагато символів.',
@@ -110,7 +144,9 @@
         google_cancelled: 'Вхід через Google скасовано.',
         google_failed: 'Не вдалося увійти через Google. Спробуйте ще раз або скористайтеся електронною поштою та паролем.',
         google_unverified: 'Адресу електронної пошти цього облікового запису Google не підтверджено, тому ним не можна скористатися для входу.',
-        google_off: 'Вхід через Google на цьому сервері ще не налаштовано.'
+        google_off: 'Вхід через Google на цьому сервері ще не налаштовано.',
+        checkout_failed: 'Не вдалося відкрити сторінку оплати. Спробуйте ще раз за хвилину.',
+        payments_off: 'Оплата на цьому сервері недоступна.'
       }
     }
   };
@@ -133,6 +169,9 @@
   }
   var RET = safeReturn(params.get('return'));
   var COMPLETE = params.has('complete');
+  var BUY = params.get('buy');                    // a category to unlock: a locked topic sent the reader here
+  var SESSION = params.get('session_id');         // back from Stripe Checkout
+  var CANCELLED = params.has('cancelled');        // back from Stripe Checkout without paying
   function page(name, ret) { return ROOT + name + (ret ? '?return=' + encodeURIComponent(ret) : ''); }
 
   // ------------------------------------------------------------------ state
@@ -140,6 +179,8 @@
   var fields = {};      // field → error code
   var banner = null;    // {k, p, ok}: a message above the form
   var busy = false, showPw = false, ready = false;
+  var buying = null;    // the category whose Checkout is being opened
+  var accessMsg = null; // {k, p, kind: 'ok'|'no'|'note', err, cont}: a message in the access section
   if (params.get('error')) {
     banner = { k: params.get('error'), ok: false };
     params.delete('error');
@@ -153,7 +194,20 @@
     var s = TXT[lang()].e[k] || TXT.en.e[k] || TXT[lang()].e.server;
     return s.replace(/\{(\w)\}/g, function (_, x) { return p && p[x] !== undefined ? p[x] : ''; });
   }
+  function fmt(k, p) { return t(k).replace(/\{(\w)\}/g, function (_, x) { return p && p[x] !== undefined ? p[x] : ''; }); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function L(o) { return o ? (o[lang()] || o.en || '') : ''; }
+  function day(ms) { return new Date(ms).toLocaleDateString(DGT.locale(), { day: 'numeric', month: 'long', year: 'numeric' }); }
+  // The licence categories, from js/catalog.js, that have a price on this server.
+  function paidCats() {
+    var b = DGT.account().billing, all = (window.DGT_CATALOG || { categories: [] }).categories;
+    return b ? all.filter(function (c) { return b.categories[c.id]; }) : [];
+  }
+  function catName(id) {
+    var all = (window.DGT_CATALOG || { categories: [] }).categories;
+    for (var i = 0; i < all.length; i++) if (all[i].id === id) return L(all[i].name);
+    return String(id || '').toUpperCase();
+  }
   function chars(s) { return Array.from(s).length; }
 
   // ------------------------------------------------------------------ the same rules as the server
@@ -240,8 +294,37 @@
       field('email', 'email', 'username', { readonly: true }) +
       '<div class="sub">' + esc(t('methods')) + '</div><ul class="methods">' +
       methods.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>' +
-      submitBtn('saveBtn') + '</form></div>' +
+      submitBtn('saveBtn') + '</form></div>' + viewAccess() +
       '<div class="actions"><button type="button" class="btn" data-signout>' + esc(t('signOutBtn')) + '</button></div>';
+  }
+  // The paid categories: until when each is open, and a button to buy (or extend) it on Stripe Checkout.
+  function viewAccess() {
+    var b = DGT.account().billing, cats = paidCats();
+    if (!cats.length) return '';
+    var h = '<section class="card access" id="access"><div class="sub">' + esc(t('accessH')) + '</div>' + accessMsgHtml() + '<ul class="access-list">';
+    cats.forEach(function (c) {
+      var x = b.categories[c.id], open = x.until > Date.now();
+      var label = buying === c.id ? t('busy') : t(open ? 'extend' : 'unlockBtn') + (x.price ? ' · ' + DGT.money(x.price) : '');
+      h += '<li class="access-item' + (BUY === c.id && !open ? ' want' : '') + '"><span class="cat-tag">' + esc(c.tag) + '</span>' +
+        '<span class="access-b"><span class="access-t">' + esc(L(c.name)) + '</span>' +
+        '<span class="access-s' + (open ? ' open' : '') + '">' + esc(open ? fmt('openUntil', { u: day(x.until) }) : t('onlyDemo')) + '</span></span>' +
+        '<button type="button" class="btn' + (open ? '' : ' primary') + '" data-buy="' + esc(c.id) + '"' +
+        (buying ? ' disabled' + (buying === c.id ? ' aria-busy="true"' : '') : '') + '>' + esc(label) + '</button></li>';
+    });
+    h += '</ul><p class="fhint">' + esc(fmt('passNote', { d: DGT.period(b.accessDays) })) + '</p>';
+    if (b.test) h += '<p class="fhint">' + esc(t('testMode')) + '</p>';
+    return h + '</section>';
+  }
+  function accessMsgHtml() {
+    var m = accessMsg;
+    if (!m) return '';
+    var cls = m.kind === 'ok' ? 'xmsg' : m.kind === 'no' ? 'xmsg no' : 'note';
+    return '<p class="' + cls + '" id="access-msg" role="' + (m.kind === 'no' ? 'alert' : 'status') + '" tabindex="-1">' +
+      esc(m.err ? msg(m.k, m.p) : fmt(m.k, m.p)) + (m.cont ? ' <a href="' + esc(RET) + '">' + esc(t('cont')) + '</a>' : '') + '</p>';
+  }
+  function focusAccess() {
+    var el = document.getElementById('access-msg') || document.getElementById('access');
+    if (el) { el.scrollIntoView({ block: 'center' }); if (el.id === 'access-msg') el.focus({ preventScroll: true }); }
   }
   function viewNoServer() {
     return band(t(VIEW + 'H')) + '<div class="card"><p>' + esc(t('noServer')) + '</p></div>';
@@ -317,6 +400,42 @@
     location.replace(user && user.needsProfile ? ROOT + 'account.html?complete=1&return=' + encodeURIComponent(RET) : RET);
   }
 
+  // ------------------------------------------------------------------ paying
+  // Opens Stripe Checkout for a category. The page stays busy while the browser leaves for Stripe.
+  function buy(cat) {
+    if (buying) return;
+    buying = cat; accessMsg = null; render();
+    DGT.call('POST', 'billing/checkout', { category: cat, return: RET, lang: lang() }).then(function (r) {
+      if (r.ok && /^https:\/\//.test(r.data.url || '')) return location.assign(r.data.url);
+      buying = null;
+      if (r.status === 401) return location.replace(page('login.html', location.pathname + location.search));
+      accessMsg = r.status === 429 ? { k: 'rate_limited', p: { m: Math.max(1, Math.ceil(r.retryAfter / 60)) }, kind: 'no', err: true }
+        : { k: r.json && TXT.en.e[r.data.error] ? r.data.error : 'server', kind: 'no', err: true };
+      render(); focusAccess();
+    }, function () {
+      buying = null; accessMsg = { k: 'network', kind: 'no', err: true }; render(); focusAccess();
+    });
+  }
+  // Back from Checkout with a session id: the server checks it with Stripe and opens the category if it is
+  // paid. The webhook does the same on its own, so this only makes it immediate.
+  function confirmPayment() {
+    var cat = params.get('paid');
+    accessMsg = { k: 'paidChecking', p: { c: catName(cat) }, kind: 'note' };
+    render(); focusAccess();
+    // The session id has done its job: keep it out of the address bar, bookmarks and history.
+    params.delete('session_id'); params.delete('paid');
+    try { history.replaceState(null, '', location.pathname + (params.toString() ? '?' + params : '') + location.hash); } catch (e) { /* fine */ }
+    DGT.call('POST', 'billing/confirm', { sessionId: SESSION }).then(function (r) {
+      var c = catName(r.ok && r.data.category ? r.data.category : cat);
+      if (r.ok && r.data.until) accessMsg = { k: 'paidOk', p: { c: c, u: day(r.data.until) }, kind: 'ok', cont: true };
+      else if (r.ok && r.data.pending) accessMsg = { k: 'paidPending', p: { c: c }, kind: 'note' };
+      else accessMsg = { k: 'paidUnknown', p: { c: c }, kind: 'no' };
+      return DGT.refreshAccount();
+    }, function () {
+      accessMsg = { k: 'paidUnknown', p: { c: catName(cat) }, kind: 'no' };
+    }).then(function () { render(); focusAccess(); });
+  }
+
   // ------------------------------------------------------------------ events
   document.addEventListener('input', function (ev) {
     var i = ev.target; if (!i.name || !i.closest('#auth')) return;
@@ -338,7 +457,13 @@
     submit(f.getAttribute('data-form'));
   });
   document.addEventListener('click', function (ev) {
-    if (ev.target.closest('[data-signout]')) DGT.signOut();
+    var b = ev.target.closest('[data-buy]');
+    if (b) buy(b.getAttribute('data-buy'));
+    else if (ev.target.closest('[data-signout]')) DGT.signOut();
+  });
+  // Coming back from Stripe with the browser's Back button may show this page as it was left: busy.
+  window.addEventListener('pageshow', function (ev) {
+    if (ev.persisted && buying) { buying = null; render(); }
   });
   DGT.on(function (ev) {
     if (ev.type === 'prefs') render();
@@ -358,7 +483,13 @@
     if (a.server && a.user && VIEW !== 'account') return location.replace(RET);
     if (a.server && !a.user && VIEW === 'account') return location.replace(page('login.html', location.pathname + location.search));
     if (a.user) { vals.firstName = a.user.firstName; vals.lastName = a.user.lastName; vals.email = a.user.email; }
+    if (VIEW === 'account' && a.billing) {
+      if (SESSION && /^cs_(test|live)_\w+$/.test(SESSION)) return confirmPayment();
+      if (CANCELLED) accessMsg = { k: 'cancelled', kind: 'note' };
+      else if (BUY && a.billing.categories[BUY]) accessMsg = { k: 'wantBuy', kind: 'note' };
+    }
     render();
     if (banner) focusProblem();   // e.g. coming back from a Google sign-in that failed
+    else if (accessMsg) focusAccess();
   });
 })();

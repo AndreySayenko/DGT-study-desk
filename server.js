@@ -50,6 +50,8 @@ config.hosts.forEach((host, i) => {
     console.log('Serving DGT Study Desk at http://' + shown + ':' + config.port);
     console.log('Accounts: ' + config.publicUrl + '/login.html · database ' + config.dbPath);
     console.log(config.google ? 'Google sign-in is on.' : 'Google sign-in is off (set GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET to turn it on).');
+    console.log(config.payments ? 'Payments are on (Stripe ' + (config.payments.live ? 'live' : 'test') + ' mode).'
+      : 'Payments are off: every topic opens with a sign-in (set PAYMENTS=on and the STRIPE_* settings to turn them on).');
     console.log('Press Ctrl+C to stop.');
   });
 });

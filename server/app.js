@@ -8,6 +8,7 @@ const { createSessions } = require('./sessions');
 const { createAuth } = require('./auth');
 const { createGoogle } = require('./google');
 const { createProgress } = require('./progress');
+const { createBilling } = require('./billing');
 const { Limiter } = require('./ratelimit');
 
 const MINUTE = 60 * 1000, HOUR = 60 * MINUTE;
@@ -18,20 +19,27 @@ function createApp({ config, db, fetch = globalThis.fetch }) {
   const limits = {
     loginPair: new Limiter(5, 15 * MINUTE),   // failed sign-ins for one email from one address
     loginIp: new Limiter(50, HOUR),           // failed sign-ins from one address, any email
-    register: new Limiter(20, HOUR)           // new accounts from one address (a classroom shares one)
+    register: new Limiter(20, HOUR),          // new accounts from one address (a classroom shares one)
+    checkout: new Limiter(20, HOUR)           // Stripe Checkout pages opened by one account
   };
   const ctx = {
-    config, store, sessions, limits, fetch,
+    config, db, store, sessions, limits, fetch,
     requireUser(req, res) {
       const u = sessions.user(req, res);
       if (!u) throw new HttpError(401, 'signed_out');
       return u;
     }
   };
+  const billing = ctx.billing = createBilling(ctx);
   const auth = createAuth(ctx);
   const google = createGoogle(ctx);
   const progress = createProgress(ctx);
-  const serveStatic = createStatic(config, (req, res) => !!sessions.user(req, res));
+  // Study materials need a sign-in and, when payments are on, a purchase of their category.
+  const serveStatic = createStatic(config, (req, res, category) => {
+    const u = sessions.user(req, res);
+    if (!u) return 'signin';
+    return billing.hasAccess(u, category) ? 'ok' : 'buy';
+  });
   const routes = new Map([
     ['POST /api/auth/register', auth.register],
     ['POST /api/auth/login', auth.login],
@@ -40,10 +48,15 @@ function createApp({ config, db, fetch = globalThis.fetch }) {
     ['GET /api/auth/google/start', google.start],
     ['GET /api/auth/google/callback', google.callback],
     ['PATCH /api/account', auth.updateAccount],
-    ['GET /api/progress', progress.list]
+    ['GET /api/progress', progress.list],
+    ['POST /api/billing/checkout', billing.checkout],
+    ['POST /api/billing/confirm', billing.confirm]
   ]);
 
   async function api(req, res, url) {
+    // Stripe's webhook comes from Stripe, not from a page: its signature, checked in billing.js, stands in
+    // for the same-origin rule below.
+    if (url.pathname === '/api/stripe/webhook' && req.method === 'POST') return billing.webhook(req, res);
     // Anything that changes data must come from a page of this site, as JSON. A form on another site can
     // neither set that Origin nor send JSON without asking first, so it cannot act for a signed-in user.
     if (req.method !== 'GET' && req.method !== 'HEAD') {
@@ -90,6 +103,7 @@ function createApp({ config, db, fetch = globalThis.fetch }) {
     Object.values(limits).forEach((l) => l.sweep());
   }
   maintenance();
+  billing.warm();
 
   return { handle, maintenance };
 }

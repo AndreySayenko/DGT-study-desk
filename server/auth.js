@@ -76,9 +76,12 @@ function createAuth(ctx) {
   }
 
   // GET /api/auth/me → { user | null, google }: who is signed in, and whether Google sign-in is offered.
-  function me(req, res) {
+  // GET /api/auth/me: who is signed in, whether Google sign-in is on, and (with payments on) what each
+  // category costs and until when this user has it.
+  async function me(req, res) {
     const u = sessions.user(req, res);
-    sendJson(res, 200, { user: u ? store.publicUser(u) : null, google: !!config.google });
+    const billing = ctx.billing ? await ctx.billing.summary(u) : null;
+    sendJson(res, 200, { user: u ? store.publicUser(u) : null, google: !!config.google, billing });
   }
 
   // PATCH /api/account { firstName, lastName }

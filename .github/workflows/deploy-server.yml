@@ -2,6 +2,10 @@
 # One-time setup: `fly launch --no-deploy` (keeps fly.toml), `fly volumes create dgt_data --size 1`,
 # `fly secrets set SESSION_SECRET=... GOOGLE_CLIENT_ID=... GOOGLE_CLIENT_SECRET=...`, then add a
 # deploy token as the repo secret FLY_API_TOKEN (`fly tokens create deploy`).
+# Payments: off unless the repo variable PAYMENTS is "on". Then they need the repo secrets STRIPE_SECRET_KEY
+# and STRIPE_WEBHOOK_SECRET, and the repo variables STRIPE_PRICE_B, STRIPE_PRICE_A and (optional)
+# ACCESS_DAYS. The deploy job hands them to Fly. Changing them doesn't start a deploy by itself: run this
+# workflow by hand (Actions > Deploy server > Run workflow).
 name: Deploy server
 
 on:
@@ -40,7 +44,47 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
       - uses: superfly/flyctl-actions/setup-flyctl@master
+
+      # Payments (README > Payments). Off unless the repo variable PAYMENTS is "on": then Fly gets PAYMENTS=off,
+      # so the app ignores any Stripe settings it holds, and nothing else is sent. On, the Stripe key and webhook
+      # secret come from the repo's Actions secrets, the price ids and ACCESS_DAYS from its Actions variables
+      # (Settings > Secrets and variables > Actions). They are checked with the server's own rules first, so a
+      # mistake fails here instead of stopping the app on Fly. Then they are staged on Fly through stdin (never
+      # on a command line), and the deploy below starts the app with them.
+      - name: Stage the payment settings on Fly
+        env:
+          FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+          PAYMENTS: ${{ vars.PAYMENTS }}
+          STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}
+          STRIPE_WEBHOOK_SECRET: ${{ secrets.STRIPE_WEBHOOK_SECRET }}
+          STRIPE_PRICE_B: ${{ vars.STRIPE_PRICE_B }}
+          STRIPE_PRICE_A: ${{ vars.STRIPE_PRICE_A }}
+          ACCESS_DAYS: ${{ vars.ACCESS_DAYS }}
+        run: |
+          if [ "$PAYMENTS" != "on" ]; then
+            echo "Payments are off (the repo variable PAYMENTS is not \"on\")."
+            echo "PAYMENTS=off" | flyctl secrets import --stage
+            exit 0
+          fi
+          node -e '
+            const e = process.env;
+            const env = { NODE_ENV: "production", PUBLIC_URL: "https://example.com", SESSION_SECRET: "x".repeat(32), PAYMENTS: "on",
+              STRIPE_SECRET_KEY: e.STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET: e.STRIPE_WEBHOOK_SECRET,
+              STRIPE_PRICE_B: e.STRIPE_PRICE_B, STRIPE_PRICE_A: e.STRIPE_PRICE_A, ACCESS_DAYS: e.ACCESS_DAYS };
+            try { require("./server/config").load(env); } catch (err) { console.log("::error::" + err.message); process.exit(1); }'
+          {
+            echo "PAYMENTS=on"
+            echo "STRIPE_SECRET_KEY=$STRIPE_SECRET_KEY"
+            echo "STRIPE_WEBHOOK_SECRET=$STRIPE_WEBHOOK_SECRET"
+            if [ -n "$STRIPE_PRICE_B" ]; then echo "STRIPE_PRICE_B=$STRIPE_PRICE_B"; fi
+            if [ -n "$STRIPE_PRICE_A" ]; then echo "STRIPE_PRICE_A=$STRIPE_PRICE_A"; fi
+            if [ -n "$ACCESS_DAYS" ]; then echo "ACCESS_DAYS=$ACCESS_DAYS"; fi
+          } | flyctl secrets import --stage
+
       - run: flyctl deploy --remote-only
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}

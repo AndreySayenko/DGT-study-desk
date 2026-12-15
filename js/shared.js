@@ -9,7 +9,8 @@
 // whichever copy changed last, and every answer is sent up as well as saved here.
 //
 // Accounts: when the site is served by server.js, the header also shows "Sign in", or the signed-in person's
-// name with a small menu (account page, sign out). Opened from disk or from a static host, there is no API
+// name with a small menu (account page, sign out). With payments on, the server also says which categories
+// are paid for and until when the signed-in person has each (DGT.account().billing). Opened from disk or from a static host, there is no API
 // and that control does not appear.
 (function () {
   'use strict';
@@ -231,7 +232,9 @@
 
   // ------------------------------------------------------------------ account (only with server.js)
   // server: this page can reach the accounts API. user: who is signed in, or null. google: Google sign-in is on.
-  var account = { checked: false, server: false, user: null, google: false };
+  // billing: null, or (payments on) {accessDays, test, categories: {b: {price: {amount, currency} | null, until}}}:
+  // the categories that are paid for, what each costs and, signed in, until when the user has it.
+  var account = { checked: false, server: false, user: null, google: false, billing: null };
 
   // One request to the API. Resolves {status, ok, json, data, retryAfter} for any answer the server gives
   // (errors included); rejects {network: true} when there is no answer at all.
@@ -254,10 +257,10 @@
     var p = API ? withTimeout(call('GET', 'auth/me')) : Promise.reject(new Error('no API'));
     return p.then(function (r) {
       if (!r.ok || !r.json) throw new Error('no accounts here');
-      account = { checked: true, server: true, user: r.data.user || null, google: !!r.data.google };
+      account = { checked: true, server: true, user: r.data.user || null, google: !!r.data.google, billing: r.data.billing || null };
     }).catch(function () {
-      account = { checked: true, server: false, user: null, google: false };
-    }).then(function () { paintAccount(); emit({ type: 'account' }); });
+      account = { checked: true, server: false, user: null, google: false, billing: null };
+    }).then(function () { paintAccount(); paintMark(); emit({ type: 'account' }); });
   }
 
   // Signed in: every topic the account holds, reconciled with this browser's copy, and from then on each
@@ -308,6 +311,7 @@
       account.user = null;
       ping();
       paintAccount();
+      paintMark();
       emit({ type: 'account' });
     });
   }
@@ -331,6 +335,45 @@
       '<div class="acct-pop"><p class="acct-who"><b>' + esc(full) + '</b><span>' + esc(u.email) + '</span></p>' +
       '<a href="' + esc(ROOT + 'account.html') + '">' + esc(t('account')) + '</a>' +
       '<button type="button" data-acct="signout">' + esc(t('signOut')) + '</button></div></details>';
+  }
+
+  // ------------------------------------------------------------------ watermark
+  // No web page can stop screenshots, screen recording or a phone camera. Instead, on a topic that needs an
+  // account (not Topic 1, the free demo; the same rule as privateCategory in server/static.js), the signed-in
+  // person's email and today's date are laid faintly over the whole window. Every screenshot, recording and
+  // printout of the page then shows whose account it came from. It is an SVG, not a CSS background, so that
+  // printing keeps it.
+  var SVG = 'http://www.w3.org/2000/svg';
+  function svgEl(name, attrs) {
+    var el = document.createElementNS(SVG, name);
+    Object.keys(attrs).forEach(function (k) { el.setAttribute(k, attrs[k]); });
+    return el;
+  }
+  function paintMark() {
+    var id = window.DGT_DATA && window.DGT_DATA.topic, u = account.user, old = document.getElementById('wm');
+    var d = new Date(), pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    var lines = u && TOPIC_ID.test(id || '') && !/-01$/.test(id)
+      ? [u.email, 'DGT Study Desk · ' + d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate())] : null;
+    var key = lines ? lines.join('\n') : '';
+    if (old && old.getAttribute('data-for') === key) return;
+    if (old) old.parentNode.removeChild(old);
+    if (!lines) return;
+    // One tile holds the text; the tiles repeat across the window, slanted. The tile is as wide as the longer
+    // line, measured once drawn and again when the web font has loaded (a guess until then).
+    var svg = svgEl('svg', { id: 'wm', 'class': 'wm', 'aria-hidden': 'true', focusable: 'false', 'data-for': key });
+    var pat = svgEl('pattern', { id: 'wm-tile', width: Math.max(lines[0].length, lines[1].length) * 9 + 94, height: 170,
+      patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(-24)' });
+    var texts = lines.map(function (s, i) { var tx = svgEl('text', { x: 24, y: 70 + i * 22 }); tx.textContent = s; pat.appendChild(tx); return tx; });
+    var defs = svgEl('defs', {}); defs.appendChild(pat); svg.appendChild(defs);
+    svg.appendChild(svgEl('rect', { width: '100%', height: '100%', fill: 'url(#wm-tile)' }));
+    document.body.appendChild(svg);
+    function fit() {
+      var n = 0;
+      texts.forEach(function (tx) { try { n = Math.max(n, tx.getComputedTextLength()); } catch (e) { /* not drawn */ } });
+      if (n > 0) pat.setAttribute('width', Math.max(300, Math.ceil(n) + 94));
+    }
+    fit();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
   }
 
   // ------------------------------------------------------------------ public: topics
@@ -408,6 +451,29 @@
   // The language this page is shown in: the wanted one, or English when the page is not translated into it.
   function lang() { var w = wanted(); return pageLangs().indexOf(w) >= 0 ? w : 'en'; }
   function locale() { return { en: 'en-GB', es: 'es-ES', uk: 'uk-UA' }[lang()]; }
+
+  // A price from the server ({amount in cents, currency}) as the reader writes it: "19,99 €", "€19.99".
+  function money(p) {
+    if (!p) return '';
+    try { return new Intl.NumberFormat(locale(), { style: 'currency', currency: p.currency.toUpperCase(), currencyDisplay: 'narrowSymbol' }).format(p.amount / 100); }
+    catch (e) { return (p.amount / 100).toFixed(2) + ' ' + String(p.currency).toUpperCase(); }
+  }
+  // How long a pass lasts, in whole years or months when it divides evenly: "1 year", "6 meses", "90 днів".
+  var UNITS = {
+    en: { year: { one: '{n} year', other: '{n} years' }, month: { one: '{n} month', other: '{n} months' }, day: { one: '{n} day', other: '{n} days' } },
+    es: { year: { one: '{n} año', other: '{n} años' }, month: { one: '{n} mes', other: '{n} meses' }, day: { one: '{n} día', other: '{n} días' } },
+    uk: {
+      year: { one: '{n} рік', few: '{n} роки', many: '{n} років', other: '{n} року' },
+      month: { one: '{n} місяць', few: '{n} місяці', many: '{n} місяців', other: '{n} місяця' },
+      day: { one: '{n} день', few: '{n} дні', many: '{n} днів', other: '{n} дня' }
+    }
+  };
+  function period(days) {
+    var u = days % 365 === 0 ? ['year', days / 365] : days % 30 === 0 ? ['month', days / 30] : ['day', days];
+    var forms = (UNITS[lang()] || UNITS.en)[u[0]], form = 'other';
+    try { form = new Intl.PluralRules(locale()).select(u[1]); } catch (e) { /* very old browser */ }
+    return (forms[form] || forms.other).replace('{n}', u[1]);
+  }
   function t(k) { return TXT[lang()][k] || TXT.en[k] || k; }
   function theme() {
     if (P.theme) return P.theme;
@@ -497,7 +563,8 @@
     // accounts (js/auth.js): the site root, an API call, who is signed in, and telling other tabs
     root: function () { return ROOT; },
     call: call,
-    account: function () { return { checked: account.checked, server: account.server, user: account.user, google: account.google }; },
+    account: function () { return { checked: account.checked, server: account.server, user: account.user, google: account.google, billing: account.billing }; },
+    money: money, period: period,
     refreshAccount: refreshAccount,
     authChanged: ping,
     signOut: signOut,

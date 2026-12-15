@@ -81,8 +81,10 @@ With `npm start`, the study materials are for signed-in users only, except Topic
 - **Opening a topic while signed out:** the sign-in page opens and then brings you back to the topic.
 - **A topic's script or a PDF while signed out:** the server answers `401`.
 - **Always open:** the main screen and the account pages. For a guest, the topic list says that Topic 1 is open and that the other topics need a sign-in.
-- **Where the rule lives:** `isPrivate` in `server/static.js`.
+- **With payments on** (see [Payments](#payments)), a category that has a price also needs a purchase. Opening one of its topics without it leads to the account page to unlock it; a script or PDF answers `403`.
+- **Where the rule lives:** `privateCategory` in `server/static.js`, and `hasAccess` in `server/billing.js`.
 - **Opening the files straight from disk (`file://`):** there is no server, so there is no check.
+- **Screenshots:** no web page can block screenshots, screen recording or a phone camera. Instead, on a topic that needs an account, the signed-in person's email and the date are laid faintly over the window (`paintMark` in `js/shared.js`), so a screenshot, recording or printout that gets passed around shows whose account it came from. It only discourages sharing: the PDFs carry no mark, and anyone can remove it with the browser's developer tools or reader view.
 
 Anyone can create an account: name, surname, email and a password typed twice, or **Continue with Google**. Signed in, every answer is saved in the browser as before and also in the account, so the same progress is there on every device where you sign in. Progress made before signing in is not lost: the first time you sign in on a browser, its progress and the account's are combined question by question, keeping the most recent answer to each, as Import does.
 
@@ -109,6 +111,32 @@ GitHub Pages cannot run `server.js`, so accounts need a Node host (Fly.io, Rende
 Two workflows deploy the parts separately: `.github/workflows/deploy-pages.yml` publishes that demo to GitHub Pages when `index.html`, `css/`, `js/`, `topics/` or `tools/` change, and `.github/workflows/deploy-server.yml` tests and deploys the server to Fly.io (`Dockerfile`, `fly.toml`, database on the `dgt_data` volume) when `server/`, `server.js`, `package.json` or `test/` change. Setup steps are at the top of the server workflow. The Fly app also serves the pages, so accounts work there; the Pages copy cannot reach the server, because the pages call it on their own address only.
 
 Not done yet: confirming email addresses, "forgot my password", changing the password or email, and deleting an account. These need a way to send email.
+
+## Payments
+
+**Off unless `PAYMENTS=on`.** Off, the Stripe settings are ignored even when they are set, Stripe is never called, the account page shows no prices, and every topic but Topic 1 opens with a sign-in. The code, the `purchases` table and any purchases already recorded stay as they are, so payments can be switched on again later. The server's start-up log says which way it is.
+
+When it is on, each licence category is sold separately, with **one payment** (no subscription). The purchase opens all of that category's topics for `ACCESS_DAYS` (365 by default), and buying again before the end adds the same time on top. Topic 1 of each category stays free. Prices include VAT, and [Stripe Tax](https://docs.stripe.com/tax.md) works out the VAT for the buyer's country.
+
+- **Buying:** the account page lists each paid category with its price and the date its access ends. **Unlock** opens Stripe's hosted Checkout page; the site never sees card details. The payment methods offered are the ones switched on in the Stripe Dashboard, since the code doesn't list any.
+- **Access is given** when Stripe confirms the payment, by whichever comes first: the webhook (`POST /api/stripe/webhook`, signature checked), or the account page when Stripe sends the buyer back (`POST /api/billing/confirm`, which asks Stripe about that Checkout Session). Each payment is recorded once in the `purchases` table, however often it is reported. Bank debits that pay days later open access only when `checkout.session.async_payment_succeeded` arrives.
+- **Taken away:** by a full refund, and while a dispute (chargeback) is open; a dispute that is won gives the access back. A partial refund keeps it.
+- **Code:** `server/billing.js` (routes, access rule, fulfilment), `server/stripe.js` (the Stripe API over `fetch`, pinned to API version `2026-11-18.endive`, and the webhook signature check), `test/billing.test.js`.
+
+### Setting up Stripe
+
+Do all of it first in a [sandbox](https://docs.stripe.com/sandboxes.md) (a separate test environment in your Stripe account), then again in live mode: products, prices, tax settings, keys and webhooks are separate there.
+
+1. **Tax** (Dashboard > Tax): under **Settings**, the business's head-office address, and default tax behaviour *Inclusive*. Under **Locations**, add a registration for each place where you are registered to collect VAT (Spain, and any other your tax adviser names). **Without a registration Stripe collects no VAT, and says nothing.** Stripe records registrations, but it does not register you with the tax office.
+2. **Products** (Dashboard > Product catalogue): one per category, e.g. "Category B pass" and "Category A1/A2 pass". Set each one's **tax code**. Stripe's closest codes for this kind of product are `txcd_20060358` *On demand Online Courses – written material content (viewable or viewable and downloadable)* and `txcd_20060058` *Training Services – Self-study Web-based*. Pick with your tax adviser; the [tax code list](https://docs.stripe.com/tax/tax-codes.md) has the details. Give each product a **one-time** price in EUR with *Include tax in price: Yes*, and copy its `price_…` id.
+3. **API key** (Developers > API keys > Create restricted key): *Checkout Sessions: Write* and *Prices: Read*. If a checkout fails with a permission error, the server log quotes Stripe's message, which names the missing permission. Use a restricted key rather than the secret key: if it leaks, it can do far less.
+4. **Webhook** (Developers > Webhooks > Add destination): URL `https://<your domain>/api/stripe/webhook`, events `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `checkout.session.async_payment_failed`, `charge.refunded`, `charge.dispute.created`, `charge.dispute.closed`. Copy its signing secret (`whsec_…`).
+5. **Settings:** `PAYMENTS=on`, `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_B`, `STRIPE_PRICE_A` and optionally `ACCESS_DAYS`. The price settings hold Stripe price ids (`price_…`), not amounts: the amount lives on the price in Stripe. Locally they go in `.env`. For Fly, put them in the GitHub repo (Settings > Secrets and variables > Actions): `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET` as **secrets**; `PAYMENTS`, the prices and `ACCESS_DAYS` as **variables**. `deploy-server.yml` checks them and hands them to Fly on each deploy; run it by hand after changing them. Unless `PAYMENTS` is `on`, the deploy sets payments off on Fly and sends nothing else. The server refuses a live key unless `NODE_ENV=production`, and it logs a warning when a price is not tax-inclusive.
+6. **Receipts:** Dashboard > Settings > Customer emails > *Successful payments*, so buyers get Stripe's receipt.
+
+**Trying it locally:** with sandbox values in `.env`, `npm start`, sign in, open the account page and pay with the test card `4242 4242 4242 4242` (any future date, any CVC). Stripe's webhook can't reach `localhost`, but the account page confirms the payment when Stripe sends you back, so access opens anyway. To receive webhooks locally too, run `stripe listen --forward-to localhost:5173/api/stripe/webhook` with the [Stripe CLI](https://docs.stripe.com/stripe-cli.md) and use the `whsec_…` it prints.
+
+**Before taking real money:** check that test purchases show VAT in the Dashboard (a payment's tax details, or Tax > Transactions). Then decide, with your adviser, how the checkout handles the EU's 14-day right of withdrawal: for digital content that starts straight away, the buyer must expressly agree to that and acknowledge losing the right. Stripe Checkout can add terms acceptance and custom text for this. Nothing is written for it yet.
 
 ## Where progress is stored
 

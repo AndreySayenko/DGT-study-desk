@@ -16,11 +16,11 @@ test('the database is created with every table and opens again without re-runnin
   try {
     let db = open(file);
     const tables = db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' ORDER BY name").all().map((r) => r.name);
-    assert.deepEqual(tables, ['identities', 'progress', 'sessions', 'users']);
-    assert.equal(db.prepare('PRAGMA user_version').get().user_version, 1);
+    assert.deepEqual(tables, ['identities', 'progress', 'purchases', 'sessions', 'users']);
+    assert.equal(db.prepare('PRAGMA user_version').get().user_version, 2);
     db.close();
     db = open(file);
-    assert.equal(db.prepare('PRAGMA user_version').get().user_version, 1);
+    assert.equal(db.prepare('PRAGMA user_version').get().user_version, 2);
     db.close();
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });

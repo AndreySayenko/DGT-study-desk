@@ -222,6 +222,11 @@ a.topic:hover { border-color: var(--accent); background: var(--tint); }
   font-size: 14.5px; font-weight: 600; color: var(--ink); text-decoration: none; }
 .acct-pop a:hover, .acct-pop button:hover { background: var(--tint); }
 
+/* the signed-in person's email over a topic that needs an account, so screenshots name the account (js/shared.js, paintMark) */
+.wm { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1000; pointer-events: none; user-select: none; -webkit-user-select: none; }
+.wm text { fill: var(--ink); fill-opacity: .085; font-family: var(--body); font-size: 15px; font-weight: 600; }
+@media print { .wm text { fill: #000; fill-opacity: .14; } }
+
 /* sign-in, registration and account pages (login.html, register.html, account.html; js/auth.js) */
 .auth { max-width: 540px; margin: 0 auto; padding: 22px 16px 80px; }
 .auth .band h1:focus { outline: none; }
@@ -253,3 +258,18 @@ a.topic:hover { border-color: var(--accent); background: var(--tint); }
 .switch { margin: 16px 0 0; text-align: center; font-size: 15px; }
 .methods { margin: 0 0 16px 20px; padding: 0; }
 .methods li { margin: 2px 0; }
+/* account page: paid access to each category (js/auth.js, server/billing.js) */
+.card.access { margin-top: 16px; }
+.access .note { margin: 0 0 12px; }
+.access .note:focus { outline: none; }
+.access-list { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 10px; }
+.access-item { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px;
+  padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 10px; }
+.access-item.want { border-color: var(--accent); background: var(--tint); }
+.access-item .cat-tag { margin: 0; font-size: 16px; padding: 1px 10px; }
+.access-b { display: grid; gap: 1px; }
+.access-t { font-weight: 700; }
+.access-s { color: var(--muted); font-size: 14.5px; }
+.access-s.open { color: var(--good); font-weight: 600; }
+.access .fhint + .fhint { margin-top: 6px; }
+@media (max-width: 480px) { .access-item { grid-template-columns: auto minmax(0, 1fr); } .access-item .btn { grid-column: 1 / -1; } }
