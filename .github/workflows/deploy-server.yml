@@ -1,7 +1,11 @@
 # Deploys the server (accounts API + the pages, same origin) to Fly.io when server code changes.
-# One-time setup: `fly launch --no-deploy` (keeps fly.toml), `fly volumes create dgt_data --size 1`,
-# `fly secrets set SESSION_SECRET=... GOOGLE_CLIENT_ID=... GOOGLE_CLIENT_SECRET=...`, then add a
-# deploy token as the repo secret FLY_API_TOKEN (`fly tokens create deploy`).
+# One-time setup: `fly launch --no-deploy` (keeps fly.toml), `fly volumes create dgt_data --size 1`, then the
+# app's secrets, through stdin so they stay out of shell history:
+#   node -e "console.log('SESSION_SECRET=' + require('crypto').randomBytes(32).toString('hex'))" | fly secrets import --stage
+#   fly secrets import --stage   # paste GOOGLE_CLIENT_ID=<id> and GOOGLE_CLIENT_SECRET=<secret>, then Ctrl-D
+# The server won't start with a SESSION_SECRET shorter than 32 characters (Fly then restarts it until it gives up).
+# Then add a deploy token as the repo secret FLY_API_TOKEN (`fly tokens create deploy`). It goes in GitHub only,
+# not in `fly secrets`: the app itself never needs it.
 # Payments: off unless the repo variable PAYMENTS is "on". Then they need the repo secrets STRIPE_SECRET_KEY
 # and STRIPE_WEBHOOK_SECRET, and the repo variables STRIPE_PRICE_B, STRIPE_PRICE_A and (optional)
 # ACCESS_DAYS. The deploy job hands them to Fly. Changing them doesn't start a deploy by itself: run this
