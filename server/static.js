@@ -15,11 +15,12 @@ const NOT_SERVED = new Set(['server', 'server.js', 'data', 'test', 'node_modules
 // its name says no category.
 function privateCategory(parts) {
   const last = parts[parts.length - 1];
-  const topic = (cat, n) => (Number(n) === 1 ? false : cat);
+  // Topic 1 only as its files spell it (b-01.html, …_Topic1_…pdf): b-001.html or Topic01 is another file.
+  const topic = (cat, n, free) => (n === free ? false : cat);
   let m;
-  if (parts.length === 2 && parts[0] === 'topics' && (m = /^([a-z]+)-(\d+)\.html$/.exec(last))) return topic(m[1], m[2]);
-  if (parts.length === 3 && parts[0] === 'js' && parts[1] === 'topics' && (m = /^([a-z]+)-(\d+)\.js$/.exec(last))) return topic(m[1], m[2]);
-  if (parts.length === 2 && parts[0] === 'pdf' && (m = /^dgt_(?:([a-z]+)_)?topic(\d+)_[^/]*\.pdf$/.exec(last))) return topic(m[1] || 'b', m[2]);
+  if (parts.length === 2 && parts[0] === 'topics' && (m = /^([a-z]+)-(\d+)\.html$/.exec(last))) return topic(m[1], m[2], '01');
+  if (parts.length === 3 && parts[0] === 'js' && parts[1] === 'topics' && (m = /^([a-z]+)-(\d+)\.js$/.exec(last))) return topic(m[1], m[2], '01');
+  if (parts.length === 2 && parts[0] === 'pdf' && (m = /^dgt_(?:([a-z]+)_)?topic(\d+)_[^/]*\.pdf$/.exec(last))) return topic(m[1] || 'b', m[2], '1');
   return parts[0] === 'topics' || parts[0] === 'pdf' || (parts[0] === 'js' && parts[1] === 'topics') ? null : false;
 }
 

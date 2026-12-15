@@ -31,8 +31,10 @@ function createBilling(ctx) {
     anyActive: db.prepare("SELECT 1 FROM purchases WHERE user_id = ? AND status = 'paid' AND expires_at > ? LIMIT 1"),
     bySession: db.prepare('SELECT * FROM purchases WHERE checkout_session = ?'),
     insert: db.prepare(`INSERT INTO purchases (user_id, category, checkout_session, payment_intent, amount_total, amount_tax,
-      currency, status, expires_at, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, 'paid', ?, ?, ?)`),
+      currency, status, expires_at, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`),
     refund: db.prepare("UPDATE purchases SET status = 'refunded', updated_at = ? WHERE payment_intent = ? AND status <> 'refunded'"),
+    noteRefund: db.prepare('INSERT OR IGNORE INTO refunds (payment_intent, refunded_at) VALUES (?, ?)'),
+    wasRefunded: db.prepare('SELECT 1 FROM refunds WHERE payment_intent = ?'),
     dispute: db.prepare("UPDATE purchases SET status = 'disputed', updated_at = ? WHERE payment_intent = ? AND status = 'paid'"),
     disputeWon: db.prepare("UPDATE purchases SET status = 'paid', updated_at = ? WHERE payment_intent = ? AND status = 'disputed'"),
     setCustomer: db.prepare('UPDATE users SET stripe_customer = ? WHERE id = ? AND stripe_customer IS NULL'),
@@ -123,8 +125,11 @@ function createBilling(ctx) {
       const now = Date.now();
       const from = Math.max(now, until(userId, cat));   // buying again before the end adds on top
       const tax = s.total_details && typeof s.total_details.amount_tax === 'number' ? s.total_details.amount_tax : null;
-      q.insert.run(userId, cat, s.id, typeof s.payment_intent === 'string' ? s.payment_intent : null,
-        typeof s.amount_total === 'number' ? s.amount_total : null, tax, s.currency || null, from + pay.accessDays * DAY, now, now);
+      const pi = typeof s.payment_intent === 'string' ? s.payment_intent : null;
+      // A full refund reported before this payment: recorded, but it opens nothing.
+      const status = pi && q.wasRefunded.get(pi) ? 'refunded' : 'paid';
+      q.insert.run(userId, cat, s.id, pi, typeof s.amount_total === 'number' ? s.amount_total : null, tax, s.currency || null,
+        status, from + pay.accessDays * DAY, now, now);
       if (typeof s.customer === 'string') q.setCustomer.run(s.customer, userId);
       return q.bySession.get(s.id);
     });
@@ -172,8 +177,10 @@ function createBilling(ctx) {
     try {
       s = await stripe.createCheckoutSession(params);
     } catch (e) {
-      if (u.stripe_customer && e.code === 'resource_missing') {
-        // The customer was deleted in the Dashboard: start again with a new one.
+      const goneCustomer = e.code === 'resource_missing' && (e.param === 'customer' || /^No such customer\b/.test(e.message));
+      if (u.stripe_customer && goneCustomer) {
+        // The customer was deleted in the Dashboard: start again with a new one. (Something else missing,
+        // such as the price, is not the customer's fault: it keeps its link.)
         q.dropCustomer.run(u.id);
         delete params.customer; delete params.customer_update; asNew();
         try { s = await stripe.createCheckoutSession(params); } catch (e2) { e = e2; }
@@ -234,8 +241,9 @@ function createBilling(ctx) {
         console.log('Checkout ' + o.id + ': the delayed payment failed, so no access was given.');
         break;
       case 'charge.refunded':
-        // Only a full refund ends access; a partial one (a goodwill discount, say) leaves it.
-        if (o.refunded && pi) q.refund.run(now, pi);
+        // Only a full refund ends access; a partial one (a goodwill discount, say) leaves it. Noted apart too,
+        // in case Stripe reports it before the payment (fulfil then records the purchase as refunded).
+        if (o.refunded && pi) { q.noteRefund.run(pi, now); q.refund.run(now, pi); }
         break;
       case 'charge.dispute.created':
         if (pi) q.dispute.run(now, pi);

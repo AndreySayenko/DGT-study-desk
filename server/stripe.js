@@ -9,11 +9,12 @@ const VERSION = '2026-11-18.endive';
 const TOLERANCE_S = 300;   // a signed webhook older (or newer) than 5 minutes is refused, as Stripe's libraries do
 
 class StripeError extends Error {
-  constructor(status, type, message, code) {
+  constructor(status, type, message, code, param) {
     super(message);
-    this.status = status;   // 0 when Stripe could not be reached
+    this.status = status;   // 0 when Stripe could not be reached, or its answer broke off
     this.type = type;       // e.g. invalid_request_error, api_error, network
     this.code = code || null;
+    this.param = param || null;   // the request field the error is about, e.g. customer
   }
 }
 
@@ -47,17 +48,24 @@ function createStripe({ secretKey, fetch }) {
     } catch (e) {
       throw new StripeError(0, 'network', 'Stripe could not be reached: ' + e.message);
     }
+    // An answer that breaks off (or times out) while it is read leaves it unknown whether Stripe did it:
+    // that is a network error, like no answer at all, not Stripe's error.
+    let text;
+    try { text = await res.text(); } catch (e) {
+      throw new StripeError(0, 'network', 'Stripe\'s answer (HTTP ' + res.status + ') broke off: ' + e.message);
+    }
     let data = null;
-    try { data = await res.json(); } catch (e) { /* not JSON */ }
+    try { data = JSON.parse(text); } catch (e) { /* not JSON */ }
     if (!res.ok || !data) {
       const err = (data && data.error) || {};
-      throw new StripeError(res.status, err.type || 'api_error', err.message || 'Stripe answered HTTP ' + res.status, err.code);
+      throw new StripeError(res.status, err.type || 'api_error', err.message || 'Stripe answered HTTP ' + res.status, err.code, err.param);
     }
     return data;
   }
 
   return {
-    createCheckoutSession: (params) => request('POST', '/v1/checkout/sessions', params),
+    // opts.idempotencyKey: send the same key again on a retry, and Stripe returns the session it made first.
+    createCheckoutSession: (params, opts) => request('POST', '/v1/checkout/sessions', params, opts),
     retrieveCheckoutSession: (id) => request('GET', '/v1/checkout/sessions/' + encodeURIComponent(id)),
     retrievePrice: (id) => request('GET', '/v1/prices/' + encodeURIComponent(id))
   };

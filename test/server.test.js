@@ -16,11 +16,11 @@ test('the database is created with every table and opens again without re-runnin
   try {
     let db = open(file);
     const tables = db.prepare("SELECT name FROM sqlite_master WHERE type = 'table' ORDER BY name").all().map((r) => r.name);
-    assert.deepEqual(tables, ['identities', 'progress', 'purchases', 'sessions', 'users']);
-    assert.equal(db.prepare('PRAGMA user_version').get().user_version, 2);
+    assert.deepEqual(tables, ['identities', 'progress', 'purchases', 'refunds', 'sessions', 'users']);
+    assert.equal(db.prepare('PRAGMA user_version').get().user_version, 3);
     db.close();
     db = open(file);
-    assert.equal(db.prepare('PRAGMA user_version').get().user_version, 2);
+    assert.equal(db.prepare('PRAGMA user_version').get().user_version, 3);
     db.close();
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
@@ -74,10 +74,13 @@ test('study materials are served only to someone signed in, except Topic 1 of ea
   assert.equal(page.headers.get('location'), '/login.html?return=' + encodeURIComponent('/topics/b-02.html?x=1'));
   assert.equal(page.headers.get('cache-control'), 'no-store');
   for (const p of ['/js/topics/b-02.js', '/js/topics/a-13.js', pdf(/^DGT_Topic2_/), pdf(/^DGT_Topic10_/), pdf(/^DGT_A_Topic13_/),
-    '/js/../js/topics/a-02.js', '/JS/Topics/b-02.js', '/js/topics/%62-02.js', '/js/topics/b-010.js']) {
+    '/js/../js/topics/a-02.js', '/JS/Topics/b-02.js', '/js/topics/%62-02.js', '/js/topics/b-010.js',
+    // only the exact spelling of Topic 1 is free, not another spelling of the number 1
+    '/js/topics/b-001.js', '/js/topics/a-1.js', '/pdf/DGT_Topic01_Definitions_EN_v1.pdf', '/pdf/DGT_A_Topic001_Definitions_EN_v1.pdf']) {
     assert.equal((await c.get(p)).status, 401, p);
   }
   assert.equal((await c.get('/TOPICS/b-13.html')).status, 302);
+  assert.equal((await c.get('/topics/b-001.html')).status, 302);
   // open to everyone: Topic 1 of each category (page, questions, PDFs), the main screen, the account
   // pages and the shared scripts
   for (const p of ['/topics/b-01.html', '/topics/a-01.html', '/js/topics/b-01.js', '/js/topics/a-01.js',

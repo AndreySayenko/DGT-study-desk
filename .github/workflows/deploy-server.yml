@@ -47,7 +47,8 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 24
-      - uses: superfly/flyctl-actions/setup-flyctl@master
+      # Pinned to a reviewed commit (release 1.6), not a branch: this job holds the Fly token and the Stripe secrets.
+      - uses: superfly/flyctl-actions/setup-flyctl@ed8efb33836e8b2096c7fd3ba1c8afe303ebbff1 # 1.6
 
       # Payments (README > Payments). Off unless the repo variable PAYMENTS is "on": then Fly gets PAYMENTS=off,
       # so the app ignores any Stripe settings it holds, and nothing else is sent. On, the Stripe key and webhook

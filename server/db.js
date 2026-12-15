@@ -64,6 +64,12 @@ const MIGRATIONS = [
   );
   CREATE INDEX purchases_user ON purchases(user_id, category);
   CREATE INDEX purchases_payment ON purchases(payment_intent);
+  `,
+  `
+  CREATE TABLE refunds (                        -- payments Stripe reported as fully refunded. Kept apart from
+    payment_intent TEXT    PRIMARY KEY,         -- purchases because the refund can arrive before the payment does
+    refunded_at    INTEGER NOT NULL
+  );
   `
 ];
 
