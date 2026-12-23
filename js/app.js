@@ -124,6 +124,8 @@
     return n + ' ' + f[a === 1 && b !== 11 ? 0 : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 1 : 2];
   }
   function L(o) { return o ? (o[lang()] || o.en || '') : ''; }
+  // A question's picture (img: an SVG per language, written by the build from the bank's fig=), or nothing.
+  function pic(q, small) { return q && q.img ? '<div class="qfig' + (small ? ' sm' : '') + '">' + L(q.img) + '</div>' : ''; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function getQ(id) {
     if (QMAP[id]) return QMAP[id];
@@ -317,7 +319,7 @@
     if (!errs.length) h += '<p class="note">' + t('noErr') + '</p>';
     errs.forEach(function (id) {
       var q = getQ(id), st = S.stats[id];
-      h += '<div class="err"><div class="q">' + L(q.q) + '</div>' +
+      h += '<div class="err">' + pic(q, true) + '<div class="q">' + L(q.q) + '</div>' +
         (q.o[st.pick] ? '<div class="you">' + t('you') + ': ' + L(q.o[st.pick]) + '</div>' : '') +
         '<div class="right">' + t('right') + ': ' + L(q.o[0]) + '</div><div>' + L(q.why) + '</div>' +
         '<div class="meta">' + tn('times', st.w) + ' · ' + sectionLink(q.tag, t('review') + ' ' + TAGS[q.tag].sec) + '</div></div>';
@@ -360,7 +362,7 @@
     var ord = c.order[id];
     var h = '<div class="qcard"><div class="prog"><span>' + modeName(c.mode) + ' · ' + t('q') + ' ' + (c.idx + 1) + ' ' + t('of') + ' ' + c.ids.length + '</span>' +
       '<div class="meter"><span style="width:' + Math.round(100 * c.idx / c.ids.length) + '%"></span></div></div>' +
-      '<div class="qtext">' + L(q.q) + '</div><div class="opts">';
+      pic(q) + '<div class="qtext">' + L(q.q) + '</div><div class="opts">';
     ord.forEach(function (oi, pos) {
       var cls = 'opt';
       if (answeredNow) { if (oi === 0) cls += ' right'; else if (oi === answeredNow.pick) cls += ' wrong'; }
@@ -386,7 +388,7 @@
     h += '<button class="btn" data-act="task">' + t('genTask') + '</button><button class="btn" data-act="home">' + t('back') + '</button></div>';
     r.wrong.forEach(function (id) {
       var q = getQ(id), st = S.stats[id]; if (!q || !st) return;
-      h += '<div class="err"><div class="q">' + L(q.q) + '</div>' + (q.o[st.pick] ? '<div class="you">' + t('you') + ': ' + L(q.o[st.pick]) + '</div>' : '') +
+      h += '<div class="err">' + pic(q, true) + '<div class="q">' + L(q.q) + '</div>' + (q.o[st.pick] ? '<div class="you">' + t('you') + ': ' + L(q.o[st.pick]) + '</div>' : '') +
         '<div class="right">' + t('right') + ': ' + L(q.o[0]) + '</div><div>' + L(q.why) + '</div></div>';
     });
     return h + '</div>';

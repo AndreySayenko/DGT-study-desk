@@ -121,7 +121,9 @@ table.small td { padding: 2.5px 7px; }
 .pb { break-before: page; }
 h2 + p { break-after: avoid; }
 table.keep { break-inside: avoid; }
-.quiz .q { margin: 3px 0 5px; line-height: 1.3; font-size: 8.8pt; }
+.quiz .q { margin: 3px 0 5px; line-height: 1.3; font-size: 8.8pt; break-inside: avoid; }
+.quiz .qfig { width: 62mm; margin: 4px 0 2px; }
+.quiz .qfig svg { display: block; width: 100%; height: auto; }
 .quiz h2 { margin-top: 0; }
 """
 
@@ -174,12 +176,13 @@ def render_quiz(mod, lang, n):
     ui = UI[lang]
     Q = mod.quiz()
     parts = [f'<div class="quiz"><h2 class="pb"><span class="n">{n}</span><span>{ui["quiz"]}</span></h2>', f'<p class="note">{mod.META[lang]["quiz_sub"]}</p>']
-    for i, (q, opts, correct, ex) in enumerate(Q, 1):
+    for i, (q, opts, correct, ex, *fig) in enumerate(Q, 1):
         opt_html = "".join(f'<div class="opt"><b>{"ABC"[j]})</b> {pick(o, lang)}</div>' for j, o in enumerate(opts))
-        parts.append(f'<div class="q"><div class="qt">{i}. {pick(q, lang)}</div>{opt_html}</div>')
+        pic = f'<div class="qfig">{fig[0](lang)}</div>' if fig and fig[0] else ""
+        parts.append(f'<div class="q">{pic}<div class="qt">{i}. {pick(q, lang)}</div>{opt_html}</div>')
     parts.append('</div>')
     parts.append(f'<h2 class="pb"><span class="n">✓</span><span>{ui["answers"]}</span></h2>')
-    for i, (q, opts, correct, ex) in enumerate(Q, 1):
+    for i, (q, opts, correct, ex, *_) in enumerate(Q, 1):
         parts.append(f'<div class="ans"><b>{i}.</b> <span class="ok">{"ABC"[correct]}) {pick(opts[correct], lang)}</span> — {pick(ex, lang)}</div>')
     return "".join(parts)
 
