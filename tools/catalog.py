@@ -49,6 +49,15 @@ CATEGORIES = [
 ]
 
 
+# The exam simulation of a category: number of questions and most mistakes that still pass. A category can set
+# its own with exam=dict(n=..., max_err=...); the others follow the DGT's 30 questions, 3 mistakes.
+DEFAULT_EXAM = {"n": 30, "max_err": 3}
+
+
+def exam_of(cat):
+    return cat.get("exam", DEFAULT_EXAM)
+
+
 def topic_id(cat_id, n):
     """b, 1 -> "b-01". Used in page names (topics/b-01.html) and as the key for saved progress."""
     return f"{cat_id}-{n:02d}"

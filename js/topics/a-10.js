@@ -2,6 +2,15 @@
 window.DGT_DATA = {
  "topic": "a-10",
  "category": "a",
+ "categoryName": {
+  "en": "Category A1 / A2",
+  "es": "Permiso A1 / A2",
+  "uk": "Категорія A1 / A2"
+ },
+ "exam": {
+  "n": 30,
+  "maxErr": 3
+ },
  "langs": [
   "en",
   "es",
