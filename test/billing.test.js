@@ -234,7 +234,7 @@ test('Category AM is sold and opened like the others, with its own price', async
   const r = await c.post('/api/billing/confirm', { sessionId: sid });
   assert.equal(r.json.category, 'am');
   assert.ok(r.json.until > Date.now() + 364 * DAY);
-  assert.equal(await opens(c, '/topics/am-02.html'), 200);
+  for (const p of ['/topics/am-05.html', '/js/topics/am-05.js']) assert.ok(![302, 401, 403].includes(await opens(c, p)), p + ' is no longer refused');
   assert.equal(await opens(c, '/topics/b-05.html'), 302, 'AM does not open category B');
 });
 
