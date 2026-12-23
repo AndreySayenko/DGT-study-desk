@@ -27,7 +27,8 @@ function fakeStripe() {
     calls: [], sessions: new Map(), n: 0, failCreate: false, goneCustomers: new Set(), goneWithoutParam: false,
     prices: {
       price_B1: { object: 'price', id: 'price_B1', active: true, type: 'one_time', unit_amount: 1999, currency: 'eur', tax_behavior: 'inclusive' },
-      price_A1: { object: 'price', id: 'price_A1', active: true, type: 'one_time', unit_amount: 2499, currency: 'eur', tax_behavior: 'inclusive' }
+      price_A1: { object: 'price', id: 'price_A1', active: true, type: 'one_time', unit_amount: 2499, currency: 'eur', tax_behavior: 'inclusive' },
+      price_AM1: { object: 'price', id: 'price_AM1', active: true, type: 'one_time', unit_amount: 1499, currency: 'eur', tax_behavior: 'inclusive' }
     },
     creates() { return st.calls.filter((c) => c.method === 'POST' && c.path === '/v1/checkout/sessions'); },
     // What Stripe does when the buyer pays on the Checkout page.
@@ -124,6 +125,9 @@ test('settings: payments need a key, a webhook secret and a price; live keys onl
   assert.equal(c.accessDays, 365);
   assert.equal(c.live, false);
   assert.equal(load(Object.assign({}, ENV, { ACCESS_DAYS: '180' })).payments.accessDays, 180);
+  assert.deepEqual(load(Object.assign({}, ENV, { STRIPE_PRICE_AM: 'price_AM1' })).payments.prices, { b: 'price_B1', a: 'price_A1', am: 'price_AM1' });
+  assert.deepEqual(load({ PAYMENTS: 'on', STRIPE_SECRET_KEY: 'rk_test_1', STRIPE_WEBHOOK_SECRET: WHSEC, STRIPE_PRICE_AM: 'price_AM1' }).payments.prices, { am: 'price_AM1' });
+  assert.throws(() => load(Object.assign({}, ENV, { STRIPE_PRICE_AM: 'prod_123' })), /STRIPE_PRICE_AM must be a Stripe price id/);
   const prod = load(Object.assign({}, ENV, { NODE_ENV: 'production', PUBLIC_URL: 'https://x.example', SESSION_SECRET: 'x'.repeat(32), STRIPE_SECRET_KEY: 'rk_live_123' }));
   assert.equal(prod.payments.live, true);
 });
@@ -210,6 +214,28 @@ test('a category without a price needs only a sign-in', async (t) => {
   assert.equal(await opens(c, '/topics/a-05.html'), 200);
   assert.equal(await opens(c, '/topics/b-05.html'), 302);
   assert.equal((await c.post('/api/billing/checkout', { category: 'a' })).json.error, 'bad_category');
+});
+
+test('Category AM is sold and opened like the others, with its own price', async (t) => {
+  const { s, st } = await setup(t, Object.assign({}, ENV, { STRIPE_PRICE_AM: 'price_AM1' }));
+  const guest = s.client();
+  assert.equal((await guest.get('/topics/am-05.html')).headers.get('location'), '/login.html?return=%2Ftopics%2Fam-05.html');
+  assert.equal(await opens(guest, '/js/topics/am-05.js'), 401);
+
+  const { c } = await signUp(s);
+  assert.equal((await c.get('/topics/am-05.html')).headers.get('location'), '/account.html?buy=am&return=%2Ftopics%2Fam-05.html');
+  for (const p of ['/js/topics/am-05.js', '/pdf/DGT_AM_Topic5_Manoeuvres_EN_v1.pdf']) assert.equal(await opens(c, p), 403, p);
+  for (const p of ['/topics/am-01.html', '/js/topics/am-01.js']) assert.equal(await opens(c, p), 200, p);
+  assert.deepEqual((await c.get('/api/auth/me')).json.billing.categories.am, { price: { amount: 1499, currency: 'eur', taxBehavior: 'inclusive' }, until: null });
+
+  const sid = await startCheckout(c, st, 'am');
+  assert.equal(st.sessions.get(sid).metadata.category, 'am');
+  st.pay(sid);
+  const r = await c.post('/api/billing/confirm', { sessionId: sid });
+  assert.equal(r.json.category, 'am');
+  assert.ok(r.json.until > Date.now() + 364 * DAY);
+  assert.equal(await opens(c, '/topics/am-02.html'), 200);
+  assert.equal(await opens(c, '/topics/b-05.html'), 302, 'AM does not open category B');
 });
 
 test('checkout opens Stripe Checkout with tax on, dynamic payment methods and the buyer tied to it', async (t) => {

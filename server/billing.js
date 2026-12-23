@@ -15,7 +15,7 @@ const { safeReturn } = require('./google');
 const MINUTE = 60 * 1000, DAY = 24 * 60 * MINUTE;
 const PRICE_TTL = 10 * MINUTE;          // how long a price read from Stripe is shown before asking again
 const PRICE_WAIT = 2500;                // /api/auth/me waits this long for a price it has never read
-const CATEGORY = /^[a-z]$/;
+const CATEGORY = /^[a-z]{1,2}$/;            // b, a, am
 const SESSION_ID = /^cs_(?:test|live)_[A-Za-z0-9]{1,250}$/;
 // Labels these Checkout Sessions in the Stripe Dashboard, to compare this checkout with any other later.
 const INTEGRATION = 'dgt-category-pass-hqzmwkta';

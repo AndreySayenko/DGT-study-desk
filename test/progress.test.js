@@ -26,7 +26,8 @@ test('a topic sent up comes back down, and each account sees only its own', asyn
   const st = state(1000, { q1: { tag: 'defs', r: 2, w: 1, last: 999, streak: 1 } });
   assert.equal((await a.put('/api/progress/b-01', { state: st })).status, 204);
   assert.equal((await a.put('/api/progress/a-13', { state: state(2000) })).status, 204);
-  assert.deepEqual((await a.get('/api/progress')).json.topics, { 'b-01': st, 'a-13': state(2000) });
+  assert.equal((await a.put('/api/progress/am-05', { state: state(3000) })).status, 204, 'Category AM topics too');
+  assert.deepEqual((await a.get('/api/progress')).json.topics, { 'b-01': st, 'a-13': state(2000), 'am-05': state(3000) });
   assert.deepEqual((await b.get('/api/progress')).json.topics, {});
 });
 
@@ -47,7 +48,7 @@ test('only real topics and well-formed progress are stored', async (t) => {
   t.after(s.close);
   const c = s.client();
   await c.post('/api/auth/register', newUser());
-  for (const id of ['b-1', 'B-01', 'b-001', '..', 'x', 'b-01.json']) {
+  for (const id of ['b-1', 'B-01', 'b-001', '..', 'x', 'b-01.json', 'abc-01', 'am-1', 'AM-01']) {
     assert.equal((await c.put('/api/progress/' + id, { state: state(1) })).status, 404, id);
   }
   for (const bad of [null, [], 'text', { v: 2, updated: 1, stats: {}, sessions: [] }, { v: 1, stats: {}, sessions: [] }, { v: 1, updated: 1, sessions: [] }, { v: 1, updated: 1, stats: {} }]) {

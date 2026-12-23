@@ -11,7 +11,7 @@ const NOT_SERVED = new Set(['server', 'server.js', 'data', 'test', 'node_modules
 // The study materials: the topic pages, their question banks and the PDFs, except Topic 1 of each category,
 // which is open to everyone as a demo. The main screen, the account pages and the shared scripts and styles
 // stay open too. `parts` is the path, in lower case, split on /. Returns false for a file anyone may see, and
-// for a private one the category it belongs to ('b', 'a'; PDFs without a letter are category B), or null if
+// for a private one the category it belongs to ('b', 'a', 'am'; PDFs without a letter are category B), or null if
 // its name says no category.
 function privateCategory(parts) {
   const last = parts[parts.length - 1];

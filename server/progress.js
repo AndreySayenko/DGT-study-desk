@@ -3,7 +3,7 @@
 // (js/shared.js), so it follows the person to every device where they sign in.
 const { HttpError, readJson, sendJson } = require('./http');
 
-const TOPIC_ID = /^[a-z]-\d{2}$/;
+const TOPIC_ID = /^[a-z]{1,2}-\d{2}$/;   // b-01, a-13, am-05
 const MAX_STATE = 256 * 1024;   // a topic with every question answered and a full test history is ~30 KB
 
 function createProgress(ctx) {

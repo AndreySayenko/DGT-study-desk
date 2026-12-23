@@ -76,7 +76,8 @@ test('study materials are served only to someone signed in, except Topic 1 of ea
   for (const p of ['/js/topics/b-02.js', '/js/topics/a-13.js', pdf(/^DGT_Topic2_/), pdf(/^DGT_Topic10_/), pdf(/^DGT_A_Topic13_/),
     '/js/../js/topics/a-02.js', '/JS/Topics/b-02.js', '/js/topics/%62-02.js', '/js/topics/b-010.js',
     // only the exact spelling of Topic 1 is free, not another spelling of the number 1
-    '/js/topics/b-001.js', '/js/topics/a-1.js', '/pdf/DGT_Topic01_Definitions_EN_v1.pdf', '/pdf/DGT_A_Topic001_Definitions_EN_v1.pdf']) {
+    '/js/topics/b-001.js', '/js/topics/a-1.js', '/pdf/DGT_Topic01_Definitions_EN_v1.pdf', '/pdf/DGT_A_Topic001_Definitions_EN_v1.pdf',
+    '/js/topics/am-02.js', '/pdf/DGT_AM_Topic2_UseOfRoad_EN_v1.pdf', '/js/topics/am-001.js']) {
     assert.equal((await c.get(p)).status, 401, p);
   }
   assert.equal((await c.get('/TOPICS/b-13.html')).status, 302);
@@ -84,6 +85,7 @@ test('study materials are served only to someone signed in, except Topic 1 of ea
   // open to everyone: Topic 1 of each category (page, questions, PDFs), the main screen, the account
   // pages and the shared scripts
   for (const p of ['/topics/b-01.html', '/topics/a-01.html', '/js/topics/b-01.js', '/js/topics/a-01.js',
+    '/topics/am-01.html', '/js/topics/am-01.js', pdf(/^DGT_AM_Topic1_.*_ES_/),
     pdf(/^DGT_Topic1_.*_EN_/), pdf(/^DGT_A_Topic1_.*_UK_/),
     '/', '/index.html', '/login.html', '/register.html', '/js/shared.js', '/js/catalog.js', '/css/styles.css']) {
     assert.equal((await c.get(p)).status, 200, p);

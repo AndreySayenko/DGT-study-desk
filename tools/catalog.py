@@ -46,6 +46,23 @@ CATEGORIES = [
             11: T("First aid", "Primeros auxilios", "Перша допомога"),
             12: T("Riding techniques", "Técnicas de conducción", "Техніка керування мотоциклом"),
             13: T("Maintenance and accessories", "Mantenimiento del vehículo y accesorios", "Технічне обслуговування та приладдя")}),
+    # Permiso AM: two- and three-wheeled mopeds and light quadricycles, from 15. Its theory exam is shorter:
+    # 20 questions, passed with 2 mistakes or fewer. English and Spanish for now; Ukrainian titles come with uk.py.
+    dict(id="am", tag="AM", name=T("Category AM", "Permiso AM"), sub=T("Mopeds", "Ciclomotores"),
+         exam=dict(n=20, max_err=2),
+         titles={1: T("Definitions and general concepts", "Definiciones y conceptos generales"),
+                 2: T("Use of the road", "Uso de las vías"),
+                 3: T("Speed", "La velocidad"),
+                 4: T("Priority", "La prioridad"),
+                 5: T("Manoeuvres", "Las maniobras"),
+                 6: T("Carrying people and goods", "Transporte de personas y mercancías"),
+                 7: T("Lights", "Las luces"),
+                 8: T("Signs and signals", "Las señales"),
+                 9: T("Documentation", "Documentación"),
+                 10: T("Accidents and their factors", "Los accidentes y sus factores"),
+                 11: T("First aid", "Primeros auxilios"),
+                 12: T("Riding techniques", "Técnicas de conducción"),
+                 13: T("Maintenance and accessories", "Mantenimiento del vehículo y accesorios")}),
 ]
 
 

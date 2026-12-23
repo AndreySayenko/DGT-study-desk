@@ -448,6 +448,163 @@ window.DGT_CATALOG = {
      ]
     }
    ]
+  },
+  {
+   "id": "am",
+   "tag": "AM",
+   "name": {
+    "en": "Category AM",
+    "es": "Permiso AM"
+   },
+   "sub": {
+    "en": "Mopeds",
+    "es": "Ciclomotores"
+   },
+   "topics": [
+    {
+     "id": "am-01",
+     "n": 1,
+     "title": {
+      "en": "Definitions and general concepts",
+      "es": "Definiciones y conceptos generales"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-02",
+     "n": 2,
+     "title": {
+      "en": "Use of the road",
+      "es": "Uso de las vías"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-03",
+     "n": 3,
+     "title": {
+      "en": "Speed",
+      "es": "La velocidad"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-04",
+     "n": 4,
+     "title": {
+      "en": "Priority",
+      "es": "La prioridad"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-05",
+     "n": 5,
+     "title": {
+      "en": "Manoeuvres",
+      "es": "Las maniobras"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-06",
+     "n": 6,
+     "title": {
+      "en": "Carrying people and goods",
+      "es": "Transporte de personas y mercancías"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-07",
+     "n": 7,
+     "title": {
+      "en": "Lights",
+      "es": "Las luces"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-08",
+     "n": 8,
+     "title": {
+      "en": "Signs and signals",
+      "es": "Las señales"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-09",
+     "n": 9,
+     "title": {
+      "en": "Documentation",
+      "es": "Documentación"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-10",
+     "n": 10,
+     "title": {
+      "en": "Accidents and their factors",
+      "es": "Los accidentes y sus factores"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-11",
+     "n": 11,
+     "title": {
+      "en": "First aid",
+      "es": "Primeros auxilios"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-12",
+     "n": 12,
+     "title": {
+      "en": "Riding techniques",
+      "es": "Técnicas de conducción"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    },
+    {
+     "id": "am-13",
+     "n": 13,
+     "title": {
+      "en": "Maintenance and accessories",
+      "es": "Mantenimiento del vehículo y accesorios"
+     },
+     "page": null,
+     "questions": 0,
+     "langs": []
+    }
+   ]
   }
  ]
 };
