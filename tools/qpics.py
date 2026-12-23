@@ -206,3 +206,160 @@ def top_quad(cx=0, cy=0):
 
 def axis(cx, y1, y2):
     return line(cx, y1, cx, y2, "#94a3b8", 1.5, "6 4", "butt")
+
+
+# ------------------------------------------------------------------------------------------ road scenes seen from above
+GOOD = "#0b7548"
+
+
+def road_v(xs, top, bot, marks, verge=GRASS, span=(0, W)):
+    """A straight road running up the picture. xs are the x of its boundaries from left to right (outer edges first
+    and last); marks gives the line drawn on each inner boundary: "edge" (solid line between shoulder and
+    carriageway), "dash" (lane line), "solid" (continuous centre line) or "" (none). span: the verge's x extent."""
+    out = [rect(span[0], top, span[1] - span[0], bot - top, verge), rect(xs[0], top, xs[-1] - xs[0], bot - top, ASPH)]
+    for x, m in zip(xs[1:-1], marks):
+        if m in ("edge", "solid"):
+            out.append(rect(x - 1.5, top, 3, bot - top, "#ffffff"))
+        elif m == "dash":
+            out.append("".join(rect(x - 1.5, y, 3, 14, "#ffffff") for y in range(int(top) + 4, int(bot), 26)))
+    return "".join(out)
+
+
+def road_h(ys, left, right, marks, verge=GRASS):
+    """The same as road_v for a road running across the picture; ys from top to bottom."""
+    out = [rect(left, 0, right - left, H, verge), rect(left, ys[0], right - left, ys[-1] - ys[0], ASPH)]
+    for y, m in zip(ys[1:-1], marks):
+        if m in ("edge", "solid"):
+            out.append(rect(left, y - 1.5, right - left, 3, "#ffffff"))
+        elif m == "dash":
+            out.append("".join(rect(x, y - 1.5, 14, 3, "#ffffff") for x in range(int(left) + 4, int(right), 26)))
+    return "".join(out)
+
+
+def _rot(inner, cx, cy, angle=0, s=1.0):
+    return f'<g transform="translate({cx} {cy}) rotate({angle}) scale({s})">{inner}</g>'
+
+
+def moped_top(cx, cy, color=YOU, angle=0, s=0.42, ghost=False):
+    """A moped with its rider seen from above, front up (angle in degrees, clockwise)."""
+    if ghost:
+        inner = (f'<rect x="-12" y="-58" width="24" height="116" rx="10" fill="none" stroke="{color}" stroke-width="5" stroke-dasharray="10 8"/>')
+    else:
+        inner = (_wheel(0, -46) + _wheel(0, 46) + rect(-9, -36, 18, 74, color, 8) + rect(-24, -34, 48, 6, INK, 3)
+                 + f'<ellipse cx="0" cy="2" rx="17" ry="13" fill="{color}"/>' + '<circle cx="0" cy="-4" r="11" fill="#1e293b"/>')
+    return _rot(inner, cx, cy, angle, s)
+
+
+def car_top(cx, cy, color="#64748b", angle=0, s=1.0, w=26, h=46):
+    inner = (rect(-w / 2, -h / 2, w, h, color, 7) + rect(-w / 2 + 3, -h / 2 + 8, w - 6, 9, "#cbd5e1", 2)
+             + rect(-w / 2 + 3, h / 2 - 12, w - 6, 6, "#cbd5e1", 2))
+    return _rot(inner, cx, cy, angle, s)
+
+
+def bus_top(cx, cy, color="#0f766e", angle=0, s=1.0):
+    inner = rect(-15, -50, 30, 100, color, 5) + rect(-12, -46, 24, 8, "#cbd5e1", 2) + rect(-10, -24, 20, 52, "#ffffff", 3, None, 1, ' opacity="0.25"')
+    return _rot(inner, cx, cy, angle, s)
+
+
+def quad_top(cx, cy, color=YOU, angle=0, s=0.5):
+    """A light quadricycle seen from above (a small car shape)."""
+    inner = (rect(-30, -50, 60, 100, color, 16) + rect(-24, -32, 48, 16, "#dbeafe", 4) + rect(-24, 26, 48, 10, "#dbeafe", 3)
+             + _wheel(-34, -30, 8, 20) + _wheel(34, -30, 8, 20) + _wheel(-34, 32, 8, 20) + _wheel(34, 32, 8, 20))
+    return _rot(inner, cx, cy, angle, s)
+
+
+def bike_top(cx, cy, color="#7c3aed", angle=0, s=0.42):
+    inner = (_wheel(0, -44, 6, 26) + _wheel(0, 44, 6, 26) + line(0, -30, 0, 30, INK, 4) + rect(-20, -32, 40, 5, INK, 2)
+             + f'<ellipse cx="0" cy="0" rx="15" ry="11" fill="{color}"/>' + f'<circle cx="0" cy="-5" r="9" fill="{color}" stroke="#1e293b" stroke-width="3"/>')
+    return _rot(inner, cx, cy, angle, s)
+
+
+def arrow(x1, y1, x2, y2, color=INK, w=3, head=10):
+    import math
+    a = math.atan2(y2 - y1, x2 - x1)
+    bx, by = x2 - head * math.cos(a), y2 - head * math.sin(a)
+    px, py, hw = -math.sin(a), math.cos(a), head * 0.55
+    pts = "%.1f,%.1f %.1f,%.1f %.1f,%.1f" % (x2, y2, bx + px * hw, by + py * hw, bx - px * hw, by - py * hw)
+    return line(round(x1, 1), round(y1, 1), round(bx, 1), round(by, 1), color, w) + f'<polygon points="{pts}" fill="{color}"/>'
+
+
+def ok(cx, cy, r=11):
+    return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{GOOD}"/>'
+            f'<path d="M{cx - 5} {cy} L{cx - 1.5} {cy + 4} L{cx + 5.5} {cy - 4.5}" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>')
+
+
+def no(cx, cy, r=11):
+    return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{RED}"/>'
+            f'<path d="M{cx - 4.5} {cy - 4.5} L{cx + 4.5} {cy + 4.5} M{cx + 4.5} {cy - 4.5} L{cx - 4.5} {cy + 4.5}" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>')
+
+
+def tag(cx, cy, letter, fill=NAVY, r=11):
+    """A position mark for questions that ask which position or path is right. Use numbers (1, 2, 3): the answer
+    options are lettered A, B, C, and a picture letter would clash with them."""
+    return f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{fill}" stroke="#fff" stroke-width="2"/>' + txt(cx, cy + 4.5, letter, 13, 800, "#fff", "middle")
+
+
+def sign(code, x, y, w):
+    """One of the traffic-sign drawings of Category B, Topic 8 (topics/b08/signs.py), placed with its top-left
+    corner at (x, y) and width w."""
+    import re
+    from topics.b08.signs import ICON
+    s = ICON[code]
+    m = re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', s)
+    vw, vh = float(m.group(1)), float(m.group(2))
+    inner = s[s.index(">") + 1: s.rindex("</svg>")]
+    return f'<svg x="{x}" y="{y}" width="{w}" height="{w * vh / vw:.1f}" viewBox="0 0 {vw:g} {vh:g}">{inner}</svg>'
+
+
+def post(x, top, bot):
+    return rect(x - 2.5, top, 5, bot - top, "#94a3b8", 2)
+
+
+def painted(cx, cy, text, size=18, angle=0):
+    """Text painted on the road surface (BUS, VAO…), in white, readable from below."""
+    return _rot(txt(0, 0, text, size, 800, "#ffffff", "middle"), cx, cy, angle)
+
+
+# ------------------------------------------------------------------------------------------ the rider's view (perspective)
+SKY = "#e0f2fe"
+
+
+def persp_road(hy, cx=180, top_w=14, bot_w=200, color=ASPH, sky=SKY, ground=GRASS):
+    """Sky, ground and a straight road running to the horizon at y = hy, seen from the rider's seat."""
+    a, b = cx - bot_w / 2, cx + bot_w / 2
+    out = [rect(0, 0, W, hy, sky), rect(0, hy, W, H - hy, ground),
+           f'<polygon points="{a},{H} {b},{H} {cx + top_w / 2},{hy} {cx - top_w / 2},{hy}" fill="{color}"/>']
+    # centre dashes: shorter and thinner towards the horizon
+    y, n = H, 0
+    while y > hy + 6:
+        h = max(3.0, (y - hy) * 0.16)
+        wd = max(0.8, (y - hy) * 0.03)
+        if n % 2 == 0:
+            out.append(f'<polygon points="{cx - wd},{y} {cx + wd},{y} {cx + wd * 0.85},{y - h} {cx - wd * 0.85},{y - h}" fill="#ffffff"/>')
+        y -= h * 1.1
+        n += 1
+    return "".join(out)
+
+
+def road_x(hy, y, cx=180, top_w=14, bot_w=200):
+    """Left and right edge of persp_road's road at height y."""
+    t = (y - hy) / (H - hy)
+    half = top_w / 2 + (bot_w - top_w) / 2 * t
+    return cx - half, cx + half
+
+
+def handlebars(cx=180, color=INK):
+    """The rider's own handlebar at the bottom of the picture."""
+    return (f'<path d="M{cx - 120} {H - 14} Q{cx - 60} {H - 26} {cx} {H - 24} Q{cx + 60} {H - 26} {cx + 120} {H - 14}" fill="none" stroke="{color}" stroke-width="7" stroke-linecap="round"/>'
+            + rect(cx - 134, H - 20, 24, 12, "#334155", 5) + rect(cx + 110, H - 20, 24, 12, "#334155", 5)
+            + rect(cx - 26, H - 34, 52, 30, "#1e293b", 8) + f'<circle cx="{cx}" cy="{H - 20}" r="9" fill="#475569" stroke="#94a3b8" stroke-width="2"/>'
+            + line(cx - 96, H - 22, cx - 104, H - 46, "#334155", 3) + f'<ellipse cx="{cx - 106}" cy="{H - 52}" rx="12" ry="8" fill="#334155"/>'
+            + line(cx + 96, H - 22, cx + 104, H - 46, "#334155", 3) + f'<ellipse cx="{cx + 106}" cy="{H - 52}" rx="12" ry="8" fill="#334155"/>')
+
+
+def car_rear(cx, base, s=1.0, color="#64748b"):
+    """A car seen from behind, standing on y = base."""
+    inner = (rect(-30, -34, 60, 30, color, 6) + rect(-24, -48, 48, 16, color, 6) + rect(-20, -45, 40, 11, "#cbd5e1", 3)
+             + rect(-28, -26, 10, 6, "#ef4444", 2) + rect(18, -26, 10, 6, "#ef4444", 2) + rect(-10, -16, 20, 6, "#f8fafc", 1)
+             + rect(-28, -6, 10, 7, "#1e293b", 2) + rect(18, -6, 10, 7, "#1e293b", 2))
+    return f'<g transform="translate({cx} {base}) scale({s})">{inner}</g>'
