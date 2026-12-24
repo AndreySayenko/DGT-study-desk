@@ -510,9 +510,12 @@ window.DGT_CATALOG = {
       "en": "Priority",
       "es": "La prioridad"
      },
-     "page": null,
-     "questions": 0,
-     "langs": []
+     "page": "topics/am-04.html",
+     "questions": 62,
+     "langs": [
+      "en",
+      "es"
+     ]
     },
     {
      "id": "am-05",
