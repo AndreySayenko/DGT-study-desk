@@ -644,13 +644,15 @@ window.DGT_CATALOG = {
      "n": 12,
      "title": {
       "en": "Riding techniques",
-      "es": "Técnicas de conducción"
+      "es": "Técnicas de conducción",
+      "uk": "Техніка керування"
      },
      "page": "topics/am-12.html",
      "questions": 81,
      "langs": [
       "en",
-      "es"
+      "es",
+      "uk"
      ]
     },
     {

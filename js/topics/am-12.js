@@ -13,11 +13,13 @@ window.DGT_DATA = {
  },
  "langs": [
   "en",
-  "es"
+  "es",
+  "uk"
  ],
  "title": {
   "en": "Topic 12 · Riding techniques",
-  "es": "Tema 12 · Técnicas de conducción"
+  "es": "Tema 12 · Técnicas de conducción",
+  "uk": "Тема 12 · Техніка керування"
  },
  "bank": [
   {
@@ -25,25 +27,30 @@ window.DGT_DATA = {
    "tag": "balance",
    "q": {
     "en": "Before you take a scooter off its centre stand, what do you do?",
-    "es": "Antes de bajar un scooter del caballete, ¿qué haces?"
+    "es": "Antes de bajar un scooter del caballete, ¿qué haces?",
+    "uk": "Що ви робите, перш ніж зняти скутер із центральної підніжки?"
    },
    "o": [
     {
      "en": "Hold the handlebar and keep a brake on.",
-     "es": "Sujeto el manillar y acciono un freno."
+     "es": "Sujeto el manillar y acciono un freno.",
+     "uk": "Тримаю кермо й натискаю гальмо."
     },
     {
      "en": "Start the engine and open the throttle.",
-     "es": "Arranco el motor y acelero."
+     "es": "Arranco el motor y acelero.",
+     "uk": "Заводжу двигун і відкриваю газ."
     },
     {
      "en": "Sit on it and push with both feet.",
-     "es": "Me siento y empujo con los dos pies."
+     "es": "Me siento y empujo con los dos pies.",
+     "uk": "Сідаю й відштовхуюся обома ногами."
     }
    ],
    "why": {
     "en": "So it doesn’t roll away when the wheel touches the ground.",
-    "es": "Para que no ruede al tocar la rueda el suelo."
+    "es": "Para que no ruede al tocar la rueda el suelo.",
+    "uk": "Щоб він не покотився, коли колесо торкнеться землі."
    }
   },
   {
@@ -51,25 +58,30 @@ window.DGT_DATA = {
    "tag": "balance",
    "q": {
     "en": "Where should you look while riding a moped?",
-    "es": "¿Hacia dónde debes mirar al conducir un ciclomotor?"
+    "es": "¿Hacia dónde debes mirar al conducir un ciclomotor?",
+    "uk": "Куди слід дивитися під час їзди на мопеді?"
    },
    "o": [
     {
      "en": "Well ahead, where you want to go.",
-     "es": "Lejos, hacia donde quieres ir."
+     "es": "Lejos, hacia donde quieres ir.",
+     "uk": "Далеко вперед, туди, куди хочете їхати."
     },
     {
      "en": "At the front wheel.",
-     "es": "A la rueda delantera."
+     "es": "A la rueda delantera.",
+     "uk": "На переднє колесо."
     },
     {
      "en": "Only at the vehicle just in front.",
-     "es": "Solo al vehículo de delante."
+     "es": "Solo al vehículo de delante.",
+     "uk": "Лише на ТЗ просто попереду."
     }
    ],
    "why": {
     "en": "The moped goes where you look; looking far gives you time.",
-    "es": "El ciclomotor va hacia donde miras; mirar lejos te da tiempo."
+    "es": "El ciclomotor va hacia donde miras; mirar lejos te da tiempo.",
+    "uk": "Мопед їде туди, куди ви дивитеся; дивлячись далеко, ви маєте час."
    }
   },
   {
@@ -77,25 +89,30 @@ window.DGT_DATA = {
    "tag": "balance",
    "q": {
     "en": "At what speed is it hardest to keep a moped balanced?",
-    "es": "¿A qué velocidad es más difícil mantener el equilibrio en un ciclomotor?"
+    "es": "¿A qué velocidad es más difícil mantener el equilibrio en un ciclomotor?",
+    "uk": "На якій швидкості найважче тримати рівновагу на мопеді?"
    },
    "o": [
     {
      "en": "At low speed.",
-     "es": "A baja velocidad."
+     "es": "A baja velocidad.",
+     "uk": "На малій швидкості."
     },
     {
      "en": "At 45 km/h.",
-     "es": "A 45 km/h."
+     "es": "A 45 km/h.",
+     "uk": "На 45 км/год."
     },
     {
      "en": "Speed makes no difference.",
-     "es": "La velocidad no influye."
+     "es": "La velocidad no influye.",
+     "uk": "Швидкість не має значення."
     }
    ],
    "why": {
     "en": "Slowly you must correct with the handlebar and your body.",
-    "es": "Despacio hay que corregir con el manillar y el cuerpo."
+    "es": "Despacio hay que corregir con el manillar y el cuerpo.",
+    "uk": "Повільно доводиться виправляти кермом і тілом."
    }
   },
   {
@@ -103,25 +120,30 @@ window.DGT_DATA = {
    "tag": "balance",
    "q": {
     "en": "According to the course, from about what speed does the gyroscopic effect help keep a two-wheeler upright?",
-    "es": "Según el curso, ¿a partir de qué velocidad el efecto giroscópico ayuda a mantener derecho un vehículo de dos ruedas?"
+    "es": "Según el curso, ¿a partir de qué velocidad el efecto giroscópico ayuda a mantener derecho un vehículo de dos ruedas?",
+    "uk": "Приблизно з якої швидкості, за курсом, гіроскопічний ефект допомагає двоколісному ТЗ триматися рівно?"
    },
    "o": [
     {
      "en": "About 30 km/h.",
-     "es": "Unos 30 km/h."
+     "es": "Unos 30 km/h.",
+     "uk": "Приблизно з 30 км/год."
     },
     {
      "en": "About 5 km/h.",
-     "es": "Unos 5 km/h."
+     "es": "Unos 5 km/h.",
+     "uk": "Приблизно з 5 км/год."
     },
     {
      "en": "Only above 45 km/h.",
-     "es": "Solo por encima de 45 km/h."
+     "es": "Solo por encima de 45 km/h.",
+     "uk": "Лише понад 45 км/год."
     }
    ],
    "why": {
     "en": "The spinning wheels resist leaning.",
-    "es": "Las ruedas al girar se oponen a la inclinación."
+    "es": "Las ruedas al girar se oponen a la inclinación.",
+    "uk": "Колеса, що обертаються, опираються нахилу."
    }
   },
   {
@@ -129,25 +151,30 @@ window.DGT_DATA = {
    "tag": "balance",
    "q": {
     "en": "You ride at walking pace in a queue. What helps keep the moped stable?",
-    "es": "Circulas al paso en una cola. ¿Qué ayuda a mantener estable el ciclomotor?"
+    "es": "Circulas al paso en una cola. ¿Qué ayuda a mantener estable el ciclomotor?",
+    "uk": "Ви їдете зі швидкістю пішохода в заторі. Що допомагає тримати мопед стійким?"
    },
    "o": [
     {
      "en": "A light touch of the rear brake and a steady throttle.",
-     "es": "Un ligero toque de freno trasero y un gas constante."
+     "es": "Un ligero toque de freno trasero y un gas constante.",
+     "uk": "Легке натискання заднього гальма й рівний газ."
     },
     {
      "en": "Braking hard with the front brake.",
-     "es": "Frenar fuerte con el freno delantero."
+     "es": "Frenar fuerte con el freno delantero.",
+     "uk": "Сильне гальмування переднім гальмом."
     },
     {
      "en": "Putting both feet down and paddling.",
-     "es": "Bajar los dos pies e ir apoyándolos."
+     "es": "Bajar los dos pies e ir apoyándolos.",
+     "uk": "Обидві ноги на землі, відштовхуючись."
     }
    ],
    "why": {
     "en": "And keep looking ahead, not at the ground.",
-    "es": "Y mira lejos, no al suelo."
+    "es": "Y mira lejos, no al suelo.",
+    "uk": "І дивіться вперед, а не на землю."
    }
   },
   {
@@ -155,25 +182,30 @@ window.DGT_DATA = {
    "tag": "balance",
    "q": {
     "en": "Where do you keep your feet in slow town traffic?",
-    "es": "¿Dónde llevas los pies con tráfico lento en ciudad?"
+    "es": "¿Dónde llevas los pies con tráfico lento en ciudad?",
+    "uk": "Де тримати ноги в повільному міському русі?"
    },
    "o": [
     {
      "en": "On the floorboard or the footrests.",
-     "es": "En la plataforma o en los reposapiés."
+     "es": "En la plataforma o en los reposapiés.",
+     "uk": "На платформі чи підніжках."
     },
     {
      "en": "Dragging on the ground for balance.",
-     "es": "Arrastrándolos por el suelo para equilibrarte."
+     "es": "Arrastrándolos por el suelo para equilibrarte.",
+     "uk": "Волочити по землі для рівноваги."
     },
     {
      "en": "One foot down, ready to stop.",
-     "es": "Un pie en el suelo, listo para parar."
+     "es": "Un pie en el suelo, listo para parar.",
+     "uk": "Одна нога на землі, щоб зупинитися."
     }
    ],
    "why": {
     "en": "Feet off the moped unbalance it.",
-    "es": "Los pies fuera del ciclomotor lo desequilibran."
+    "es": "Los pies fuera del ciclomotor lo desequilibran.",
+    "uk": "Ноги поза мопедом розбалансовують його."
    }
   },
   {
@@ -181,25 +213,30 @@ window.DGT_DATA = {
    "tag": "balance",
    "q": {
     "en": "How should you hold the handlebar?",
-    "es": "¿Cómo debes sujetar el manillar?"
+    "es": "¿Cómo debes sujetar el manillar?",
+    "uk": "Як тримати кермо?"
    },
    "o": [
     {
      "en": "Firmly but without tension, arms slightly bent.",
-     "es": "Con firmeza pero sin tensión, con los brazos algo flexionados."
+     "es": "Con firmeza pero sin tensión, con los brazos algo flexionados.",
+     "uk": "Міцно, але без напруження, руки трохи зігнуті."
     },
     {
      "en": "Arms locked straight and stiff.",
-     "es": "Con los brazos rectos y rígidos."
+     "es": "Con los brazos rectos y rígidos.",
+     "uk": "Руки прямі й напружені."
     },
     {
      "en": "Loosely, with one hand.",
-     "es": "Suelto, con una mano."
+     "es": "Suelto, con una mano.",
+     "uk": "Вільно, однією рукою."
     }
    ],
    "why": {
     "en": "Tense arms pass every bump to the steering.",
-    "es": "Los brazos tensos transmiten cada bache a la dirección."
+    "es": "Los brazos tensos transmiten cada bache a la dirección.",
+    "uk": "Напружені руки передають кожен поштовх на кермо."
    }
   },
   {
@@ -207,25 +244,30 @@ window.DGT_DATA = {
    "tag": "balance",
    "q": {
     "en": "You are about to pull out from the kerb. You have signalled and checked the mirror. What else?",
-    "es": "Vas a salir desde el bordillo. Ya has señalizado y mirado el espejo. ¿Qué más?"
+    "es": "Vas a salir desde el bordillo. Ya has señalizado y mirado el espejo. ¿Qué más?",
+    "uk": "Ви збираєтеся рушити від бордюру. Ви подали сигнал і перевірили дзеркало. Що ще?"
    },
    "o": [
     {
      "en": "Turn your head to check the blind spot.",
-     "es": "Girar la cabeza para comprobar el ángulo muerto."
+     "es": "Girar la cabeza para comprobar el ángulo muerto.",
+     "uk": "Повертаю голову, щоб перевірити мертву зону."
     },
     {
      "en": "Sound the horn.",
-     "es": "Tocar el claxon."
+     "es": "Tocar el claxon.",
+     "uk": "Подаю звуковий сигнал."
     },
     {
      "en": "Accelerate hard to join quickly.",
-     "es": "Acelerar fuerte para incorporarte rápido."
+     "es": "Acelerar fuerte para incorporarte rápido.",
+     "uk": "Різко додаю газ, щоб швидко влитися."
     }
    ],
    "why": {
     "en": "The mirror doesn’t show everything beside and behind you.",
-    "es": "El espejo no muestra todo lo que hay a tu lado y detrás."
+    "es": "El espejo no muestra todo lo que hay a tu lado y detrás.",
+    "uk": "Дзеркало показує не все, що збоку й позаду вас."
    }
   },
   {
@@ -233,25 +275,30 @@ window.DGT_DATA = {
    "tag": "balance",
    "q": {
     "en": "On a moped with gears, how do you move off?",
-    "es": "En un ciclomotor con marchas, ¿cómo inicias la marcha?"
+    "es": "En un ciclomotor con marchas, ¿cómo inicias la marcha?",
+    "uk": "Як рушати на мопеді з передачами?"
    },
    "o": [
     {
      "en": "In first gear, letting the clutch out progressively as you accelerate.",
-     "es": "En primera, soltando el embrague progresivamente mientras aceleras."
+     "es": "En primera, soltando el embrague progresivamente mientras aceleras.",
+     "uk": "На першій передачі, поступово відпускаючи зчеплення й додаючи газ."
     },
     {
      "en": "In second gear, letting the clutch out at once.",
-     "es": "En segunda, soltando el embrague de golpe."
+     "es": "En segunda, soltando el embrague de golpe.",
+     "uk": "На другій передачі, різко відпустивши зчеплення."
     },
     {
      "en": "In any gear, with the throttle fully open.",
-     "es": "En cualquier marcha, con el acelerador a fondo."
+     "es": "En cualquier marcha, con el acelerador a fondo.",
+     "uk": "На будь-якій передачі, з повністю відкритим газом."
     }
    ],
    "why": {
     "en": "A sudden start can lift the front wheel.",
-    "es": "Una salida brusca puede levantar la rueda delantera."
+    "es": "Una salida brusca puede levantar la rueda delantera.",
+    "uk": "Різкий старт може підняти переднє колесо."
    }
   },
   {
@@ -259,25 +306,30 @@ window.DGT_DATA = {
    "tag": "brake",
    "q": {
     "en": "Which brake has the greatest stopping power on a moped?",
-    "es": "¿Qué freno tiene más capacidad de frenado en un ciclomotor?"
+    "es": "¿Qué freno tiene más capacidad de frenado en un ciclomotor?",
+    "uk": "Яке гальмо мопеда має найбільшу гальмівну силу?"
    },
    "o": [
     {
      "en": "The front brake.",
-     "es": "El delantero."
+     "es": "El delantero.",
+     "uk": "Переднє гальмо."
     },
     {
      "en": "The rear brake.",
-     "es": "El trasero."
+     "es": "El trasero.",
+     "uk": "Заднє гальмо."
     },
     {
      "en": "Both exactly the same.",
-     "es": "Los dos exactamente igual."
+     "es": "Los dos exactamente igual.",
+     "uk": "Обидва точно однакові."
     }
    ],
    "why": {
     "en": "Braking throws the weight onto the front wheel; use it progressively.",
-    "es": "Al frenar, el peso carga la rueda delantera; úsalo de forma progresiva."
+    "es": "Al frenar, el peso carga la rueda delantera; úsalo de forma progresiva.",
+    "uk": "Під час гальмування вага зміщується на переднє колесо; користуйтеся ним поступово."
    }
   },
   {
@@ -285,29 +337,35 @@ window.DGT_DATA = {
    "tag": "brake",
    "q": {
     "en": "On this automatic scooter, which lever brakes the front wheel?",
-    "es": "En este scooter automático, ¿qué maneta frena la rueda delantera?"
+    "es": "En este scooter automático, ¿qué maneta frena la rueda delantera?",
+    "uk": "Який важіль цього скутера-автомата гальмує переднє колесо?"
    },
    "o": [
     {
      "en": "2, the right one.",
-     "es": "La 2, la derecha."
+     "es": "La 2, la derecha.",
+     "uk": "2, правий."
     },
     {
      "en": "1, the left one.",
-     "es": "La 1, la izquierda."
+     "es": "La 1, la izquierda.",
+     "uk": "1, лівий."
     },
     {
      "en": "Neither: the front brake is a pedal.",
-     "es": "Ninguna: el freno delantero es un pedal."
+     "es": "Ninguna: el freno delantero es un pedal.",
+     "uk": "Жоден: переднє гальмо — педаль."
     }
    ],
    "why": {
     "en": "The left lever is the rear brake (or both, if the brakes are linked).",
-    "es": "La maneta izquierda es el freno trasero (o los dos, si están combinados)."
+    "es": "La maneta izquierda es el freno trasero (o los dos, si están combinados).",
+    "uk": "Лівий важіль — заднє гальмо (або обидва, якщо гальма зв’язані)."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The handlebar of an automatic scooter seen from the seat, with levers 1 and 2\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"240\" y1=\"112\" x2=\"256\" y2=\"52\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"260\" cy=\"44\" rx=\"22\" ry=\"13\" fill=\"#334155\"/><line x1=\"120\" y1=\"112\" x2=\"104\" y2=\"52\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"100\" cy=\"44\" rx=\"22\" ry=\"13\" fill=\"#334155\"/><path d=\"M40 136 Q110 116 180 116 Q250 116 320 136\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"18\" y=\"124\" width=\"60\" height=\"24\" rx=\"10\" fill=\"#334155\"/><rect x=\"282\" y=\"124\" width=\"60\" height=\"24\" rx=\"10\" fill=\"#334155\"/><rect x=\"84\" y=\"114\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#1e293b\"/><rect x=\"258\" y=\"114\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#1e293b\"/><path d=\"M96 116 Q66 100 26 106\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M264 116 Q294 100 334 106\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"80\" r=\"38\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"80\" r=\"31\" fill=\"#f8fafc\"/><line x1=\"159.2\" y1=\"92.0\" x2=\"154.9\" y2=\"94.5\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"156.4\" y1=\"75.8\" x2=\"151.4\" y2=\"75.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"164.6\" y1=\"61.6\" x2=\"161.4\" y2=\"57.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"56.0\" x2=\"180.0\" y2=\"51.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"195.4\" y1=\"61.6\" x2=\"198.6\" y2=\"57.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"203.6\" y1=\"75.8\" x2=\"208.6\" y2=\"75.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"200.8\" y1=\"92.0\" x2=\"205.1\" y2=\"94.5\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"80\" x2=\"162\" y2=\"70\" stroke=\"#b42318\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"80\" r=\"4\" fill=\"#1e293b\"/><rect x=\"130\" y=\"170\" width=\"100\" height=\"50\" rx=\"10\" fill=\"#64748b\"/><rect x=\"150\" y=\"176\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#475569\"/><circle cx=\"30\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"330\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"330\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El manillar de un scooter automático visto desde el asiento, con las manetas 1 y 2\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"240\" y1=\"112\" x2=\"256\" y2=\"52\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"260\" cy=\"44\" rx=\"22\" ry=\"13\" fill=\"#334155\"/><line x1=\"120\" y1=\"112\" x2=\"104\" y2=\"52\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"100\" cy=\"44\" rx=\"22\" ry=\"13\" fill=\"#334155\"/><path d=\"M40 136 Q110 116 180 116 Q250 116 320 136\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"18\" y=\"124\" width=\"60\" height=\"24\" rx=\"10\" fill=\"#334155\"/><rect x=\"282\" y=\"124\" width=\"60\" height=\"24\" rx=\"10\" fill=\"#334155\"/><rect x=\"84\" y=\"114\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#1e293b\"/><rect x=\"258\" y=\"114\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#1e293b\"/><path d=\"M96 116 Q66 100 26 106\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M264 116 Q294 100 334 106\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"80\" r=\"38\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"80\" r=\"31\" fill=\"#f8fafc\"/><line x1=\"159.2\" y1=\"92.0\" x2=\"154.9\" y2=\"94.5\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"156.4\" y1=\"75.8\" x2=\"151.4\" y2=\"75.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"164.6\" y1=\"61.6\" x2=\"161.4\" y2=\"57.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"56.0\" x2=\"180.0\" y2=\"51.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"195.4\" y1=\"61.6\" x2=\"198.6\" y2=\"57.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"203.6\" y1=\"75.8\" x2=\"208.6\" y2=\"75.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"200.8\" y1=\"92.0\" x2=\"205.1\" y2=\"94.5\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"80\" x2=\"162\" y2=\"70\" stroke=\"#b42318\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"80\" r=\"4\" fill=\"#1e293b\"/><rect x=\"130\" y=\"170\" width=\"100\" height=\"50\" rx=\"10\" fill=\"#64748b\"/><rect x=\"150\" y=\"176\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#475569\"/><circle cx=\"30\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"330\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"330\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El manillar de un scooter automático visto desde el asiento, con las manetas 1 y 2\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"240\" y1=\"112\" x2=\"256\" y2=\"52\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"260\" cy=\"44\" rx=\"22\" ry=\"13\" fill=\"#334155\"/><line x1=\"120\" y1=\"112\" x2=\"104\" y2=\"52\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"100\" cy=\"44\" rx=\"22\" ry=\"13\" fill=\"#334155\"/><path d=\"M40 136 Q110 116 180 116 Q250 116 320 136\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"18\" y=\"124\" width=\"60\" height=\"24\" rx=\"10\" fill=\"#334155\"/><rect x=\"282\" y=\"124\" width=\"60\" height=\"24\" rx=\"10\" fill=\"#334155\"/><rect x=\"84\" y=\"114\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#1e293b\"/><rect x=\"258\" y=\"114\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#1e293b\"/><path d=\"M96 116 Q66 100 26 106\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M264 116 Q294 100 334 106\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"80\" r=\"38\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"80\" r=\"31\" fill=\"#f8fafc\"/><line x1=\"159.2\" y1=\"92.0\" x2=\"154.9\" y2=\"94.5\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"156.4\" y1=\"75.8\" x2=\"151.4\" y2=\"75.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"164.6\" y1=\"61.6\" x2=\"161.4\" y2=\"57.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"56.0\" x2=\"180.0\" y2=\"51.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"195.4\" y1=\"61.6\" x2=\"198.6\" y2=\"57.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"203.6\" y1=\"75.8\" x2=\"208.6\" y2=\"75.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"200.8\" y1=\"92.0\" x2=\"205.1\" y2=\"94.5\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"80\" x2=\"162\" y2=\"70\" stroke=\"#b42318\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"80\" r=\"4\" fill=\"#1e293b\"/><rect x=\"130\" y=\"170\" width=\"100\" height=\"50\" rx=\"10\" fill=\"#64748b\"/><rect x=\"150\" y=\"176\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#475569\"/><circle cx=\"30\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"330\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"330\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Кермо скутера-автомата з сидіння, з важелями 1 і 2\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"240\" y1=\"112\" x2=\"256\" y2=\"52\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"260\" cy=\"44\" rx=\"22\" ry=\"13\" fill=\"#334155\"/><line x1=\"120\" y1=\"112\" x2=\"104\" y2=\"52\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"100\" cy=\"44\" rx=\"22\" ry=\"13\" fill=\"#334155\"/><path d=\"M40 136 Q110 116 180 116 Q250 116 320 136\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"18\" y=\"124\" width=\"60\" height=\"24\" rx=\"10\" fill=\"#334155\"/><rect x=\"282\" y=\"124\" width=\"60\" height=\"24\" rx=\"10\" fill=\"#334155\"/><rect x=\"84\" y=\"114\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#1e293b\"/><rect x=\"258\" y=\"114\" width=\"18\" height=\"22\" rx=\"4\" fill=\"#1e293b\"/><path d=\"M96 116 Q66 100 26 106\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M264 116 Q294 100 334 106\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"80\" r=\"38\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"80\" r=\"31\" fill=\"#f8fafc\"/><line x1=\"159.2\" y1=\"92.0\" x2=\"154.9\" y2=\"94.5\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"156.4\" y1=\"75.8\" x2=\"151.4\" y2=\"75.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"164.6\" y1=\"61.6\" x2=\"161.4\" y2=\"57.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180.0\" y1=\"56.0\" x2=\"180.0\" y2=\"51.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"195.4\" y1=\"61.6\" x2=\"198.6\" y2=\"57.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"203.6\" y1=\"75.8\" x2=\"208.6\" y2=\"75.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"200.8\" y1=\"92.0\" x2=\"205.1\" y2=\"94.5\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"80\" x2=\"162\" y2=\"70\" stroke=\"#b42318\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"80\" r=\"4\" fill=\"#1e293b\"/><rect x=\"130\" y=\"170\" width=\"100\" height=\"50\" rx=\"10\" fill=\"#64748b\"/><rect x=\"150\" y=\"176\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#475569\"/><circle cx=\"30\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"30\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"330\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"330\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
    }
   },
   {
@@ -315,25 +373,30 @@ window.DGT_DATA = {
    "tag": "brake",
    "q": {
     "en": "On a moped with gears, how do you work the rear brake?",
-    "es": "En un ciclomotor con marchas, ¿cómo accionas el freno trasero?"
+    "es": "En un ciclomotor con marchas, ¿cómo accionas el freno trasero?",
+    "uk": "Як працює заднє гальмо на мопеді з передачами?"
    },
    "o": [
     {
      "en": "With the right foot pedal.",
-     "es": "Con el pedal del pie derecho."
+     "es": "Con el pedal del pie derecho.",
+     "uk": "Правою ножною педаллю."
     },
     {
      "en": "With the left lever.",
-     "es": "Con la maneta izquierda."
+     "es": "Con la maneta izquierda.",
+     "uk": "Лівим важелем."
     },
     {
      "en": "With the right lever.",
-     "es": "Con la maneta derecha."
+     "es": "Con la maneta derecha.",
+     "uk": "Правим важелем."
     }
    ],
    "why": {
     "en": "The left lever is the clutch; the left foot changes gear.",
-    "es": "La maneta izquierda es el embrague; el pie izquierdo cambia de marcha."
+    "es": "La maneta izquierda es el embrague; el pie izquierdo cambia de marcha.",
+    "uk": "Лівий важіль — зчеплення; ліва нога перемикає передачі."
    }
   },
   {
@@ -341,29 +404,35 @@ window.DGT_DATA = {
    "tag": "brake",
    "q": {
     "en": "Braking hard, your front wheel locks like this. What do you do?",
-    "es": "Al frenar fuerte, la rueda delantera se bloquea así. ¿Qué haces?"
+    "es": "Al frenar fuerte, la rueda delantera se bloquea así. ¿Qué haces?",
+    "uk": "Під час різкого гальмування ваше переднє колесо заблокувалося, як тут. Що ви робите?"
    },
    "o": [
     {
      "en": "Release that brake at once and brake again.",
-     "es": "Suelto ese freno enseguida y vuelvo a frenar."
+     "es": "Suelto ese freno enseguida y vuelvo a frenar.",
+     "uk": "Одразу відпускаю це гальмо й гальмую знову."
     },
     {
      "en": "Brake even harder.",
-     "es": "Freno todavía más fuerte."
+     "es": "Freno todavía más fuerte.",
+     "uk": "Гальмую ще сильніше."
     },
     {
      "en": "Turn the handlebar sharply.",
-     "es": "Giro bruscamente el manillar."
+     "es": "Giro bruscamente el manillar.",
+     "uk": "Різко повертаю кермо."
     }
    ],
    "why": {
     "en": "A locked front wheel can’t steer and throws you off.",
-    "es": "Una rueda delantera bloqueada no dirige y te tira al suelo."
+    "es": "Una rueda delantera bloqueada no dirige y te tira al suelo.",
+    "uk": "Заблоковане переднє колесо не кермує й скидає вас."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Braking hard, the front wheel has locked and leaves a black mark\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"176\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"110\" y=\"175\" width=\"160\" height=\"5\" rx=\"2\" fill=\"#111827\" opacity=\"0.85\"/><g transform=\"translate(200 128.0) scale(1.6 1.6)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><line x1=\"40\" y1=\"70\" x2=\"90\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"92\" x2=\"96\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"114\" x2=\"102\" y2=\"114\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Al frenar fuerte, la rueda delantera se ha bloqueado y deja una marca negra\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"176\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"110\" y=\"175\" width=\"160\" height=\"5\" rx=\"2\" fill=\"#111827\" opacity=\"0.85\"/><g transform=\"translate(200 128.0) scale(1.6 1.6)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><line x1=\"40\" y1=\"70\" x2=\"90\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"92\" x2=\"96\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"114\" x2=\"102\" y2=\"114\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Al frenar fuerte, la rueda delantera se ha bloqueado y deja una marca negra\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"176\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"110\" y=\"175\" width=\"160\" height=\"5\" rx=\"2\" fill=\"#111827\" opacity=\"0.85\"/><g transform=\"translate(200 128.0) scale(1.6 1.6)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><line x1=\"40\" y1=\"70\" x2=\"90\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"92\" x2=\"96\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"114\" x2=\"102\" y2=\"114\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Під час різкого гальмування переднє колесо заблокувалося й лишає чорний слід\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"176\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"110\" y=\"175\" width=\"160\" height=\"5\" rx=\"2\" fill=\"#111827\" opacity=\"0.85\"/><g transform=\"translate(200 128.0) scale(1.6 1.6)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><line x1=\"40\" y1=\"70\" x2=\"90\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"92\" x2=\"96\" y2=\"92\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"114\" x2=\"102\" y2=\"114\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
    }
   },
   {
@@ -371,25 +440,30 @@ window.DGT_DATA = {
    "tag": "brake",
    "q": {
     "en": "According to the course, how is emergency braking shared on a two-wheeler?",
-    "es": "Según el curso, ¿cómo se reparte la frenada de emergencia en un vehículo de dos ruedas?"
+    "es": "Según el curso, ¿cómo se reparte la frenada de emergencia en un vehículo de dos ruedas?",
+    "uk": "Як, за курсом, розподіляється екстрене гальмування на двоколісному ТЗ?"
    },
    "o": [
     {
      "en": "About 60–70 % front and 30–40 % rear.",
-     "es": "Un 60–70 % delante y un 30–40 % detrás."
+     "es": "Un 60–70 % delante y un 30–40 % detrás.",
+     "uk": "Приблизно 60–70 % переднє і 30–40 % заднє."
     },
     {
      "en": "Half and half.",
-     "es": "La mitad en cada rueda."
+     "es": "La mitad en cada rueda.",
+     "uk": "Навпіл."
     },
     {
      "en": "About 30–40 % front and 60–70 % rear.",
-     "es": "Un 30–40 % delante y un 60–70 % detrás."
+     "es": "Un 30–40 % delante y un 60–70 % detrás.",
+     "uk": "Приблизно 30–40 % переднє і 60–70 % заднє."
     }
    ],
    "why": {
     "en": "The front wheel carries most of the weight when you brake.",
-    "es": "Al frenar, la rueda delantera soporta la mayor parte del peso."
+    "es": "Al frenar, la rueda delantera soporta la mayor parte del peso.",
+    "uk": "Під час гальмування більшу частину ваги несе переднє колесо."
    }
   },
   {
@@ -397,25 +471,30 @@ window.DGT_DATA = {
    "tag": "brake",
    "q": {
     "en": "In an emergency stop, how should the moped be?",
-    "es": "En una frenada de emergencia, ¿cómo debe ir el ciclomotor?"
+    "es": "En una frenada de emergencia, ¿cómo debe ir el ciclomotor?",
+    "uk": "Яким має бути мопед під час екстреного гальмування?"
    },
    "o": [
     {
      "en": "Upright.",
-     "es": "Recto."
+     "es": "Recto.",
+     "uk": "Рівним."
     },
     {
      "en": "Leaning.",
-     "es": "Inclinado."
+     "es": "Inclinado.",
+     "uk": "Нахиленим."
     },
     {
      "en": "It makes no difference.",
-     "es": "Es indiferente."
+     "es": "Es indiferente.",
+     "uk": "Неважливо."
     }
    ],
    "why": {
     "en": "Braking hard while leaning makes the tyres lose grip.",
-    "es": "Frenar fuerte inclinado hace perder adherencia a los neumáticos."
+    "es": "Frenar fuerte inclinado hace perder adherencia a los neumáticos.",
+    "uk": "Різке гальмування в нахилі змушує шини втрачати зчеплення."
    }
   },
   {
@@ -423,25 +502,30 @@ window.DGT_DATA = {
    "tag": "brake",
    "q": {
     "en": "When you brake hard on a moped, where does the weight go?",
-    "es": "Al frenar fuerte en un ciclomotor, ¿hacia dónde va el peso?"
+    "es": "Al frenar fuerte en un ciclomotor, ¿hacia dónde va el peso?",
+    "uk": "Куди зміщується вага, коли ви різко гальмуєте на мопеді?"
    },
    "o": [
     {
      "en": "Forward: the rear wheel goes light and can lock.",
-     "es": "Hacia delante: la rueda trasera se descarga y puede bloquearse."
+     "es": "Hacia delante: la rueda trasera se descarga y puede bloquearse.",
+     "uk": "Вперед: заднє колесо розвантажується й може заблокуватися."
     },
     {
      "en": "Backward: the front wheel goes light.",
-     "es": "Hacia atrás: la rueda delantera se descarga."
+     "es": "Hacia atrás: la rueda delantera se descarga.",
+     "uk": "Назад: розвантажується переднє колесо."
     },
     {
      "en": "Nowhere: it stays the same.",
-     "es": "A ningún sitio: no cambia."
+     "es": "A ningún sitio: no cambia.",
+     "uk": "Нікуди: вона лишається такою самою."
     }
    ],
    "why": {
     "en": "That is why the front brake does most of the work.",
-    "es": "Por eso el freno delantero hace la mayor parte del trabajo."
+    "es": "Por eso el freno delantero hace la mayor parte del trabajo.",
+    "uk": "Тому переднє гальмо виконує більшу частину роботи."
    }
   },
   {
@@ -449,25 +533,30 @@ window.DGT_DATA = {
    "tag": "brake",
    "q": {
     "en": "What is true of engine braking on an automatic scooter?",
-    "es": "¿Qué ocurre con el freno motor en un scooter automático?"
+    "es": "¿Qué ocurre con el freno motor en un scooter automático?",
+    "uk": "Що правда про гальмування двигуном на скутері-автоматі?"
    },
    "o": [
     {
      "en": "It is weak: close the throttle earlier and brake in time.",
-     "es": "Es escaso: cierra antes el gas y frena a tiempo."
+     "es": "Es escaso: cierra antes el gas y frena a tiempo.",
+     "uk": "Воно слабке: скидайте газ раніше й гальмуйте вчасно."
     },
     {
      "en": "It is strong: you hardly need the brakes.",
-     "es": "Es fuerte: apenas necesitas los frenos."
+     "es": "Es fuerte: apenas necesitas los frenos.",
+     "uk": "Воно сильне: гальма майже не потрібні."
     },
     {
      "en": "It only works with a passenger.",
-     "es": "Solo funciona con pasajero."
+     "es": "Solo funciona con pasajero.",
+     "uk": "Воно працює лише з пасажиром."
     }
    ],
    "why": {
     "en": "With gears, a lower gear brakes the engine.",
-    "es": "Con marchas, una marcha corta retiene el motor."
+    "es": "Con marchas, una marcha corta retiene el motor.",
+    "uk": "З передачами гальмує двигун на нижчій передачі."
    }
   },
   {
@@ -475,25 +564,30 @@ window.DGT_DATA = {
    "tag": "brake",
    "q": {
     "en": "On a long descent on an automatic scooter, how do you brake?",
-    "es": "En un descenso largo con un scooter automático, ¿cómo frenas?"
+    "es": "En un descenso largo con un scooter automático, ¿cómo frenas?",
+    "uk": "Як гальмувати на довгому спуску на скутері-автоматі?"
    },
    "o": [
     {
      "en": "Control the speed from the top and brake in turns, so the brakes don’t overheat.",
-     "es": "Controlo la velocidad desde arriba y freno a intervalos para que los frenos no se calienten."
+     "es": "Controlo la velocidad desde arriba y freno a intervalos para que los frenos no se calienten.",
+     "uk": "Тримати швидкість від самого верху й гальмувати почергово, щоб гальма не перегрілися."
     },
     {
      "en": "With the rear brake on all the way down.",
-     "es": "Con el freno trasero accionado todo el descenso."
+     "es": "Con el freno trasero accionado todo el descenso.",
+     "uk": "Увесь спуск із натиснутим заднім гальмом."
     },
     {
      "en": "Engine off, coasting.",
-     "es": "Con el motor apagado, por inercia."
+     "es": "Con el motor apagado, por inercia.",
+     "uk": "З вимкненим двигуном, накатом."
     }
    ],
    "why": {
     "en": "Overheated brakes lose their effect.",
-    "es": "Los frenos recalentados pierden eficacia."
+    "es": "Los frenos recalentados pierden eficacia.",
+    "uk": "Перегріті гальма втрачають дію."
    }
   },
   {
@@ -501,25 +595,30 @@ window.DGT_DATA = {
    "tag": "brake",
    "q": {
     "en": "The road is wet. How do you brake?",
-    "es": "La calzada está mojada. ¿Cómo frenas?"
+    "es": "La calzada está mojada. ¿Cómo frenas?",
+    "uk": "Дорога мокра. Як ви гальмуєте?"
    },
    "o": [
     {
      "en": "Earlier and more gently, and never on painted lines or manhole covers.",
-     "es": "Antes y con más suavidad, y nunca sobre marcas pintadas ni tapas de alcantarilla."
+     "es": "Antes y con más suavidad, y nunca sobre marcas pintadas ni tapas de alcantarilla.",
+     "uk": "Раніше й м’якше, і ніколи на розмітці чи кришках люків."
     },
     {
      "en": "Exactly as on a dry road.",
-     "es": "Exactamente igual que en seco."
+     "es": "Exactamente igual que en seco.",
+     "uk": "Точно як на сухій дорозі."
     },
     {
      "en": "Only with the front brake, hard.",
-     "es": "Solo con el delantero, fuerte."
+     "es": "Solo con el delantero, fuerte.",
+     "uk": "Лише переднім гальмом, різко."
     }
    ],
    "why": {
     "en": "On a wet road you need about twice as far to stop.",
-    "es": "Con lluvia necesitas el doble de distancia para detenerte."
+    "es": "Con lluvia necesitas el doble de distancia para detenerte.",
+    "uk": "На мокрій дорозі зупинний шлях приблизно вдвічі довший."
    }
   },
   {
@@ -527,25 +626,30 @@ window.DGT_DATA = {
    "tag": "brake",
    "q": {
     "en": "Your scooter has ABS. How do you brake?",
-    "es": "Tu scooter tiene ABS. ¿Cómo frenas?"
+    "es": "Tu scooter tiene ABS. ¿Cómo frenas?",
+    "uk": "Ваш скутер має ABS. Як ви гальмуєте?"
    },
    "o": [
     {
      "en": "Still progressively and upright.",
-     "es": "Igualmente de forma progresiva y recto."
+     "es": "Igualmente de forma progresiva y recto.",
+     "uk": "Так само поступово й рівно."
     },
     {
      "en": "As hard as you can, even in the middle of a bend.",
-     "es": "Lo más fuerte posible, incluso en mitad de una curva."
+     "es": "Lo más fuerte posible, incluso en mitad de una curva.",
+     "uk": "Якомога сильніше, навіть посеред повороту."
     },
     {
      "en": "Only with the rear brake.",
-     "es": "Solo con el freno trasero."
+     "es": "Solo con el freno trasero.",
+     "uk": "Лише заднім гальмом."
     }
    ],
    "why": {
     "en": "ABS stops a wheel locking; it doesn’t change the laws of physics.",
-    "es": "El ABS evita que la rueda se bloquee; no cambia las leyes de la física."
+    "es": "El ABS evita que la rueda se bloquee; no cambia las leyes de la física.",
+    "uk": "ABS не дає колесу заблокуватися; законів фізики він не змінює."
    }
   },
   {
@@ -553,29 +657,35 @@ window.DGT_DATA = {
    "tag": "bend",
    "q": {
     "en": "Where should you brake for this bend?",
-    "es": "¿Dónde debes frenar para esta curva?"
+    "es": "¿Dónde debes frenar para esta curva?",
+    "uk": "Де слід гальмувати перед цим поворотом?"
    },
    "o": [
     {
      "en": "At 1.",
-     "es": "En el 1."
+     "es": "En el 1.",
+     "uk": "У точці 1."
     },
     {
      "en": "At 2.",
-     "es": "En el 2."
+     "es": "En el 2.",
+     "uk": "У точці 2."
     },
     {
      "en": "At 3.",
-     "es": "En el 3."
+     "es": "En el 3.",
+     "uk": "У точці 3."
     }
    ],
    "why": {
     "en": "On the straight, before the bend, with the moped upright.",
-    "es": "En la recta, antes de la curva, con el ciclomotor recto."
+    "es": "En la recta, antes de la curva, con el ciclomotor recto.",
+    "uk": "На прямій, до повороту, коли мопед не нахилений."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A left-hand bend ahead; points 1, 2 and 3 on your line\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#4b5563\" stroke-width=\"66\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-dasharray=\"12 10\"/><g transform=\"translate(30 176) rotate(90) scale(0.36)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"100\" cy=\"176\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"180.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"227.5\" cy=\"163.3\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"227.5\" y=\"167.8\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"287.8\" cy=\"108.0\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"287.8\" y=\"112.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una curva a la izquierda; los puntos 1, 2 y 3 en tu trayectoria\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#4b5563\" stroke-width=\"66\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-dasharray=\"12 10\"/><g transform=\"translate(30 176) rotate(90) scale(0.36)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"100\" cy=\"176\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"180.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"227.5\" cy=\"163.3\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"227.5\" y=\"167.8\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"287.8\" cy=\"108.0\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"287.8\" y=\"112.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una curva a la izquierda; los puntos 1, 2 y 3 en tu trayectoria\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#4b5563\" stroke-width=\"66\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-dasharray=\"12 10\"/><g transform=\"translate(30 176) rotate(90) scale(0.36)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"100\" cy=\"176\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"180.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"227.5\" cy=\"163.3\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"227.5\" y=\"167.8\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"287.8\" cy=\"108.0\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"287.8\" y=\"112.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Попереду поворот ліворуч; точки 1, 2 і 3 на вашій траєкторії\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#4b5563\" stroke-width=\"66\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-dasharray=\"12 10\"/><g transform=\"translate(30 176) rotate(90) scale(0.36)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"100\" cy=\"176\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"180.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"227.5\" cy=\"163.3\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"227.5\" y=\"167.8\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"287.8\" cy=\"108.0\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"287.8\" y=\"112.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
    }
   },
   {
@@ -583,25 +693,30 @@ window.DGT_DATA = {
    "tag": "bend",
    "q": {
     "en": "Inside a bend, what do you do with the throttle?",
-    "es": "Dentro de una curva, ¿qué haces con el acelerador?"
+    "es": "Dentro de una curva, ¿qué haces con el acelerador?",
+    "uk": "Що робити з газом у повороті?"
    },
    "o": [
     {
      "en": "Keep a gentle, steady throttle.",
-     "es": "Mantengo un gas suave y constante."
+     "es": "Mantengo un gas suave y constante.",
+     "uk": "Тримати м’який рівний газ."
     },
     {
      "en": "Close it suddenly.",
-     "es": "Lo cierro de golpe."
+     "es": "Lo cierro de golpe.",
+     "uk": "Різко його скинути."
     },
     {
      "en": "Open it fully.",
-     "es": "Lo abro a fondo."
+     "es": "Lo abro a fondo.",
+     "uk": "Відкрити повністю."
     }
    ],
    "why": {
     "en": "A steady throttle keeps the moped stable; then accelerate on the way out.",
-    "es": "Un gas constante mantiene estable el ciclomotor; después, acelera a la salida."
+    "es": "Un gas constante mantiene estable el ciclomotor; después, acelera a la salida.",
+    "uk": "Рівний газ тримає мопед стійким; на виході додайте газу."
    }
   },
   {
@@ -609,29 +724,35 @@ window.DGT_DATA = {
    "tag": "bend",
    "q": {
     "en": "You are in the middle of this bend. Where should you look?",
-    "es": "Estás en mitad de esta curva. ¿Hacia dónde debes mirar?"
+    "es": "Estás en mitad de esta curva. ¿Hacia dónde debes mirar?",
+    "uk": "Ви посередині цього повороту. Куди слід дивитися?"
    },
    "o": [
     {
      "en": "At 1.",
-     "es": "Al 1."
+     "es": "Al 1.",
+     "uk": "У точку 1."
     },
     {
      "en": "At 2.",
-     "es": "Al 2."
+     "es": "Al 2.",
+     "uk": "У точку 2."
     },
     {
      "en": "At 3.",
-     "es": "Al 3."
+     "es": "Al 3.",
+     "uk": "У точку 3."
     }
    ],
    "why": {
     "en": "At the exit: the moped goes where you look.",
-    "es": "A la salida: el ciclomotor va hacia donde miras."
+    "es": "A la salida: el ciclomotor va hacia donde miras.",
+    "uk": "На вихід: мопед їде туди, куди ви дивитеся."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"You are in the middle of a left-hand bend; 1 the exit, 2 the outer edge, 3 just in front of your wheel\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#4b5563\" stroke-width=\"66\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-dasharray=\"12 10\"/><g transform=\"translate(238.0 157.8) rotate(60) scale(0.36)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"306\" cy=\"12\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"306\" y=\"16.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"313.4\" cy=\"152.1\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"313.4\" y=\"156.6\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"264.5\" cy=\"137.8\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"264.5\" y=\"142.3\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Estás en mitad de una curva a la izquierda; 1 la salida, 2 el borde exterior, 3 justo delante de tu rueda\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#4b5563\" stroke-width=\"66\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-dasharray=\"12 10\"/><g transform=\"translate(238.0 157.8) rotate(60) scale(0.36)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"306\" cy=\"12\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"306\" y=\"16.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"313.4\" cy=\"152.1\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"313.4\" y=\"156.6\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"264.5\" cy=\"137.8\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"264.5\" y=\"142.3\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Estás en mitad de una curva a la izquierda; 1 la salida, 2 el borde exterior, 3 justo delante de tu rueda\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#4b5563\" stroke-width=\"66\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-dasharray=\"12 10\"/><g transform=\"translate(238.0 157.8) rotate(60) scale(0.36)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"306\" cy=\"12\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"306\" y=\"16.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"313.4\" cy=\"152.1\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"313.4\" y=\"156.6\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"264.5\" cy=\"137.8\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"264.5\" y=\"142.3\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ви посередині повороту ліворуч; 1 — вихід, 2 — зовнішній край, 3 — просто перед колесом\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#4b5563\" stroke-width=\"66\"/><path d=\"M-10 160 L170 160 A120 120 0 0 0 290 40 L290 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-dasharray=\"12 10\"/><g transform=\"translate(238.0 157.8) rotate(60) scale(0.36)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"306\" cy=\"12\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"306\" y=\"16.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"313.4\" cy=\"152.1\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"313.4\" y=\"156.6\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"264.5\" cy=\"137.8\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"264.5\" y=\"142.3\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
    }
   },
   {
@@ -639,25 +760,30 @@ window.DGT_DATA = {
    "tag": "bend",
    "q": {
     "en": "Why must you keep away from the centre line in a bend?",
-    "es": "¿Por qué debes alejarte del eje de la calzada en una curva?"
+    "es": "¿Por qué debes alejarte del eje de la calzada en una curva?",
+    "uk": "Чому в повороті треба триматися подалі від осьової лінії?"
    },
    "o": [
     {
      "en": "Because a leaning moped takes up more width.",
-     "es": "Porque el ciclomotor inclinado ocupa más anchura."
+     "es": "Porque el ciclomotor inclinado ocupa más anchura.",
+     "uk": "Бо нахилений мопед займає більше ширини."
     },
     {
      "en": "Because you go faster there.",
-     "es": "Porque allí se va más deprisa."
+     "es": "Porque allí se va más deprisa.",
+     "uk": "Бо там ви їдете швидше."
     },
     {
      "en": "Because the centre line marks where to brake.",
-     "es": "Porque la línea central indica dónde frenar."
+     "es": "Porque la línea central indica dónde frenar.",
+     "uk": "Бо осьова лінія показує, де гальмувати."
     }
    ],
    "why": {
     "en": "Your head and body lean towards the oncoming lane.",
-    "es": "Tu cabeza y tu cuerpo se inclinan hacia el carril contrario."
+    "es": "Tu cabeza y tu cuerpo se inclinan hacia el carril contrario.",
+    "uk": "Ваша голова й тіло нахиляються в бік зустрічної смуги."
    }
   },
   {
@@ -665,25 +791,30 @@ window.DGT_DATA = {
    "tag": "bend",
    "q": {
     "en": "What increases the centrifugal force in a bend?",
-    "es": "¿Qué aumenta la fuerza centrífuga en una curva?"
+    "es": "¿Qué aumenta la fuerza centrífuga en una curva?",
+    "uk": "Що збільшує відцентрову силу в повороті?"
    },
    "o": [
     {
      "en": "More speed, more weight and a tighter bend.",
-     "es": "Más velocidad, más peso y una curva más cerrada."
+     "es": "Más velocidad, más peso y una curva más cerrada.",
+     "uk": "Більша швидкість, більша вага й крутіший поворот."
     },
     {
      "en": "Less speed.",
-     "es": "Menos velocidad."
+     "es": "Menos velocidad.",
+     "uk": "Менша швидкість."
     },
     {
      "en": "A wider bend.",
-     "es": "Una curva más abierta."
+     "es": "Una curva más abierta.",
+     "uk": "Пологіший поворот."
     }
    ],
    "why": {
     "en": "It pushes you towards the outside of the bend.",
-    "es": "Te empuja hacia el exterior de la curva."
+    "es": "Te empuja hacia el exterior de la curva.",
+    "uk": "Вона виштовхує вас до зовнішнього краю повороту."
    }
   },
   {
@@ -691,25 +822,30 @@ window.DGT_DATA = {
    "tag": "bend",
    "q": {
     "en": "In a bend, something forces you to brake hard. What do you do?",
-    "es": "En una curva, algo te obliga a frenar fuerte. ¿Qué haces?"
+    "es": "En una curva, algo te obliga a frenar fuerte. ¿Qué haces?",
+    "uk": "У повороті щось змушує вас різко загальмувати. Що ви робите?"
    },
    "o": [
     {
      "en": "Use both brakes and keep looking at the exit.",
-     "es": "Uso los dos frenos y sigo mirando a la salida."
+     "es": "Uso los dos frenos y sigo mirando a la salida.",
+     "uk": "Гальмую обома гальмами й далі дивлюся на вихід."
     },
     {
      "en": "Look at the obstacle and brake only with the front.",
-     "es": "Miro el obstáculo y freno solo con el delantero."
+     "es": "Miro el obstáculo y freno solo con el delantero.",
+     "uk": "Дивлюся на перешкоду й гальмую лише переднім."
     },
     {
      "en": "Close the throttle and let go of the handlebar.",
-     "es": "Cierro el gas y suelto el manillar."
+     "es": "Cierro el gas y suelto el manillar.",
+     "uk": "Скидаю газ і відпускаю кермо."
     }
    ],
    "why": {
     "en": "If you look at the obstacle, you steer towards it.",
-    "es": "Si miras el obstáculo, te diriges hacia él."
+    "es": "Si miras el obstáculo, te diriges hacia él.",
+    "uk": "Якщо дивитися на перешкоду, ви на неї й поїдете."
    }
   },
   {
@@ -717,25 +853,30 @@ window.DGT_DATA = {
    "tag": "bend",
    "q": {
     "en": "What do you do at the exit of a bend?",
-    "es": "¿Qué haces a la salida de una curva?"
+    "es": "¿Qué haces a la salida de una curva?",
+    "uk": "Що ви робите на виході з повороту?"
    },
    "o": [
     {
      "en": "Accelerate progressively as you bring the moped upright.",
-     "es": "Acelero progresivamente mientras enderezo el ciclomotor."
+     "es": "Acelero progresivamente mientras enderezo el ciclomotor.",
+     "uk": "Поступово додаю газ, випрямляючи мопед."
     },
     {
      "en": "Brake hard.",
-     "es": "Freno fuerte."
+     "es": "Freno fuerte.",
+     "uk": "Різко гальмую."
     },
     {
      "en": "Lean further and close the throttle.",
-     "es": "Me inclino más y cierro el gas."
+     "es": "Me inclino más y cierro el gas.",
+     "uk": "Нахиляюся сильніше й скидаю газ."
     }
    ],
    "why": {
     "en": "The throttle helps the moped stand up again.",
-    "es": "El gas ayuda al ciclomotor a enderezarse."
+    "es": "El gas ayuda al ciclomotor a enderezarse.",
+    "uk": "Газ допомагає мопеду знову випрямитися."
    }
   },
   {
@@ -743,25 +884,30 @@ window.DGT_DATA = {
    "tag": "bend",
    "q": {
     "en": "With a passenger on board, the centrifugal force in a bend is…",
-    "es": "Con pasajero, la fuerza centrífuga en una curva es…"
+    "es": "Con pasajero, la fuerza centrífuga en una curva es…",
+    "uk": "З пасажиром відцентрова сила в повороті…"
    },
    "o": [
     {
      "en": "Greater.",
-     "es": "Mayor."
+     "es": "Mayor.",
+     "uk": "Більша."
     },
     {
      "en": "Smaller.",
-     "es": "Menor."
+     "es": "Menor.",
+     "uk": "Менша."
     },
     {
      "en": "The same.",
-     "es": "La misma."
+     "es": "La misma.",
+     "uk": "Така сама."
     }
    ],
    "why": {
     "en": "More weight, more force: take the bend more slowly.",
-    "es": "Más peso, más fuerza: toma la curva más despacio."
+    "es": "Más peso, más fuerza: toma la curva más despacio.",
+    "uk": "Більша вага — більша сила: проходьте поворот повільніше."
    }
   },
   {
@@ -769,29 +915,35 @@ window.DGT_DATA = {
    "tag": "group",
    "q": {
     "en": "You ride with three friends on an interurban road. Which is the right way?",
-    "es": "Circulas con tres amigos por una vía interurbana. ¿Cuál es la forma correcta?"
+    "es": "Circulas con tres amigos por una vía interurbana. ¿Cuál es la forma correcta?",
+    "uk": "Ви їдете з трьома друзями заміською дорогою. Який варіант правильний?"
    },
    "o": [
     {
      "en": "1.",
-     "es": "La 1."
+     "es": "La 1.",
+     "uk": "1."
     },
     {
      "en": "2.",
-     "es": "La 2."
+     "es": "La 2.",
+     "uk": "2."
     },
     {
      "en": "3.",
-     "es": "La 3."
+     "es": "La 3.",
+     "uk": "3."
     }
    ],
    "why": {
     "en": "One behind the other, with a safe gap, on the shoulder if it is usable.",
-    "es": "Uno detrás de otro, con distancia de seguridad, por el arcén si es transitable."
+    "es": "Uno detrás de otro, con distancia de seguridad, por el arcén si es transitable.",
+    "uk": "Один за одним, з безпечною дистанцією, узбіччям, якщо ним можна їхати."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Three ways for four mopeds to ride together on an interurban road\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"6\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"44\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"43\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(110 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(170 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(230 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(290 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"35\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"39.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><rect x=\"0\" y=\"74\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"80\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"118\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"117\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(150 127) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(150 106) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(250 127) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(250 106) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"109\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"113.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><rect x=\"0\" y=\"148\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"154\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"192\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"191\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(200 174) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(226 186) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(200 201) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(230 201) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"183\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"187.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tres formas de circular juntos cuatro ciclomotores por una vía interurbana\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"6\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"44\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"43\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(110 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(170 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(230 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(290 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"35\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"39.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><rect x=\"0\" y=\"74\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"80\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"118\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"117\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(150 127) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(150 106) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(250 127) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(250 106) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"109\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"113.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><rect x=\"0\" y=\"148\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"154\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"192\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"191\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(200 174) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(226 186) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(200 201) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(230 201) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"183\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"187.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tres formas de circular juntos cuatro ciclomotores por una vía interurbana\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"6\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"44\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"43\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(110 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(170 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(230 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(290 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"35\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"39.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><rect x=\"0\" y=\"74\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"80\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"118\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"117\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(150 127) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(150 106) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(250 127) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(250 106) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"109\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"113.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><rect x=\"0\" y=\"148\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"154\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"192\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"191\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(200 174) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(226 186) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(200 201) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(230 201) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"183\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"187.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Три способи, як чотирьом мопедам їхати разом заміською дорогою\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"6\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"44\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"43\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(110 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(170 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(230 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(290 53) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"35\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"39.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><rect x=\"0\" y=\"74\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"80\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"118\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"117\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(150 127) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(150 106) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(250 127) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(250 106) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"109\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"113.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><rect x=\"0\" y=\"148\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"46\" y=\"154\" width=\"314\" height=\"38\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"46\" y=\"192\" width=\"314\" height=\"18\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"46\" y=\"191\" width=\"314\" height=\"2.5\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(200 174) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(226 186) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(200 201) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(230 201) rotate(90) scale(0.28)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"22\" cy=\"183\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"22\" y=\"187.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
    }
   },
   {
@@ -799,25 +951,30 @@ window.DGT_DATA = {
    "tag": "group",
    "q": {
     "en": "May two mopeds ride side by side on a wide shoulder?",
-    "es": "¿Pueden circular dos ciclomotores en paralelo por un arcén ancho?"
+    "es": "¿Pueden circular dos ciclomotores en paralelo por un arcén ancho?",
+    "uk": "Чи можуть два мопеди їхати поруч широким узбіччям?"
    },
    "o": [
     {
      "en": "No: only bicycles may ride two abreast.",
-     "es": "No: solo las bicicletas pueden ir en columna de a dos."
+     "es": "No: solo las bicicletas pueden ir en columna de a dos.",
+     "uk": "Ні: по двоє можуть їхати лише велосипеди."
     },
     {
      "en": "Yes, if the shoulder is wide enough.",
-     "es": "Sí, si el arcén es suficientemente ancho."
+     "es": "Sí, si el arcén es suficientemente ancho.",
+     "uk": "Так, якщо узбіччя достатньо широке."
     },
     {
      "en": "Yes, by day.",
-     "es": "Sí, de día."
+     "es": "Sí, de día.",
+     "uk": "Так, удень."
     }
    ],
    "why": {
     "en": "RGC art. 36: mopeds must not ride side by side.",
-    "es": "Art. 36 del RGC: los ciclomotores no pueden circular en posición paralela."
+    "es": "Art. 36 del RGC: los ciclomotores no pueden circular en posición paralela.",
+    "uk": "RGC ст. 36: мопеди не можуть їхати поруч."
    }
   },
   {
@@ -825,25 +982,30 @@ window.DGT_DATA = {
    "tag": "group",
    "q": {
     "en": "According to the course, how should a large group of riders travel?",
-    "es": "Según el curso, ¿cómo debe circular un grupo numeroso de conductores?"
+    "es": "Según el curso, ¿cómo debe circular un grupo numeroso de conductores?",
+    "uk": "Як, за курсом, має рухатися велика група водіїв?"
    },
    "o": [
     {
      "en": "In subgroups of three or four, with gaps between them.",
-     "es": "En subgrupos de tres o cuatro, separados entre sí."
+     "es": "En subgrupos de tres o cuatro, separados entre sí.",
+     "uk": "Підгрупами по три-чотири, з проміжками між ними."
     },
     {
      "en": "All together, close to each other.",
-     "es": "Todos juntos, muy cerca unos de otros."
+     "es": "Todos juntos, muy cerca unos de otros.",
+     "uk": "Усі разом, близько одне до одного."
     },
     {
      "en": "In pairs, side by side.",
-     "es": "Por parejas, en paralelo."
+     "es": "Por parejas, en paralelo.",
+     "uk": "Парами, поруч."
     }
    ],
    "why": {
     "en": "The gaps let other vehicles overtake safely.",
-    "es": "La separación permite a los demás adelantar con seguridad."
+    "es": "La separación permite a los demás adelantar con seguridad.",
+    "uk": "Проміжки дають іншим ТЗ безпечно обганяти."
    }
   },
   {
@@ -851,25 +1013,30 @@ window.DGT_DATA = {
    "tag": "group",
    "q": {
     "en": "Which riders should ride at the front of a group?",
-    "es": "¿Qué conductores deben ir en cabeza de un grupo?"
+    "es": "¿Qué conductores deben ir en cabeza de un grupo?",
+    "uk": "Які водії мають їхати попереду групи?"
    },
    "o": [
     {
      "en": "The least experienced.",
-     "es": "Los menos experimentados."
+     "es": "Los menos experimentados.",
+     "uk": "Найменш досвідчені."
     },
     {
      "en": "The most experienced.",
-     "es": "Los más experimentados."
+     "es": "Los más experimentados.",
+     "uk": "Найдосвідченіші."
     },
     {
      "en": "Those with the fastest mopeds.",
-     "es": "Los de ciclomotores más rápidos."
+     "es": "Los de ciclomotores más rápidos.",
+     "uk": "Ті, в кого найшвидші мопеди."
     }
    ],
    "why": {
     "en": "So the group goes at their pace.",
-    "es": "Así el grupo va a su ritmo."
+    "es": "Así el grupo va a su ritmo.",
+    "uk": "Щоб група рухалася в їхньому темпі."
    }
   },
   {
@@ -877,25 +1044,30 @@ window.DGT_DATA = {
    "tag": "group",
    "q": {
     "en": "The rider in front of you in the group overtakes a lorry. What do you do?",
-    "es": "El conductor que va delante de ti en el grupo adelanta a un camión. ¿Qué haces?"
+    "es": "El conductor que va delante de ti en el grupo adelanta a un camión. ¿Qué haces?",
+    "uk": "Водій попереду вас у групі обганяє вантажівку. Що ви робите?"
    },
    "o": [
     {
      "en": "Decide for yourself whether and when it is safe.",
-     "es": "Decido yo si es seguro y cuándo."
+     "es": "Decido yo si es seguro y cuándo.",
+     "uk": "Сам вирішую, чи і коли це безпечно."
     },
     {
      "en": "Follow straight away.",
-     "es": "Lo sigo inmediatamente."
+     "es": "Lo sigo inmediatamente.",
+     "uk": "Одразу їду слідом."
     },
     {
      "en": "Sound the horn and follow.",
-     "es": "Toco el claxon y lo sigo."
+     "es": "Toco el claxon y lo sigo.",
+     "uk": "Сигналю й їду слідом."
     }
    ],
    "why": {
     "en": "Every manoeuvre is your own decision.",
-    "es": "Cada maniobra es decisión tuya."
+    "es": "Cada maniobra es decisión tuya.",
+    "uk": "Кожен маневр — ваше власне рішення."
    }
   },
   {
@@ -903,25 +1075,30 @@ window.DGT_DATA = {
    "tag": "group",
    "q": {
     "en": "In a group, who is responsible for each rider’s riding?",
-    "es": "En un grupo, ¿quién es responsable de la conducción de cada uno?"
+    "es": "En un grupo, ¿quién es responsable de la conducción de cada uno?",
+    "uk": "Хто в групі відповідає за їзду кожного водія?"
    },
    "o": [
     {
      "en": "Each rider.",
-     "es": "Cada conductor."
+     "es": "Cada conductor.",
+     "uk": "Кожен водій."
     },
     {
      "en": "The leader.",
-     "es": "El que va en cabeza."
+     "es": "El que va en cabeza.",
+     "uk": "Ведучий."
     },
     {
      "en": "The last rider.",
-     "es": "El último."
+     "es": "El último.",
+     "uk": "Останній водій."
     }
    ],
    "why": {
     "en": "Responsibility is individual.",
-    "es": "La responsabilidad es individual."
+    "es": "La responsabilidad es individual.",
+    "uk": "Відповідальність особиста."
    }
   },
   {
@@ -929,25 +1106,30 @@ window.DGT_DATA = {
    "tag": "group",
    "q": {
     "en": "Why should a group leave gaps between its subgroups?",
-    "es": "¿Por qué un grupo debe dejar separación entre sus subgrupos?"
+    "es": "¿Por qué un grupo debe dejar separación entre sus subgrupos?",
+    "uk": "Навіщо групі залишати проміжки між підгрупами?"
    },
    "o": [
     {
      "en": "So other vehicles can overtake them safely.",
-     "es": "Para que los demás vehículos puedan adelantarlos con seguridad."
+     "es": "Para que los demás vehículos puedan adelantarlos con seguridad.",
+     "uk": "Щоб інші ТЗ могли безпечно їх обігнати."
     },
     {
      "en": "To look better.",
-     "es": "Para que quede mejor."
+     "es": "Para que quede mejor.",
+     "uk": "Щоб краще виглядати."
     },
     {
      "en": "There is no need.",
-     "es": "No hace falta."
+     "es": "No hace falta.",
+     "uk": "Це не потрібно."
     }
    ],
    "why": {
     "en": "A long, tight group can’t be overtaken.",
-    "es": "Un grupo largo y compacto no se puede adelantar."
+    "es": "Un grupo largo y compacto no se puede adelantar.",
+    "uk": "Довгу щільну групу обігнати неможливо."
    }
   },
   {
@@ -955,25 +1137,30 @@ window.DGT_DATA = {
    "tag": "carry",
    "q": {
     "en": "With a passenger, how does braking change?",
-    "es": "Con pasajero, ¿cómo cambia la frenada?"
+    "es": "Con pasajero, ¿cómo cambia la frenada?",
+    "uk": "Як змінюється гальмування з пасажиром?"
    },
    "o": [
     {
      "en": "It takes longer: leave a bigger gap.",
-     "es": "Es más larga: deja más distancia."
+     "es": "Es más larga: deja más distancia.",
+     "uk": "Воно довше: тримайте більшу дистанцію."
     },
     {
      "en": "It is shorter.",
-     "es": "Es más corta."
+     "es": "Es más corta.",
+     "uk": "Воно коротше."
     },
     {
      "en": "It doesn’t change.",
-     "es": "No cambia."
+     "es": "No cambia.",
+     "uk": "Не змінюється."
     }
    ],
    "why": {
     "en": "More weight needs more metres to stop.",
-    "es": "Más peso necesita más metros para detenerse."
+    "es": "Más peso necesita más metros para detenerse.",
+    "uk": "Більша вага — більше метрів до зупинки."
    }
   },
   {
@@ -981,29 +1168,35 @@ window.DGT_DATA = {
    "tag": "carry",
    "q": {
     "en": "You are going to carry a passenger. What do you do with the rear tyre?",
-    "es": "Vas a llevar pasajero. ¿Qué haces con el neumático trasero?"
+    "es": "Vas a llevar pasajero. ¿Qué haces con el neumático trasero?",
+    "uk": "Ви збираєтеся везти пасажира. Що ви робите із задньою шиною?"
    },
    "o": [
     {
      "en": "Raise its pressure as the manufacturer says.",
-     "es": "Le subo la presión según el fabricante."
+     "es": "Le subo la presión según el fabricante.",
+     "uk": "Збільшую в ній тиск, як каже виробник."
     },
     {
      "en": "Lower its pressure for more grip.",
-     "es": "Le bajo la presión para tener más agarre."
+     "es": "Le bajo la presión para tener más agarre.",
+     "uk": "Зменшую тиск для кращого зчеплення."
     },
     {
      "en": "Leave it as when riding alone.",
-     "es": "Lo dejo como cuando voy solo."
+     "es": "Lo dejo como cuando voy solo.",
+     "uk": "Залишаю як для їзди самому."
     }
    ],
    "why": {
     "en": "It avoids wobble with the extra weight at the back.",
-    "es": "Evita la fluctuación con el peso extra atrás."
+    "es": "Evita la fluctuación con el peso extra atrás.",
+    "uk": "Це запобігає вилянню через додаткову вагу позаду."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A rider with a passenger checks the rear tyre pressure\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(150 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-34 -61 A9 9 0 0 1 -25 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><path d=\"M105.80000000000001 174.6 Q157.8 206 256 118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"286\" cy=\"78\" r=\"44\" fill=\"#1e293b\"/><circle cx=\"286\" cy=\"78\" r=\"37\" fill=\"#ffffff\"/><line x1=\"264.6\" y1=\"96.0\" x2=\"260.0\" y2=\"99.9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"258.2\" y1=\"81.7\" x2=\"252.3\" y2=\"82.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260.6\" y1=\"66.2\" x2=\"255.2\" y2=\"63.6\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"271.0\" y1=\"54.4\" x2=\"267.7\" y2=\"49.3\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"50.0\" x2=\"286.0\" y2=\"44.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"301.0\" y1=\"54.4\" x2=\"304.3\" y2=\"49.3\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"311.4\" y1=\"66.2\" x2=\"316.8\" y2=\"63.6\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"313.8\" y1=\"81.7\" x2=\"319.7\" y2=\"82.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"307.4\" y1=\"96.0\" x2=\"312.0\" y2=\"99.9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"286\" y1=\"78\" x2=\"272\" y2=\"58\" stroke=\"#b42318\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"286\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><text x=\"286\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">bar</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un conductor con pasajero comprueba la presión del neumático trasero\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(150 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-34 -61 A9 9 0 0 1 -25 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><path d=\"M105.80000000000001 174.6 Q157.8 206 256 118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"286\" cy=\"78\" r=\"44\" fill=\"#1e293b\"/><circle cx=\"286\" cy=\"78\" r=\"37\" fill=\"#ffffff\"/><line x1=\"264.6\" y1=\"96.0\" x2=\"260.0\" y2=\"99.9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"258.2\" y1=\"81.7\" x2=\"252.3\" y2=\"82.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260.6\" y1=\"66.2\" x2=\"255.2\" y2=\"63.6\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"271.0\" y1=\"54.4\" x2=\"267.7\" y2=\"49.3\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"50.0\" x2=\"286.0\" y2=\"44.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"301.0\" y1=\"54.4\" x2=\"304.3\" y2=\"49.3\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"311.4\" y1=\"66.2\" x2=\"316.8\" y2=\"63.6\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"313.8\" y1=\"81.7\" x2=\"319.7\" y2=\"82.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"307.4\" y1=\"96.0\" x2=\"312.0\" y2=\"99.9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"286\" y1=\"78\" x2=\"272\" y2=\"58\" stroke=\"#b42318\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"286\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><text x=\"286\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">bar</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un conductor con pasajero comprueba la presión del neumático trasero\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(150 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-34 -61 A9 9 0 0 1 -25 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><path d=\"M105.80000000000001 174.6 Q157.8 206 256 118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"286\" cy=\"78\" r=\"44\" fill=\"#1e293b\"/><circle cx=\"286\" cy=\"78\" r=\"37\" fill=\"#ffffff\"/><line x1=\"264.6\" y1=\"96.0\" x2=\"260.0\" y2=\"99.9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"258.2\" y1=\"81.7\" x2=\"252.3\" y2=\"82.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260.6\" y1=\"66.2\" x2=\"255.2\" y2=\"63.6\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"271.0\" y1=\"54.4\" x2=\"267.7\" y2=\"49.3\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"50.0\" x2=\"286.0\" y2=\"44.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"301.0\" y1=\"54.4\" x2=\"304.3\" y2=\"49.3\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"311.4\" y1=\"66.2\" x2=\"316.8\" y2=\"63.6\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"313.8\" y1=\"81.7\" x2=\"319.7\" y2=\"82.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"307.4\" y1=\"96.0\" x2=\"312.0\" y2=\"99.9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"286\" y1=\"78\" x2=\"272\" y2=\"58\" stroke=\"#b42318\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"286\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><text x=\"286\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">bar</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Водій із пасажиром перевіряє тиск у задній шині\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(150 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-34 -61 A9 9 0 0 1 -25 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><path d=\"M105.80000000000001 174.6 Q157.8 206 256 118\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><circle cx=\"286\" cy=\"78\" r=\"44\" fill=\"#1e293b\"/><circle cx=\"286\" cy=\"78\" r=\"37\" fill=\"#ffffff\"/><line x1=\"264.6\" y1=\"96.0\" x2=\"260.0\" y2=\"99.9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"258.2\" y1=\"81.7\" x2=\"252.3\" y2=\"82.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"260.6\" y1=\"66.2\" x2=\"255.2\" y2=\"63.6\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"271.0\" y1=\"54.4\" x2=\"267.7\" y2=\"49.3\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"50.0\" x2=\"286.0\" y2=\"44.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"301.0\" y1=\"54.4\" x2=\"304.3\" y2=\"49.3\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"311.4\" y1=\"66.2\" x2=\"316.8\" y2=\"63.6\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"313.8\" y1=\"81.7\" x2=\"319.7\" y2=\"82.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"307.4\" y1=\"96.0\" x2=\"312.0\" y2=\"99.9\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"286\" y1=\"78\" x2=\"272\" y2=\"58\" stroke=\"#b42318\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"286\" cy=\"78\" r=\"4\" fill=\"#1e293b\"/><text x=\"286\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">бар</text></svg>"
    }
   },
   {
@@ -1011,25 +1204,30 @@ window.DGT_DATA = {
    "tag": "carry",
    "q": {
     "en": "Why can the rear brake work harder with a passenger?",
-    "es": "¿Por qué con pasajero el freno trasero puede trabajar más?"
+    "es": "¿Por qué con pasajero el freno trasero puede trabajar más?",
+    "uk": "Чому з пасажиром заднє гальмо може працювати сильніше?"
    },
    "o": [
     {
      "en": "The rear wheel carries more weight and locks less easily.",
-     "es": "La rueda trasera lleva más peso y se bloquea menos."
+     "es": "La rueda trasera lleva más peso y se bloquea menos.",
+     "uk": "Заднє колесо несе більше ваги й блокується рідше."
     },
     {
      "en": "Because the front brake no longer works.",
-     "es": "Porque el delantero deja de funcionar."
+     "es": "Porque el delantero deja de funcionar.",
+     "uk": "Бо переднє гальмо вже не працює."
     },
     {
      "en": "It can’t: it must be used less.",
-     "es": "No puede: hay que usarlo menos."
+     "es": "No puede: hay que usarlo menos.",
+     "uk": "Не може: ним треба користуватися менше."
     }
    ],
    "why": {
     "en": "Still brake with both, progressively.",
-    "es": "Sigue frenando con los dos, de forma progresiva."
+    "es": "Sigue frenando con los dos, de forma progresiva.",
+    "uk": "Однаково гальмуйте обома, поступово."
    }
   },
   {
@@ -1037,25 +1235,30 @@ window.DGT_DATA = {
    "tag": "carry",
    "q": {
     "en": "How should your passenger lean in a bend?",
-    "es": "¿Cómo debe inclinarse tu pasajero en una curva?"
+    "es": "¿Cómo debe inclinarse tu pasajero en una curva?",
+    "uk": "Як має нахилятися ваш пасажир у повороті?"
    },
    "o": [
     {
      "en": "With you, the same as you.",
-     "es": "Contigo, igual que tú."
+     "es": "Contigo, igual que tú.",
+     "uk": "Разом із вами, так само, як ви."
     },
     {
      "en": "Against the lean, to balance.",
-     "es": "Al contrario, para equilibrar."
+     "es": "Al contrario, para equilibrar.",
+     "uk": "Проти нахилу, для рівноваги."
     },
     {
      "en": "Not at all, sitting upright.",
-     "es": "Nada, sentado recto."
+     "es": "Nada, sentado recto.",
+     "uk": "Ніяк, сидячи рівно."
     }
    ],
    "why": {
     "en": "Leaning the other way unbalances the moped.",
-    "es": "Inclinarse al contrario desequilibra el ciclomotor."
+    "es": "Inclinarse al contrario desequilibra el ciclomotor.",
+    "uk": "Нахил в інший бік розбалансовує мопед."
    }
   },
   {
@@ -1063,25 +1266,30 @@ window.DGT_DATA = {
    "tag": "carry",
    "q": {
     "en": "Where must your passenger keep their feet?",
-    "es": "¿Dónde debe llevar los pies tu pasajero?"
+    "es": "¿Dónde debe llevar los pies tu pasajero?",
+    "uk": "Де ваш пасажир має тримати ноги?"
    },
    "o": [
     {
      "en": "On the footrests, all the time.",
-     "es": "En los reposapiés, todo el tiempo."
+     "es": "En los reposapiés, todo el tiempo.",
+     "uk": "На підніжках, весь час."
     },
     {
      "en": "On the ground whenever you stop.",
-     "es": "En el suelo cada vez que paras."
+     "es": "En el suelo cada vez que paras.",
+     "uk": "На землі щоразу, як ви зупиняєтеся."
     },
     {
      "en": "On the floorboard in front of you.",
-     "es": "En la plataforma, delante de ti."
+     "es": "En la plataforma, delante de ti.",
+     "uk": "На платформі перед вами."
     }
    ],
    "why": {
     "en": "And hold on to you or the grab rail.",
-    "es": "Y sujetarse a ti o al asidero."
+    "es": "Y sujetarse a ti o al asidero.",
+    "uk": "І триматися за вас чи за поручень."
    }
   },
   {
@@ -1089,25 +1297,30 @@ window.DGT_DATA = {
    "tag": "carry",
    "q": {
     "en": "What is “wobble” (fluctuación)?",
-    "es": "¿Qué es la «fluctuación»?"
+    "es": "¿Qué es la «fluctuación»?",
+    "uk": "Що таке «виляння» (fluctuación)?"
    },
    "o": [
     {
      "en": "A swaying of the tyres that harms grip and stability.",
-     "es": "Un vaivén de los neumáticos que perjudica la adherencia y la estabilidad."
+     "es": "Un vaivén de los neumáticos que perjudica la adherencia y la estabilidad.",
+     "uk": "Розгойдування шин, що погіршує зчеплення й стійкість."
     },
     {
      "en": "A puncture.",
-     "es": "Un pinchazo."
+     "es": "Un pinchazo.",
+     "uk": "Прокол."
     },
     {
      "en": "The engine’s vibration at idle.",
-     "es": "La vibración del motor al ralentí."
+     "es": "La vibración del motor al ralentí.",
+     "uk": "Вібрація двигуна на холостих."
     }
    ],
    "why": {
     "en": "Weight high and at the back, or low rear pressure, cause it.",
-    "es": "La provocan el peso alto y atrás o la poca presión trasera."
+    "es": "La provocan el peso alto y atrás o la poca presión trasera.",
+    "uk": "Його спричиняють вага високо й позаду чи низький тиск у задній шині."
    }
   },
   {
@@ -1115,25 +1328,30 @@ window.DGT_DATA = {
    "tag": "carry",
    "q": {
     "en": "Where do you put a heavy bag on a scooter?",
-    "es": "¿Dónde colocas una bolsa pesada en un scooter?"
+    "es": "¿Dónde colocas una bolsa pesada en un scooter?",
+    "uk": "Куди покласти важку сумку на скутері?"
    },
    "o": [
     {
      "en": "Low and near the centre, for example under the seat.",
-     "es": "Baja y cerca del centro, por ejemplo bajo el asiento."
+     "es": "Baja y cerca del centro, por ejemplo bajo el asiento.",
+     "uk": "Низько й близько до центру, наприклад під сидіння."
     },
     {
      "en": "In the top case.",
-     "es": "En el baúl."
+     "es": "En el baúl.",
+     "uk": "У кофр."
     },
     {
      "en": "Hanging from the handlebar.",
-     "es": "Colgada del manillar."
+     "es": "Colgada del manillar.",
+     "uk": "Повісити на кермо."
     }
    ],
    "why": {
     "en": "The top case is for light things.",
-    "es": "El baúl es para cosas ligeras."
+    "es": "El baúl es para cosas ligeras.",
+    "uk": "Кофр — для легких речей."
    }
   },
   {
@@ -1141,25 +1359,30 @@ window.DGT_DATA = {
    "tag": "carry",
    "q": {
     "en": "May you hang shopping bags from the handlebar?",
-    "es": "¿Puedes colgar bolsas de la compra del manillar?"
+    "es": "¿Puedes colgar bolsas de la compra del manillar?",
+    "uk": "Чи можна вішати пакети з покупками на кермо?"
    },
    "o": [
     {
      "en": "No: they swing, move the steering and can catch the wheel.",
-     "es": "No: se balancean, mueven la dirección y pueden engancharse en la rueda."
+     "es": "No: se balancean, mueven la dirección y pueden engancharse en la rueda.",
+     "uk": "Ні: вони розгойдуються, повертають кермо й можуть зачепити колесо."
     },
     {
      "en": "Yes, if they are light.",
-     "es": "Sí, si son ligeras."
+     "es": "Sí, si son ligeras.",
+     "uk": "Так, якщо легкі."
     },
     {
      "en": "Yes, in town.",
-     "es": "Sí, en ciudad."
+     "es": "Sí, en ciudad.",
+     "uk": "Так, у місті."
     }
    ],
    "why": {
     "en": "Nothing may hinder your control of the moped.",
-    "es": "Nada debe dificultar el control del ciclomotor."
+    "es": "Nada debe dificultar el control del ciclomotor.",
+    "uk": "Ніщо не повинно заважати вам керувати мопедом."
    }
   },
   {
@@ -1167,25 +1390,30 @@ window.DGT_DATA = {
    "tag": "prevent",
    "q": {
     "en": "What is preventive riding?",
-    "es": "¿Qué es la conducción preventiva?"
+    "es": "¿Qué es la conducción preventiva?",
+    "uk": "Що таке превентивна їзда?"
    },
    "o": [
     {
      "en": "Riding so that other people’s mistakes don’t hurt you.",
-     "es": "Conducir de forma que los errores de los demás no te hagan daño."
+     "es": "Conducir de forma que los errores de los demás no te hagan daño.",
+     "uk": "Їзда, за якої чужі помилки вам не шкодять."
     },
     {
      "en": "Riding as fast as the limit allows.",
-     "es": "Circular tan rápido como permita el límite."
+     "es": "Circular tan rápido como permita el límite.",
+     "uk": "Їзда так швидко, як дозволяє обмеження."
     },
     {
      "en": "Always insisting on your priority.",
-     "es": "Hacer valer siempre tu prioridad."
+     "es": "Hacer valer siempre tu prioridad.",
+     "uk": "Завжди наполягати на своїй перевазі."
     }
    ],
    "why": {
     "en": "See, be seen, keep space and predict.",
-    "es": "Ver, ser visto, mantener espacio y prever."
+    "es": "Ver, ser visto, mantener espacio y prever.",
+    "uk": "Бачити, бути видимим, тримати простір і передбачати."
    }
   },
   {
@@ -1193,29 +1421,35 @@ window.DGT_DATA = {
    "tag": "prevent",
    "q": {
     "en": "This car is waiting to pull out. What is the safest thing to do?",
-    "es": "Este turismo espera para salir. ¿Qué es lo más seguro?"
+    "es": "Este turismo espera para salir. ¿Qué es lo más seguro?",
+    "uk": "Цей автомобіль чекає, щоб виїхати. Що найбезпечніше?"
    },
    "o": [
     {
      "en": "Ease off, cover the brakes and be ready in case the driver hasn’t seen you.",
-     "es": "Levantar el gas, preparar los frenos y estar listo por si el conductor no me ha visto."
+     "es": "Levantar el gas, preparar los frenos y estar listo por si el conductor no me ha visto.",
+     "uk": "Скинути газ, тримати пальці на гальмах і бути готовим, якщо водій вас не бачив."
     },
     {
      "en": "Keep your speed: you have priority.",
-     "es": "Mantener la velocidad: tengo prioridad."
+     "es": "Mantener la velocidad: tengo prioridad.",
+     "uk": "Не скидати швидкість: у вас перевага."
     },
     {
      "en": "Sound the horn and accelerate.",
-     "es": "Tocar el claxon y acelerar."
+     "es": "Tocar el claxon y acelerar.",
+     "uk": "Посигналити й додати газу."
     }
    ],
    "why": {
     "en": "A small moped is easy to miss.",
-    "es": "Un ciclomotor pequeño pasa fácilmente desapercibido."
+    "es": "Un ciclomotor pequeño pasa fácilmente desapercibido.",
+    "uk": "Маленький мопед легко не помітити."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A car waits to pull out of a side road on your right, just ahead of you\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"90\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"4\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"30\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"56\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"82\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"108\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"134\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"160\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"186\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"212\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"238\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"264\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"290\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"316\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"342\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"232\" y=\"150\" width=\"76\" height=\"70\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"236\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"250\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"264\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"292\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(270 182) rotate(0) scale(1.2)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(80 128) rotate(90) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"120\" y1=\"128\" x2=\"160.0\" y2=\"128.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"170.0,128.0 160.0,133.5 160.0,122.5\" fill=\"#ffffff\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un turismo espera para salir de una vía a tu derecha, justo delante de ti\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"90\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"4\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"30\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"56\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"82\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"108\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"134\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"160\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"186\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"212\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"238\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"264\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"290\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"316\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"342\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"232\" y=\"150\" width=\"76\" height=\"70\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"236\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"250\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"264\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"292\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(270 182) rotate(0) scale(1.2)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(80 128) rotate(90) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"120\" y1=\"128\" x2=\"160.0\" y2=\"128.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"170.0,128.0 160.0,133.5 160.0,122.5\" fill=\"#ffffff\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un turismo espera para salir de una vía a tu derecha, justo delante de ti\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"90\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"4\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"30\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"56\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"82\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"108\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"134\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"160\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"186\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"212\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"238\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"264\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"290\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"316\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"342\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"232\" y=\"150\" width=\"76\" height=\"70\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"236\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"250\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"264\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"292\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(270 182) rotate(0) scale(1.2)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(80 128) rotate(90) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"120\" y1=\"128\" x2=\"160.0\" y2=\"128.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"170.0,128.0 160.0,133.5 160.0,122.5\" fill=\"#ffffff\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Автомобіль чекає, щоб виїхати з бічної дороги праворуч, просто попереду вас\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"90\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"4\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"30\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"56\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"82\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"108\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"134\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"160\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"186\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"212\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"238\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"264\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"290\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"316\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"342\" y=\"103.5\" width=\"14\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"232\" y=\"150\" width=\"76\" height=\"70\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"236\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"250\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"264\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"292\" y=\"152\" width=\"8\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(270 182) rotate(0) scale(1.2)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(80 128) rotate(90) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"120\" y1=\"128\" x2=\"160.0\" y2=\"128.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"170.0,128.0 160.0,133.5 160.0,122.5\" fill=\"#ffffff\"/></svg>"
    }
   },
   {
@@ -1223,25 +1457,30 @@ window.DGT_DATA = {
    "tag": "prevent",
    "q": {
     "en": "How often should you check your mirrors?",
-    "es": "¿Con qué frecuencia debes mirar los espejos?"
+    "es": "¿Con qué frecuencia debes mirar los espejos?",
+    "uk": "Як часто слід перевіряти дзеркала?"
    },
    "o": [
     {
      "en": "Often, and always before you slow down or change position.",
-     "es": "A menudo, y siempre antes de frenar o cambiar de posición."
+     "es": "A menudo, y siempre antes de frenar o cambiar de posición.",
+     "uk": "Часто, і завжди — перш ніж сповільнитися чи змінити положення."
     },
     {
      "en": "Only when you change lane.",
-     "es": "Solo al cambiar de carril."
+     "es": "Solo al cambiar de carril.",
+     "uk": "Лише коли змінюєте смугу."
     },
     {
      "en": "Only when someone sounds the horn.",
-     "es": "Solo cuando alguien toca el claxon."
+     "es": "Solo cuando alguien toca el claxon.",
+     "uk": "Лише коли хтось сигналить."
     }
    ],
    "why": {
     "en": "You need to know what is behind you before you act.",
-    "es": "Antes de actuar necesitas saber qué tienes detrás."
+    "es": "Antes de actuar necesitas saber qué tienes detrás.",
+    "uk": "Перш ніж діяти, треба знати, що позаду."
    }
   },
   {
@@ -1249,29 +1488,35 @@ window.DGT_DATA = {
    "tag": "prevent",
    "q": {
     "en": "You want to move into the left lane. The mirror shows it clear. What do you do?",
-    "es": "Quieres pasar al carril izquierdo. El espejo lo muestra libre. ¿Qué haces?"
+    "es": "Quieres pasar al carril izquierdo. El espejo lo muestra libre. ¿Qué haces?",
+    "uk": "Ви хочете перестроїтися в ліву смугу. Дзеркало показує, що вона вільна. Що ви робите?"
    },
    "o": [
     {
      "en": "Turn your head to check the blind spot before moving.",
-     "es": "Giro la cabeza para comprobar el ángulo muerto antes de desplazarme."
+     "es": "Giro la cabeza para comprobar el ángulo muerto antes de desplazarme.",
+     "uk": "Повертаю голову, щоб перевірити мертву зону, перш ніж зміститися."
     },
     {
      "en": "Move over: the mirror is clear.",
-     "es": "Me desplazo: el espejo está libre."
+     "es": "Me desplazo: el espejo está libre.",
+     "uk": "Перестроююся: у дзеркалі вільно."
     },
     {
      "en": "Signal and move at the same moment.",
-     "es": "Señalizo y me desplazo a la vez."
+     "es": "Señalizo y me desplazo a la vez.",
+     "uk": "Вмикаю покажчик і одночасно зміщуюся."
     }
    ],
    "why": {
     "en": "A vehicle beside your back wheel isn’t in the mirror.",
-    "es": "Un vehículo a la altura de tu rueda trasera no sale en el espejo."
+    "es": "Un vehículo a la altura de tu rueda trasera no sale en el espejo.",
+    "uk": "ТЗ на рівні вашого заднього колеса в дзеркалі не видно."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"You want to move into the left lane; the blue area is what your mirror shows, and a car is level with your back wheel\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"80\" y=\"0\" width=\"200\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"178.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M222 110 L170 220 L238 220 Z\" fill=\"#bfdbfe\" opacity=\"0.6\"/><g transform=\"translate(230 96) rotate(0) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(130 122) rotate(0) scale(1.3)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><line x1=\"222\" y1=\"66\" x2=\"186.6\" y2=\"45.1\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"178.0,40.0 189.4,40.4 183.8,49.8\" fill=\"#ffffff\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Quieres pasar al carril izquierdo; la zona azul es lo que muestra tu espejo, y un coche va a la altura de tu rueda trasera\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"80\" y=\"0\" width=\"200\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"178.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M222 110 L170 220 L238 220 Z\" fill=\"#bfdbfe\" opacity=\"0.6\"/><g transform=\"translate(230 96) rotate(0) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(130 122) rotate(0) scale(1.3)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><line x1=\"222\" y1=\"66\" x2=\"186.6\" y2=\"45.1\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"178.0,40.0 189.4,40.4 183.8,49.8\" fill=\"#ffffff\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Quieres pasar al carril izquierdo; la zona azul es lo que muestra tu espejo, y un coche va a la altura de tu rueda trasera\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"80\" y=\"0\" width=\"200\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"178.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M222 110 L170 220 L238 220 Z\" fill=\"#bfdbfe\" opacity=\"0.6\"/><g transform=\"translate(230 96) rotate(0) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(130 122) rotate(0) scale(1.3)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><line x1=\"222\" y1=\"66\" x2=\"186.6\" y2=\"45.1\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"178.0,40.0 189.4,40.4 183.8,49.8\" fill=\"#ffffff\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ви хочете перестроїтися в ліву смугу; синя зона — те, що показує дзеркало, а автомобіль — на рівні вашого заднього колеса\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"80\" y=\"0\" width=\"200\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"178.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M222 110 L170 220 L238 220 Z\" fill=\"#bfdbfe\" opacity=\"0.6\"/><g transform=\"translate(230 96) rotate(0) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><g transform=\"translate(130 122) rotate(0) scale(1.3)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><line x1=\"222\" y1=\"66\" x2=\"186.6\" y2=\"45.1\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"178.0,40.0 189.4,40.4 183.8,49.8\" fill=\"#ffffff\"/></svg>"
    }
   },
   {
@@ -1279,29 +1524,35 @@ window.DGT_DATA = {
    "tag": "prevent",
    "q": {
     "en": "You come up behind this stopped bus. What should you expect?",
-    "es": "Llegas por detrás de este autobús detenido. ¿Qué debes esperar?"
+    "es": "Llegas por detrás de este autobús detenido. ¿Qué debes esperar?",
+    "uk": "Ви наближаєтеся ззаду до цього автобуса, що стоїть. Чого слід чекати?"
    },
    "o": [
     {
      "en": "Someone stepping out in front of it: slow down and be ready to stop.",
-     "es": "Que alguien salga por delante de él: reduzco y me preparo para detenerme."
+     "es": "Que alguien salga por delante de él: reduzco y me preparo para detenerme.",
+     "uk": "Що хтось вийде перед ним: сповільніться й будьте готові зупинитися."
     },
     {
      "en": "Nothing: passengers only get off on the pavement side.",
-     "es": "Nada: los viajeros solo bajan por el lado de la acera."
+     "es": "Nada: los viajeros solo bajan por el lado de la acera.",
+     "uk": "Нічого: пасажири виходять лише на тротуар."
     },
     {
      "en": "That the bus stays there a long time.",
-     "es": "Que el autobús se quede allí mucho tiempo."
+     "es": "Que el autobús se quede allí mucho tiempo.",
+     "uk": "Що автобус довго стоятиме."
     }
    ],
    "why": {
     "en": "People who have just got off often cross in front of the bus.",
-    "es": "Quien acaba de bajar suele cruzar por delante del autobús."
+    "es": "Quien acaba de bajar suele cruzar por delante del autobús.",
+    "uk": "Люди, що щойно вийшли, часто переходять перед автобусом."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A bus is stopped at a stop; you come up behind it, and someone is walking out in front of it\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"40\" y=\"0\" width=\"240\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"158.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"0\" width=\"80\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(258 100) rotate(0) scale(1.0)\"><rect x=\"-15\" y=\"-50\" width=\"30\" height=\"100\" rx=\"5\" fill=\"#0f766e\"/><rect x=\"-12\" y=\"-46\" width=\"24\" height=\"8\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10\" y=\"-24\" width=\"20\" height=\"52\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.25\"/></g><ellipse cx=\"244\" cy=\"34\" rx=\"10\" ry=\"6\" fill=\"#7c3aed\"/><circle cx=\"244\" cy=\"34\" r=\"5\" fill=\"#1e293b\"/><line x1=\"232\" y1=\"34\" x2=\"218.0\" y2=\"34.0\" stroke=\"#7c3aed\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"210.0,34.0 218.0,29.6 218.0,38.4\" fill=\"#7c3aed\"/><g transform=\"translate(210 192) rotate(0) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un autobús está detenido en una parada; llegas por detrás y alguien sale por delante de él\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"40\" y=\"0\" width=\"240\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"158.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"0\" width=\"80\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(258 100) rotate(0) scale(1.0)\"><rect x=\"-15\" y=\"-50\" width=\"30\" height=\"100\" rx=\"5\" fill=\"#0f766e\"/><rect x=\"-12\" y=\"-46\" width=\"24\" height=\"8\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10\" y=\"-24\" width=\"20\" height=\"52\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.25\"/></g><ellipse cx=\"244\" cy=\"34\" rx=\"10\" ry=\"6\" fill=\"#7c3aed\"/><circle cx=\"244\" cy=\"34\" r=\"5\" fill=\"#1e293b\"/><line x1=\"232\" y1=\"34\" x2=\"218.0\" y2=\"34.0\" stroke=\"#7c3aed\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"210.0,34.0 218.0,29.6 218.0,38.4\" fill=\"#7c3aed\"/><g transform=\"translate(210 192) rotate(0) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un autobús está detenido en una parada; llegas por detrás y alguien sale por delante de él\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"40\" y=\"0\" width=\"240\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"158.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"0\" width=\"80\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(258 100) rotate(0) scale(1.0)\"><rect x=\"-15\" y=\"-50\" width=\"30\" height=\"100\" rx=\"5\" fill=\"#0f766e\"/><rect x=\"-12\" y=\"-46\" width=\"24\" height=\"8\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10\" y=\"-24\" width=\"20\" height=\"52\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.25\"/></g><ellipse cx=\"244\" cy=\"34\" rx=\"10\" ry=\"6\" fill=\"#7c3aed\"/><circle cx=\"244\" cy=\"34\" r=\"5\" fill=\"#1e293b\"/><line x1=\"232\" y1=\"34\" x2=\"218.0\" y2=\"34.0\" stroke=\"#7c3aed\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"210.0,34.0 218.0,29.6 218.0,38.4\" fill=\"#7c3aed\"/><g transform=\"translate(210 192) rotate(0) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Автобус стоїть на зупинці; ви під’їжджаєте ззаду, а перед ним виходить людина\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"40\" y=\"0\" width=\"240\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"158.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"0\" width=\"80\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(258 100) rotate(0) scale(1.0)\"><rect x=\"-15\" y=\"-50\" width=\"30\" height=\"100\" rx=\"5\" fill=\"#0f766e\"/><rect x=\"-12\" y=\"-46\" width=\"24\" height=\"8\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10\" y=\"-24\" width=\"20\" height=\"52\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.25\"/></g><ellipse cx=\"244\" cy=\"34\" rx=\"10\" ry=\"6\" fill=\"#7c3aed\"/><circle cx=\"244\" cy=\"34\" r=\"5\" fill=\"#1e293b\"/><line x1=\"232\" y1=\"34\" x2=\"218.0\" y2=\"34.0\" stroke=\"#7c3aed\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><polygon points=\"210.0,34.0 218.0,29.6 218.0,38.4\" fill=\"#7c3aed\"/><g transform=\"translate(210 192) rotate(0) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>"
    }
   },
   {
@@ -1309,25 +1560,30 @@ window.DGT_DATA = {
    "tag": "prevent",
    "q": {
     "en": "Why ride a moped with the dipped beam on by day?",
-    "es": "¿Por qué circular de día en ciclomotor con la luz de cruce encendida?"
+    "es": "¿Por qué circular de día en ciclomotor con la luz de cruce encendida?",
+    "uk": "Навіщо їздити на мопеді з ближнім світлом удень?"
    },
    "o": [
     {
      "en": "So others see you sooner; it is recommended, not compulsory.",
-     "es": "Para que te vean antes; es recomendable, no obligatorio."
+     "es": "Para que te vean antes; es recomendable, no obligatorio.",
+     "uk": "Щоб інші бачили вас раніше; це рекомендовано, а не обов’язково."
     },
     {
      "en": "Because it is compulsory by day on a moped.",
-     "es": "Porque es obligatorio de día en ciclomotor."
+     "es": "Porque es obligatorio de día en ciclomotor.",
+     "uk": "Бо вдень на мопеді це обов’язково."
     },
     {
      "en": "To see the road better at midday.",
-     "es": "Para ver mejor la calzada a mediodía."
+     "es": "Para ver mejor la calzada a mediodía.",
+     "uk": "Щоб краще бачити дорогу опівдні."
     }
    ],
    "why": {
     "en": "Being seen is half of your safety.",
-    "es": "Que te vean es la mitad de tu seguridad."
+    "es": "Que te vean es la mitad de tu seguridad.",
+    "uk": "Бути помітним — половина вашої безпеки."
    }
   },
   {
@@ -1335,25 +1591,30 @@ window.DGT_DATA = {
    "tag": "prevent",
    "q": {
     "en": "Why should you avoid riding alongside a lorry?",
-    "es": "¿Por qué debes evitar circular junto a un camión?"
+    "es": "¿Por qué debes evitar circular junto a un camión?",
+    "uk": "Чому слід уникати їзди поруч із вантажівкою?"
    },
    "o": [
     {
      "en": "You may be in one of its blind spots.",
-     "es": "Puedes estar en uno de sus ángulos muertos."
+     "es": "Puedes estar en uno de sus ángulos muertos.",
+     "uk": "Ви можете бути в одній з її мертвих зон."
     },
     {
      "en": "Because lorries are slower.",
-     "es": "Porque los camiones son más lentos."
+     "es": "Porque los camiones son más lentos.",
+     "uk": "Бо вантажівки повільніші."
     },
     {
      "en": "Because it is prohibited.",
-     "es": "Porque está prohibido."
+     "es": "Porque está prohibido.",
+     "uk": "Бо це заборонено."
     }
    ],
    "why": {
     "en": "If you can’t see the driver’s face in its mirror, they can’t see you.",
-    "es": "Si no ves la cara del conductor en su espejo, él no te ve."
+    "es": "Si no ves la cara del conductor en su espejo, él no te ve.",
+    "uk": "Якщо ви не бачите обличчя водія в його дзеркалі, він не бачить вас."
    }
   },
   {
@@ -1361,25 +1622,30 @@ window.DGT_DATA = {
    "tag": "prevent",
    "q": {
     "en": "You ride past parked cars with people inside. How far away do you keep?",
-    "es": "Pasas junto a coches aparcados con gente dentro. ¿A qué distancia te mantienes?"
+    "es": "Pasas junto a coches aparcados con gente dentro. ¿A qué distancia te mantienes?",
+    "uk": "Ви проїжджаєте повз припарковані автомобілі з людьми всередині. На якій відстані триматися?"
    },
    "o": [
     {
      "en": "About a metre: a door can open.",
-     "es": "A un metro: se puede abrir una puerta."
+     "es": "A un metro: se puede abrir una puerta.",
+     "uk": "Приблизно за метр: двері можуть відчинитися."
     },
     {
      "en": "As close as possible, to leave room for others.",
-     "es": "Lo más cerca posible, para dejar sitio a los demás."
+     "es": "Lo más cerca posible, para dejar sitio a los demás.",
+     "uk": "Якомога ближче, щоб лишити місце іншим."
     },
     {
      "en": "It makes no difference.",
-     "es": "Es indiferente."
+     "es": "Es indiferente.",
+     "uk": "Неважливо."
     }
    ],
    "why": {
     "en": "A door opening in front of you is a typical moped crash.",
-    "es": "Una puerta que se abre delante es un accidente típico del ciclomotor."
+    "es": "Una puerta que se abre delante es un accidente típico del ciclomotor.",
+    "uk": "Двері, що відчиняються перед вами, — типова аварія мопеда."
    }
   },
   {
@@ -1387,25 +1653,30 @@ window.DGT_DATA = {
    "tag": "prevent",
    "q": {
     "en": "You stop in a traffic queue. How much room do you leave to the vehicle in front?",
-    "es": "Te detienes en una cola. ¿Cuánto espacio dejas con el vehículo de delante?"
+    "es": "Te detienes en una cola. ¿Cuánto espacio dejas con el vehículo de delante?",
+    "uk": "Ви зупинилися в заторі. Скільки місця залишити до ТЗ попереду?"
    },
    "o": [
     {
      "en": "Enough to see its rear tyres on the road.",
-     "es": "El suficiente para ver sus neumáticos traseros sobre la calzada."
+     "es": "El suficiente para ver sus neumáticos traseros sobre la calzada.",
+     "uk": "Достатньо, щоб бачити його задні шини на дорозі."
     },
     {
      "en": "None, to stop others squeezing in.",
-     "es": "Ninguno, para que nadie se meta."
+     "es": "Ninguno, para que nadie se meta.",
+     "uk": "Нітрохи, щоб ніхто не втиснувся."
     },
     {
      "en": "About 20 metres.",
-     "es": "Unos 20 metros."
+     "es": "Unos 20 metros.",
+     "uk": "Близько 20 метрів."
     }
    ],
    "why": {
     "en": "So you can get round it if it breaks down or rolls back.",
-    "es": "Para poder rodearlo si se avería o va hacia atrás."
+    "es": "Para poder rodearlo si se avería o va hacia atrás.",
+    "uk": "Щоб об’їхати його, якщо він зламається чи покотиться назад."
    }
   },
   {
@@ -1413,25 +1684,30 @@ window.DGT_DATA = {
    "tag": "prevent",
    "q": {
     "en": "You have priority, but a car at the junction seems not to have seen you. What do you do?",
-    "es": "Tienes prioridad, pero un coche en el cruce parece no haberte visto. ¿Qué haces?"
+    "es": "Tienes prioridad, pero un coche en el cruce parece no haberte visto. ¿Qué haces?",
+    "uk": "У вас перевага, але автомобіль на перехресті, здається, вас не бачив. Що ви робите?"
    },
    "o": [
     {
      "en": "Ease off and be ready to stop.",
-     "es": "Levanto el gas y me preparo para detenerme."
+     "es": "Levanto el gas y me preparo para detenerme.",
+     "uk": "Скидаю газ і готуюся зупинитися."
     },
     {
      "en": "Keep going: you have priority.",
-     "es": "Sigo: tengo prioridad."
+     "es": "Sigo: tengo prioridad.",
+     "uk": "Їду далі: у мене перевага."
     },
     {
      "en": "Accelerate to pass before it.",
-     "es": "Acelero para pasar antes que él."
+     "es": "Acelero para pasar antes que él.",
+     "uk": "Додаю газу, щоб проїхати перед ним."
     }
    ],
    "why": {
     "en": "Being in the right won’t stop a car that hasn’t seen you.",
-    "es": "Tener razón no detiene a un coche que no te ha visto."
+    "es": "Tener razón no detiene a un coche que no te ha visto.",
+    "uk": "Ваша правота не зупинить автомобіль, що вас не бачив."
    }
   },
   {
@@ -1439,25 +1715,30 @@ window.DGT_DATA = {
    "tag": "prevent",
    "q": {
     "en": "An oncoming car is waiting to turn left across your path. What do you do?",
-    "es": "Un coche de frente espera para girar a la izquierda cruzándose en tu camino. ¿Qué haces?"
+    "es": "Un coche de frente espera para girar a la izquierda cruzándose en tu camino. ¿Qué haces?",
+    "uk": "Зустрічний автомобіль чекає, щоб повернути ліворуч, вам навперейми. Що ви робите?"
    },
    "o": [
     {
      "en": "Slow down and make sure it has seen you.",
-     "es": "Reduzco y me aseguro de que me ha visto."
+     "es": "Reduzco y me aseguro de que me ha visto.",
+     "uk": "Сповільнююся й переконуюся, що він мене бачить."
     },
     {
      "en": "Speed up to pass first.",
-     "es": "Acelero para pasar primero."
+     "es": "Acelero para pasar primero.",
+     "uk": "Додаю газу, щоб проїхати першим."
     },
     {
      "en": "Flash your lights and keep your speed.",
-     "es": "Le hago ráfagas y mantengo la velocidad."
+     "es": "Le hago ráfagas y mantengo la velocidad.",
+     "uk": "Блимаю фарою й не скидаю швидкість."
     }
    ],
    "why": {
     "en": "Drivers often misjudge how fast a small vehicle is coming.",
-    "es": "Los conductores suelen calcular mal la velocidad de un vehículo pequeño."
+    "es": "Los conductores suelen calcular mal la velocidad de un vehículo pequeño.",
+    "uk": "Водії часто неправильно оцінюють, як швидко наближається маленький ТЗ."
    }
   },
   {
@@ -1465,25 +1746,30 @@ window.DGT_DATA = {
    "tag": "vulner",
    "q": {
     "en": "According to the law, who are vulnerable road users?",
-    "es": "Según la ley, ¿quiénes son usuarios vulnerables?"
+    "es": "Según la ley, ¿quiénes son usuarios vulnerables?",
+    "uk": "Хто, за законом, уразливі учасники руху?"
    },
    "o": [
     {
      "en": "Pedestrians, cyclists, VMP users, and moped and motorcycle riders and passengers.",
-     "es": "Peatones, ciclistas, usuarios de VMP y conductores y pasajeros de motocicletas y ciclomotores."
+     "es": "Peatones, ciclistas, usuarios de VMP y conductores y pasajeros de motocicletas y ciclomotores.",
+     "uk": "Пішоходи, велосипедисти, користувачі VMP, водії й пасажири мопедів і мотоциклів."
     },
     {
      "en": "Only pedestrians.",
-     "es": "Solo los peatones."
+     "es": "Solo los peatones.",
+     "uk": "Лише пішоходи."
     },
     {
      "en": "Only children and older people.",
-     "es": "Solo los niños y las personas mayores."
+     "es": "Solo los niños y las personas mayores.",
+     "uk": "Лише діти й люди похилого віку."
     }
    ],
    "why": {
     "en": "They are more likely to be hurt, and more seriously, in an accident.",
-    "es": "Tienen más riesgo de sufrir lesiones, y más graves, en un accidente."
+    "es": "Tienen más riesgo de sufrir lesiones, y más graves, en un accidente.",
+    "uk": "Вони частіше травмуються в аварії, і їхні травми тяжчі."
    }
   },
   {
@@ -1491,29 +1777,35 @@ window.DGT_DATA = {
    "tag": "vulner",
    "q": {
     "en": "Your light has turned green, but this person is still crossing. What do you do?",
-    "es": "Tu semáforo se ha puesto en verde, pero esta persona sigue cruzando. ¿Qué haces?"
+    "es": "Tu semáforo se ha puesto en verde, pero esta persona sigue cruzando. ¿Qué haces?",
+    "uk": "Вам загорівся зелений, але ця людина ще переходить. Що ви робите?"
    },
    "o": [
     {
      "en": "Wait until they have finished crossing.",
-     "es": "Espero a que termine de cruzar."
+     "es": "Espero a que termine de cruzar.",
+     "uk": "Чекаю, доки вона закінчить перехід."
     },
     {
      "en": "Go: your light is green.",
-     "es": "Arranco: mi semáforo está en verde."
+     "es": "Arranco: mi semáforo está en verde.",
+     "uk": "Їду: у мене зелений."
     },
     {
      "en": "Sound the horn to hurry them.",
-     "es": "Toco el claxon para que se dé prisa."
+     "es": "Toco el claxon para que se dé prisa.",
+     "uk": "Сигналю, щоб вона поквапилася."
     }
    ],
    "why": {
     "en": "Older people cross slowly; let them finish.",
-    "es": "Las personas mayores cruzan despacio; deja que terminen."
+    "es": "Las personas mayores cruzan despacio; deja que terminen.",
+    "uk": "Літні люди переходять повільно; дайте їм закінчити."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Your light has turned green; an elderly person with a stick is still on the crossing\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"50.0,220 310.0,220 187.0,60 173.0,60\" fill=\"#4b5563\"/><polygon points=\"175.2,220 184.8,220 184.08,194.4 175.92,194.4\" fill=\"#ffffff\"/><polygon points=\"176.7409152,168.63616 183.2590848,168.63616 182.77022208,151.2543744 177.22977792,151.2543744\" fill=\"#ffffff\"/><polygon points=\"177.7871596388352,133.76134537216 182.2128403611648,133.76134537216 181.8809143069901,121.9595301126144 178.1190856930099,121.9595301126144\" fill=\"#ffffff\"/><polygon points=\"178.49753450293778,110.08218323540771 181.50246549706222,110.08218323540771 181.2770956725029,102.06903391774247 178.7229043274971,102.06903391774247\" fill=\"#ffffff\"/><polygon points=\"178.97986198666666,94.00460044444418 181.02013801333334,94.00460044444418 180.86711731133332,88.5638643733331 179.13288268866668,88.5638643733331\" fill=\"#ffffff\"/><polygon points=\"179.2,83.08830759136693 180.8,83.08830759136693 180.68,79.39417837674821 179.32,79.39417837674821\" fill=\"#ffffff\"/><polygon points=\"179.2,75.67640673515595 180.8,75.67640673515595 180.68,72.67640673515595 179.32,72.67640673515595\" fill=\"#ffffff\"/><polygon points=\"179.2,69.07640673515596 180.8,69.07640673515596 180.68,66.07640673515596 179.32,66.07640673515596\" fill=\"#ffffff\"/><polygon points=\"130.5,118.0 134.7,118.0 115.8,146.0 109.8,146.0\" fill=\"#ffffff\"/><polygon points=\"141.9,118.0 146.2,118.0 132.1,146.0 126.1,146.0\" fill=\"#ffffff\"/><polygon points=\"153.4,118.0 157.6,118.0 148.3,146.0 142.3,146.0\" fill=\"#ffffff\"/><polygon points=\"164.9,118.0 169.1,118.0 164.6,146.0 158.6,146.0\" fill=\"#ffffff\"/><polygon points=\"176.3,118.0 180.6,118.0 180.8,146.0 174.8,146.0\" fill=\"#ffffff\"/><polygon points=\"187.8,118.0 192.0,118.0 197.1,146.0 191.0,146.0\" fill=\"#ffffff\"/><polygon points=\"199.3,118.0 203.5,118.0 213.3,146.0 207.3,146.0\" fill=\"#ffffff\"/><polygon points=\"210.7,118.0 215.0,118.0 229.6,146.0 223.5,146.0\" fill=\"#ffffff\"/><polygon points=\"222.2,118.0 226.4,118.0 245.8,146.0 239.8,146.0\" fill=\"#ffffff\"/><g transform=\"translate(150 100) scale(-0.95 0.95)\"><circle cx=\"0\" cy=\"-42\" r=\"8\" fill=\"#7c3aed\"/><path d=\"M0 -33 L0 0\" stroke=\"#7c3aed\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 L-6 30 M0 0 L7 30\" stroke=\"#7c3aed\" stroke-width=\"6.5\" stroke-linecap=\"round\"/><path d=\"M1 -26 L16 -16\" stroke=\"#7c3aed\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><line x1=\"140\" y1=\"82\" x2=\"134\" y2=\"128\" stroke=\"#78350f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M146 64 Q150 58 156 64\" fill=\"none\" stroke=\"#e5e7eb\" stroke-width=\"3\"/><rect x=\"303.5\" y=\"40\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"294\" y=\"20\" width=\"24\" height=\"62\" rx=\"5\" fill=\"#1e293b\"/><circle cx=\"306\" cy=\"34\" r=\"7\" fill=\"#4b5563\"/><circle cx=\"306\" cy=\"51\" r=\"7\" fill=\"#4b5563\"/><circle cx=\"306\" cy=\"68\" r=\"7\" fill=\"#22c55e\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu semáforo se ha puesto verde; una persona mayor con bastón sigue en el paso\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"50.0,220 310.0,220 187.0,60 173.0,60\" fill=\"#4b5563\"/><polygon points=\"175.2,220 184.8,220 184.08,194.4 175.92,194.4\" fill=\"#ffffff\"/><polygon points=\"176.7409152,168.63616 183.2590848,168.63616 182.77022208,151.2543744 177.22977792,151.2543744\" fill=\"#ffffff\"/><polygon points=\"177.7871596388352,133.76134537216 182.2128403611648,133.76134537216 181.8809143069901,121.9595301126144 178.1190856930099,121.9595301126144\" fill=\"#ffffff\"/><polygon points=\"178.49753450293778,110.08218323540771 181.50246549706222,110.08218323540771 181.2770956725029,102.06903391774247 178.7229043274971,102.06903391774247\" fill=\"#ffffff\"/><polygon points=\"178.97986198666666,94.00460044444418 181.02013801333334,94.00460044444418 180.86711731133332,88.5638643733331 179.13288268866668,88.5638643733331\" fill=\"#ffffff\"/><polygon points=\"179.2,83.08830759136693 180.8,83.08830759136693 180.68,79.39417837674821 179.32,79.39417837674821\" fill=\"#ffffff\"/><polygon points=\"179.2,75.67640673515595 180.8,75.67640673515595 180.68,72.67640673515595 179.32,72.67640673515595\" fill=\"#ffffff\"/><polygon points=\"179.2,69.07640673515596 180.8,69.07640673515596 180.68,66.07640673515596 179.32,66.07640673515596\" fill=\"#ffffff\"/><polygon points=\"130.5,118.0 134.7,118.0 115.8,146.0 109.8,146.0\" fill=\"#ffffff\"/><polygon points=\"141.9,118.0 146.2,118.0 132.1,146.0 126.1,146.0\" fill=\"#ffffff\"/><polygon points=\"153.4,118.0 157.6,118.0 148.3,146.0 142.3,146.0\" fill=\"#ffffff\"/><polygon points=\"164.9,118.0 169.1,118.0 164.6,146.0 158.6,146.0\" fill=\"#ffffff\"/><polygon points=\"176.3,118.0 180.6,118.0 180.8,146.0 174.8,146.0\" fill=\"#ffffff\"/><polygon points=\"187.8,118.0 192.0,118.0 197.1,146.0 191.0,146.0\" fill=\"#ffffff\"/><polygon points=\"199.3,118.0 203.5,118.0 213.3,146.0 207.3,146.0\" fill=\"#ffffff\"/><polygon points=\"210.7,118.0 215.0,118.0 229.6,146.0 223.5,146.0\" fill=\"#ffffff\"/><polygon points=\"222.2,118.0 226.4,118.0 245.8,146.0 239.8,146.0\" fill=\"#ffffff\"/><g transform=\"translate(150 100) scale(-0.95 0.95)\"><circle cx=\"0\" cy=\"-42\" r=\"8\" fill=\"#7c3aed\"/><path d=\"M0 -33 L0 0\" stroke=\"#7c3aed\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 L-6 30 M0 0 L7 30\" stroke=\"#7c3aed\" stroke-width=\"6.5\" stroke-linecap=\"round\"/><path d=\"M1 -26 L16 -16\" stroke=\"#7c3aed\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><line x1=\"140\" y1=\"82\" x2=\"134\" y2=\"128\" stroke=\"#78350f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M146 64 Q150 58 156 64\" fill=\"none\" stroke=\"#e5e7eb\" stroke-width=\"3\"/><rect x=\"303.5\" y=\"40\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"294\" y=\"20\" width=\"24\" height=\"62\" rx=\"5\" fill=\"#1e293b\"/><circle cx=\"306\" cy=\"34\" r=\"7\" fill=\"#4b5563\"/><circle cx=\"306\" cy=\"51\" r=\"7\" fill=\"#4b5563\"/><circle cx=\"306\" cy=\"68\" r=\"7\" fill=\"#22c55e\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu semáforo se ha puesto verde; una persona mayor con bastón sigue en el paso\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"50.0,220 310.0,220 187.0,60 173.0,60\" fill=\"#4b5563\"/><polygon points=\"175.2,220 184.8,220 184.08,194.4 175.92,194.4\" fill=\"#ffffff\"/><polygon points=\"176.7409152,168.63616 183.2590848,168.63616 182.77022208,151.2543744 177.22977792,151.2543744\" fill=\"#ffffff\"/><polygon points=\"177.7871596388352,133.76134537216 182.2128403611648,133.76134537216 181.8809143069901,121.9595301126144 178.1190856930099,121.9595301126144\" fill=\"#ffffff\"/><polygon points=\"178.49753450293778,110.08218323540771 181.50246549706222,110.08218323540771 181.2770956725029,102.06903391774247 178.7229043274971,102.06903391774247\" fill=\"#ffffff\"/><polygon points=\"178.97986198666666,94.00460044444418 181.02013801333334,94.00460044444418 180.86711731133332,88.5638643733331 179.13288268866668,88.5638643733331\" fill=\"#ffffff\"/><polygon points=\"179.2,83.08830759136693 180.8,83.08830759136693 180.68,79.39417837674821 179.32,79.39417837674821\" fill=\"#ffffff\"/><polygon points=\"179.2,75.67640673515595 180.8,75.67640673515595 180.68,72.67640673515595 179.32,72.67640673515595\" fill=\"#ffffff\"/><polygon points=\"179.2,69.07640673515596 180.8,69.07640673515596 180.68,66.07640673515596 179.32,66.07640673515596\" fill=\"#ffffff\"/><polygon points=\"130.5,118.0 134.7,118.0 115.8,146.0 109.8,146.0\" fill=\"#ffffff\"/><polygon points=\"141.9,118.0 146.2,118.0 132.1,146.0 126.1,146.0\" fill=\"#ffffff\"/><polygon points=\"153.4,118.0 157.6,118.0 148.3,146.0 142.3,146.0\" fill=\"#ffffff\"/><polygon points=\"164.9,118.0 169.1,118.0 164.6,146.0 158.6,146.0\" fill=\"#ffffff\"/><polygon points=\"176.3,118.0 180.6,118.0 180.8,146.0 174.8,146.0\" fill=\"#ffffff\"/><polygon points=\"187.8,118.0 192.0,118.0 197.1,146.0 191.0,146.0\" fill=\"#ffffff\"/><polygon points=\"199.3,118.0 203.5,118.0 213.3,146.0 207.3,146.0\" fill=\"#ffffff\"/><polygon points=\"210.7,118.0 215.0,118.0 229.6,146.0 223.5,146.0\" fill=\"#ffffff\"/><polygon points=\"222.2,118.0 226.4,118.0 245.8,146.0 239.8,146.0\" fill=\"#ffffff\"/><g transform=\"translate(150 100) scale(-0.95 0.95)\"><circle cx=\"0\" cy=\"-42\" r=\"8\" fill=\"#7c3aed\"/><path d=\"M0 -33 L0 0\" stroke=\"#7c3aed\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 L-6 30 M0 0 L7 30\" stroke=\"#7c3aed\" stroke-width=\"6.5\" stroke-linecap=\"round\"/><path d=\"M1 -26 L16 -16\" stroke=\"#7c3aed\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><line x1=\"140\" y1=\"82\" x2=\"134\" y2=\"128\" stroke=\"#78350f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M146 64 Q150 58 156 64\" fill=\"none\" stroke=\"#e5e7eb\" stroke-width=\"3\"/><rect x=\"303.5\" y=\"40\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"294\" y=\"20\" width=\"24\" height=\"62\" rx=\"5\" fill=\"#1e293b\"/><circle cx=\"306\" cy=\"34\" r=\"7\" fill=\"#4b5563\"/><circle cx=\"306\" cy=\"51\" r=\"7\" fill=\"#4b5563\"/><circle cx=\"306\" cy=\"68\" r=\"7\" fill=\"#22c55e\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Вам загорівся зелений; літня людина з палицею ще на переході\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"50.0,220 310.0,220 187.0,60 173.0,60\" fill=\"#4b5563\"/><polygon points=\"175.2,220 184.8,220 184.08,194.4 175.92,194.4\" fill=\"#ffffff\"/><polygon points=\"176.7409152,168.63616 183.2590848,168.63616 182.77022208,151.2543744 177.22977792,151.2543744\" fill=\"#ffffff\"/><polygon points=\"177.7871596388352,133.76134537216 182.2128403611648,133.76134537216 181.8809143069901,121.9595301126144 178.1190856930099,121.9595301126144\" fill=\"#ffffff\"/><polygon points=\"178.49753450293778,110.08218323540771 181.50246549706222,110.08218323540771 181.2770956725029,102.06903391774247 178.7229043274971,102.06903391774247\" fill=\"#ffffff\"/><polygon points=\"178.97986198666666,94.00460044444418 181.02013801333334,94.00460044444418 180.86711731133332,88.5638643733331 179.13288268866668,88.5638643733331\" fill=\"#ffffff\"/><polygon points=\"179.2,83.08830759136693 180.8,83.08830759136693 180.68,79.39417837674821 179.32,79.39417837674821\" fill=\"#ffffff\"/><polygon points=\"179.2,75.67640673515595 180.8,75.67640673515595 180.68,72.67640673515595 179.32,72.67640673515595\" fill=\"#ffffff\"/><polygon points=\"179.2,69.07640673515596 180.8,69.07640673515596 180.68,66.07640673515596 179.32,66.07640673515596\" fill=\"#ffffff\"/><polygon points=\"130.5,118.0 134.7,118.0 115.8,146.0 109.8,146.0\" fill=\"#ffffff\"/><polygon points=\"141.9,118.0 146.2,118.0 132.1,146.0 126.1,146.0\" fill=\"#ffffff\"/><polygon points=\"153.4,118.0 157.6,118.0 148.3,146.0 142.3,146.0\" fill=\"#ffffff\"/><polygon points=\"164.9,118.0 169.1,118.0 164.6,146.0 158.6,146.0\" fill=\"#ffffff\"/><polygon points=\"176.3,118.0 180.6,118.0 180.8,146.0 174.8,146.0\" fill=\"#ffffff\"/><polygon points=\"187.8,118.0 192.0,118.0 197.1,146.0 191.0,146.0\" fill=\"#ffffff\"/><polygon points=\"199.3,118.0 203.5,118.0 213.3,146.0 207.3,146.0\" fill=\"#ffffff\"/><polygon points=\"210.7,118.0 215.0,118.0 229.6,146.0 223.5,146.0\" fill=\"#ffffff\"/><polygon points=\"222.2,118.0 226.4,118.0 245.8,146.0 239.8,146.0\" fill=\"#ffffff\"/><g transform=\"translate(150 100) scale(-0.95 0.95)\"><circle cx=\"0\" cy=\"-42\" r=\"8\" fill=\"#7c3aed\"/><path d=\"M0 -33 L0 0\" stroke=\"#7c3aed\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 L-6 30 M0 0 L7 30\" stroke=\"#7c3aed\" stroke-width=\"6.5\" stroke-linecap=\"round\"/><path d=\"M1 -26 L16 -16\" stroke=\"#7c3aed\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><line x1=\"140\" y1=\"82\" x2=\"134\" y2=\"128\" stroke=\"#78350f\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M146 64 Q150 58 156 64\" fill=\"none\" stroke=\"#e5e7eb\" stroke-width=\"3\"/><rect x=\"303.5\" y=\"40\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"294\" y=\"20\" width=\"24\" height=\"62\" rx=\"5\" fill=\"#1e293b\"/><circle cx=\"306\" cy=\"34\" r=\"7\" fill=\"#4b5563\"/><circle cx=\"306\" cy=\"51\" r=\"7\" fill=\"#4b5563\"/><circle cx=\"306\" cy=\"68\" r=\"7\" fill=\"#22c55e\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1521,25 +1813,30 @@ window.DGT_DATA = {
    "tag": "vulner",
    "q": {
     "en": "As a moped rider, are you a vulnerable road user?",
-    "es": "Como conductor de ciclomotor, ¿eres un usuario vulnerable?"
+    "es": "Como conductor de ciclomotor, ¿eres un usuario vulnerable?",
+    "uk": "Чи ви, водій мопеда, — уразливий учасник руху?"
    },
    "o": [
     {
      "en": "Yes: the law includes moped riders and their passengers.",
-     "es": "Sí: la ley incluye a los conductores y pasajeros de ciclomotor."
+     "es": "Sí: la ley incluye a los conductores y pasajeros de ciclomotor.",
+     "uk": "Так: закон включає водіїв мопедів і їхніх пасажирів."
     },
     {
      "en": "No: only pedestrians and cyclists.",
-     "es": "No: solo los peatones y ciclistas."
+     "es": "No: solo los peatones y ciclistas.",
+     "uk": "Ні: лише пішоходи й велосипедисти."
     },
     {
      "en": "Only if you are under 18.",
-     "es": "Solo si eres menor de 18 años."
+     "es": "Solo si eres menor de 18 años.",
+     "uk": "Лише якщо вам менше 18."
     }
    ],
    "why": {
     "en": "With no bodywork, your body takes the blow.",
-    "es": "Sin carrocería, el golpe lo recibe tu cuerpo."
+    "es": "Sin carrocería, el golpe lo recibe tu cuerpo.",
+    "uk": "Кузова немає: удар приймає ваше тіло."
    }
   },
   {
@@ -1547,29 +1844,35 @@ window.DGT_DATA = {
    "tag": "vulner",
    "q": {
     "en": "What should you expect now?",
-    "es": "¿Qué debes esperar ahora?"
+    "es": "¿Qué debes esperar ahora?",
+    "uk": "Чого слід чекати зараз?"
    },
    "o": [
     {
      "en": "A child running out after the ball: slow down and be ready to stop.",
-     "es": "Un niño que sale detrás del balón: reduzco y me preparo para detenerme."
+     "es": "Un niño que sale detrás del balón: reduzco y me preparo para detenerme.",
+     "uk": "Що за м’ячем вибіжить дитина: сповільніться й будьте готові зупинитися."
     },
     {
      "en": "Nothing: the ball will stop by itself.",
-     "es": "Nada: el balón se parará solo."
+     "es": "Nada: el balón se parará solo.",
+     "uk": "Нічого: м’яч зупиниться сам."
     },
     {
      "en": "Only the ball: swerve round it at the same speed.",
-     "es": "Solo el balón: lo esquivo a la misma velocidad."
+     "es": "Solo el balón: lo esquivo a la misma velocidad.",
+     "uk": "Лише м’яча: об’їдьте його, не скидаючи швидкості."
     }
    ],
    "why": {
     "en": "A ball almost always has a child behind it.",
-    "es": "Detrás de un balón casi siempre hay un niño."
+    "es": "Detrás de un balón casi siempre hay un niño.",
+    "uk": "За м’ячем майже завжди біжить дитина."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A ball rolls into the road from between parked cars\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"60.0,220 300.0,220 187.0,60 173.0,60\" fill=\"#4b5563\"/><polygon points=\"175.2,220 184.8,220 184.08,194.4 175.92,194.4\" fill=\"#ffffff\"/><polygon points=\"176.7409152,168.63616 183.2590848,168.63616 182.77022208,151.2543744 177.22977792,151.2543744\" fill=\"#ffffff\"/><polygon points=\"177.7871596388352,133.76134537216 182.2128403611648,133.76134537216 181.8809143069901,121.9595301126144 178.1190856930099,121.9595301126144\" fill=\"#ffffff\"/><polygon points=\"178.49753450293778,110.08218323540771 181.50246549706222,110.08218323540771 181.2770956725029,102.06903391774247 178.7229043274971,102.06903391774247\" fill=\"#ffffff\"/><polygon points=\"178.97986198666666,94.00460044444418 181.02013801333334,94.00460044444418 180.86711731133332,88.5638643733331 179.13288268866668,88.5638643733331\" fill=\"#ffffff\"/><polygon points=\"179.2,83.08830759136693 180.8,83.08830759136693 180.68,79.39417837674821 179.32,79.39417837674821\" fill=\"#ffffff\"/><polygon points=\"179.2,75.67640673515595 180.8,75.67640673515595 180.68,72.67640673515595 179.32,72.67640673515595\" fill=\"#ffffff\"/><polygon points=\"179.2,69.07640673515596 180.8,69.07640673515596 180.68,66.07640673515596 179.32,66.07640673515596\" fill=\"#ffffff\"/><g transform=\"translate(262 168) scale(1.1)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><g transform=\"translate(224 104) scale(0.55)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#64748b\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#64748b\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><circle cx=\"196\" cy=\"128\" r=\"10\" fill=\"#ef4444\"/><path d=\"M186 128 Q196 120 206 128 M196 118 L196 138\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"212\" y1=\"122\" x2=\"230\" y2=\"122\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"128\" x2=\"232\" y2=\"128\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"216\" y1=\"134\" x2=\"234\" y2=\"134\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un balón sale rodando a la calzada entre coches aparcados\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"60.0,220 300.0,220 187.0,60 173.0,60\" fill=\"#4b5563\"/><polygon points=\"175.2,220 184.8,220 184.08,194.4 175.92,194.4\" fill=\"#ffffff\"/><polygon points=\"176.7409152,168.63616 183.2590848,168.63616 182.77022208,151.2543744 177.22977792,151.2543744\" fill=\"#ffffff\"/><polygon points=\"177.7871596388352,133.76134537216 182.2128403611648,133.76134537216 181.8809143069901,121.9595301126144 178.1190856930099,121.9595301126144\" fill=\"#ffffff\"/><polygon points=\"178.49753450293778,110.08218323540771 181.50246549706222,110.08218323540771 181.2770956725029,102.06903391774247 178.7229043274971,102.06903391774247\" fill=\"#ffffff\"/><polygon points=\"178.97986198666666,94.00460044444418 181.02013801333334,94.00460044444418 180.86711731133332,88.5638643733331 179.13288268866668,88.5638643733331\" fill=\"#ffffff\"/><polygon points=\"179.2,83.08830759136693 180.8,83.08830759136693 180.68,79.39417837674821 179.32,79.39417837674821\" fill=\"#ffffff\"/><polygon points=\"179.2,75.67640673515595 180.8,75.67640673515595 180.68,72.67640673515595 179.32,72.67640673515595\" fill=\"#ffffff\"/><polygon points=\"179.2,69.07640673515596 180.8,69.07640673515596 180.68,66.07640673515596 179.32,66.07640673515596\" fill=\"#ffffff\"/><g transform=\"translate(262 168) scale(1.1)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><g transform=\"translate(224 104) scale(0.55)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#64748b\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#64748b\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><circle cx=\"196\" cy=\"128\" r=\"10\" fill=\"#ef4444\"/><path d=\"M186 128 Q196 120 206 128 M196 118 L196 138\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"212\" y1=\"122\" x2=\"230\" y2=\"122\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"128\" x2=\"232\" y2=\"128\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"216\" y1=\"134\" x2=\"234\" y2=\"134\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un balón sale rodando a la calzada entre coches aparcados\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"60.0,220 300.0,220 187.0,60 173.0,60\" fill=\"#4b5563\"/><polygon points=\"175.2,220 184.8,220 184.08,194.4 175.92,194.4\" fill=\"#ffffff\"/><polygon points=\"176.7409152,168.63616 183.2590848,168.63616 182.77022208,151.2543744 177.22977792,151.2543744\" fill=\"#ffffff\"/><polygon points=\"177.7871596388352,133.76134537216 182.2128403611648,133.76134537216 181.8809143069901,121.9595301126144 178.1190856930099,121.9595301126144\" fill=\"#ffffff\"/><polygon points=\"178.49753450293778,110.08218323540771 181.50246549706222,110.08218323540771 181.2770956725029,102.06903391774247 178.7229043274971,102.06903391774247\" fill=\"#ffffff\"/><polygon points=\"178.97986198666666,94.00460044444418 181.02013801333334,94.00460044444418 180.86711731133332,88.5638643733331 179.13288268866668,88.5638643733331\" fill=\"#ffffff\"/><polygon points=\"179.2,83.08830759136693 180.8,83.08830759136693 180.68,79.39417837674821 179.32,79.39417837674821\" fill=\"#ffffff\"/><polygon points=\"179.2,75.67640673515595 180.8,75.67640673515595 180.68,72.67640673515595 179.32,72.67640673515595\" fill=\"#ffffff\"/><polygon points=\"179.2,69.07640673515596 180.8,69.07640673515596 180.68,66.07640673515596 179.32,66.07640673515596\" fill=\"#ffffff\"/><g transform=\"translate(262 168) scale(1.1)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><g transform=\"translate(224 104) scale(0.55)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#64748b\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#64748b\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><circle cx=\"196\" cy=\"128\" r=\"10\" fill=\"#ef4444\"/><path d=\"M186 128 Q196 120 206 128 M196 118 L196 138\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"212\" y1=\"122\" x2=\"230\" y2=\"122\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"128\" x2=\"232\" y2=\"128\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"216\" y1=\"134\" x2=\"234\" y2=\"134\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"М’яч викочується на дорогу з-поміж припаркованих автомобілів\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"60\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"60.0,220 300.0,220 187.0,60 173.0,60\" fill=\"#4b5563\"/><polygon points=\"175.2,220 184.8,220 184.08,194.4 175.92,194.4\" fill=\"#ffffff\"/><polygon points=\"176.7409152,168.63616 183.2590848,168.63616 182.77022208,151.2543744 177.22977792,151.2543744\" fill=\"#ffffff\"/><polygon points=\"177.7871596388352,133.76134537216 182.2128403611648,133.76134537216 181.8809143069901,121.9595301126144 178.1190856930099,121.9595301126144\" fill=\"#ffffff\"/><polygon points=\"178.49753450293778,110.08218323540771 181.50246549706222,110.08218323540771 181.2770956725029,102.06903391774247 178.7229043274971,102.06903391774247\" fill=\"#ffffff\"/><polygon points=\"178.97986198666666,94.00460044444418 181.02013801333334,94.00460044444418 180.86711731133332,88.5638643733331 179.13288268866668,88.5638643733331\" fill=\"#ffffff\"/><polygon points=\"179.2,83.08830759136693 180.8,83.08830759136693 180.68,79.39417837674821 179.32,79.39417837674821\" fill=\"#ffffff\"/><polygon points=\"179.2,75.67640673515595 180.8,75.67640673515595 180.68,72.67640673515595 179.32,72.67640673515595\" fill=\"#ffffff\"/><polygon points=\"179.2,69.07640673515596 180.8,69.07640673515596 180.68,66.07640673515596 179.32,66.07640673515596\" fill=\"#ffffff\"/><g transform=\"translate(262 168) scale(1.1)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><g transform=\"translate(224 104) scale(0.55)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#64748b\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#64748b\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><circle cx=\"196\" cy=\"128\" r=\"10\" fill=\"#ef4444\"/><path d=\"M186 128 Q196 120 206 128 M196 118 L196 138\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/><line x1=\"212\" y1=\"122\" x2=\"230\" y2=\"122\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"128\" x2=\"232\" y2=\"128\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"216\" y1=\"134\" x2=\"234\" y2=\"134\" stroke=\"#e5e7eb\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1577,25 +1880,30 @@ window.DGT_DATA = {
    "tag": "vulner",
    "q": {
     "en": "You ride past a school as the school day starts. What do you do?",
-    "es": "Pasas junto a un colegio a la hora de entrada. ¿Qué haces?"
+    "es": "Pasas junto a un colegio a la hora de entrada. ¿Qué haces?",
+    "uk": "Ви проїжджаєте повз школу, коли починаються уроки. Що ви робите?"
    },
    "o": [
     {
      "en": "Slow down and expect children to cross anywhere.",
-     "es": "Reduzco y espero niños cruzando por cualquier sitio."
+     "es": "Reduzco y espero niños cruzando por cualquier sitio.",
+     "uk": "Сповільнююся й чекаю, що діти переходитимуть будь-де."
     },
     {
      "en": "Keep your speed if no child is in sight.",
-     "es": "Mantengo la velocidad si no veo niños."
+     "es": "Mantengo la velocidad si no veo niños.",
+     "uk": "Не скидаю швидкість, якщо дітей не видно."
     },
     {
      "en": "Sound the horn to warn them.",
-     "es": "Toco el claxon para avisarles."
+     "es": "Toco el claxon para avisarles.",
+     "uk": "Сигналю, щоб їх попередити."
     }
    ],
    "why": {
     "en": "Children are small, quick and unpredictable.",
-    "es": "Los niños son pequeños, rápidos e imprevisibles."
+    "es": "Los niños son pequeños, rápidos e imprevisibles.",
+    "uk": "Діти маленькі, швидкі й непередбачувані."
    }
   },
   {
@@ -1603,25 +1911,30 @@ window.DGT_DATA = {
    "tag": "vulner",
    "q": {
     "en": "You overtake a cyclist. What side gap must you leave?",
-    "es": "Adelantas a un ciclista. ¿Qué separación lateral debes dejar?"
+    "es": "Adelantas a un ciclista. ¿Qué separación lateral debes dejar?",
+    "uk": "Ви обганяєте велосипедиста. Який бічний інтервал треба залишити?"
    },
    "o": [
     {
      "en": "At least 1.5 m.",
-     "es": "Al menos 1,5 m."
+     "es": "Al menos 1,5 m.",
+     "uk": "Щонайменше 1,5 м."
     },
     {
      "en": "At least 0.5 m.",
-     "es": "Al menos 0,5 m."
+     "es": "Al menos 0,5 m.",
+     "uk": "Щонайменше 0,5 м."
     },
     {
      "en": "At least 1 m in town.",
-     "es": "Al menos 1 m en poblado."
+     "es": "Al menos 1 m en poblado.",
+     "uk": "Щонайменше 1 м у місті."
     }
    ],
    "why": {
     "en": "Cyclists wobble, above all on climbs.",
-    "es": "Los ciclistas oscilan, sobre todo en las subidas."
+    "es": "Los ciclistas oscilan, sobre todo en las subidas.",
+    "uk": "Велосипедисти хитаються, особливо на підйомах."
    }
   },
   {
@@ -1629,25 +1942,30 @@ window.DGT_DATA = {
    "tag": "vulner",
    "q": {
     "en": "In town you ride behind a cyclist in your lane. What is the minimum distance?",
-    "es": "En poblado circulas detrás de un ciclista en tu carril. ¿Cuál es la distancia mínima?"
+    "es": "En poblado circulas detrás de un ciclista en tu carril. ¿Cuál es la distancia mínima?",
+    "uk": "У місті ви їдете за велосипедистом на своїй смузі. Яка мінімальна дистанція?"
    },
    "o": [
     {
      "en": "5 metres.",
-     "es": "5 metros."
+     "es": "5 metros.",
+     "uk": "5 метрів."
     },
     {
      "en": "1 metre.",
-     "es": "1 metro."
+     "es": "1 metro.",
+     "uk": "1 метр."
     },
     {
      "en": "There is none.",
-     "es": "No hay ninguna."
+     "es": "No hay ninguna.",
+     "uk": "Її немає."
     }
    ],
    "why": {
     "en": "Since 1 October 2026.",
-    "es": "Desde el 1 de octubre de 2026."
+    "es": "Desde el 1 de octubre de 2026.",
+    "uk": "З 1 жовтня 2026 року."
    }
   },
   {
@@ -1655,25 +1973,30 @@ window.DGT_DATA = {
    "tag": "vulner",
    "q": {
     "en": "You ride an electric moped. What should you bear in mind about pedestrians?",
-    "es": "Conduces un ciclomotor eléctrico. ¿Qué debes tener en cuenta con los peatones?"
+    "es": "Conduces un ciclomotor eléctrico. ¿Qué debes tener en cuenta con los peatones?",
+    "uk": "Ви їдете на електромопеді. Що слід пам’ятати про пішоходів?"
    },
    "o": [
     {
      "en": "They may not hear you coming.",
-     "es": "Pueden no oírte llegar."
+     "es": "Pueden no oírte llegar.",
+     "uk": "Вони можуть не почути, як ви наближаєтеся."
     },
     {
      "en": "They hear it like any other moped.",
-     "es": "Lo oyen como cualquier otro ciclomotor."
+     "es": "Lo oyen como cualquier otro ciclomotor.",
+     "uk": "Вони чують його, як будь-який інший мопед."
     },
     {
      "en": "Nothing different.",
-     "es": "Nada distinto."
+     "es": "Nada distinto.",
+     "uk": "Нічого особливого."
     }
    ],
    "why": {
     "en": "Almost silent: watch them and be ready to stop.",
-    "es": "Casi silencioso: vigílalos y prepárate para detenerte."
+    "es": "Casi silencioso: vigílalos y prepárate para detenerte.",
+    "uk": "Він майже безшумний: стежте за ними й будьте готові зупинитися."
    }
   },
   {
@@ -1681,25 +2004,30 @@ window.DGT_DATA = {
    "tag": "vulner",
    "q": {
     "en": "May you ride along the pavement or a bike lane to get past a jam?",
-    "es": "¿Puedes circular por la acera o por el carril bici para salir de un atasco?"
+    "es": "¿Puedes circular por la acera o por el carril bici para salir de un atasco?",
+    "uk": "Чи можна їхати тротуаром чи велодоріжкою, щоб об’їхати затор?"
    },
    "o": [
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Yes, at walking pace.",
-     "es": "Sí, al paso."
+     "es": "Sí, al paso.",
+     "uk": "Так, зі швидкістю пішохода."
     },
     {
      "en": "Yes, if they are empty.",
-     "es": "Sí, si están vacíos."
+     "es": "Sí, si están vacíos.",
+     "uk": "Так, якщо вони порожні."
     }
    ],
    "why": {
     "en": "They belong to pedestrians and cyclists.",
-    "es": "Son de peatones y ciclistas."
+    "es": "Son de peatones y ciclistas.",
+    "uk": "Вони належать пішоходам і велосипедистам."
    }
   },
   {
@@ -1707,25 +2035,30 @@ window.DGT_DATA = {
    "tag": "eco",
    "q": {
     "en": "Which way of riding uses the least fuel?",
-    "es": "¿Qué forma de conducir gasta menos combustible?"
+    "es": "¿Qué forma de conducir gasta menos combustible?",
+    "uk": "Яка манера їзди витрачає найменше пального?"
    },
    "o": [
     {
      "en": "A smooth throttle, a steady speed and anticipation.",
-     "es": "Gas suave, velocidad constante y anticipación."
+     "es": "Gas suave, velocidad constante y anticipación.",
+     "uk": "Плавний газ, рівна швидкість і передбачення."
     },
     {
      "en": "Accelerating hard to reach speed quickly.",
-     "es": "Acelerar fuerte para coger velocidad cuanto antes."
+     "es": "Acelerar fuerte para coger velocidad cuanto antes.",
+     "uk": "Різке прискорення, щоб швидко набрати швидкість."
     },
     {
      "en": "Braking late at every light.",
-     "es": "Frenar tarde en cada semáforo."
+     "es": "Frenar tarde en cada semáforo.",
+     "uk": "Пізнє гальмування на кожному світлофорі."
     }
    ],
    "why": {
     "en": "Every sharp acceleration and late braking wastes energy.",
-    "es": "Cada acelerón y cada frenazo tardío desperdician energía."
+    "es": "Cada acelerón y cada frenazo tardío desperdician energía.",
+    "uk": "Кожне різке прискорення й пізнє гальмування марнує енергію."
    }
   },
   {
@@ -1733,25 +2066,30 @@ window.DGT_DATA = {
    "tag": "eco",
    "q": {
     "en": "According to the course, when should you switch the engine off at a stop?",
-    "es": "Según el curso, ¿cuándo debes apagar el motor en una parada?"
+    "es": "Según el curso, ¿cuándo debes apagar el motor en una parada?",
+    "uk": "Коли, за курсом, слід вимикати двигун на зупинці?"
    },
    "o": [
     {
      "en": "When you will be stopped for more than about a minute.",
-     "es": "Cuando vayas a estar parado más de un minuto."
+     "es": "Cuando vayas a estar parado más de un minuto.",
+     "uk": "Коли стоятимете довше приблизно за хвилину."
     },
     {
      "en": "At every red light, even a few seconds.",
-     "es": "En cada semáforo en rojo, aunque sean segundos."
+     "es": "En cada semáforo en rojo, aunque sean segundos.",
+     "uk": "На кожному червоному, навіть на кілька секунд."
     },
     {
      "en": "Never: it uses more to start again.",
-     "es": "Nunca: se gasta más al volver a arrancar."
+     "es": "Nunca: se gasta más al volver a arrancar.",
+     "uk": "Ніколи: на запуск витрачається більше."
     }
    ],
    "why": {
     "en": "Idling uses fuel and pollutes for nothing.",
-    "es": "El ralentí gasta y contamina para nada."
+    "es": "El ralentí gasta y contamina para nada.",
+    "uk": "Холості оберти марно витрачають пальне й забруднюють."
    }
   },
   {
@@ -1759,29 +2097,35 @@ window.DGT_DATA = {
    "tag": "eco",
    "q": {
     "en": "The wait here will be several minutes. What do you do with the engine?",
-    "es": "La espera aquí será de varios minutos. ¿Qué haces con el motor?"
+    "es": "La espera aquí será de varios minutos. ¿Qué haces con el motor?",
+    "uk": "Чекати тут доведеться кілька хвилин. Що ви робите з двигуном?"
    },
    "o": [
     {
      "en": "Switch it off.",
-     "es": "Lo apago."
+     "es": "Lo apago.",
+     "uk": "Вимикаю його."
     },
     {
      "en": "Leave it idling.",
-     "es": "Lo dejo al ralentí."
+     "es": "Lo dejo al ralentí.",
+     "uk": "Залишаю на холостих."
     },
     {
      "en": "Rev it now and then to keep it warm.",
-     "es": "Lo acelero de vez en cuando para que no se enfríe."
+     "es": "Lo acelero de vez en cuando para que no se enfríe.",
+     "uk": "Час від часу газую, щоб він не охолов."
     }
    ],
    "why": {
     "en": "Less fuel, less noise, less smoke.",
-    "es": "Menos combustible, menos ruido, menos humo."
+    "es": "Menos combustible, menos ruido, menos humo.",
+    "uk": "Менше пального, менше шуму, менше диму."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"You are stopped at a closed level crossing; the wait will be several minutes\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"180\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"180\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"253.5\" y=\"70\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"250\" y=\"100\" width=\"110\" height=\"10\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"262\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"284\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"306\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"328\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"350\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><g transform=\"translate(256 50)\"><rect x=\"-24\" y=\"-4\" width=\"48\" height=\"8\" rx=\"2\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\" transform=\"rotate(30)\"/><rect x=\"-24\" y=\"-4\" width=\"48\" height=\"8\" rx=\"2\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\" transform=\"rotate(-30)\"/></g><g transform=\"translate(150 139.5) scale(1.35 1.35)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"70\" cy=\"168\" r=\"6\" fill=\"#94a3b8\" opacity=\"0.70\"/><circle cx=\"58\" cy=\"160\" r=\"8\" fill=\"#94a3b8\" opacity=\"0.55\"/><circle cx=\"44\" cy=\"150\" r=\"10\" fill=\"#94a3b8\" opacity=\"0.40\"/><circle cx=\"46\" cy=\"46\" r=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"46\" y1=\"46\" x2=\"46\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"46\" x2=\"58\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"80\" y=\"52\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">5 min</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Estás detenido ante un paso a nivel cerrado; la espera será de varios minutos\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"180\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"180\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"253.5\" y=\"70\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"250\" y=\"100\" width=\"110\" height=\"10\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"262\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"284\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"306\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"328\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"350\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><g transform=\"translate(256 50)\"><rect x=\"-24\" y=\"-4\" width=\"48\" height=\"8\" rx=\"2\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\" transform=\"rotate(30)\"/><rect x=\"-24\" y=\"-4\" width=\"48\" height=\"8\" rx=\"2\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\" transform=\"rotate(-30)\"/></g><g transform=\"translate(150 139.5) scale(1.35 1.35)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"70\" cy=\"168\" r=\"6\" fill=\"#94a3b8\" opacity=\"0.70\"/><circle cx=\"58\" cy=\"160\" r=\"8\" fill=\"#94a3b8\" opacity=\"0.55\"/><circle cx=\"44\" cy=\"150\" r=\"10\" fill=\"#94a3b8\" opacity=\"0.40\"/><circle cx=\"46\" cy=\"46\" r=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"46\" y1=\"46\" x2=\"46\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"46\" x2=\"58\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"80\" y=\"52\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">5 min</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Estás detenido ante un paso a nivel cerrado; la espera será de varios minutos\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"180\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"180\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"253.5\" y=\"70\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"250\" y=\"100\" width=\"110\" height=\"10\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"262\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"284\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"306\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"328\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"350\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><g transform=\"translate(256 50)\"><rect x=\"-24\" y=\"-4\" width=\"48\" height=\"8\" rx=\"2\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\" transform=\"rotate(30)\"/><rect x=\"-24\" y=\"-4\" width=\"48\" height=\"8\" rx=\"2\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\" transform=\"rotate(-30)\"/></g><g transform=\"translate(150 139.5) scale(1.35 1.35)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"70\" cy=\"168\" r=\"6\" fill=\"#94a3b8\" opacity=\"0.70\"/><circle cx=\"58\" cy=\"160\" r=\"8\" fill=\"#94a3b8\" opacity=\"0.55\"/><circle cx=\"44\" cy=\"150\" r=\"10\" fill=\"#94a3b8\" opacity=\"0.40\"/><circle cx=\"46\" cy=\"46\" r=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"46\" y1=\"46\" x2=\"46\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"46\" x2=\"58\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"80\" y=\"52\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">5 min</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ви стоїте перед закритим залізничним переїздом; чекати кілька хвилин\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"180\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"180\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"253.5\" y=\"70\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"250\" y=\"100\" width=\"110\" height=\"10\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.2\"/><rect x=\"262\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"284\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"306\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"328\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><rect x=\"350\" y=\"100\" width=\"11\" height=\"10\" rx=\"0\" fill=\"#b42318\"/><g transform=\"translate(256 50)\"><rect x=\"-24\" y=\"-4\" width=\"48\" height=\"8\" rx=\"2\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\" transform=\"rotate(30)\"/><rect x=\"-24\" y=\"-4\" width=\"48\" height=\"8\" rx=\"2\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\" transform=\"rotate(-30)\"/></g><g transform=\"translate(150 139.5) scale(1.35 1.35)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"70\" cy=\"168\" r=\"6\" fill=\"#94a3b8\" opacity=\"0.70\"/><circle cx=\"58\" cy=\"160\" r=\"8\" fill=\"#94a3b8\" opacity=\"0.55\"/><circle cx=\"44\" cy=\"150\" r=\"10\" fill=\"#94a3b8\" opacity=\"0.40\"/><circle cx=\"46\" cy=\"46\" r=\"24\" fill=\"#ffffff\" stroke=\"#1e293b\" stroke-width=\"3\"/><line x1=\"46\" y1=\"46\" x2=\"46\" y2=\"30\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"46\" x2=\"58\" y2=\"52\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"80\" y=\"52\" font-size=\"15\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">5 хв</text></svg>"
    }
   },
   {
@@ -1789,25 +2133,30 @@ window.DGT_DATA = {
    "tag": "eco",
    "q": {
     "en": "Under-inflated tyres…",
-    "es": "Los neumáticos con poca presión…"
+    "es": "Los neumáticos con poca presión…",
+    "uk": "Недокачані шини…"
    },
    "o": [
     {
      "en": "Use more fuel and wear out sooner.",
-     "es": "Gastan más combustible y se desgastan antes."
+     "es": "Gastan más combustible y se desgastan antes.",
+     "uk": "Витрачають більше пального й швидше зношуються."
     },
     {
      "en": "Save fuel.",
-     "es": "Ahorran combustible."
+     "es": "Ahorran combustible.",
+     "uk": "Заощаджують пальне."
     },
     {
      "en": "Make no difference.",
-     "es": "No influyen."
+     "es": "No influyen.",
+     "uk": "Ні на що не впливають."
     }
    ],
    "why": {
     "en": "And they make the moped less stable.",
-    "es": "Y hacen el ciclomotor menos estable."
+    "es": "Y hacen el ciclomotor menos estable.",
+    "uk": "І роблять мопед менш стійким."
    }
   },
   {
@@ -1815,29 +2164,35 @@ window.DGT_DATA = {
    "tag": "eco",
    "q": {
     "en": "Is it right to rev the engine like this while you wait?",
-    "es": "¿Es correcto acelerar así el motor mientras esperas?"
+    "es": "¿Es correcto acelerar así el motor mientras esperas?",
+    "uk": "Чи правильно так газувати, поки чекаєте?"
    },
    "o": [
     {
      "en": "No: it is needless noise and can be fined.",
-     "es": "No: es ruido innecesario y se puede sancionar."
+     "es": "No: es ruido innecesario y se puede sancionar.",
+     "uk": "Ні: це зайвий шум, за який можуть оштрафувати."
     },
     {
      "en": "Yes: it keeps the engine warm.",
-     "es": "Sí: mantiene caliente el motor."
+     "es": "Sí: mantiene caliente el motor.",
+     "uk": "Так: двигун не охолоне."
     },
     {
      "en": "Yes, while the light is red.",
-     "es": "Sí, mientras el semáforo está en rojo."
+     "es": "Sí, mientras el semáforo está en rojo.",
+     "uk": "Так, поки горить червоне."
     }
    ],
    "why": {
     "en": "Noise is pollution too, above all at night.",
-    "es": "El ruido también contamina, sobre todo de noche."
+    "es": "El ruido también contamina, sobre todo de noche.",
+    "uk": "Шум — теж забруднення, особливо вночі."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"At night in a residential street, a rider waits at a red light and revs the engine\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#0f172a\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#1f2937\"/><rect x=\"10\" y=\"96\" width=\"70\" height=\"90\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"20\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"20\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"20\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"40\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"40\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"40\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"90\" y=\"66\" width=\"60\" height=\"120\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"100\" y=\"80\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"100\" y=\"106\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"100\" y=\"132\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"100\" y=\"158\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"120\" y=\"80\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"120\" y=\"106\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"120\" y=\"132\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"120\" y=\"158\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"160\" y=\"106\" width=\"80\" height=\"80\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"170\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"170\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"190\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"190\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"210\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"210\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"250\" y=\"76\" width=\"60\" height=\"110\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"260\" y=\"90\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"260\" y=\"116\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"260\" y=\"142\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"280\" y=\"90\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"280\" y=\"116\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"280\" y=\"142\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><circle cx=\"320\" cy=\"30\" r=\"13\" fill=\"#e5e7eb\"/><circle cx=\"326\" cy=\"26\" r=\"12\" fill=\"#0f172a\"/><g transform=\"translate(180 145.5) scale(1.35 1.35)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#e2e8f0\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#e2e8f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#e2e8f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#e2e8f0\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#e2e8f0\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#e2e8f0\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#e2e8f0\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><path d=\"M101.8 142 A14 14 0 0 0 101.8 170\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.95\"/><path d=\"M98.2 130 A26 26 0 0 0 98.2 182\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.70\"/><path d=\"M94.6 118 A38 38 0 0 0 94.6 194\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.45\"/><rect x=\"331.5\" y=\"100\" width=\"5\" height=\"86\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"324\" y=\"70\" width=\"20\" height=\"52\" rx=\"4\" fill=\"#111827\"/><circle cx=\"334\" cy=\"84\" r=\"6\" fill=\"#ef4444\"/><circle cx=\"334\" cy=\"106\" r=\"6\" fill=\"#374151\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"De noche en una calle residencial, un conductor espera en rojo y acelera el motor en vacío\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#0f172a\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#1f2937\"/><rect x=\"10\" y=\"96\" width=\"70\" height=\"90\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"20\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"20\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"20\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"40\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"40\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"40\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"90\" y=\"66\" width=\"60\" height=\"120\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"100\" y=\"80\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"100\" y=\"106\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"100\" y=\"132\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"100\" y=\"158\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"120\" y=\"80\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"120\" y=\"106\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"120\" y=\"132\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"120\" y=\"158\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"160\" y=\"106\" width=\"80\" height=\"80\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"170\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"170\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"190\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"190\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"210\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"210\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"250\" y=\"76\" width=\"60\" height=\"110\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"260\" y=\"90\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"260\" y=\"116\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"260\" y=\"142\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"280\" y=\"90\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"280\" y=\"116\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"280\" y=\"142\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><circle cx=\"320\" cy=\"30\" r=\"13\" fill=\"#e5e7eb\"/><circle cx=\"326\" cy=\"26\" r=\"12\" fill=\"#0f172a\"/><g transform=\"translate(180 145.5) scale(1.35 1.35)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#e2e8f0\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#e2e8f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#e2e8f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#e2e8f0\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#e2e8f0\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#e2e8f0\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#e2e8f0\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><path d=\"M101.8 142 A14 14 0 0 0 101.8 170\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.95\"/><path d=\"M98.2 130 A26 26 0 0 0 98.2 182\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.70\"/><path d=\"M94.6 118 A38 38 0 0 0 94.6 194\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.45\"/><rect x=\"331.5\" y=\"100\" width=\"5\" height=\"86\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"324\" y=\"70\" width=\"20\" height=\"52\" rx=\"4\" fill=\"#111827\"/><circle cx=\"334\" cy=\"84\" r=\"6\" fill=\"#ef4444\"/><circle cx=\"334\" cy=\"106\" r=\"6\" fill=\"#374151\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"De noche en una calle residencial, un conductor espera en rojo y acelera el motor en vacío\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#0f172a\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#1f2937\"/><rect x=\"10\" y=\"96\" width=\"70\" height=\"90\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"20\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"20\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"20\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"40\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"40\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"40\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"90\" y=\"66\" width=\"60\" height=\"120\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"100\" y=\"80\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"100\" y=\"106\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"100\" y=\"132\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"100\" y=\"158\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"120\" y=\"80\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"120\" y=\"106\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"120\" y=\"132\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"120\" y=\"158\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"160\" y=\"106\" width=\"80\" height=\"80\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"170\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"170\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"190\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"190\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"210\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"210\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"250\" y=\"76\" width=\"60\" height=\"110\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"260\" y=\"90\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"260\" y=\"116\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"260\" y=\"142\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"280\" y=\"90\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"280\" y=\"116\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"280\" y=\"142\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><circle cx=\"320\" cy=\"30\" r=\"13\" fill=\"#e5e7eb\"/><circle cx=\"326\" cy=\"26\" r=\"12\" fill=\"#0f172a\"/><g transform=\"translate(180 145.5) scale(1.35 1.35)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#e2e8f0\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#e2e8f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#e2e8f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#e2e8f0\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#e2e8f0\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#e2e8f0\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#e2e8f0\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><path d=\"M101.8 142 A14 14 0 0 0 101.8 170\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.95\"/><path d=\"M98.2 130 A26 26 0 0 0 98.2 182\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.70\"/><path d=\"M94.6 118 A38 38 0 0 0 94.6 194\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.45\"/><rect x=\"331.5\" y=\"100\" width=\"5\" height=\"86\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"324\" y=\"70\" width=\"20\" height=\"52\" rx=\"4\" fill=\"#111827\"/><circle cx=\"334\" cy=\"84\" r=\"6\" fill=\"#ef4444\"/><circle cx=\"334\" cy=\"106\" r=\"6\" fill=\"#374151\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Уночі на житловій вулиці водій чекає на червоне й газує\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#0f172a\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#1f2937\"/><rect x=\"10\" y=\"96\" width=\"70\" height=\"90\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"20\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"20\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"20\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"40\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"40\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"40\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"110\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"136\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"60\" y=\"162\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"90\" y=\"66\" width=\"60\" height=\"120\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"100\" y=\"80\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"100\" y=\"106\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"100\" y=\"132\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"100\" y=\"158\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"120\" y=\"80\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"120\" y=\"106\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"120\" y=\"132\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"120\" y=\"158\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"160\" y=\"106\" width=\"80\" height=\"80\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"170\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"170\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"190\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"190\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"210\" y=\"120\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"210\" y=\"146\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"250\" y=\"76\" width=\"60\" height=\"110\" rx=\"0\" fill=\"#1e293b\"/><rect x=\"260\" y=\"90\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"260\" y=\"116\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"260\" y=\"142\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"280\" y=\"90\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><rect x=\"280\" y=\"116\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#334155\"/><rect x=\"280\" y=\"142\" width=\"9\" height=\"12\" rx=\"0\" fill=\"#fde68a\"/><circle cx=\"320\" cy=\"30\" r=\"13\" fill=\"#e5e7eb\"/><circle cx=\"326\" cy=\"26\" r=\"12\" fill=\"#0f172a\"/><g transform=\"translate(180 145.5) scale(1.35 1.35)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#e2e8f0\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#e2e8f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#e2e8f0\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#e2e8f0\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#e2e8f0\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#e2e8f0\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#e2e8f0\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#e2e8f0\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><path d=\"M101.8 142 A14 14 0 0 0 101.8 170\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.95\"/><path d=\"M98.2 130 A26 26 0 0 0 98.2 182\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.70\"/><path d=\"M94.6 118 A38 38 0 0 0 94.6 194\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" opacity=\"0.45\"/><rect x=\"331.5\" y=\"100\" width=\"5\" height=\"86\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"324\" y=\"70\" width=\"20\" height=\"52\" rx=\"4\" fill=\"#111827\"/><circle cx=\"334\" cy=\"84\" r=\"6\" fill=\"#ef4444\"/><circle cx=\"334\" cy=\"106\" r=\"6\" fill=\"#374151\"/></svg>"
    }
   },
   {
@@ -1845,25 +2200,30 @@ window.DGT_DATA = {
    "tag": "eco",
    "q": {
     "en": "A friend takes the silencer off his moped so it sounds louder. That is…",
-    "es": "Un amigo quita el silenciador a su ciclomotor para que suene más. Eso está…"
+    "es": "Un amigo quita el silenciador a su ciclomotor para que suene más. Eso está…",
+    "uk": "Друг зняв глушник зі свого мопеда, щоб той звучав гучніше. Це…"
    },
    "o": [
     {
      "en": "Prohibited on every road.",
-     "es": "Prohibido en todas las vías."
+     "es": "Prohibido en todas las vías.",
+     "uk": "Заборонено на всіх дорогах."
     },
     {
      "en": "Allowed out of town.",
-     "es": "Permitido fuera de poblado."
+     "es": "Permitido fuera de poblado.",
+     "uk": "Дозволено за містом."
     },
     {
      "en": "Allowed if the moped passed its ITV.",
-     "es": "Permitido si el ciclomotor pasó la ITV."
+     "es": "Permitido si el ciclomotor pasó la ITV.",
+     "uk": "Дозволено, якщо мопед пройшов ITV."
     }
    ],
    "why": {
     "en": "An open exhaust (escape libre) is prohibited: RGC art. 7.",
-    "es": "El escape libre está prohibido: art. 7 del RGC."
+    "es": "El escape libre está prohibido: art. 7 del RGC.",
+    "uk": "Прямотік (escape libre) заборонено: RGC ст. 7."
    }
   },
   {
@@ -1871,25 +2231,30 @@ window.DGT_DATA = {
    "tag": "eco",
    "q": {
     "en": "When may you use the horn in town?",
-    "es": "¿Cuándo puedes usar el claxon en poblado?"
+    "es": "¿Cuándo puedes usar el claxon en poblado?",
+    "uk": "Коли в місті можна користуватися звуковим сигналом?"
    },
    "o": [
     {
      "en": "Only to avoid an accident.",
-     "es": "Solo para evitar un accidente."
+     "es": "Solo para evitar un accidente.",
+     "uk": "Лише щоб уникнути аварії."
     },
     {
      "en": "To greet someone you know.",
-     "es": "Para saludar a un conocido."
+     "es": "Para saludar a un conocido.",
+     "uk": "Щоб привітати знайомого."
     },
     {
      "en": "To hurry the car in front at a green light.",
-     "es": "Para meter prisa al coche de delante en un verde."
+     "es": "Para meter prisa al coche de delante en un verde.",
+     "uk": "Щоб поквапити автомобіль попереду на зеленому."
     }
    ],
    "why": {
     "en": "Out of town, also to warn a driver that you are about to overtake.",
-    "es": "Fuera de poblado, también para avisar a un conductor de que vas a adelantarlo."
+    "es": "Fuera de poblado, también para avisar a un conductor de que vas a adelantarlo.",
+    "uk": "За містом — також щоб попередити водія, що ви збираєтеся обганяти."
    }
   },
   {
@@ -1897,25 +2262,30 @@ window.DGT_DATA = {
    "tag": "eco",
    "q": {
     "en": "An empty top case and a big screen you don’t need…",
-    "es": "Un baúl vacío y una cúpula grande que no necesitas…"
+    "es": "Un baúl vacío y una cúpula grande que no necesitas…",
+    "uk": "Порожній кофр і великий вітровий щиток, що вам не потрібен…"
    },
    "o": [
     {
      "en": "Increase fuel use.",
-     "es": "Aumentan el consumo."
+     "es": "Aumentan el consumo.",
+     "uk": "Збільшують витрату пального."
     },
     {
      "en": "Reduce fuel use.",
-     "es": "Reducen el consumo."
+     "es": "Reducen el consumo.",
+     "uk": "Зменшують витрату пального."
     },
     {
      "en": "Make no difference.",
-     "es": "No influyen."
+     "es": "No influyen.",
+     "uk": "Ні на що не впливають."
     }
    ],
    "why": {
     "en": "Weight and air resistance cost energy.",
-    "es": "El peso y la resistencia del aire cuestan energía."
+    "es": "El peso y la resistencia del aire cuestan energía.",
+    "uk": "Вага й опір повітря коштують енергії."
    }
   },
   {
@@ -1923,29 +2293,35 @@ window.DGT_DATA = {
    "tag": "gear",
    "q": {
     "en": "Which of these helmets protects your face and chin best?",
-    "es": "¿Cuál de estos cascos protege mejor la cara y la barbilla?"
+    "es": "¿Cuál de estos cascos protege mejor la cara y la barbilla?",
+    "uk": "Який із цих шоломів найкраще захищає обличчя й підборіддя?"
    },
    "o": [
     {
      "en": "1.",
-     "es": "El 1."
+     "es": "El 1.",
+     "uk": "1."
     },
     {
      "en": "2.",
-     "es": "El 2."
+     "es": "El 2.",
+     "uk": "2."
     },
     {
      "en": "3.",
-     "es": "El 3."
+     "es": "El 3.",
+     "uk": "3."
     }
    ],
    "why": {
     "en": "The full-face helmet; a modular protects like one only with the chin bar closed.",
-    "es": "El integral; el modular solo protege igual con la mentonera cerrada."
+    "es": "El integral; el modular solo protege igual con la mentonera cerrada.",
+    "uk": "Інтегральний; модульний захищає так само, лише коли підборідна частина закрита."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Three helmets: 1 full-face, 2 open-face, 3 modular with the chin bar up\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><g transform=\"translate(62 92)\"><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -2 L44 30 Q42 38 32 38 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M10 -24 Q30 -26 47 -20 L46 4 L12 4 Q6 -10 10 -24 Z\" fill=\"#1e3a5f\"/><path d=\"M14 -20 L30 -21\" stroke=\"#93c5fd\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></g><circle cx=\"62\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"62\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(180 92)\"><path d=\"M18 -8 L40 -8 Q44 4 50 9 Q44 13 42 17 Q47 26 38 34 L10 36 Q12 12 18 -8 Z\" fill=\"#f1c9a5\"/><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -8 L18 -8 Q10 12 8 36 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M14 -20 Q34 -22 54 -14 L54 -6 L16 -8 Z\" fill=\"#bfdbfe\" opacity=\"0.7\"/></g><circle cx=\"180\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(298 92)\"><path d=\"M18 -8 L40 -8 Q44 4 50 9 Q44 13 42 17 Q47 26 38 34 L10 36 Q12 12 18 -8 Z\" fill=\"#f1c9a5\"/><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -8 L18 -8 Q10 12 8 36 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M-6 -44 Q30 -66 56 -40 L50 -32 Q28 -52 0 -36 Z\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"-4\" cy=\"2\" r=\"5\" fill=\"#fff\"/></g><circle cx=\"298\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"298\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tres cascos: 1 integral, 2 abierto, 3 modular con la mentonera levantada\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><g transform=\"translate(62 92)\"><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -2 L44 30 Q42 38 32 38 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M10 -24 Q30 -26 47 -20 L46 4 L12 4 Q6 -10 10 -24 Z\" fill=\"#1e3a5f\"/><path d=\"M14 -20 L30 -21\" stroke=\"#93c5fd\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></g><circle cx=\"62\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"62\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(180 92)\"><path d=\"M18 -8 L40 -8 Q44 4 50 9 Q44 13 42 17 Q47 26 38 34 L10 36 Q12 12 18 -8 Z\" fill=\"#f1c9a5\"/><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -8 L18 -8 Q10 12 8 36 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M14 -20 Q34 -22 54 -14 L54 -6 L16 -8 Z\" fill=\"#bfdbfe\" opacity=\"0.7\"/></g><circle cx=\"180\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(298 92)\"><path d=\"M18 -8 L40 -8 Q44 4 50 9 Q44 13 42 17 Q47 26 38 34 L10 36 Q12 12 18 -8 Z\" fill=\"#f1c9a5\"/><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -8 L18 -8 Q10 12 8 36 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M-6 -44 Q30 -66 56 -40 L50 -32 Q28 -52 0 -36 Z\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"-4\" cy=\"2\" r=\"5\" fill=\"#fff\"/></g><circle cx=\"298\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"298\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tres cascos: 1 integral, 2 abierto, 3 modular con la mentonera levantada\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><g transform=\"translate(62 92)\"><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -2 L44 30 Q42 38 32 38 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M10 -24 Q30 -26 47 -20 L46 4 L12 4 Q6 -10 10 -24 Z\" fill=\"#1e3a5f\"/><path d=\"M14 -20 L30 -21\" stroke=\"#93c5fd\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></g><circle cx=\"62\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"62\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(180 92)\"><path d=\"M18 -8 L40 -8 Q44 4 50 9 Q44 13 42 17 Q47 26 38 34 L10 36 Q12 12 18 -8 Z\" fill=\"#f1c9a5\"/><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -8 L18 -8 Q10 12 8 36 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M14 -20 Q34 -22 54 -14 L54 -6 L16 -8 Z\" fill=\"#bfdbfe\" opacity=\"0.7\"/></g><circle cx=\"180\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(298 92)\"><path d=\"M18 -8 L40 -8 Q44 4 50 9 Q44 13 42 17 Q47 26 38 34 L10 36 Q12 12 18 -8 Z\" fill=\"#f1c9a5\"/><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -8 L18 -8 Q10 12 8 36 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M-6 -44 Q30 -66 56 -40 L50 -32 Q28 -52 0 -36 Z\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"-4\" cy=\"2\" r=\"5\" fill=\"#fff\"/></g><circle cx=\"298\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"298\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Три шоломи: 1 інтегральний, 2 відкритий, 3 модульний з піднятою підборідною частиною\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><g transform=\"translate(62 92)\"><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -2 L44 30 Q42 38 32 38 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M10 -24 Q30 -26 47 -20 L46 4 L12 4 Q6 -10 10 -24 Z\" fill=\"#1e3a5f\"/><path d=\"M14 -20 L30 -21\" stroke=\"#93c5fd\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></g><circle cx=\"62\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"62\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(180 92)\"><path d=\"M18 -8 L40 -8 Q44 4 50 9 Q44 13 42 17 Q47 26 38 34 L10 36 Q12 12 18 -8 Z\" fill=\"#f1c9a5\"/><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -8 L18 -8 Q10 12 8 36 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M14 -20 Q34 -22 54 -14 L54 -6 L16 -8 Z\" fill=\"#bfdbfe\" opacity=\"0.7\"/></g><circle cx=\"180\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(298 92)\"><path d=\"M18 -8 L40 -8 Q44 4 50 9 Q44 13 42 17 Q47 26 38 34 L10 36 Q12 12 18 -8 Z\" fill=\"#f1c9a5\"/><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -8 L18 -8 Q10 12 8 36 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M-6 -44 Q30 -66 56 -40 L50 -32 Q28 -52 0 -36 Z\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"-4\" cy=\"2\" r=\"5\" fill=\"#fff\"/></g><circle cx=\"298\" cy=\"182\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"298\" y=\"186.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
    }
   },
   {
@@ -1953,25 +2329,30 @@ window.DGT_DATA = {
    "tag": "gear",
    "q": {
     "en": "How do you ride with a modular helmet?",
-    "es": "¿Cómo circulas con un casco modular?"
+    "es": "¿Cómo circulas con un casco modular?",
+    "uk": "Як їздити в модульному шоломі?"
    },
    "o": [
     {
      "en": "With the chin bar closed and locked.",
-     "es": "Con la mentonera cerrada y bloqueada."
+     "es": "Con la mentonera cerrada y bloqueada.",
+     "uk": "З закритою й зафіксованою підборідною частиною."
     },
     {
      "en": "With the chin bar up, to breathe better.",
-     "es": "Con la mentonera levantada, para respirar mejor."
+     "es": "Con la mentonera levantada, para respirar mejor.",
+     "uk": "З піднятою підборідною частиною, щоб легше дихалося."
     },
     {
      "en": "Either way.",
-     "es": "De cualquier forma."
+     "es": "De cualquier forma.",
+     "uk": "Будь-як."
     }
    ],
    "why": {
     "en": "Open, it leaves your face and chin bare.",
-    "es": "Abierta, deja la cara y la barbilla al aire."
+    "es": "Abierta, deja la cara y la barbilla al aire.",
+    "uk": "Відкритий він залишає обличчя й підборіддя незахищеними."
    }
   },
   {
@@ -1979,29 +2360,35 @@ window.DGT_DATA = {
    "tag": "gear",
    "q": {
     "en": "Your helmet hit the ground hard, but you see no damage. What do you do?",
-    "es": "Tu casco ha golpeado fuerte contra el suelo, pero no ves daños. ¿Qué haces?"
+    "es": "Tu casco ha golpeado fuerte contra el suelo, pero no ves daños. ¿Qué haces?",
+    "uk": "Ваш шолом сильно вдарився об землю, але пошкоджень не видно. Що ви робите?"
    },
    "o": [
     {
      "en": "Replace it.",
-     "es": "Lo cambio."
+     "es": "Lo cambio.",
+     "uk": "Замінюю його."
     },
     {
      "en": "Keep using it: there is no damage.",
-     "es": "Lo sigo usando: no tiene daños."
+     "es": "Lo sigo usando: no tiene daños.",
+     "uk": "Далі ним користуюся: пошкоджень немає."
     },
     {
      "en": "Paint over the scratches.",
-     "es": "Pinto los arañazos."
+     "es": "Pinto los arañazos.",
+     "uk": "Зафарбовую подряпини."
     }
    ],
    "why": {
     "en": "The inner shell may be crushed and no longer absorb a blow.",
-    "es": "El interior puede estar aplastado y ya no absorber un golpe."
+    "es": "El interior puede estar aplastado y ya no absorber un golpe.",
+    "uk": "Внутрішня оболонка може бути зім’ята й уже не поглинатиме удару."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Your helmet has hit the ground hard in a fall\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"170\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"170\" width=\"360\" height=\"50\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(180 126) rotate(12) scale(1.15)\"><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -2 L44 30 Q42 38 32 38 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M10 -24 Q30 -26 47 -20 L46 4 L12 4 Q6 -10 10 -24 Z\" fill=\"#1e3a5f\"/><path d=\"M14 -20 L30 -21\" stroke=\"#93c5fd\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M-14 -44 L-8 -32 L-16 -22 L-8 -10 L-14 0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M-8 -32 L2 -30\" stroke=\"#fff\" stroke-width=\"2\"/></g><line x1=\"112\" y1=\"150\" x2=\"96\" y2=\"136\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"168\" x2=\"90\" y2=\"168\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"150\" x2=\"264\" y2=\"136\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"168\" x2=\"270\" y2=\"168\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu casco ha golpeado fuerte contra el suelo en una caída\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"170\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"170\" width=\"360\" height=\"50\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(180 126) rotate(12) scale(1.15)\"><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -2 L44 30 Q42 38 32 38 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M10 -24 Q30 -26 47 -20 L46 4 L12 4 Q6 -10 10 -24 Z\" fill=\"#1e3a5f\"/><path d=\"M14 -20 L30 -21\" stroke=\"#93c5fd\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M-14 -44 L-8 -32 L-16 -22 L-8 -10 L-14 0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M-8 -32 L2 -30\" stroke=\"#fff\" stroke-width=\"2\"/></g><line x1=\"112\" y1=\"150\" x2=\"96\" y2=\"136\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"168\" x2=\"90\" y2=\"168\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"150\" x2=\"264\" y2=\"136\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"168\" x2=\"270\" y2=\"168\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu casco ha golpeado fuerte contra el suelo en una caída\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"170\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"170\" width=\"360\" height=\"50\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(180 126) rotate(12) scale(1.15)\"><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -2 L44 30 Q42 38 32 38 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M10 -24 Q30 -26 47 -20 L46 4 L12 4 Q6 -10 10 -24 Z\" fill=\"#1e3a5f\"/><path d=\"M14 -20 L30 -21\" stroke=\"#93c5fd\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M-14 -44 L-8 -32 L-16 -22 L-8 -10 L-14 0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M-8 -32 L2 -30\" stroke=\"#fff\" stroke-width=\"2\"/></g><line x1=\"112\" y1=\"150\" x2=\"96\" y2=\"136\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"168\" x2=\"90\" y2=\"168\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"150\" x2=\"264\" y2=\"136\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"168\" x2=\"270\" y2=\"168\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ваш шолом сильно вдарився об землю під час падіння\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"170\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"170\" width=\"360\" height=\"50\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(180 126) rotate(12) scale(1.15)\"><path d=\"M-42 26 C-54 -12 -36 -46 4 -46 C36 -46 50 -24 48 -2 L44 30 Q42 38 32 38 L-34 36 Q-42 34 -42 26 Z\" fill=\"#12355b\"/><path d=\"M10 -24 Q30 -26 47 -20 L46 4 L12 4 Q6 -10 10 -24 Z\" fill=\"#1e3a5f\"/><path d=\"M14 -20 L30 -21\" stroke=\"#93c5fd\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M-14 -44 L-8 -32 L-16 -22 L-8 -10 L-14 0\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M-8 -32 L2 -30\" stroke=\"#fff\" stroke-width=\"2\"/></g><line x1=\"112\" y1=\"150\" x2=\"96\" y2=\"136\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"168\" x2=\"90\" y2=\"168\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"150\" x2=\"264\" y2=\"136\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"248\" y1=\"168\" x2=\"270\" y2=\"168\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
    }
   },
   {
@@ -2009,25 +2396,30 @@ window.DGT_DATA = {
    "tag": "gear",
    "q": {
     "en": "How should a helmet fit?",
-    "es": "¿Cómo debe quedar un casco?"
+    "es": "¿Cómo debe quedar un casco?",
+    "uk": "Як має сидіти шолом?"
    },
    "o": [
     {
      "en": "Snug: it must not move when you shake your head.",
-     "es": "Ajustado: no debe moverse al sacudir la cabeza."
+     "es": "Ajustado: no debe moverse al sacudir la cabeza.",
+     "uk": "Щільно: він не повинен рухатися, коли ви хитаєте головою."
     },
     {
      "en": "Loose, for comfort.",
-     "es": "Holgado, para ir cómodo."
+     "es": "Holgado, para ir cómodo.",
+     "uk": "Вільно, для зручності."
     },
     {
      "en": "One size bigger, for winter.",
-     "es": "Una talla más, para el invierno."
+     "es": "Una talla más, para el invierno.",
+     "uk": "На розмір більший, на зиму."
     }
    ],
    "why": {
     "en": "And with the strap fastened and tight.",
-    "es": "Y con la correa abrochada y ajustada."
+    "es": "Y con la correa abrochada y ajustada.",
+    "uk": "І з застебнутим, затягнутим ремінцем."
    }
   },
   {
@@ -2035,25 +2427,30 @@ window.DGT_DATA = {
    "tag": "gear",
    "q": {
     "en": "How do you know a helmet is approved?",
-    "es": "¿Cómo sabes que un casco está homologado?"
+    "es": "¿Cómo sabes que un casco está homologado?",
+    "uk": "Як дізнатися, що шолом затверджений?"
    },
    "o": [
     {
      "en": "By its UNECE R22 label.",
-     "es": "Por su etiqueta UNECE R22."
+     "es": "Por su etiqueta UNECE R22.",
+     "uk": "За етикеткою UNECE R22."
     },
     {
      "en": "By its price.",
-     "es": "Por su precio."
+     "es": "Por su precio.",
+     "uk": "За ціною."
     },
     {
      "en": "By its colour.",
-     "es": "Por su color."
+     "es": "Por su color.",
+     "uk": "За кольором."
     }
    ],
    "why": {
     "en": "Without approval it doesn’t count as a helmet.",
-    "es": "Sin homologación no vale como casco."
+    "es": "Sin homologación no vale como casco.",
+    "uk": "Без затвердження він не вважається шоломом."
    }
   },
   {
@@ -2061,29 +2458,35 @@ window.DGT_DATA = {
    "tag": "gear",
    "q": {
     "en": "Which of these riders will drivers see first at night?",
-    "es": "¿A cuál de estos conductores verán antes de noche?"
+    "es": "¿A cuál de estos conductores verán antes de noche?",
+    "uk": "Кого з цих водіїв інші помітять першим уночі?"
    },
    "o": [
     {
      "en": "2.",
-     "es": "Al 2."
+     "es": "Al 2.",
+     "uk": "2."
     },
     {
      "en": "1.",
-     "es": "Al 1."
+     "es": "Al 1.",
+     "uk": "1."
     },
     {
      "en": "Both the same, as their lights are on.",
-     "es": "A los dos igual, porque llevan la luz encendida."
+     "es": "A los dos igual, porque llevan la luz encendida.",
+     "uk": "Обох однаково, бо в них увімкнене світло."
     }
    ],
    "why": {
     "en": "Bright and reflective clothing makes you visible from far away.",
-    "es": "La ropa viva y reflectante te hace visible desde lejos."
+    "es": "La ropa viva y reflectante te hace visible desde lejos.",
+    "uk": "Яскравий і світловідбивний одяг робить вас помітним здалеку."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Two riders at night: 1 in dark clothes, 2 in a reflective vest\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"176\" rx=\"0\" fill=\"#0f172a\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#1f2937\"/><path d=\"M150 124 L196 146 L196 172 Z\" fill=\"#fde68a\" opacity=\"0.35\"/><g transform=\"translate(100 141.5) scale(1.15 1.15)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#1e293b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#334155\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#1e293b\"/><path d=\"M30 -26 L38 18\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#334155\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#334155\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#334155\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#334155\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"100\" cy=\"200\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"204.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><path d=\"M312 124 L358 146 L358 172 Z\" fill=\"#fde68a\" opacity=\"0.35\"/><g transform=\"translate(262 141.5) scale(1.15 1.15)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#1e293b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#334155\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#1e293b\"/><path d=\"M30 -26 L38 18\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#334155\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#334155\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#334155\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#334155\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><line x1=\"243.6\" y1=\"127.7\" x2=\"248.2\" y2=\"95.5\" stroke=\"#d9f99d\" stroke-width=\"14.95\" stroke-linecap=\"round\"/><line x1=\"237.6\" y1=\"116.2\" x2=\"253.6\" y2=\"115.2\" stroke=\"#e5e7eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"237.6\" y1=\"104.7\" x2=\"253.6\" y2=\"103.7\" stroke=\"#e5e7eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"262\" cy=\"200\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"262\" y=\"204.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Dos conductores de noche: 1 con ropa oscura, 2 con chaleco reflectante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"176\" rx=\"0\" fill=\"#0f172a\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#1f2937\"/><path d=\"M150 124 L196 146 L196 172 Z\" fill=\"#fde68a\" opacity=\"0.35\"/><g transform=\"translate(100 141.5) scale(1.15 1.15)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#1e293b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#334155\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#1e293b\"/><path d=\"M30 -26 L38 18\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#334155\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#334155\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#334155\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#334155\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"100\" cy=\"200\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"204.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><path d=\"M312 124 L358 146 L358 172 Z\" fill=\"#fde68a\" opacity=\"0.35\"/><g transform=\"translate(262 141.5) scale(1.15 1.15)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#1e293b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#334155\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#1e293b\"/><path d=\"M30 -26 L38 18\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#334155\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#334155\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#334155\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#334155\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><line x1=\"243.6\" y1=\"127.7\" x2=\"248.2\" y2=\"95.5\" stroke=\"#d9f99d\" stroke-width=\"14.95\" stroke-linecap=\"round\"/><line x1=\"237.6\" y1=\"116.2\" x2=\"253.6\" y2=\"115.2\" stroke=\"#e5e7eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"237.6\" y1=\"104.7\" x2=\"253.6\" y2=\"103.7\" stroke=\"#e5e7eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"262\" cy=\"200\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"262\" y=\"204.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Dos conductores de noche: 1 con ropa oscura, 2 con chaleco reflectante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"176\" rx=\"0\" fill=\"#0f172a\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#1f2937\"/><path d=\"M150 124 L196 146 L196 172 Z\" fill=\"#fde68a\" opacity=\"0.35\"/><g transform=\"translate(100 141.5) scale(1.15 1.15)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#1e293b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#334155\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#1e293b\"/><path d=\"M30 -26 L38 18\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#334155\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#334155\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#334155\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#334155\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"100\" cy=\"200\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"204.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><path d=\"M312 124 L358 146 L358 172 Z\" fill=\"#fde68a\" opacity=\"0.35\"/><g transform=\"translate(262 141.5) scale(1.15 1.15)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#1e293b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#334155\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#1e293b\"/><path d=\"M30 -26 L38 18\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#334155\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#334155\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#334155\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#334155\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><line x1=\"243.6\" y1=\"127.7\" x2=\"248.2\" y2=\"95.5\" stroke=\"#d9f99d\" stroke-width=\"14.95\" stroke-linecap=\"round\"/><line x1=\"237.6\" y1=\"116.2\" x2=\"253.6\" y2=\"115.2\" stroke=\"#e5e7eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"237.6\" y1=\"104.7\" x2=\"253.6\" y2=\"103.7\" stroke=\"#e5e7eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"262\" cy=\"200\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"262\" y=\"204.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Двоє водіїв уночі: 1 у темному одязі, 2 у світловідбивному жилеті\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"176\" rx=\"0\" fill=\"#0f172a\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#1f2937\"/><path d=\"M150 124 L196 146 L196 172 Z\" fill=\"#fde68a\" opacity=\"0.35\"/><g transform=\"translate(100 141.5) scale(1.15 1.15)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#1e293b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#334155\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#1e293b\"/><path d=\"M30 -26 L38 18\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#334155\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#334155\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#334155\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#334155\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"100\" cy=\"200\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"100\" y=\"204.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><path d=\"M312 124 L358 146 L358 172 Z\" fill=\"#fde68a\" opacity=\"0.35\"/><g transform=\"translate(262 141.5) scale(1.15 1.15)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#1e293b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#334155\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#1e293b\"/><path d=\"M30 -26 L38 18\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#334155\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#334155\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#334155\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#334155\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#334155\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><line x1=\"243.6\" y1=\"127.7\" x2=\"248.2\" y2=\"95.5\" stroke=\"#d9f99d\" stroke-width=\"14.95\" stroke-linecap=\"round\"/><line x1=\"237.6\" y1=\"116.2\" x2=\"253.6\" y2=\"115.2\" stroke=\"#e5e7eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"237.6\" y1=\"104.7\" x2=\"253.6\" y2=\"103.7\" stroke=\"#e5e7eb\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"262\" cy=\"200\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"262\" y=\"204.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
    }
   },
   {
@@ -2091,25 +2494,30 @@ window.DGT_DATA = {
    "tag": "gear",
    "q": {
     "en": "When may you use a dark-tinted visor?",
-    "es": "¿Cuándo puedes usar una pantalla oscura?"
+    "es": "¿Cuándo puedes usar una pantalla oscura?",
+    "uk": "Коли можна користуватися тонованим візором?"
    },
    "o": [
     {
      "en": "Only by day.",
-     "es": "Solo de día."
+     "es": "Solo de día.",
+     "uk": "Лише вдень."
     },
     {
      "en": "At any time.",
-     "es": "En cualquier momento."
+     "es": "En cualquier momento.",
+     "uk": "Будь-коли."
     },
     {
      "en": "Above all at night, against dazzle.",
-     "es": "Sobre todo de noche, contra los deslumbramientos."
+     "es": "Sobre todo de noche, contra los deslumbramientos.",
+     "uk": "Передусім уночі, проти засліплення."
     }
    ],
    "why": {
     "en": "At night or in a tunnel it hides what you need to see.",
-    "es": "De noche o en un túnel oculta lo que necesitas ver."
+    "es": "De noche o en un túnel oculta lo que necesitas ver.",
+    "uk": "Уночі чи в тунелі він приховує те, що вам треба бачити."
    }
   },
   {
@@ -2117,25 +2525,30 @@ window.DGT_DATA = {
    "tag": "gear",
    "q": {
     "en": "Must you wear gloves on a moped?",
-    "es": "¿Debes llevar guantes en ciclomotor?"
+    "es": "¿Debes llevar guantes en ciclomotor?",
+    "uk": "Чи мусите ви вдягати рукавички на мопеді?"
    },
    "o": [
     {
      "en": "Yes on interurban roads, since 1 October 2026; in town they are advised.",
-     "es": "Sí en vías interurbanas, desde el 1 de octubre de 2026; en ciudad son recomendables."
+     "es": "Sí en vías interurbanas, desde el 1 de octubre de 2026; en ciudad son recomendables.",
+     "uk": "Так, на заміських дорогах, з 1 жовтня 2026 року; у місті їх радять."
     },
     {
      "en": "Never: they are only advised.",
-     "es": "Nunca: solo son recomendables."
+     "es": "Nunca: solo son recomendables.",
+     "uk": "Ніколи: їх лише радять."
     },
     {
      "en": "Only the passenger.",
-     "es": "Solo el pasajero."
+     "es": "Solo el pasajero.",
+     "uk": "Лише пасажир."
     }
    ],
    "why": {
     "en": "In a fall the hands go down first.",
-    "es": "En una caída, las manos son lo primero que toca el suelo."
+    "es": "En una caída, las manos son lo primero que toca el suelo.",
+    "uk": "Під час падіння руки торкаються землі першими."
    }
   },
   {
@@ -2143,25 +2556,30 @@ window.DGT_DATA = {
    "tag": "gear",
    "q": {
     "en": "What footwear must you wear on a moped?",
-    "es": "¿Qué calzado debes llevar en ciclomotor?"
+    "es": "¿Qué calzado debes llevar en ciclomotor?",
+    "uk": "Яке взуття треба вдягати на мопеді?"
    },
    "o": [
     {
      "en": "Closed, covering the whole foot.",
-     "es": "Cerrado, que cubra todo el pie."
+     "es": "Cerrado, que cubra todo el pie.",
+     "uk": "Закрите, що закриває всю стопу."
     },
     {
      "en": "Sandals are fine in summer.",
-     "es": "En verano valen sandalias."
+     "es": "En verano valen sandalias.",
+     "uk": "Улітку можна сандалі."
     },
     {
      "en": "Any footwear.",
-     "es": "Cualquier calzado."
+     "es": "Cualquier calzado.",
+     "uk": "Будь-яке."
     }
    ],
    "why": {
     "en": "On every road. Boots that cover the ankle protect best.",
-    "es": "En todas las vías. Las botas que cubren el tobillo protegen más."
+    "es": "En todas las vías. Las botas que cubren el tobillo protegen más.",
+    "uk": "На всіх дорогах. Найкраще захищають черевики, що закривають щиколотку."
    }
   },
   {
@@ -2169,25 +2587,30 @@ window.DGT_DATA = {
    "tag": "gear",
    "q": {
     "en": "Which extra equipment protects your back and chest?",
-    "es": "¿Qué equipo adicional protege tu espalda y tu pecho?"
+    "es": "¿Qué equipo adicional protege tu espalda y tu pecho?",
+    "uk": "Яке додаткове спорядження захищає спину й груди?"
    },
    "o": [
     {
      "en": "A back protector or an airbag vest.",
-     "es": "Un protector de espalda o un chaleco airbag."
+     "es": "Un protector de espalda o un chaleco airbag.",
+     "uk": "Захист спини чи жилет з подушкою безпеки."
     },
     {
      "en": "A scarf.",
-     "es": "Una bufanda."
+     "es": "Una bufanda.",
+     "uk": "Шарф."
     },
     {
      "en": "A full backpack.",
-     "es": "Una mochila llena."
+     "es": "Una mochila llena.",
+     "uk": "Повний рюкзак."
     }
    ],
    "why": {
     "en": "Together with a riding jacket with protectors.",
-    "es": "Junto con una chaqueta de moto con protecciones."
+    "es": "Junto con una chaqueta de moto con protecciones.",
+    "uk": "Разом із мотокурткою із захистом."
    }
   }
  ],
@@ -2196,243 +2619,297 @@ window.DGT_DATA = {
    "sec": 1,
    "en": "Moving off, position and balance",
    "es": "Iniciar la marcha, postura y equilibrio",
+   "uk": "Рушання, посадка й рівновага",
    "recap": [
     [
      "Off the stand holding the handlebar, a brake on; mirror and a head check before pulling out.",
-     "Bajar del caballete sujetando el manillar y con un freno; espejo y mirar por encima del hombro antes de incorporarse."
+     "Bajar del caballete sujetando el manillar y con un freno; espejo y mirar por encima del hombro antes de incorporarse.",
+     "Зі підніжки, тримаючи кермо й натиснувши гальмо; дзеркало й поворот голови, перш ніж рушити."
     ],
     [
      "Relaxed, arms slightly bent, firm grip without tension, eyes far ahead.",
-     "Relajado, brazos algo flexionados, agarre firme sin tensión, vista lejos."
+     "Relajado, brazos algo flexionados, agarre firme sin tensión, vista lejos.",
+     "Розслаблено, руки трохи зігнуті, міцно без напруження, погляд далеко вперед."
     ],
     [
      "Balance is hardest at low speed; the gyroscopic effect helps from about 30 km/h.",
-     "El equilibrio es más difícil a baja velocidad; el efecto giroscópico ayuda desde unos 30 km/h."
+     "El equilibrio es más difícil a baja velocidad; el efecto giroscópico ayuda desde unos 30 km/h.",
+     "Рівновагу найважче тримати на малій швидкості; гіроскопічний ефект допомагає приблизно з 30 км/год."
     ],
     [
      "Very slow: a touch of rear brake, steady throttle, feet on the floorboard.",
-     "Muy despacio: un toque de freno trasero, gas constante y pies en la plataforma."
+     "Muy despacio: un toque de freno trasero, gas constante y pies en la plataforma.",
+     "Дуже повільно: трохи заднього гальма, рівний газ, ноги на платформі."
     ]
    ],
    "trap": [
     "Looking down at the front wheel to keep your balance.",
-    "Mirar la rueda delantera para mantener el equilibrio."
+    "Mirar la rueda delantera para mantener el equilibrio.",
+    "Дивитися вниз на переднє колесо, щоб тримати рівновагу."
    ]
   },
   "brake": {
    "sec": 1,
    "en": "Braking",
    "es": "El frenado",
+   "uk": "Гальмування",
    "recap": [
     [
      "Scooter: right lever front, left lever rear. Geared: rear brake = right foot.",
-     "Scooter: maneta derecha delantero, izquierda trasero. Con marchas: freno trasero = pie derecho."
+     "Scooter: maneta derecha delantero, izquierda trasero. Con marchas: freno trasero = pie derecho.",
+     "Скутер: правий важіль — переднє, лівий — заднє. З передачами: заднє гальмо — права нога."
     ],
     [
      "Emergency: both brakes, progressively, upright; 60–70 % front, 30–40 % rear.",
-     "Emergencia: los dos frenos, progresivos, recto; 60–70 % delante, 30–40 % detrás."
+     "Emergencia: los dos frenos, progresivos, recto; 60–70 % delante, 30–40 % detrás.",
+     "Екстрене: обидва гальма, поступово, рівно; 60–70 % переднє, 30–40 % заднє."
     ],
     [
      "A wheel locks: release that brake at once and brake again.",
-     "Se bloquea una rueda: soltar ese freno enseguida y volver a frenar."
+     "Se bloquea una rueda: soltar ese freno enseguida y volver a frenar.",
+     "Колесо заблокувалося: одразу відпустіть це гальмо й гальмуйте знову."
     ],
     [
      "Automatic: little engine braking; long descents, brake in turns. Wet: earlier and gentler.",
-     "Automático: poco freno motor; descensos largos, frenar a intervalos. Mojado: antes y más suave."
+     "Automático: poco freno motor; descensos largos, frenar a intervalos. Mojado: antes y más suave.",
+     "Автомат: слабке гальмування двигуном; на довгих спусках гальмуйте почергово. Мокро: раніше й м’якше."
     ]
    ],
    "trap": [
     "Thinking the rear brake stops a moped best.",
-    "Creer que el freno trasero es el que más detiene."
+    "Creer que el freno trasero es el que más detiene.",
+    "Думати, що найкраще мопед зупиняє заднє гальмо."
    ]
   },
   "bend": {
    "sec": 1,
    "en": "Bends",
    "es": "Las curvas",
+   "uk": "Повороти",
    "recap": [
     [
      "Brake before the bend, on the straight, upright.",
-     "Frenar antes de la curva, en la recta, con el ciclomotor recto."
+     "Frenar antes de la curva, en la recta, con el ciclomotor recto.",
+     "Гальмуйте до повороту, на прямій, рівно."
     ],
     [
      "Inside: gentle steady throttle, eyes on the exit.",
-     "Dentro: gas suave y constante, vista en la salida."
+     "Dentro: gas suave y constante, vista en la salida.",
+     "У повороті: м’який рівний газ, погляд на вихід."
     ],
     [
      "Leaning takes more width: keep off the centre line.",
-     "Inclinado ocupa más anchura: lejos del eje."
+     "Inclinado ocupa más anchura: lejos del eje.",
+     "Нахил займає більше ширини: подалі від осьової лінії."
     ],
     [
      "Centrifugal force grows with weight, speed and a tighter bend.",
-     "La fuerza centrífuga crece con el peso, la velocidad y una curva más cerrada."
+     "La fuerza centrífuga crece con el peso, la velocidad y una curva más cerrada.",
+     "Відцентрова сила зростає з вагою, швидкістю й крутішим поворотом."
     ]
    ],
    "trap": [
     "Looking at the obstacle in a bend — you steer towards it.",
-    "Mirar el obstáculo en una curva: te diriges hacia él."
+    "Mirar el obstáculo en una curva: te diriges hacia él.",
+    "Дивитися на перешкоду в повороті — ви на неї й поїдете."
    ]
   },
   "group": {
    "sec": 2,
    "en": "Side by side and in a group",
    "es": "En paralelo y en grupo",
+   "uk": "Поруч і групою",
    "recap": [
     [
      "Mopeds never side by side; only bicycles ride two abreast.",
-     "Ciclomotores nunca en paralelo; solo las bicicletas van de a dos."
+     "Ciclomotores nunca en paralelo; solo las bicicletas van de a dos.",
+     "Мопеди ніколи не поруч; по двоє їдуть лише велосипеди."
     ],
     [
      "Single file with a safe gap; on the shoulder if usable.",
-     "En hilera con distancia de seguridad; por el arcén si es transitable."
+     "En hilera con distancia de seguridad; por el arcén si es transitable.",
+     "Один за одним з безпечною дистанцією; узбіччям, якщо ним можна їхати."
     ],
     [
      "Big groups: subgroups of 3–4, gaps between them.",
-     "Grupos grandes: subgrupos de 3–4, separados."
+     "Grupos grandes: subgrupos de 3–4, separados.",
+     "Великі групи: підгрупи по 3–4, проміжки між ними."
     ],
     [
      "Least experienced in front; each rider answers for their own riding.",
-     "Los menos experimentados delante; cada uno responde de su conducción."
+     "Los menos experimentados delante; cada uno responde de su conducción.",
+     "Найменш досвідчені попереду; кожен водій відповідає за свою їзду."
     ]
    ],
    "trap": [
     "Following the rider in front through a manoeuvre without checking yourself.",
-    "Seguir al de delante en una maniobra sin comprobarla tú."
+    "Seguir al de delante en una maniobra sin comprobarla tú.",
+    "Повторювати маневр водія попереду, не перевіривши самому."
    ]
   },
   "carry": {
    "sec": 2,
    "en": "Passenger and load",
    "es": "Pasajero y carga",
+   "uk": "Пасажир і вантаж",
    "recap": [
     [
      "Passenger: centre of gravity back, less acceleration, longer braking.",
-     "Pasajero: centro de gravedad atrás, menos aceleración, frenada más larga."
+     "Pasajero: centro de gravedad atrás, menos aceleración, frenada más larga.",
+     "Пасажир: центр ваги назад, слабше прискорення, довше гальмування."
     ],
     [
      "The rear locks less: the rear brake can work harder; raise the rear tyre pressure.",
-     "La trasera se bloquea menos: más freno trasero; más presión en el neumático trasero."
+     "La trasera se bloquea menos: más freno trasero; más presión en el neumático trasero.",
+     "Заднє колесо блокується рідше: заднє гальмо може працювати сильніше; збільште тиск у задній шині."
     ],
     [
      "The passenger holds on, keeps feet on the footrests and leans with you.",
-     "El pasajero se sujeta, lleva los pies en los reposapiés y se inclina contigo."
+     "El pasajero se sujeta, lleva los pies en los reposapiés y se inclina contigo.",
+     "Пасажир тримається, ноги на підніжках, нахиляється разом із вами."
     ],
     [
      "Load low and central; light things in the top case; nothing on the handlebar.",
-     "Carga baja y centrada; lo ligero en el baúl; nada en el manillar."
+     "Carga baja y centrada; lo ligero en el baúl; nada en el manillar.",
+     "Вантаж низько й по центру; легке — в кофр; нічого на кермі."
     ]
    ],
    "trap": [
     "A passenger leaning against the bend “to balance”.",
-    "El pasajero que se inclina al contrario «para equilibrar»."
+    "El pasajero que se inclina al contrario «para equilibrar».",
+    "Пасажир нахиляється проти повороту, «щоб урівноважити»."
    ]
   },
   "prevent": {
    "sec": 3,
    "en": "Preventive riding",
    "es": "Conducción preventiva",
+   "uk": "Превентивна їзда",
    "recap": [
     [
      "Ride so that other people’s mistakes don’t hurt you.",
-     "Conducir de forma que los errores ajenos no te hagan daño."
+     "Conducir de forma que los errores ajenos no te hagan daño.",
+     "Їдьте так, щоб чужі помилки вам не шкодили."
     ],
     [
      "See: far ahead, mirrors often, head check for the blind spot.",
-     "Ver: lejos, espejos a menudo, girar la cabeza por el ángulo muerto."
+     "Ver: lejos, espejos a menudo, girar la cabeza por el ángulo muerto.",
+     "Бачити: далеко вперед, часто в дзеркала, поворот голови для мертвої зони."
     ],
     [
      "Be seen: dipped beam by day too, bright clothing, out of blind spots.",
-     "Ser visto: luz de cruce también de día, ropa viva, fuera de ángulos muertos."
+     "Ser visto: luz de cruce también de día, ropa viva, fuera de ángulos muertos.",
+     "Бути видимим: ближнє світло й удень, яскравий одяг, поза мертвими зонами."
     ],
     [
      "Space: a gap in front, a metre from parked cars, always a way out.",
-     "Espacio: distancia delante, un metro con los aparcados, siempre una salida."
+     "Espacio: distancia delante, un metro con los aparcados, siempre una salida.",
+     "Простір: дистанція попереду, метр від припаркованих авто, завжди запасний шлях."
     ]
    ],
    "trap": [
     "Keeping your speed because you have priority.",
-    "Mantener la velocidad porque tienes prioridad."
+    "Mantener la velocidad porque tienes prioridad.",
+    "Не скидати швидкість, бо у вас перевага."
    ]
   },
   "vulner": {
    "sec": 4,
    "en": "Vulnerable road users",
    "es": "Usuarios vulnerables",
+   "uk": "Уразливі учасники руху",
    "recap": [
     [
      "Pedestrians (children, older people, disability), cyclists, VMP users, moped and motorcycle riders.",
-     "Peatones (menores, mayores, discapacidad), ciclistas, usuarios de VMP, motoristas y ciclomotoristas."
+     "Peatones (menores, mayores, discapacidad), ciclistas, usuarios de VMP, motoristas y ciclomotoristas.",
+     "Пішоходи (діти, люди похилого віку, з інвалідністю), велосипедисти, користувачі VMP, водії мопедів і мотоциклів."
     ],
     [
      "Let pedestrians finish crossing, even if your light turns green.",
-     "Deja que los peatones terminen de cruzar aunque tu semáforo se ponga verde."
+     "Deja que los peatones terminen de cruzar aunque tu semáforo se ponga verde.",
+     "Дайте пішоходам закінчити перехід, навіть якщо вам загорівся зелений."
     ],
     [
      "A ball, a school, a bus stop: expect children.",
-     "Un balón, un colegio, una parada: espera niños."
+     "Un balón, un colegio, una parada: espera niños.",
+     "М’яч, школа, зупинка автобуса: чекайте дітей."
     ],
     [
      "Cyclists: 1.5 m to the side when overtaking; in town at least 5 m behind.",
-     "Ciclistas: 1,5 m al adelantar; en poblado, al menos 5 m detrás."
+     "Ciclistas: 1,5 m al adelantar; en poblado, al menos 5 m detrás.",
+     "Велосипедисти: 1,5 м збоку під час обгону; у місті щонайменше 5 м позаду."
     ]
    ],
    "trap": [
     "Moving off as soon as your light is green while someone is still crossing.",
-    "Arrancar en cuanto tu semáforo se pone verde con alguien aún cruzando."
+    "Arrancar en cuanto tu semáforo se pone verde con alguien aún cruzando.",
+    "Рушити, щойно загорівся зелений, коли хтось ще переходить."
    ]
   },
   "eco": {
    "sec": 5,
    "en": "Efficient and quiet riding",
    "es": "Conducción eficiente y silenciosa",
+   "uk": "Економна й тиха їзда",
    "recap": [
     [
      "Smooth throttle, steady speed, anticipate.",
-     "Gas suave, velocidad constante, anticipación."
+     "Gas suave, velocidad constante, anticipación.",
+     "Плавний газ, рівна швидкість, передбачайте."
     ],
     [
      "Engine off for stops over about a minute; right tyre pressure; no needless weight.",
-     "Motor parado en paradas de más de un minuto; presión correcta; sin peso inútil."
+     "Motor parado en paradas de más de un minuto; presión correcta; sin peso inútil.",
+     "Двигун вимкнено на зупинках довших приблизно за хвилину; правильний тиск у шинах; без зайвої ваги."
     ],
     [
      "Open exhaust prohibited; noise over the limits: fine and immobilisation.",
-     "Escape libre prohibido; ruido por encima de los límites: denuncia e inmovilización."
+     "Escape libre prohibido; ruido por encima de los límites: denuncia e inmovilización.",
+     "Прямотік заборонено; шум понад норму: штраф і знерухомлення."
     ],
     [
      "No revving while stopped; horn only to avoid an accident (or, out of town, to warn you’re overtaking).",
-     "No acelerar en vacío; claxon solo para evitar un accidente (o, fuera de poblado, avisar de que adelantas)."
+     "No acelerar en vacío; claxon solo para evitar un accidente (o, fuera de poblado, avisar de que adelantas).",
+     "Без перегазовки на місці; звуковий сигнал лише щоб уникнути аварії (чи, за містом, попередити про обгін)."
     ]
    ],
    "trap": [
     "Leaving the engine idling during a long wait.",
-    "Dejar el motor al ralentí en una espera larga."
+    "Dejar el motor al ralentí en una espera larga.",
+    "Залишати двигун працювати на холостих під час довгого очікування."
    ]
   },
   "gear": {
    "sec": 6,
    "en": "Protective gear",
    "es": "Equipo de protección",
+   "uk": "Захисне спорядження",
    "recap": [
     [
      "Helmet: approved (UNECE R22), your size, fastened; full-face protects most.",
-     "Casco: homologado (UNECE R22), de tu talla, abrochado; el integral es el que más protege."
+     "Casco: homologado (UNECE R22), de tu talla, abrochado; el integral es el que más protege.",
+     "Шолом: затверджений (UNECE R22), вашого розміру, застебнутий; інтегральний захищає найкраще."
     ],
     [
      "Replace it after a hard knock, even without visible damage.",
-     "Cambiarlo tras un golpe fuerte, aunque no se vean daños."
+     "Cambiarlo tras un golpe fuerte, aunque no se vean daños.",
+     "Замініть його після сильного удару, навіть без видимих пошкоджень."
     ],
     [
      "Gloves on interurban roads since 1 October 2026; closed shoes on every road.",
-     "Guantes en vías interurbanas desde el 1 de octubre de 2026; calzado cerrado en todas."
+     "Guantes en vías interurbanas desde el 1 de octubre de 2026; calzado cerrado en todas.",
+     "Рукавички на заміських дорогах з 1 жовтня 2026 року; закрите взуття на всіх дорогах."
     ],
     [
      "Riding clothes with protectors, bright and reflective; dark visor only by day.",
-     "Ropa de moto con protecciones, viva y reflectante; pantalla oscura solo de día."
+     "Ropa de moto con protecciones, viva y reflectante; pantalla oscura solo de día.",
+     "Мотоодяг із захистом, яскравий і світловідбивний; тонований візор лише вдень."
     ]
    ],
    "trap": [
     "Riding a modular helmet with the chin bar up.",
-    "Llevar el casco modular con la mentonera levantada."
+    "Llevar el casco modular con la mentonera levantada.",
+    "Їздити в модульному шоломі з піднятою підборідною частиною."
    ]
   }
  }
