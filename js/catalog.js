@@ -580,13 +580,15 @@ window.DGT_CATALOG = {
      "n": 8,
      "title": {
       "en": "Signs and signals",
-      "es": "Las señales"
+      "es": "Las señales",
+      "uk": "Знаки та сигнали"
      },
      "page": "topics/am-08.html",
      "questions": 77,
      "langs": [
       "en",
-      "es"
+      "es",
+      "uk"
      ]
     },
     {

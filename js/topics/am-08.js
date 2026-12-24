@@ -13,11 +13,13 @@ window.DGT_DATA = {
  },
  "langs": [
   "en",
-  "es"
+  "es",
+  "uk"
  ],
  "title": {
   "en": "Topic 8 · Signs",
-  "es": "Tema 8 · Señales"
+  "es": "Tema 8 · Señales",
+  "uk": "Тема 8 · Знаки та сигнали"
  },
  "bank": [
   {
@@ -25,25 +27,30 @@ window.DGT_DATA = {
    "tag": "order",
    "q": {
     "en": "An agent tells you to go on while the traffic light is red. What do you do?",
-    "es": "Un agente te indica que sigas mientras el semáforo está en rojo. ¿Qué haces?"
+    "es": "Un agente te indica que sigas mientras el semáforo está en rojo. ¿Qué haces?",
+    "uk": "Регулювальник показує вам їхати, хоча світлофор червоний. Що ви робите?"
    },
    "o": [
     {
      "en": "Follow the agent.",
-     "es": "Obedeces al agente."
+     "es": "Obedeces al agente.",
+     "uk": "Виконую вказівку регулювальника."
     },
     {
      "en": "Wait for green.",
-     "es": "Esperas al verde."
+     "es": "Esperas al verde.",
+     "uk": "Чекаю на зелений."
     },
     {
      "en": "Go on only if no one is coming.",
-     "es": "Sigues solo si no viene nadie."
+     "es": "Sigues solo si no viene nadie.",
+     "uk": "Їду, лише якщо нікого немає."
     }
    ],
    "why": {
     "en": "Agents’ orders come first of all.",
-    "es": "Las órdenes de los agentes prevalecen sobre todo lo demás."
+    "es": "Las órdenes de los agentes prevalecen sobre todo lo demás.",
+    "uk": "Вказівки регулювальників переважають над усім."
    }
   },
   {
@@ -51,25 +58,30 @@ window.DGT_DATA = {
    "tag": "order",
    "q": {
     "en": "Which comes first: a traffic light or an upright sign?",
-    "es": "¿Qué prevalece: un semáforo o una señal vertical?"
+    "es": "¿Qué prevalece: un semáforo o una señal vertical?",
+    "uk": "Що переважає: світлофор чи вертикальний знак?"
    },
    "o": [
     {
      "en": "The traffic light.",
-     "es": "El semáforo."
+     "es": "El semáforo.",
+     "uk": "Світлофор."
     },
     {
      "en": "The upright sign.",
-     "es": "La señal vertical."
+     "es": "La señal vertical.",
+     "uk": "Вертикальний знак."
     },
     {
      "en": "The most recent one.",
-     "es": "La más reciente."
+     "es": "La más reciente.",
+     "uk": "Найновіший із них."
     }
    ],
    "why": {
     "en": "Order: agents, temporary signs, lights, upright signs, markings.",
-    "es": "Orden: agentes, señalización circunstancial, semáforos, señales verticales, marcas viales."
+    "es": "Orden: agentes, señalización circunstancial, semáforos, señales verticales, marcas viales.",
+    "uk": "Порядок: регулювальники, тимчасові знаки, світлофори, вертикальні знаки, розмітка."
    }
   },
   {
@@ -77,25 +89,30 @@ window.DGT_DATA = {
    "tag": "order",
    "q": {
     "en": "Two upright signs contradict each other. Which do you obey?",
-    "es": "Dos señales verticales se contradicen. ¿Cuál obedeces?"
+    "es": "Dos señales verticales se contradicen. ¿Cuál obedeces?",
+    "uk": "Два вертикальні знаки суперечать один одному. Який ви виконуєте?"
    },
    "o": [
     {
      "en": "The more restrictive one.",
-     "es": "La más restrictiva."
+     "es": "La más restrictiva.",
+     "uk": "Суворіший."
     },
     {
      "en": "The one on the right.",
-     "es": "La de la derecha."
+     "es": "La de la derecha.",
+     "uk": "Той, що праворуч."
     },
     {
      "en": "The bigger one.",
-     "es": "La más grande."
+     "es": "La más grande.",
+     "uk": "Більший."
     }
    ],
    "why": {
     "en": "Within the same group, the most restrictive wins.",
-    "es": "Dentro del mismo grupo prevalece la más restrictiva."
+    "es": "Dentro del mismo grupo prevalece la más restrictiva.",
+    "uk": "У межах однієї групи переважає найсуворіший."
    }
   },
   {
@@ -103,25 +120,30 @@ window.DGT_DATA = {
    "tag": "order",
    "q": {
     "en": "A sign stands only on the left of the road. Whom does it bind?",
-    "es": "Una señal está solo a la izquierda de la vía. ¿A quién obliga?"
+    "es": "Una señal está solo a la izquierda de la vía. ¿A quién obliga?",
+    "uk": "Знак стоїть лише ліворуч від дороги. Кого він зобов’язує?"
    },
    "o": [
     {
      "en": "Those going straight on or turning left.",
-     "es": "A quienes siguen recto o giran a la izquierda."
+     "es": "A quienes siguen recto o giran a la izquierda.",
+     "uk": "Тих, хто їде прямо чи повертає ліворуч."
     },
     {
      "en": "Everyone.",
-     "es": "A todos."
+     "es": "A todos.",
+     "uk": "Усіх."
     },
     {
      "en": "Only those turning right.",
-     "es": "Solo a quienes giran a la derecha."
+     "es": "Solo a quienes giran a la derecha.",
+     "uk": "Лише тих, хто повертає праворуч."
     }
    ],
    "why": {
     "en": "On the right, a sign binds everyone.",
-    "es": "A la derecha, la señal obliga a todos."
+    "es": "A la derecha, la señal obliga a todos.",
+    "uk": "Знак праворуч зобов’язує всіх."
    }
   },
   {
@@ -129,25 +151,30 @@ window.DGT_DATA = {
    "tag": "order",
    "q": {
     "en": "A sign and a general traffic rule say different things. Which do you follow?",
-    "es": "Una señal y una norma general de circulación dicen cosas distintas. ¿Qué sigues?"
+    "es": "Una señal y una norma general de circulación dicen cosas distintas. ¿Qué sigues?",
+    "uk": "Знак і загальне правило руху кажуть різне. Що ви виконуєте?"
    },
    "o": [
     {
      "en": "The sign.",
-     "es": "La señal."
+     "es": "La señal.",
+     "uk": "Знак."
     },
     {
      "en": "The general rule.",
-     "es": "La norma general."
+     "es": "La norma general.",
+     "uk": "Загальне правило."
     },
     {
      "en": "Whichever is less strict.",
-     "es": "La menos estricta."
+     "es": "La menos estricta.",
+     "uk": "Те, що менш суворе."
     }
    ],
    "why": {
     "en": "Signs prevail over the general rules.",
-    "es": "Las señales prevalecen sobre las normas generales."
+    "es": "Las señales prevalecen sobre las normas generales.",
+    "uk": "Знаки переважають над загальними правилами."
    }
   },
   {
@@ -155,25 +182,30 @@ window.DGT_DATA = {
    "tag": "order",
    "q": {
     "en": "At roadworks, a yellow-background sign and a white one contradict each other. Which do you obey?",
-    "es": "En obras, una señal de fondo amarillo y otra de fondo blanco se contradicen. ¿Cuál obedeces?"
+    "es": "En obras, una señal de fondo amarillo y otra de fondo blanco se contradicen. ¿Cuál obedeces?",
+    "uk": "На ділянці дорожніх робіт знак на жовтому тлі суперечить білому. Який ви виконуєте?"
    },
    "o": [
     {
      "en": "The yellow one.",
-     "es": "La amarilla."
+     "es": "La amarilla.",
+     "uk": "Жовтий."
     },
     {
      "en": "The white one.",
-     "es": "La blanca."
+     "es": "La blanca.",
+     "uk": "Білий."
     },
     {
      "en": "Neither.",
-     "es": "Ninguna."
+     "es": "Ninguna.",
+     "uk": "Жоден."
     }
    ],
    "why": {
     "en": "Temporary roadworks signs come before the permanent ones.",
-    "es": "La señalización circunstancial de obras prevalece sobre la permanente."
+    "es": "La señalización circunstancial de obras prevalece sobre la permanente.",
+    "uk": "Тимчасові знаки дорожніх робіт переважають над постійними."
    }
   },
   {
@@ -181,29 +213,35 @@ window.DGT_DATA = {
    "tag": "agents",
    "q": {
     "en": "What does this agent’s signal mean for you?",
-    "es": "¿Qué indica esta señal del agente para ti?"
+    "es": "¿Qué indica esta señal del agente para ti?",
+    "uk": "Що означає для вас цей сигнал регулювальника?"
    },
    "o": [
     {
      "en": "Stop.",
-     "es": "Detenerte."
+     "es": "Detenerte.",
+     "uk": "Зупинитися."
     },
     {
      "en": "Slow down.",
-     "es": "Reducir la velocidad."
+     "es": "Reducir la velocidad.",
+     "uk": "Сповільнитися."
     },
     {
      "en": "Go on.",
-     "es": "Seguir."
+     "es": "Seguir.",
+     "uk": "Їхати."
     }
    ],
    "why": {
     "en": "Arm raised vertically: everyone coming towards the agent stops.",
-    "es": "Brazo levantado verticalmente: se detienen todos los que se acerquen al agente."
+    "es": "Brazo levantado verticalmente: se detienen todos los que se acerquen al agente.",
+    "uk": "Рука піднята вертикально: зупиняються всі, хто наближається до регулювальника."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"An agent in the middle of the junction ahead of you\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"96\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"96\" width=\"360\" height=\"124\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,96 173.0,96\" fill=\"#4b5563\"/><polygon points=\"176.28,220 183.72,220 183.162,200.16 176.838,200.16\" fill=\"#ffffff\"/><polygon points=\"177.47420928,180.19302399999998 182.52579072,180.19302399999998 182.146922112,166.72214015999998 177.853077888,166.72214015999998\" fill=\"#ffffff\"/><polygon points=\"178.28504872009728,153.165042663424 181.71495127990272,153.165042663424 181.45770858791732,144.01863583727615 178.54229141208268,144.01863583727615\" fill=\"#ffffff\"/><polygon points=\"178.83558923977677,134.81369200744098 181.16441076022323,134.81369200744098 180.98974914618975,128.60350128625043 179.01025085381025,128.60350128625043\" fill=\"#ffffff\"/><polygon points=\"179.2,122.35356534444425 180.8,122.35356534444425 180.68,118.13699488933317 179.32,118.13699488933317\" fill=\"#ffffff\"/><polygon points=\"179.2,113.89343838330937 180.8,113.89343838330937 180.68,110.89343838330937 179.32,110.89343838330937\" fill=\"#ffffff\"/><polygon points=\"179.2,107.29343838330938 180.8,107.29343838330938 180.68,104.29343838330938 179.32,104.29343838330938\" fill=\"#ffffff\"/><g transform=\"translate(180 150) scale(1.25 1.25)\"><circle cx=\"0\" cy=\"-58\" r=\"9\" fill=\"#f1c27d\"/><rect x=\"-10\" y=\"-71\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#1e3a8a\"/><rect x=\"-13\" y=\"-66\" width=\"26\" height=\"3\" rx=\"1\" fill=\"#1e3a8a\"/><rect x=\"-14\" y=\"-47\" width=\"28\" height=\"40\" rx=\"6\" fill=\"#d9f99d\" stroke=\"#65a30d\" stroke-width=\"1.4\"/><rect x=\"-14\" y=\"-30\" width=\"28\" height=\"4\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"-6\" y1=\"-8\" x2=\"-8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-8\" x2=\"8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"-12\" y1=\"-42\" x2=\"-22\" y2=\"-8\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-8\" r=\"4\" fill=\"#f1c27d\"/><line x1=\"12\" y1=\"-42\" x2=\"14\" y2=\"-112\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"-112\" r=\"4\" fill=\"#f1c27d\"/></g><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un agente en el centro de la intersección que tienes delante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"96\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"96\" width=\"360\" height=\"124\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,96 173.0,96\" fill=\"#4b5563\"/><polygon points=\"176.28,220 183.72,220 183.162,200.16 176.838,200.16\" fill=\"#ffffff\"/><polygon points=\"177.47420928,180.19302399999998 182.52579072,180.19302399999998 182.146922112,166.72214015999998 177.853077888,166.72214015999998\" fill=\"#ffffff\"/><polygon points=\"178.28504872009728,153.165042663424 181.71495127990272,153.165042663424 181.45770858791732,144.01863583727615 178.54229141208268,144.01863583727615\" fill=\"#ffffff\"/><polygon points=\"178.83558923977677,134.81369200744098 181.16441076022323,134.81369200744098 180.98974914618975,128.60350128625043 179.01025085381025,128.60350128625043\" fill=\"#ffffff\"/><polygon points=\"179.2,122.35356534444425 180.8,122.35356534444425 180.68,118.13699488933317 179.32,118.13699488933317\" fill=\"#ffffff\"/><polygon points=\"179.2,113.89343838330937 180.8,113.89343838330937 180.68,110.89343838330937 179.32,110.89343838330937\" fill=\"#ffffff\"/><polygon points=\"179.2,107.29343838330938 180.8,107.29343838330938 180.68,104.29343838330938 179.32,104.29343838330938\" fill=\"#ffffff\"/><g transform=\"translate(180 150) scale(1.25 1.25)\"><circle cx=\"0\" cy=\"-58\" r=\"9\" fill=\"#f1c27d\"/><rect x=\"-10\" y=\"-71\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#1e3a8a\"/><rect x=\"-13\" y=\"-66\" width=\"26\" height=\"3\" rx=\"1\" fill=\"#1e3a8a\"/><rect x=\"-14\" y=\"-47\" width=\"28\" height=\"40\" rx=\"6\" fill=\"#d9f99d\" stroke=\"#65a30d\" stroke-width=\"1.4\"/><rect x=\"-14\" y=\"-30\" width=\"28\" height=\"4\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"-6\" y1=\"-8\" x2=\"-8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-8\" x2=\"8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"-12\" y1=\"-42\" x2=\"-22\" y2=\"-8\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-8\" r=\"4\" fill=\"#f1c27d\"/><line x1=\"12\" y1=\"-42\" x2=\"14\" y2=\"-112\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"-112\" r=\"4\" fill=\"#f1c27d\"/></g><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un agente en el centro de la intersección que tienes delante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"96\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"96\" width=\"360\" height=\"124\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,96 173.0,96\" fill=\"#4b5563\"/><polygon points=\"176.28,220 183.72,220 183.162,200.16 176.838,200.16\" fill=\"#ffffff\"/><polygon points=\"177.47420928,180.19302399999998 182.52579072,180.19302399999998 182.146922112,166.72214015999998 177.853077888,166.72214015999998\" fill=\"#ffffff\"/><polygon points=\"178.28504872009728,153.165042663424 181.71495127990272,153.165042663424 181.45770858791732,144.01863583727615 178.54229141208268,144.01863583727615\" fill=\"#ffffff\"/><polygon points=\"178.83558923977677,134.81369200744098 181.16441076022323,134.81369200744098 180.98974914618975,128.60350128625043 179.01025085381025,128.60350128625043\" fill=\"#ffffff\"/><polygon points=\"179.2,122.35356534444425 180.8,122.35356534444425 180.68,118.13699488933317 179.32,118.13699488933317\" fill=\"#ffffff\"/><polygon points=\"179.2,113.89343838330937 180.8,113.89343838330937 180.68,110.89343838330937 179.32,110.89343838330937\" fill=\"#ffffff\"/><polygon points=\"179.2,107.29343838330938 180.8,107.29343838330938 180.68,104.29343838330938 179.32,104.29343838330938\" fill=\"#ffffff\"/><g transform=\"translate(180 150) scale(1.25 1.25)\"><circle cx=\"0\" cy=\"-58\" r=\"9\" fill=\"#f1c27d\"/><rect x=\"-10\" y=\"-71\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#1e3a8a\"/><rect x=\"-13\" y=\"-66\" width=\"26\" height=\"3\" rx=\"1\" fill=\"#1e3a8a\"/><rect x=\"-14\" y=\"-47\" width=\"28\" height=\"40\" rx=\"6\" fill=\"#d9f99d\" stroke=\"#65a30d\" stroke-width=\"1.4\"/><rect x=\"-14\" y=\"-30\" width=\"28\" height=\"4\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"-6\" y1=\"-8\" x2=\"-8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-8\" x2=\"8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"-12\" y1=\"-42\" x2=\"-22\" y2=\"-8\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-8\" r=\"4\" fill=\"#f1c27d\"/><line x1=\"12\" y1=\"-42\" x2=\"14\" y2=\"-112\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"-112\" r=\"4\" fill=\"#f1c27d\"/></g><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Регулювальник посеред перехрестя попереду\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"96\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"96\" width=\"360\" height=\"124\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,96 173.0,96\" fill=\"#4b5563\"/><polygon points=\"176.28,220 183.72,220 183.162,200.16 176.838,200.16\" fill=\"#ffffff\"/><polygon points=\"177.47420928,180.19302399999998 182.52579072,180.19302399999998 182.146922112,166.72214015999998 177.853077888,166.72214015999998\" fill=\"#ffffff\"/><polygon points=\"178.28504872009728,153.165042663424 181.71495127990272,153.165042663424 181.45770858791732,144.01863583727615 178.54229141208268,144.01863583727615\" fill=\"#ffffff\"/><polygon points=\"178.83558923977677,134.81369200744098 181.16441076022323,134.81369200744098 180.98974914618975,128.60350128625043 179.01025085381025,128.60350128625043\" fill=\"#ffffff\"/><polygon points=\"179.2,122.35356534444425 180.8,122.35356534444425 180.68,118.13699488933317 179.32,118.13699488933317\" fill=\"#ffffff\"/><polygon points=\"179.2,113.89343838330937 180.8,113.89343838330937 180.68,110.89343838330937 179.32,110.89343838330937\" fill=\"#ffffff\"/><polygon points=\"179.2,107.29343838330938 180.8,107.29343838330938 180.68,104.29343838330938 179.32,104.29343838330938\" fill=\"#ffffff\"/><g transform=\"translate(180 150) scale(1.25 1.25)\"><circle cx=\"0\" cy=\"-58\" r=\"9\" fill=\"#f1c27d\"/><rect x=\"-10\" y=\"-71\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#1e3a8a\"/><rect x=\"-13\" y=\"-66\" width=\"26\" height=\"3\" rx=\"1\" fill=\"#1e3a8a\"/><rect x=\"-14\" y=\"-47\" width=\"28\" height=\"40\" rx=\"6\" fill=\"#d9f99d\" stroke=\"#65a30d\" stroke-width=\"1.4\"/><rect x=\"-14\" y=\"-30\" width=\"28\" height=\"4\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"-6\" y1=\"-8\" x2=\"-8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-8\" x2=\"8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"-12\" y1=\"-42\" x2=\"-22\" y2=\"-8\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-8\" r=\"4\" fill=\"#f1c27d\"/><line x1=\"12\" y1=\"-42\" x2=\"14\" y2=\"-112\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"-112\" r=\"4\" fill=\"#f1c27d\"/></g><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -211,25 +249,30 @@ window.DGT_DATA = {
    "tag": "agents",
    "q": {
     "en": "You are already inside the junction when the agent raises an arm vertically. What do you do?",
-    "es": "Ya estás dentro de la intersección cuando el agente levanta el brazo verticalmente. ¿Qué haces?"
+    "es": "Ya estás dentro de la intersección cuando el agente levanta el brazo verticalmente. ¿Qué haces?",
+    "uk": "Ви вже на перехресті, коли регулювальник піднімає руку вертикально. Що ви робите?"
    },
    "o": [
     {
      "en": "Clear the junction.",
-     "es": "Terminas de salir de la intersección."
+     "es": "Terminas de salir de la intersección.",
+     "uk": "Звільняю перехрестя."
     },
     {
      "en": "Stop where you are.",
-     "es": "Te detienes donde estás."
+     "es": "Te detienes donde estás.",
+     "uk": "Зупиняюся там, де я є."
     },
     {
      "en": "Reverse out.",
-     "es": "Sales marcha atrás."
+     "es": "Sales marcha atrás.",
+     "uk": "Виїжджаю заднім ходом."
     }
    ],
    "why": {
     "en": "Drivers already inside the junction carry on.",
-    "es": "Quienes ya están dentro de la intersección continúan."
+    "es": "Quienes ya están dentro de la intersección continúan.",
+    "uk": "Водії, що вже на перехресті, їдуть далі."
    }
   },
   {
@@ -237,29 +280,35 @@ window.DGT_DATA = {
    "tag": "agents",
    "q": {
     "en": "What does this agent’s signal mean for you?",
-    "es": "¿Qué indica esta señal del agente para ti?"
+    "es": "¿Qué indica esta señal del agente para ti?",
+    "uk": "Що означає для вас цей сигнал регулювальника?"
    },
    "o": [
     {
      "en": "Slow down.",
-     "es": "Reducir la velocidad."
+     "es": "Reducir la velocidad.",
+     "uk": "Сповільнитися."
     },
     {
      "en": "Stop.",
-     "es": "Detenerte."
+     "es": "Detenerte.",
+     "uk": "Зупинитися."
     },
     {
      "en": "Speed up.",
-     "es": "Acelerar."
+     "es": "Acelerar.",
+     "uk": "Прискоритися."
     }
    ],
    "why": {
     "en": "Arm out, moving up and down: slow down.",
-    "es": "Brazo extendido moviéndose de arriba abajo: reducir la velocidad."
+    "es": "Brazo extendido moviéndose de arriba abajo: reducir la velocidad.",
+    "uk": "Рука витягнута вбік і рухається вгору-вниз: сповільніться."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"An agent at the roadside moves the arm out sideways up and down\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"96\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"96\" width=\"360\" height=\"124\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,96 173.0,96\" fill=\"#4b5563\"/><polygon points=\"176.28,220 183.72,220 183.162,200.16 176.838,200.16\" fill=\"#ffffff\"/><polygon points=\"177.47420928,180.19302399999998 182.52579072,180.19302399999998 182.146922112,166.72214015999998 177.853077888,166.72214015999998\" fill=\"#ffffff\"/><polygon points=\"178.28504872009728,153.165042663424 181.71495127990272,153.165042663424 181.45770858791732,144.01863583727615 178.54229141208268,144.01863583727615\" fill=\"#ffffff\"/><polygon points=\"178.83558923977677,134.81369200744098 181.16441076022323,134.81369200744098 180.98974914618975,128.60350128625043 179.01025085381025,128.60350128625043\" fill=\"#ffffff\"/><polygon points=\"179.2,122.35356534444425 180.8,122.35356534444425 180.68,118.13699488933317 179.32,118.13699488933317\" fill=\"#ffffff\"/><polygon points=\"179.2,113.89343838330937 180.8,113.89343838330937 180.68,110.89343838330937 179.32,110.89343838330937\" fill=\"#ffffff\"/><polygon points=\"179.2,107.29343838330938 180.8,107.29343838330938 180.68,104.29343838330938 179.32,104.29343838330938\" fill=\"#ffffff\"/><g transform=\"translate(170 150) scale(1.25 1.25)\"><circle cx=\"0\" cy=\"-58\" r=\"9\" fill=\"#f1c27d\"/><rect x=\"-10\" y=\"-71\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#1e3a8a\"/><rect x=\"-13\" y=\"-66\" width=\"26\" height=\"3\" rx=\"1\" fill=\"#1e3a8a\"/><rect x=\"-14\" y=\"-47\" width=\"28\" height=\"40\" rx=\"6\" fill=\"#d9f99d\" stroke=\"#65a30d\" stroke-width=\"1.4\"/><rect x=\"-14\" y=\"-30\" width=\"28\" height=\"4\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"-6\" y1=\"-8\" x2=\"-8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-8\" x2=\"8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"-12\" y1=\"-42\" x2=\"-22\" y2=\"-8\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-8\" r=\"4\" fill=\"#f1c27d\"/><line x1=\"12\" y1=\"-42\" x2=\"52\" y2=\"-46\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"-46\" r=\"4\" fill=\"#f1c27d\"/></g><line x1=\"256\" y1=\"58\" x2=\"256\" y2=\"102\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"249,60 263,60 256,48\" fill=\"#b45309\"/><polygon points=\"249,100 263,100 256,112\" fill=\"#b45309\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un agente al borde de la vía mueve el brazo extendido de arriba abajo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"96\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"96\" width=\"360\" height=\"124\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,96 173.0,96\" fill=\"#4b5563\"/><polygon points=\"176.28,220 183.72,220 183.162,200.16 176.838,200.16\" fill=\"#ffffff\"/><polygon points=\"177.47420928,180.19302399999998 182.52579072,180.19302399999998 182.146922112,166.72214015999998 177.853077888,166.72214015999998\" fill=\"#ffffff\"/><polygon points=\"178.28504872009728,153.165042663424 181.71495127990272,153.165042663424 181.45770858791732,144.01863583727615 178.54229141208268,144.01863583727615\" fill=\"#ffffff\"/><polygon points=\"178.83558923977677,134.81369200744098 181.16441076022323,134.81369200744098 180.98974914618975,128.60350128625043 179.01025085381025,128.60350128625043\" fill=\"#ffffff\"/><polygon points=\"179.2,122.35356534444425 180.8,122.35356534444425 180.68,118.13699488933317 179.32,118.13699488933317\" fill=\"#ffffff\"/><polygon points=\"179.2,113.89343838330937 180.8,113.89343838330937 180.68,110.89343838330937 179.32,110.89343838330937\" fill=\"#ffffff\"/><polygon points=\"179.2,107.29343838330938 180.8,107.29343838330938 180.68,104.29343838330938 179.32,104.29343838330938\" fill=\"#ffffff\"/><g transform=\"translate(170 150) scale(1.25 1.25)\"><circle cx=\"0\" cy=\"-58\" r=\"9\" fill=\"#f1c27d\"/><rect x=\"-10\" y=\"-71\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#1e3a8a\"/><rect x=\"-13\" y=\"-66\" width=\"26\" height=\"3\" rx=\"1\" fill=\"#1e3a8a\"/><rect x=\"-14\" y=\"-47\" width=\"28\" height=\"40\" rx=\"6\" fill=\"#d9f99d\" stroke=\"#65a30d\" stroke-width=\"1.4\"/><rect x=\"-14\" y=\"-30\" width=\"28\" height=\"4\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"-6\" y1=\"-8\" x2=\"-8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-8\" x2=\"8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"-12\" y1=\"-42\" x2=\"-22\" y2=\"-8\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-8\" r=\"4\" fill=\"#f1c27d\"/><line x1=\"12\" y1=\"-42\" x2=\"52\" y2=\"-46\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"-46\" r=\"4\" fill=\"#f1c27d\"/></g><line x1=\"256\" y1=\"58\" x2=\"256\" y2=\"102\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"249,60 263,60 256,48\" fill=\"#b45309\"/><polygon points=\"249,100 263,100 256,112\" fill=\"#b45309\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un agente al borde de la vía mueve el brazo extendido de arriba abajo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"96\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"96\" width=\"360\" height=\"124\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,96 173.0,96\" fill=\"#4b5563\"/><polygon points=\"176.28,220 183.72,220 183.162,200.16 176.838,200.16\" fill=\"#ffffff\"/><polygon points=\"177.47420928,180.19302399999998 182.52579072,180.19302399999998 182.146922112,166.72214015999998 177.853077888,166.72214015999998\" fill=\"#ffffff\"/><polygon points=\"178.28504872009728,153.165042663424 181.71495127990272,153.165042663424 181.45770858791732,144.01863583727615 178.54229141208268,144.01863583727615\" fill=\"#ffffff\"/><polygon points=\"178.83558923977677,134.81369200744098 181.16441076022323,134.81369200744098 180.98974914618975,128.60350128625043 179.01025085381025,128.60350128625043\" fill=\"#ffffff\"/><polygon points=\"179.2,122.35356534444425 180.8,122.35356534444425 180.68,118.13699488933317 179.32,118.13699488933317\" fill=\"#ffffff\"/><polygon points=\"179.2,113.89343838330937 180.8,113.89343838330937 180.68,110.89343838330937 179.32,110.89343838330937\" fill=\"#ffffff\"/><polygon points=\"179.2,107.29343838330938 180.8,107.29343838330938 180.68,104.29343838330938 179.32,104.29343838330938\" fill=\"#ffffff\"/><g transform=\"translate(170 150) scale(1.25 1.25)\"><circle cx=\"0\" cy=\"-58\" r=\"9\" fill=\"#f1c27d\"/><rect x=\"-10\" y=\"-71\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#1e3a8a\"/><rect x=\"-13\" y=\"-66\" width=\"26\" height=\"3\" rx=\"1\" fill=\"#1e3a8a\"/><rect x=\"-14\" y=\"-47\" width=\"28\" height=\"40\" rx=\"6\" fill=\"#d9f99d\" stroke=\"#65a30d\" stroke-width=\"1.4\"/><rect x=\"-14\" y=\"-30\" width=\"28\" height=\"4\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"-6\" y1=\"-8\" x2=\"-8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-8\" x2=\"8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"-12\" y1=\"-42\" x2=\"-22\" y2=\"-8\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-8\" r=\"4\" fill=\"#f1c27d\"/><line x1=\"12\" y1=\"-42\" x2=\"52\" y2=\"-46\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"-46\" r=\"4\" fill=\"#f1c27d\"/></g><line x1=\"256\" y1=\"58\" x2=\"256\" y2=\"102\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"249,60 263,60 256,48\" fill=\"#b45309\"/><polygon points=\"249,100 263,100 256,112\" fill=\"#b45309\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Регулювальник на узбіччі рухає витягнутою вбік рукою вгору-вниз\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"96\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"96\" width=\"360\" height=\"124\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,96 173.0,96\" fill=\"#4b5563\"/><polygon points=\"176.28,220 183.72,220 183.162,200.16 176.838,200.16\" fill=\"#ffffff\"/><polygon points=\"177.47420928,180.19302399999998 182.52579072,180.19302399999998 182.146922112,166.72214015999998 177.853077888,166.72214015999998\" fill=\"#ffffff\"/><polygon points=\"178.28504872009728,153.165042663424 181.71495127990272,153.165042663424 181.45770858791732,144.01863583727615 178.54229141208268,144.01863583727615\" fill=\"#ffffff\"/><polygon points=\"178.83558923977677,134.81369200744098 181.16441076022323,134.81369200744098 180.98974914618975,128.60350128625043 179.01025085381025,128.60350128625043\" fill=\"#ffffff\"/><polygon points=\"179.2,122.35356534444425 180.8,122.35356534444425 180.68,118.13699488933317 179.32,118.13699488933317\" fill=\"#ffffff\"/><polygon points=\"179.2,113.89343838330937 180.8,113.89343838330937 180.68,110.89343838330937 179.32,110.89343838330937\" fill=\"#ffffff\"/><polygon points=\"179.2,107.29343838330938 180.8,107.29343838330938 180.68,104.29343838330938 179.32,104.29343838330938\" fill=\"#ffffff\"/><g transform=\"translate(170 150) scale(1.25 1.25)\"><circle cx=\"0\" cy=\"-58\" r=\"9\" fill=\"#f1c27d\"/><rect x=\"-10\" y=\"-71\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#1e3a8a\"/><rect x=\"-13\" y=\"-66\" width=\"26\" height=\"3\" rx=\"1\" fill=\"#1e3a8a\"/><rect x=\"-14\" y=\"-47\" width=\"28\" height=\"40\" rx=\"6\" fill=\"#d9f99d\" stroke=\"#65a30d\" stroke-width=\"1.4\"/><rect x=\"-14\" y=\"-30\" width=\"28\" height=\"4\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"-6\" y1=\"-8\" x2=\"-8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-8\" x2=\"8\" y2=\"30\" stroke=\"#1e3a8a\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"-12\" y1=\"-42\" x2=\"-22\" y2=\"-8\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-8\" r=\"4\" fill=\"#f1c27d\"/><line x1=\"12\" y1=\"-42\" x2=\"52\" y2=\"-46\" stroke=\"#d9f99d\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"52\" cy=\"-46\" r=\"4\" fill=\"#f1c27d\"/></g><line x1=\"256\" y1=\"58\" x2=\"256\" y2=\"102\" stroke=\"#b45309\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><polygon points=\"249,60 263,60 256,48\" fill=\"#b45309\"/><polygon points=\"249,100 263,100 256,112\" fill=\"#b45309\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -267,25 +316,30 @@ window.DGT_DATA = {
    "tag": "agents",
    "q": {
     "en": "An agent blows one long blast on the whistle. What does it mean?",
-    "es": "Un agente da un toque largo de silbato. ¿Qué significa?"
+    "es": "Un agente da un toque largo de silbato. ¿Qué significa?",
+    "uk": "Регулювальник подає свистком один довгий сигнал. Що це означає?"
    },
    "o": [
     {
      "en": "Move off again.",
-     "es": "Reanudar la marcha."
+     "es": "Reanudar la marcha.",
+     "uk": "Можна знову рушати."
     },
     {
      "en": "Stop.",
-     "es": "Detenerse."
+     "es": "Detenerse.",
+     "uk": "Зупинитися."
     },
     {
      "en": "Pull over.",
-     "es": "Apartarse al arcén."
+     "es": "Apartarse al arcén.",
+     "uk": "З’їхати на узбіччя."
     }
    ],
    "why": {
     "en": "Short blasts: stop. One long blast: go.",
-    "es": "Toques cortos: detenerse. Uno largo: reanudar la marcha."
+    "es": "Toques cortos: detenerse. Uno largo: reanudar la marcha.",
+    "uk": "Короткі сигнали: зупинитися. Один довгий: їхати."
    }
   },
   {
@@ -293,25 +347,30 @@ window.DGT_DATA = {
    "tag": "agents",
    "q": {
     "en": "An agent swings a red light towards you. What do you do?",
-    "es": "Un agente balancea una luz roja hacia ti. ¿Qué haces?"
+    "es": "Un agente balancea una luz roja hacia ti. ¿Qué haces?",
+    "uk": "Регулювальник хитає червоним ліхтарем у ваш бік. Що ви робите?"
    },
    "o": [
     {
      "en": "Stop.",
-     "es": "Te detienes."
+     "es": "Te detienes.",
+     "uk": "Зупиняюся."
     },
     {
      "en": "Slow down only.",
-     "es": "Solo reduces."
+     "es": "Solo reduces.",
+     "uk": "Лише сповільнююся."
     },
     {
      "en": "Go on with care.",
-     "es": "Sigues con precaución."
+     "es": "Sigues con precaución.",
+     "uk": "Обережно їду далі."
     }
    ],
    "why": {
     "en": "The swinging light stops the users it is aimed at.",
-    "es": "El balanceo de la luz detiene a quienes se dirige."
+    "es": "El balanceo de la luz detiene a quienes se dirige.",
+    "uk": "Ліхтар, яким хитають, зупиняє тих, на кого його спрямовано."
    }
   },
   {
@@ -319,25 +378,30 @@ window.DGT_DATA = {
    "tag": "agents",
    "q": {
     "en": "An agent stands with both arms out sideways. You are coming towards their chest. What do you do?",
-    "es": "Un agente tiene los brazos extendidos a los lados. Te acercas de frente a su pecho. ¿Qué haces?"
+    "es": "Un agente tiene los brazos extendidos a los lados. Te acercas de frente a su pecho. ¿Qué haces?",
+    "uk": "Регулювальник стоїть із розведеними в боки руками. Ви наближаєтеся до нього спереду. Що ви робите?"
    },
    "o": [
     {
      "en": "Stop.",
-     "es": "Te detienes."
+     "es": "Te detienes.",
+     "uk": "Зупиняюся."
     },
     {
      "en": "Go on.",
-     "es": "Sigues."
+     "es": "Sigues.",
+     "uk": "Їду."
     },
     {
      "en": "Turn right.",
-     "es": "Giras a la derecha."
+     "es": "Giras a la derecha.",
+     "uk": "Повертаю праворуч."
     }
    ],
    "why": {
     "en": "Arms out sideways stop those crossing the line of the arms.",
-    "es": "Los brazos extendidos detienen a quienes cortan la dirección de los brazos."
+    "es": "Los brazos extendidos detienen a quienes cortan la dirección de los brazos.",
+    "uk": "Руки, розведені в боки, зупиняють тих, хто перетинає лінію рук."
    }
   },
   {
@@ -345,25 +409,30 @@ window.DGT_DATA = {
    "tag": "agents",
    "q": {
     "en": "From how far must people helping the agents be visible?",
-    "es": "¿Desde qué distancia deben ser visibles las personas que auxilian a los agentes?"
+    "es": "¿Desde qué distancia deben ser visibles las personas que auxilian a los agentes?",
+    "uk": "З якої відстані мають бути видимі ті, хто допомагає регулювальникам?"
    },
    "o": [
     {
      "en": "At least 150 m.",
-     "es": "Al menos 150 m."
+     "es": "Al menos 150 m.",
+     "uk": "Щонайменше 150 м."
     },
     {
      "en": "50 m.",
-     "es": "50 m."
+     "es": "50 m.",
+     "uk": "50 м."
     },
     {
      "en": "500 m.",
-     "es": "500 m."
+     "es": "500 m.",
+     "uk": "500 м."
     }
    ],
    "why": {
     "en": "Bright clothing and retroreflective elements.",
-    "es": "Prendas llamativas y elementos retrorreflectantes."
+    "es": "Prendas llamativas y elementos retrorreflectantes.",
+    "uk": "Яскравий одяг і світлоповертальні елементи."
    }
   },
   {
@@ -371,25 +440,30 @@ window.DGT_DATA = {
    "tag": "beacon",
    "q": {
     "en": "How many messages may a variable message sign show alternately?",
-    "es": "¿Cuántos mensajes puede mostrar alternativamente un panel de mensaje variable?"
+    "es": "¿Cuántos mensajes puede mostrar alternativamente un panel de mensaje variable?",
+    "uk": "Скільки повідомлень може по черзі показувати табло зі змінною інформацією?"
    },
    "o": [
     {
      "en": "Two at most.",
-     "es": "Dos como máximo."
+     "es": "Dos como máximo.",
+     "uk": "Не більше двох."
     },
     {
      "en": "Four.",
-     "es": "Cuatro."
+     "es": "Cuatro.",
+     "uk": "Чотири."
     },
     {
      "en": "As many as needed.",
-     "es": "Los que hagan falta."
+     "es": "Los que hagan falta.",
+     "uk": "Скільки треба."
     }
    ],
    "why": {
     "en": "More would be hard to read while riding.",
-    "es": "Más serían difíciles de leer en marcha."
+    "es": "Más serían difíciles de leer en marcha.",
+    "uk": "Більше було б важко прочитати під час їзди."
    }
   },
   {
@@ -397,25 +471,30 @@ window.DGT_DATA = {
    "tag": "beacon",
    "q": {
     "en": "A person directing traffic at roadworks shows you a red flag. What does it mean?",
-    "es": "Una persona que regula el tráfico en obras te muestra una bandera roja. ¿Qué significa?"
+    "es": "Una persona que regula el tráfico en obras te muestra una bandera roja. ¿Qué significa?",
+    "uk": "Людина, що регулює рух на дорожніх роботах, показує вам червоний прапорець. Що це означає?"
    },
    "o": [
     {
      "en": "The road is closed: stop.",
-     "es": "La vía está cerrada: detenerte."
+     "es": "La vía está cerrada: detenerte.",
+     "uk": "Дорогу перекрито: зупиніться."
     },
     {
      "en": "Slow down.",
-     "es": "Reducir la velocidad."
+     "es": "Reducir la velocidad.",
+     "uk": "Сповільніться."
     },
     {
      "en": "Overtaking is allowed.",
-     "es": "Se permite adelantar."
+     "es": "Se permite adelantar.",
+     "uk": "Обгін дозволено."
     }
    ],
    "why": {
     "en": "Red flag: closed. Yellow: extreme care. Green: open again.",
-    "es": "Roja: cerrada. Amarilla: extremar la precaución. Verde: vía abierta de nuevo."
+    "es": "Roja: cerrada. Amarilla: extremar la precaución. Verde: vía abierta de nuevo.",
+    "uk": "Червоний прапорець: перекрито. Жовтий: особлива обережність. Зелений: знову відкрито."
    }
   },
   {
@@ -423,25 +502,30 @@ window.DGT_DATA = {
    "tag": "beacon",
    "q": {
     "en": "And a yellow flag?",
-    "es": "¿Y una bandera amarilla?"
+    "es": "¿Y una bandera amarilla?",
+    "uk": "А жовтий прапорець?"
    },
    "o": [
     {
      "en": "Take extreme care.",
-     "es": "Extremar la precaución."
+     "es": "Extremar la precaución.",
+     "uk": "Будьте особливо обережні."
     },
     {
      "en": "Stop.",
-     "es": "Detenerse."
+     "es": "Detenerse.",
+     "uk": "Зупиніться."
     },
     {
      "en": "End of roadworks.",
-     "es": "Fin de obras."
+     "es": "Fin de obras.",
+     "uk": "Кінець дорожніх робіт."
     }
    ],
    "why": {
     "en": "Yellow: danger nearby, be extra careful.",
-    "es": "Amarilla: peligro próximo, máxima precaución."
+    "es": "Amarilla: peligro próximo, máxima precaución.",
+    "uk": "Жовтий: небезпека поруч, будьте особливо уважні."
    }
   },
   {
@@ -449,25 +533,30 @@ window.DGT_DATA = {
    "tag": "beacon",
    "q": {
     "en": "On a road with roadworks, what colour is the background of the warning signs?",
-    "es": "En una vía en obras, ¿de qué color es el fondo de las señales de peligro?"
+    "es": "En una vía en obras, ¿de qué color es el fondo de las señales de peligro?",
+    "uk": "Якого кольору тло попереджувальних знаків на дорозі з дорожніми роботами?"
    },
    "o": [
     {
      "en": "Yellow.",
-     "es": "Amarillo."
+     "es": "Amarillo.",
+     "uk": "Жовте."
     },
     {
      "en": "White.",
-     "es": "Blanco."
+     "es": "Blanco.",
+     "uk": "Біле."
     },
     {
      "en": "Blue.",
-     "es": "Azul."
+     "es": "Azul.",
+     "uk": "Синє."
     }
    ],
    "why": {
     "en": "Yellow-background signs are temporary and prevail.",
-    "es": "Las señales de fondo amarillo son circunstanciales y prevalecen."
+    "es": "Las señales de fondo amarillo son circunstanciales y prevalecen.",
+    "uk": "Знаки на жовтому тлі тимчасові й переважають."
    }
   },
   {
@@ -475,25 +564,30 @@ window.DGT_DATA = {
    "tag": "beacon",
    "q": {
     "en": "Can you cross a lane-dividing beacon line when its lights are red?",
-    "es": "¿Puedes cruzar una línea de balizas luminosas que separa carriles cuando están en rojo?"
+    "es": "¿Puedes cruzar una línea de balizas luminosas que separa carriles cuando están en rojo?",
+    "uk": "Чи можна перетинати лінію маячків, що розділяє смуги, коли її вогні червоні?"
    },
    "o": [
     {
      "en": "No, only when they are green.",
-     "es": "No, solo cuando están en verde."
+     "es": "No, solo cuando están en verde.",
+     "uk": "Ні, лише коли вони зелені."
     },
     {
      "en": "Yes, with care.",
-     "es": "Sí, con precaución."
+     "es": "Sí, con precaución.",
+     "uk": "Так, обережно."
     },
     {
      "en": "Yes, on a moped.",
-     "es": "Sí, en ciclomotor."
+     "es": "Sí, en ciclomotor.",
+     "uk": "Так, на мопеді."
     }
    ],
    "why": {
     "en": "Green, orange or red: you may only cross them when green.",
-    "es": "Verdes, naranjas o rojas: solo se cruzan en verde."
+    "es": "Verdes, naranjas o rojas: solo se cruzan en verde.",
+    "uk": "Зелені, помаранчеві чи червоні: перетинати їх можна лише на зелені."
    }
   },
   {
@@ -501,25 +595,30 @@ window.DGT_DATA = {
    "tag": "lights",
    "q": {
     "en": "The light turns steady amber when you are 40 m away. What do you do?",
-    "es": "El semáforo se pone en amarillo fijo cuando estás a 40 m. ¿Qué haces?"
+    "es": "El semáforo se pone en amarillo fijo cuando estás a 40 m. ¿Qué haces?",
+    "uk": "Світлофор перемикається на постійний жовтий, коли до нього 40 м. Що ви робите?"
    },
    "o": [
     {
      "en": "Stop, as for red.",
-     "es": "Detenerte como en rojo."
+     "es": "Detenerte como en rojo.",
+     "uk": "Зупиняюся, як на червоний."
     },
     {
      "en": "Speed up to get through.",
-     "es": "Acelerar para pasar."
+     "es": "Acelerar para pasar.",
+     "uk": "Прискорююся, щоб проїхати."
     },
     {
      "en": "Go on with care.",
-     "es": "Seguir con precaución."
+     "es": "Seguir con precaución.",
+     "uk": "Обережно їду далі."
     }
    ],
    "why": {
     "en": "Steady amber means stop, unless you are too close to stop safely.",
-    "es": "El amarillo fijo obliga a detenerse, salvo que estés tan cerca que no puedas hacerlo con seguridad."
+    "es": "El amarillo fijo obliga a detenerse, salvo que estés tan cerca que no puedas hacerlo con seguridad.",
+    "uk": "Постійний жовтий означає: зупиніться, якщо тільки ви не надто близько, щоб зупинитися безпечно."
    }
   },
   {
@@ -527,29 +626,35 @@ window.DGT_DATA = {
    "tag": "lights",
    "q": {
     "en": "What does this traffic light require?",
-    "es": "¿Qué exige este semáforo?"
+    "es": "¿Qué exige este semáforo?",
+    "uk": "Чого вимагає цей світлофор?"
    },
    "o": [
     {
      "en": "Extreme care, and to give way where needed.",
-     "es": "Extremar la precaución y ceder el paso si procede."
+     "es": "Extremar la precaución y ceder el paso si procede.",
+     "uk": "Особливої обережності й поступатися, де потрібно."
     },
     {
      "en": "Stopping always.",
-     "es": "Detenerse siempre."
+     "es": "Detenerse siempre.",
+     "uk": "Завжди зупинятися."
     },
     {
      "en": "Nothing special.",
-     "es": "Nada en especial."
+     "es": "Nada en especial.",
+     "uk": "Нічого особливого."
     }
    ],
    "why": {
     "en": "Flashing amber does not cancel other signs that make you stop.",
-    "es": "El amarillo intermitente no exime de otras señales que obliguen a detenerse."
+    "es": "El amarillo intermitente no exime de otras señales que obliguen a detenerse.",
+    "uk": "Миготливий жовтий не скасовує інших знаків, що вимагають зупинки."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The traffic light ahead of you\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"80.0\" y=\"6\" width=\"200\" height=\"200.0\" viewBox=\"0 0 100 100\"><rect x=\"32\" y=\"2\" width=\"36\" height=\"96\" rx=\"8\" fill=\"#111827\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#f59e0b\"/><line x1=\"67.0\" y1=\"50.0\" x2=\"73.0\" y2=\"50.0\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"62.0\" x2=\"66.2\" y2=\"66.2\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"62.0\" x2=\"33.8\" y2=\"66.2\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"33.0\" y1=\"50.0\" x2=\"27.0\" y2=\"50.0\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"38.0\" x2=\"33.8\" y2=\"33.8\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"38.0\" x2=\"66.2\" y2=\"33.8\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"82.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/></svg></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El semáforo que tienes delante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"80.0\" y=\"6\" width=\"200\" height=\"200.0\" viewBox=\"0 0 100 100\"><rect x=\"32\" y=\"2\" width=\"36\" height=\"96\" rx=\"8\" fill=\"#111827\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#f59e0b\"/><line x1=\"67.0\" y1=\"50.0\" x2=\"73.0\" y2=\"50.0\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"62.0\" x2=\"66.2\" y2=\"66.2\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"62.0\" x2=\"33.8\" y2=\"66.2\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"33.0\" y1=\"50.0\" x2=\"27.0\" y2=\"50.0\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"38.0\" x2=\"33.8\" y2=\"33.8\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"38.0\" x2=\"66.2\" y2=\"33.8\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"82.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/></svg></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El semáforo que tienes delante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"80.0\" y=\"6\" width=\"200\" height=\"200.0\" viewBox=\"0 0 100 100\"><rect x=\"32\" y=\"2\" width=\"36\" height=\"96\" rx=\"8\" fill=\"#111827\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#f59e0b\"/><line x1=\"67.0\" y1=\"50.0\" x2=\"73.0\" y2=\"50.0\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"62.0\" x2=\"66.2\" y2=\"66.2\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"62.0\" x2=\"33.8\" y2=\"66.2\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"33.0\" y1=\"50.0\" x2=\"27.0\" y2=\"50.0\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"38.0\" x2=\"33.8\" y2=\"33.8\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"38.0\" x2=\"66.2\" y2=\"33.8\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"82.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/></svg></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Світлофор перед вами\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"80.0\" y=\"6\" width=\"200\" height=\"200.0\" viewBox=\"0 0 100 100\"><rect x=\"32\" y=\"2\" width=\"36\" height=\"96\" rx=\"8\" fill=\"#111827\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#f59e0b\"/><line x1=\"67.0\" y1=\"50.0\" x2=\"73.0\" y2=\"50.0\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"62.0\" x2=\"66.2\" y2=\"66.2\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"62.0\" x2=\"33.8\" y2=\"66.2\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"33.0\" y1=\"50.0\" x2=\"27.0\" y2=\"50.0\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"38.0\" x2=\"33.8\" y2=\"33.8\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"62.0\" y1=\"38.0\" x2=\"66.2\" y2=\"33.8\" stroke=\"#f59e0b\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"50.0\" cy=\"82.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/></svg></svg>"
    }
   },
   {
@@ -557,25 +662,30 @@ window.DGT_DATA = {
    "tag": "lights",
    "q": {
     "en": "A flashing amber light and a STOP sign at the same junction. What do you do?",
-    "es": "Un amarillo intermitente y una señal de STOP en la misma intersección. ¿Qué haces?"
+    "es": "Un amarillo intermitente y una señal de STOP en la misma intersección. ¿Qué haces?",
+    "uk": "Миготливий жовтий світлофор і знак STOP на тому самому перехресті. Що ви робите?"
    },
    "o": [
     {
      "en": "Stop at the STOP.",
-     "es": "Detenerte en el STOP."
+     "es": "Detenerte en el STOP.",
+     "uk": "Зупиняюся біля STOP."
     },
     {
      "en": "Go on: the light lets you.",
-     "es": "Seguir: el semáforo lo permite."
+     "es": "Seguir: el semáforo lo permite.",
+     "uk": "Їду: світлофор дозволяє."
     },
     {
      "en": "Just slow down.",
-     "es": "Solo reducir."
+     "es": "Solo reducir.",
+     "uk": "Лише сповільнююся."
     }
    ],
    "why": {
     "en": "Flashing amber is a warning, not a permission.",
-    "es": "El amarillo intermitente advierte; no autoriza."
+    "es": "El amarillo intermitente advierte; no autoriza.",
+    "uk": "Миготливий жовтий — попередження, а не дозвіл."
    }
   },
   {
@@ -583,29 +693,35 @@ window.DGT_DATA = {
    "tag": "lights",
    "q": {
     "en": "The round red light is on, but this green arrow is lit. May you turn right?",
-    "es": "Está encendida la luz roja, pero también esta flecha verde. ¿Puedes girar a la derecha?"
+    "es": "Está encendida la luz roja, pero también esta flecha verde. ¿Puedes girar a la derecha?",
+    "uk": "Круглий червоний сигнал горить, але світиться ця зелена стрілка. Чи можна повернути праворуч?"
    },
    "o": [
     {
      "en": "Yes, with care, giving way to the lane you join and to pedestrians.",
-     "es": "Sí, con precaución, cediendo el paso al carril al que te incorporas y a los peatones."
+     "es": "Sí, con precaución, cediendo el paso al carril al que te incorporas y a los peatones.",
+     "uk": "Так, обережно, поступаючись смузі, на яку виїжджаєте, і пішоходам."
     },
     {
      "en": "No, red wins.",
-     "es": "No, prevalece el rojo."
+     "es": "No, prevalece el rojo.",
+     "uk": "Ні, червоний переважає."
     },
     {
      "en": "Yes, with priority over everyone.",
-     "es": "Sí, con prioridad sobre todos."
+     "es": "Sí, con prioridad sobre todos.",
+     "uk": "Так, з перевагою над усіма."
     }
    ],
    "why": {
     "en": "The green arrow lets you go in its direction, carefully.",
-    "es": "La flecha verde permite pasar en su dirección, con precaución."
+    "es": "La flecha verde permite pasar en su dirección, con precaución.",
+    "uk": "Зелена стрілка дозволяє рух у її напрямку, обережно."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The traffic light ahead of you\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"80.0\" y=\"6\" width=\"200\" height=\"200.0\" viewBox=\"0 0 100 100\"><rect x=\"32\" y=\"2\" width=\"36\" height=\"96\" rx=\"8\" fill=\"#111827\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#ef4444\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"82.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><path d=\"M42.0 82.0 L53.4 82.0\" fill=\"none\" stroke=\"#22c55e\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/><path d=\"M59.0 82.0 L52.0 87.0 L52.0 77.0 Z\" fill=\"#22c55e\"/></svg></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El semáforo que tienes delante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"80.0\" y=\"6\" width=\"200\" height=\"200.0\" viewBox=\"0 0 100 100\"><rect x=\"32\" y=\"2\" width=\"36\" height=\"96\" rx=\"8\" fill=\"#111827\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#ef4444\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"82.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><path d=\"M42.0 82.0 L53.4 82.0\" fill=\"none\" stroke=\"#22c55e\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/><path d=\"M59.0 82.0 L52.0 87.0 L52.0 77.0 Z\" fill=\"#22c55e\"/></svg></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El semáforo que tienes delante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"80.0\" y=\"6\" width=\"200\" height=\"200.0\" viewBox=\"0 0 100 100\"><rect x=\"32\" y=\"2\" width=\"36\" height=\"96\" rx=\"8\" fill=\"#111827\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#ef4444\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"82.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><path d=\"M42.0 82.0 L53.4 82.0\" fill=\"none\" stroke=\"#22c55e\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/><path d=\"M59.0 82.0 L52.0 87.0 L52.0 77.0 Z\" fill=\"#22c55e\"/></svg></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Світлофор перед вами\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"80.0\" y=\"6\" width=\"200\" height=\"200.0\" viewBox=\"0 0 100 100\"><rect x=\"32\" y=\"2\" width=\"36\" height=\"96\" rx=\"8\" fill=\"#111827\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"18.0\" r=\"12.959999999999999\" fill=\"#ef4444\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><circle cx=\"50.0\" cy=\"82.0\" r=\"12.959999999999999\" fill=\"#3f4652\"/><path d=\"M42.0 82.0 L53.4 82.0\" fill=\"none\" stroke=\"#22c55e\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/><path d=\"M59.0 82.0 L52.0 87.0 L52.0 77.0 Z\" fill=\"#22c55e\"/></svg></svg>"
    }
   },
   {
@@ -613,25 +729,30 @@ window.DGT_DATA = {
    "tag": "lights",
    "q": {
     "en": "Two red lights flash alternately before a level crossing. What do they mean?",
-    "es": "Dos luces rojas se encienden alternativamente antes de un paso a nivel. ¿Qué indican?"
+    "es": "Dos luces rojas se encienden alternativamente antes de un paso a nivel. ¿Qué indican?",
+    "uk": "Перед залізничним переїздом по черзі блимають два червоні вогні. Що вони означають?"
    },
    "o": [
     {
      "en": "No passing for now.",
-     "es": "Prohibido pasar de momento."
+     "es": "Prohibido pasar de momento.",
+     "uk": "Проїзд поки заборонено."
     },
     {
      "en": "Take care and go on.",
-     "es": "Precaución y seguir."
+     "es": "Precaución y seguir.",
+     "uk": "Будьте обережні й їдьте."
     },
     {
      "en": "The barrier is broken.",
-     "es": "La barrera está averiada."
+     "es": "La barrera está averiada.",
+     "uk": "Шлагбаум зламаний."
     }
    ],
    "why": {
     "en": "Flashing red: temporarily no passing.",
-    "es": "Rojo intermitente: prohibición temporal de paso."
+    "es": "Rojo intermitente: prohibición temporal de paso.",
+    "uk": "Миготливий червоний: тимчасово проїзд заборонено."
    }
   },
   {
@@ -639,25 +760,30 @@ window.DGT_DATA = {
    "tag": "lights",
    "q": {
     "en": "A red cross is lit over your lane. What must you do?",
-    "es": "Sobre tu carril se enciende un aspa roja. ¿Qué debes hacer?"
+    "es": "Sobre tu carril se enciende un aspa roja. ¿Qué debes hacer?",
+    "uk": "Над вашою смугою світиться червоний хрест. Що ви мусите робити?"
    },
    "o": [
     {
      "en": "Leave the lane as soon as possible.",
-     "es": "Abandonar el carril lo antes posible."
+     "es": "Abandonar el carril lo antes posible.",
+     "uk": "Якнайшвидше залишити смугу."
     },
     {
      "en": "Stop in the lane.",
-     "es": "Detenerte en el carril."
+     "es": "Detenerte en el carril.",
+     "uk": "Зупинитися на смузі."
     },
     {
      "en": "Nothing: it is for lorries.",
-     "es": "Nada: es para camiones."
+     "es": "Nada: es para camiones.",
+     "uk": "Нічого: це для вантажівок."
     }
    ],
    "why": {
     "en": "The red cross forbids using that lane.",
-    "es": "El aspa roja prohíbe ocupar ese carril."
+    "es": "El aspa roja prohíbe ocupar ese carril.",
+    "uk": "Червоний хрест забороняє користуватися цією смугою."
    }
   },
   {
@@ -665,25 +791,30 @@ window.DGT_DATA = {
    "tag": "lights",
    "q": {
     "en": "The light is green, but the traffic beyond the junction is stopped. What do you do?",
-    "es": "El semáforo está en verde, pero el tráfico tras la intersección está detenido. ¿Qué haces?"
+    "es": "El semáforo está en verde, pero el tráfico tras la intersección está detenido. ¿Qué haces?",
+    "uk": "Світло зелене, але рух за перехрестям стоїть. Що ви робите?"
    },
    "o": [
     {
      "en": "Wait before the junction.",
-     "es": "Esperar antes de la intersección."
+     "es": "Esperar antes de la intersección.",
+     "uk": "Чекаю перед перехрестям."
     },
     {
      "en": "Go in: you have green.",
-     "es": "Entrar: tienes verde."
+     "es": "Entrar: tienes verde.",
+     "uk": "В’їжджаю: у мене зелене."
     },
     {
      "en": "Ride between the cars.",
-     "es": "Pasar entre los coches."
+     "es": "Pasar entre los coches.",
+     "uk": "Їду між автомобілями."
     }
    ],
    "why": {
     "en": "Green does not let you get stuck inside the junction blocking others.",
-    "es": "El verde no permite quedarse detenido dentro del cruce obstruyendo a los demás."
+    "es": "El verde no permite quedarse detenido dentro del cruce obstruyendo a los demás.",
+    "uk": "Зелене не дозволяє застрягти на перехресті, заважаючи іншим."
    }
   },
   {
@@ -691,25 +822,30 @@ window.DGT_DATA = {
    "tag": "lights",
    "q": {
     "en": "A steady red light is on the far side of the junction. Where do you stop?",
-    "es": "Un semáforo rojo fijo está al otro lado de la intersección. ¿Dónde te detienes?"
+    "es": "Un semáforo rojo fijo está al otro lado de la intersección. ¿Dónde te detienes?",
+    "uk": "Постійний червоний сигнал стоїть на дальньому боці перехрестя. Де ви зупиняєтеся?"
    },
    "o": [
     {
      "en": "Before entering the junction, at the stop line.",
-     "es": "Antes de entrar en la intersección, en la línea de detención."
+     "es": "Antes de entrar en la intersección, en la línea de detención.",
+     "uk": "Перед в’їздом на перехрестя, біля стоп-лінії."
     },
     {
      "en": "Just under the light.",
-     "es": "Justo bajo el semáforo."
+     "es": "Justo bajo el semáforo.",
+     "uk": "Просто під світлофором."
     },
     {
      "en": "In the middle of the junction.",
-     "es": "En el centro del cruce."
+     "es": "En el centro del cruce.",
+     "uk": "Посеред перехрестя."
     }
    ],
    "why": {
     "en": "Never enter the junction on red.",
-    "es": "En rojo nunca se entra en la intersección."
+    "es": "En rojo nunca se entra en la intersección.",
+    "uk": "Ніколи не в’їжджайте на перехрестя на червоне."
    }
   },
   {
@@ -717,29 +853,35 @@ window.DGT_DATA = {
    "tag": "warn",
    "q": {
     "en": "What does this sign warn you about?",
-    "es": "¿De qué advierte esta señal?"
+    "es": "¿De qué advierte esta señal?",
+    "uk": "Про що попереджає цей знак?"
    },
    "o": [
     {
      "en": "Strong crosswind.",
-     "es": "Viento transversal fuerte."
+     "es": "Viento transversal fuerte.",
+     "uk": "Сильний боковий вітер."
     },
     {
      "en": "An airfield.",
-     "es": "Un aeródromo."
+     "es": "Un aeródromo.",
+     "uk": "Аеродром."
     },
     {
      "en": "A beach.",
-     "es": "Una playa."
+     "es": "Una playa.",
+     "uk": "Пляж."
     }
    ],
    "why": {
     "en": "It does not say from which side the wind comes.",
-    "es": "No indica de qué lado sopla el viento."
+    "es": "No indica de qué lado sopla el viento.",
+    "uk": "Він не каже, з якого боку дме вітер."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A warning sign on an interurban road\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><line x1=\"32\" y1=\"46\" x2=\"32\" y2=\"84\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M32 49 L70 55 L70 62 L32 61 Z\" fill=\"#111111\"/><path d=\"M41 51 L41 61 M51 52 L51 61 M61 54 L61 62\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal de advertencia en una vía interurbana\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><line x1=\"32\" y1=\"46\" x2=\"32\" y2=\"84\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M32 49 L70 55 L70 62 L32 61 Z\" fill=\"#111111\"/><path d=\"M41 51 L41 61 M51 52 L51 61 M61 54 L61 62\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal de advertencia en una vía interurbana\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><line x1=\"32\" y1=\"46\" x2=\"32\" y2=\"84\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M32 49 L70 55 L70 62 L32 61 Z\" fill=\"#111111\"/><path d=\"M41 51 L41 61 M51 52 L51 61 M61 54 L61 62\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Попереджувальний знак на заміській дорозі\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><line x1=\"32\" y1=\"46\" x2=\"32\" y2=\"84\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M32 49 L70 55 L70 62 L32 61 Z\" fill=\"#111111\"/><path d=\"M41 51 L41 61 M51 52 L51 61 M61 54 L61 62\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -747,29 +889,35 @@ window.DGT_DATA = {
    "tag": "warn",
    "q": {
     "en": "This sign warns of…",
-    "es": "Esta señal advierte de…"
+    "es": "Esta señal advierte de…",
+    "uk": "Цей знак попереджає про…"
    },
    "o": [
     {
      "en": "Loose chippings thrown up by vehicles.",
-     "es": "Proyección de gravilla."
+     "es": "Proyección de gravilla.",
+     "uk": "Гравій, що вилітає з-під коліс."
     },
     {
      "en": "Falling rocks.",
-     "es": "Desprendimiento de piedras."
+     "es": "Desprendimiento de piedras.",
+     "uk": "Падіння каміння."
     },
     {
      "en": "Roadworks.",
-     "es": "Obras."
+     "es": "Obras.",
+     "uk": "Дорожні роботи."
     }
    ],
    "why": {
     "en": "On a moped, loose gravel can make you lose grip.",
-    "es": "En ciclomotor, la gravilla suelta puede hacerte perder la adherencia."
+    "es": "En ciclomotor, la gravilla suelta puede hacerte perder la adherencia.",
+    "uk": "На мопеді розсипаний гравій може позбавити вас зчеплення."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A warning sign on an interurban road\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(54 70) scale(0.75 0.75)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g><circle cx=\"35\" cy=\"64\" r=\"2\" fill=\"#111111\"/><circle cx=\"30\" cy=\"70\" r=\"2.4\" fill=\"#111111\"/><circle cx=\"37\" cy=\"74\" r=\"1.8\" fill=\"#111111\"/><circle cx=\"29\" cy=\"78\" r=\"2\" fill=\"#111111\"/><rect x=\"24\" y=\"81\" width=\"52\" height=\"2.5\" rx=\"0\" fill=\"#111111\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal de advertencia en una vía interurbana\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(54 70) scale(0.75 0.75)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g><circle cx=\"35\" cy=\"64\" r=\"2\" fill=\"#111111\"/><circle cx=\"30\" cy=\"70\" r=\"2.4\" fill=\"#111111\"/><circle cx=\"37\" cy=\"74\" r=\"1.8\" fill=\"#111111\"/><circle cx=\"29\" cy=\"78\" r=\"2\" fill=\"#111111\"/><rect x=\"24\" y=\"81\" width=\"52\" height=\"2.5\" rx=\"0\" fill=\"#111111\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal de advertencia en una vía interurbana\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(54 70) scale(0.75 0.75)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g><circle cx=\"35\" cy=\"64\" r=\"2\" fill=\"#111111\"/><circle cx=\"30\" cy=\"70\" r=\"2.4\" fill=\"#111111\"/><circle cx=\"37\" cy=\"74\" r=\"1.8\" fill=\"#111111\"/><circle cx=\"29\" cy=\"78\" r=\"2\" fill=\"#111111\"/><rect x=\"24\" y=\"81\" width=\"52\" height=\"2.5\" rx=\"0\" fill=\"#111111\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Попереджувальний знак на заміській дорозі\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(54 70) scale(0.75 0.75)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g><circle cx=\"35\" cy=\"64\" r=\"2\" fill=\"#111111\"/><circle cx=\"30\" cy=\"70\" r=\"2.4\" fill=\"#111111\"/><circle cx=\"37\" cy=\"74\" r=\"1.8\" fill=\"#111111\"/><circle cx=\"29\" cy=\"78\" r=\"2\" fill=\"#111111\"/><rect x=\"24\" y=\"81\" width=\"52\" height=\"2.5\" rx=\"0\" fill=\"#111111\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -777,29 +925,35 @@ window.DGT_DATA = {
    "tag": "warn",
    "q": {
     "en": "What does this sign mean?",
-    "es": "¿Qué indica esta señal?"
+    "es": "¿Qué indica esta señal?",
+    "uk": "Що означає цей знак?"
    },
    "o": [
     {
      "en": "Slippery road.",
-     "es": "Pavimento deslizante."
+     "es": "Pavimento deslizante.",
+     "uk": "Слизька дорога."
     },
     {
      "en": "Bends ahead.",
-     "es": "Curvas peligrosas."
+     "es": "Curvas peligrosas.",
+     "uk": "Небезпечні повороти."
     },
     {
      "en": "Unpaved road.",
-     "es": "Vía sin asfaltar."
+     "es": "Vía sin asfaltar.",
+     "uk": "Дорога без твердого покриття."
     }
    ],
    "why": {
     "en": "Brake and lean gently.",
-    "es": "Frena e inclina con suavidad."
+    "es": "Frena e inclina con suavidad.",
+    "uk": "Гальмуйте й нахиляйтеся плавно."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A warning sign on an interurban road\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(50 56) rotate(-18) scale(0.75 0.75)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g><path d=\"M34 82 Q40 72 46 78 Q52 84 58 74 M48 84 Q54 74 60 80 Q66 86 70 76\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal de advertencia en una vía interurbana\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(50 56) rotate(-18) scale(0.75 0.75)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g><path d=\"M34 82 Q40 72 46 78 Q52 84 58 74 M48 84 Q54 74 60 80 Q66 86 70 76\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal de advertencia en una vía interurbana\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(50 56) rotate(-18) scale(0.75 0.75)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g><path d=\"M34 82 Q40 72 46 78 Q52 84 58 74 M48 84 Q54 74 60 80 Q66 86 70 76\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Попереджувальний знак на заміській дорозі\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"74.9\" viewBox=\"0 0 100 96\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(50 56) rotate(-18) scale(0.75 0.75)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g><path d=\"M34 82 Q40 72 46 78 Q52 84 58 74 M48 84 Q54 74 60 80 Q66 86 70 76\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -807,25 +961,30 @@ window.DGT_DATA = {
    "tag": "warn",
    "q": {
     "en": "Does the crosswind sign tell you which side the wind will hit you from?",
-    "es": "¿Indica la señal de viento transversal de qué lado te dará el viento?"
+    "es": "¿Indica la señal de viento transversal de qué lado te dará el viento?",
+    "uk": "Чи показує знак бокового вітру, з якого боку вітер ударить вас?"
    },
    "o": [
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Yes, the side the windsock points to.",
-     "es": "Sí, el lado hacia el que apunta la manga."
+     "es": "Sí, el lado hacia el que apunta la manga.",
+     "uk": "Так, туди, куди показує вітровий конус."
     },
     {
      "en": "Yes, always from the right.",
-     "es": "Sí, siempre desde la derecha."
+     "es": "Sí, siempre desde la derecha.",
+     "uk": "Так, завжди праворуч."
     }
    ],
    "why": {
     "en": "Hold the handlebar firmly and be ready for gusts from either side.",
-    "es": "Sujeta firme el manillar y prepárate para rachas de cualquier lado."
+    "es": "Sujeta firme el manillar y prepárate para rachas de cualquier lado.",
+    "uk": "Міцно тримайте кермо й будьте готові до поривів з будь-якого боку."
    }
   },
   {
@@ -833,25 +992,30 @@ window.DGT_DATA = {
    "tag": "warn",
    "q": {
     "en": "What shape and border do warning signs have?",
-    "es": "¿Qué forma y borde tienen las señales de advertencia de peligro?"
+    "es": "¿Qué forma y borde tienen las señales de advertencia de peligro?",
+    "uk": "Яку форму й облямівку мають попереджувальні знаки?"
    },
    "o": [
     {
      "en": "Triangle with a red border.",
-     "es": "Triángulo con borde rojo."
+     "es": "Triángulo con borde rojo.",
+     "uk": "Трикутник із червоною облямівкою."
     },
     {
      "en": "Circle with a red border.",
-     "es": "Círculo con borde rojo."
+     "es": "Círculo con borde rojo.",
+     "uk": "Коло з червоною облямівкою."
     },
     {
      "en": "Blue square.",
-     "es": "Cuadrado azul."
+     "es": "Cuadrado azul.",
+     "uk": "Синій квадрат."
     }
    ],
    "why": {
     "en": "Red rings are prohibitions; blue circles obligations.",
-    "es": "Los círculos rojos prohíben; los azules obligan."
+    "es": "Los círculos rojos prohíben; los azules obligan.",
+    "uk": "Червоні кола — заборони; сині кола — накази."
    }
   },
   {
@@ -859,25 +1023,30 @@ window.DGT_DATA = {
    "tag": "warn",
    "q": {
     "en": "Which of these warning signs matters most for your grip on a moped?",
-    "es": "¿Cuál de estas señales de peligro importa más para la adherencia en ciclomotor?"
+    "es": "¿Cuál de estas señales de peligro importa más para la adherencia en ciclomotor?",
+    "uk": "Який із цих попереджувальних знаків найважливіший для зчеплення на мопеді?"
    },
    "o": [
     {
      "en": "Ice or snow on the road (P-34).",
-     "es": "Pavimento con hielo o nieve (P-34)."
+     "es": "Pavimento con hielo o nieve (P-34).",
+     "uk": "Лід чи сніг на дорозі (P-34)."
     },
     {
      "en": "Pedestrians (P-20).",
-     "es": "Peatones (P-20)."
+     "es": "Peatones (P-20).",
+     "uk": "Пішоходи (P-20)."
     },
     {
      "en": "Wild animals (P-24).",
-     "es": "Animales en libertad (P-24)."
+     "es": "Animales en libertad (P-24).",
+     "uk": "Дикі тварини (P-24)."
     }
    ],
    "why": {
     "en": "Grip and balance signs: P-19, P-28, P-29, P-15, P-34.",
-    "es": "Señales de adherencia y equilibrio: P-19, P-28, P-29, P-15, P-34."
+    "es": "Señales de adherencia y equilibrio: P-19, P-28, P-29, P-15, P-34.",
+    "uk": "Знаки про зчеплення й рівновагу: P-19, P-28, P-29, P-15, P-34."
    }
   },
   {
@@ -885,25 +1054,30 @@ window.DGT_DATA = {
    "tag": "warn",
    "q": {
     "en": "Where does a warning sign usually stand on an interurban road?",
-    "es": "¿Dónde suele estar una señal de peligro en una vía interurbana?"
+    "es": "¿Dónde suele estar una señal de peligro en una vía interurbana?",
+    "uk": "Де зазвичай стоїть попереджувальний знак на заміській дорозі?"
    },
    "o": [
     {
      "en": "Some distance before the danger.",
-     "es": "A cierta distancia antes del peligro."
+     "es": "A cierta distancia antes del peligro.",
+     "uk": "На певній відстані до небезпеки."
     },
     {
      "en": "Right at the danger.",
-     "es": "Justo en el peligro."
+     "es": "Justo en el peligro.",
+     "uk": "Просто біля небезпеки."
     },
     {
      "en": "After the danger.",
-     "es": "Después del peligro."
+     "es": "Después del peligro.",
+     "uk": "Після небезпеки."
     }
    ],
    "why": {
     "en": "It gives you time to adapt your speed.",
-    "es": "Te da tiempo para adaptar la velocidad."
+    "es": "Te da tiempo para adaptar la velocidad.",
+    "uk": "Він дає вам час пристосувати швидкість."
    }
   },
   {
@@ -911,29 +1085,35 @@ window.DGT_DATA = {
    "tag": "noentry",
    "q": {
     "en": "Riding a moped, may you enter this road?",
-    "es": "En ciclomotor, ¿puedes entrar en esta vía?"
+    "es": "En ciclomotor, ¿puedes entrar en esta vía?",
+    "uk": "Чи можна на мопеді в’їхати на цю дорогу?"
    },
    "o": [
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Yes.",
-     "es": "Sí."
+     "es": "Sí.",
+     "uk": "Так."
     },
     {
      "en": "Only by day.",
-     "es": "Solo de día."
+     "es": "Solo de día.",
+     "uk": "Лише вдень."
     }
    ],
    "why": {
     "en": "R-105 bans mopeds.",
-    "es": "La R-105 prohíbe los ciclomotores."
+    "es": "La R-105 prohíbe los ciclomotores.",
+    "uk": "R-105 забороняє мопеди."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A sign at the entrance of a road\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 52) scale(1.1 1.1)\"><circle cx=\"-13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\"/><circle cx=\"13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\"/><path d=\"M-20 5 A8 8 0 0 1 -5 1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -1 L-4 -1 L1 6 L-9 6 Z\" fill=\"#111111\"/><rect x=\"-16\" y=\"-6\" width=\"11\" height=\"3.5\" rx=\"1.5\" fill=\"#111111\"/><line x1=\"13\" y1=\"7\" x2=\"9\" y2=\"-11\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-11\" x2=\"12\" y2=\"-11\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"5\" x2=\"9\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal a la entrada de una vía\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 52) scale(1.1 1.1)\"><circle cx=\"-13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\"/><circle cx=\"13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\"/><path d=\"M-20 5 A8 8 0 0 1 -5 1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -1 L-4 -1 L1 6 L-9 6 Z\" fill=\"#111111\"/><rect x=\"-16\" y=\"-6\" width=\"11\" height=\"3.5\" rx=\"1.5\" fill=\"#111111\"/><line x1=\"13\" y1=\"7\" x2=\"9\" y2=\"-11\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-11\" x2=\"12\" y2=\"-11\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"5\" x2=\"9\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal a la entrada de una vía\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 52) scale(1.1 1.1)\"><circle cx=\"-13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\"/><circle cx=\"13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\"/><path d=\"M-20 5 A8 8 0 0 1 -5 1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -1 L-4 -1 L1 6 L-9 6 Z\" fill=\"#111111\"/><rect x=\"-16\" y=\"-6\" width=\"11\" height=\"3.5\" rx=\"1.5\" fill=\"#111111\"/><line x1=\"13\" y1=\"7\" x2=\"9\" y2=\"-11\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-11\" x2=\"12\" y2=\"-11\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"5\" x2=\"9\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Знак на в’їзді на дорогу\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 52) scale(1.1 1.1)\"><circle cx=\"-13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\"/><circle cx=\"13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\"/><path d=\"M-20 5 A8 8 0 0 1 -5 1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -1 L-4 -1 L1 6 L-9 6 Z\" fill=\"#111111\"/><rect x=\"-16\" y=\"-6\" width=\"11\" height=\"3.5\" rx=\"1.5\" fill=\"#111111\"/><line x1=\"13\" y1=\"7\" x2=\"9\" y2=\"-11\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-11\" x2=\"12\" y2=\"-11\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"5\" x2=\"9\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -941,29 +1121,35 @@ window.DGT_DATA = {
    "tag": "noentry",
    "q": {
     "en": "Riding a moped, may you enter this road?",
-    "es": "En ciclomotor, ¿puedes entrar en esta vía?"
+    "es": "En ciclomotor, ¿puedes entrar en esta vía?",
+    "uk": "Чи можна на мопеді в’їхати на цю дорогу?"
    },
    "o": [
     {
      "en": "Yes: a moped is not a motor vehicle.",
-     "es": "Sí: el ciclomotor no es vehículo de motor."
+     "es": "Sí: el ciclomotor no es vehículo de motor.",
+     "uk": "Так: мопед не механічний ТЗ."
     },
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Only pushing it.",
-     "es": "Solo empujándolo."
+     "es": "Solo empujándolo.",
+     "uk": "Лише ведучи його поруч."
     }
    ],
    "why": {
     "en": "R-102 bans motor vehicles, and the Traffic Law leaves mopeds out of that term.",
-    "es": "La R-102 prohíbe vehículos de motor, y la Ley de Tráfico excluye de ese término a los ciclomotores."
+    "es": "La R-102 prohíbe vehículos de motor, y la Ley de Tráfico excluye de ese término a los ciclomotores.",
+    "uk": "R-102 забороняє механічні ТЗ, а Закон про дорожній рух не відносить до них мопеди."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A sign at the entrance of a road\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 31) scale(0.7 0.7)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#111111\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#111111\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g><rect x=\"10\" y=\"45\" width=\"80\" height=\"10\" rx=\"0\" fill=\"#d7191f\"/><g transform=\"translate(50 69) scale(0.62 0.62)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#111111\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#111111\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal a la entrada de una vía\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 31) scale(0.7 0.7)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#111111\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#111111\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g><rect x=\"10\" y=\"45\" width=\"80\" height=\"10\" rx=\"0\" fill=\"#d7191f\"/><g transform=\"translate(50 69) scale(0.62 0.62)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#111111\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#111111\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal a la entrada de una vía\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 31) scale(0.7 0.7)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#111111\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#111111\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g><rect x=\"10\" y=\"45\" width=\"80\" height=\"10\" rx=\"0\" fill=\"#d7191f\"/><g transform=\"translate(50 69) scale(0.62 0.62)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#111111\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#111111\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Знак на в’їзді на дорогу\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 31) scale(0.7 0.7)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#111111\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#111111\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g><rect x=\"10\" y=\"45\" width=\"80\" height=\"10\" rx=\"0\" fill=\"#d7191f\"/><g transform=\"translate(50 69) scale(0.62 0.62)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#111111\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#111111\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -971,29 +1157,35 @@ window.DGT_DATA = {
    "tag": "noentry",
    "q": {
     "en": "Riding a moped, may you enter this road?",
-    "es": "En ciclomotor, ¿puedes entrar en esta vía?"
+    "es": "En ciclomotor, ¿puedes entrar en esta vía?",
+    "uk": "Чи можна на мопеді в’їхати на цю дорогу?"
    },
    "o": [
     {
      "en": "Yes: it bans motorcycles.",
-     "es": "Sí: prohíbe las motocicletas."
+     "es": "Sí: prohíbe las motocicletas.",
+     "uk": "Так: він забороняє мотоцикли."
     },
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Only if you carry no passenger.",
-     "es": "Solo si no llevas pasajero."
+     "es": "Solo si no llevas pasajero.",
+     "uk": "Лише якщо ви без пасажира."
     }
    ],
    "why": {
     "en": "R-104 is for motorcycles; mopeds are stopped by R-105.",
-    "es": "La R-104 es para motocicletas; a los ciclomotores los detiene la R-105."
+    "es": "La R-104 es para motocicletas; a los ciclomotores los detiene la R-105.",
+    "uk": "R-104 — для мотоциклів; мопеди зупиняє R-105."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A sign at the entrance of a road\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 52) scale(1.1 1.1)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#111111\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#111111\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal a la entrada de una vía\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 52) scale(1.1 1.1)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#111111\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#111111\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal a la entrada de una vía\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 52) scale(1.1 1.1)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#111111\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#111111\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Знак на в’їзді на дорогу\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(50 52) scale(1.1 1.1)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#111111\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#111111\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#111111\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#111111\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#111111\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1001,25 +1193,30 @@ window.DGT_DATA = {
    "tag": "noentry",
    "q": {
     "en": "Which sign forbids entry to mopeds?",
-    "es": "¿Qué señal prohíbe la entrada a los ciclomotores?"
+    "es": "¿Qué señal prohíbe la entrada a los ciclomotores?",
+    "uk": "Який знак забороняє в’їзд мопедам?"
    },
    "o": [
     {
      "en": "R-105.",
-     "es": "R-105."
+     "es": "R-105.",
+     "uk": "R-105."
     },
     {
      "en": "R-104.",
-     "es": "R-104."
+     "es": "R-104.",
+     "uk": "R-104."
     },
     {
      "en": "R-102.",
-     "es": "R-102."
+     "es": "R-102.",
+     "uk": "R-102."
     }
    ],
    "why": {
     "en": "R-105 shows a moped in a red ring.",
-    "es": "La R-105 muestra un ciclomotor en un círculo rojo."
+    "es": "La R-105 muestra un ciclomotor en un círculo rojo.",
+    "uk": "На R-105 — мопед у червоній облямівці."
    }
   },
   {
@@ -1027,25 +1224,30 @@ window.DGT_DATA = {
    "tag": "noentry",
    "q": {
     "en": "Is a moped a “motor vehicle” in the Traffic Law?",
-    "es": "¿Es el ciclomotor un «vehículo de motor» según la Ley de Tráfico?"
+    "es": "¿Es el ciclomotor un «vehículo de motor» según la Ley de Tráfico?",
+    "uk": "Чи є мопед «механічним транспортним засобом» за Законом про дорожній рух?"
    },
    "o": [
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Yes.",
-     "es": "Sí."
+     "es": "Sí.",
+     "uk": "Так."
     },
     {
      "en": "Only if it has an engine over 50 cm³.",
-     "es": "Solo si su motor supera 50 cm³."
+     "es": "Solo si su motor supera 50 cm³.",
+     "uk": "Лише якщо його двигун понад 50 см³."
     }
    ],
    "why": {
     "en": "That is why signs that ban motor vehicles don’t stop it.",
-    "es": "Por eso las señales que prohíben vehículos de motor no lo detienen."
+    "es": "Por eso las señales que prohíben vehículos de motor no lo detienen.",
+    "uk": "Тому знаки, що забороняють механічні ТЗ, його не зупиняють."
    }
   },
   {
@@ -1053,25 +1255,30 @@ window.DGT_DATA = {
    "tag": "noentry",
    "q": {
     "en": "A red ring with a white bar (R-101). May a moped enter?",
-    "es": "Un círculo rojo con una franja blanca (R-101). ¿Puede entrar un ciclomotor?"
+    "es": "Un círculo rojo con una franja blanca (R-101). ¿Puede entrar un ciclomotor?",
+    "uk": "Червоне коло з білою смугою (R-101). Чи може мопед в’їхати?"
    },
    "o": [
     {
      "en": "No, it bans every vehicle.",
-     "es": "No, prohíbe el acceso a todos los vehículos."
+     "es": "No, prohíbe el acceso a todos los vehículos.",
+     "uk": "Ні, він забороняє всі транспортні засоби."
     },
     {
      "en": "Yes.",
-     "es": "Sí."
+     "es": "Sí.",
+     "uk": "Так."
     },
     {
      "en": "Only residents.",
-     "es": "Solo residentes."
+     "es": "Solo residentes.",
+     "uk": "Лише мешканцям."
     }
    ],
    "why": {
     "en": "R-100 and R-101 stop everyone.",
-    "es": "La R-100 y la R-101 detienen a todos."
+    "es": "La R-100 y la R-101 detienen a todos.",
+    "uk": "R-100 і R-101 зупиняють усіх."
    }
   },
   {
@@ -1079,25 +1286,30 @@ window.DGT_DATA = {
    "tag": "noentry",
    "q": {
     "en": "R-103 bans motor vehicles except two-wheeled motorcycles. May a moped enter?",
-    "es": "La R-103 prohíbe vehículos de motor excepto motocicletas de dos ruedas. ¿Puede entrar un ciclomotor?"
+    "es": "La R-103 prohíbe vehículos de motor excepto motocicletas de dos ruedas. ¿Puede entrar un ciclomotor?",
+    "uk": "R-103 забороняє механічні ТЗ, крім двоколісних мотоциклів. Чи може мопед в’їхати?"
    },
    "o": [
     {
      "en": "Yes.",
-     "es": "Sí."
+     "es": "Sí.",
+     "uk": "Так."
     },
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Only with a passenger.",
-     "es": "Solo con pasajero."
+     "es": "Solo con pasajero.",
+     "uk": "Лише з пасажиром."
     }
    ],
    "why": {
     "en": "It is not a motor vehicle, so the ban does not reach it.",
-    "es": "No es vehículo de motor, así que la prohibición no le alcanza."
+    "es": "No es vehículo de motor, así que la prohibición no le alcanza.",
+    "uk": "Мопед не механічний ТЗ, тож заборона його не стосується."
    }
   },
   {
@@ -1105,25 +1317,30 @@ window.DGT_DATA = {
    "tag": "noentry",
    "q": {
     "en": "Besides mopeds, which vehicles does R-105 ban?",
-    "es": "Además de los ciclomotores, ¿qué vehículos prohíbe la R-105?"
+    "es": "Además de los ciclomotores, ¿qué vehículos prohíbe la R-105?",
+    "uk": "Які транспортні засоби, крім мопедів, забороняє R-105?"
    },
    "o": [
     {
      "en": "Vehicles for people with reduced mobility.",
-     "es": "Los vehículos para personas de movilidad reducida."
+     "es": "Los vehículos para personas de movilidad reducida.",
+     "uk": "ТЗ для осіб з обмеженою рухливістю."
     },
     {
      "en": "Bicycles.",
-     "es": "Las bicicletas."
+     "es": "Las bicicletas.",
+     "uk": "Велосипеди."
     },
     {
      "en": "Motorcycles.",
-     "es": "Las motocicletas."
+     "es": "Las motocicletas.",
+     "uk": "Мотоцикли."
     }
    ],
    "why": {
     "en": "They are treated like mopeds.",
-    "es": "Se equiparan a los ciclomotores."
+    "es": "Se equiparan a los ciclomotores.",
+    "uk": "Їх прирівнюють до мопедів."
    }
   },
   {
@@ -1131,29 +1348,35 @@ window.DGT_DATA = {
    "tag": "other",
    "q": {
     "en": "What must you do at this sign?",
-    "es": "¿Qué debes hacer ante esta señal?"
+    "es": "¿Qué debes hacer ante esta señal?",
+    "uk": "Що ви мусите робити біля цього знака?"
    },
    "o": [
     {
      "en": "Stop at the line and give way.",
-     "es": "Detenerte en la línea y ceder el paso."
+     "es": "Detenerte en la línea y ceder el paso.",
+     "uk": "Зупинитися біля лінії й поступитися."
     },
     {
      "en": "Give way without stopping if no one is coming.",
-     "es": "Ceder el paso sin detenerte si no viene nadie."
+     "es": "Ceder el paso sin detenerte si no viene nadie.",
+     "uk": "Поступитися без зупинки, якщо нікого немає."
     },
     {
      "en": "Slow down only.",
-     "es": "Solo reducir."
+     "es": "Solo reducir.",
+     "uk": "Лише сповільнитися."
     }
    ],
    "why": {
     "en": "At a STOP you always stop, even with no traffic.",
-    "es": "En un STOP siempre se detiene, aunque no haya tráfico."
+    "es": "En un STOP siempre se detiene, aunque no haya tráfico.",
+    "uk": "Біля STOP ви завжди зупиняєтеся, навіть коли немає руху."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A sign before a junction\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"70.0\" viewBox=\"0 0 100 100\"><polygon points=\"94.3,68.4 68.4,94.3 31.6,94.3 5.7,68.4 5.7,31.6 31.6,5.7 68.4,5.7 94.3,31.6\" fill=\"#9ca3af\"/><polygon points=\"92.5,67.6 67.6,92.5 32.4,92.5 7.5,67.6 7.5,32.4 32.4,7.5 67.6,7.5 92.5,32.4\" fill=\"#d7191f\" stroke=\"#ffffff\" stroke-width=\"3\"/><text x=\"50\" y=\"59\" font-size=\"25\" font-weight=\"800\" fill=\"#ffffff\" text-anchor=\"middle\">STOP</text></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal antes de una intersección\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"70.0\" viewBox=\"0 0 100 100\"><polygon points=\"94.3,68.4 68.4,94.3 31.6,94.3 5.7,68.4 5.7,31.6 31.6,5.7 68.4,5.7 94.3,31.6\" fill=\"#9ca3af\"/><polygon points=\"92.5,67.6 67.6,92.5 32.4,92.5 7.5,67.6 7.5,32.4 32.4,7.5 67.6,7.5 92.5,32.4\" fill=\"#d7191f\" stroke=\"#ffffff\" stroke-width=\"3\"/><text x=\"50\" y=\"59\" font-size=\"25\" font-weight=\"800\" fill=\"#ffffff\" text-anchor=\"middle\">STOP</text></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal antes de una intersección\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"70.0\" viewBox=\"0 0 100 100\"><polygon points=\"94.3,68.4 68.4,94.3 31.6,94.3 5.7,68.4 5.7,31.6 31.6,5.7 68.4,5.7 94.3,31.6\" fill=\"#9ca3af\"/><polygon points=\"92.5,67.6 67.6,92.5 32.4,92.5 7.5,67.6 7.5,32.4 32.4,7.5 67.6,7.5 92.5,32.4\" fill=\"#d7191f\" stroke=\"#ffffff\" stroke-width=\"3\"/><text x=\"50\" y=\"59\" font-size=\"25\" font-weight=\"800\" fill=\"#ffffff\" text-anchor=\"middle\">STOP</text></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Знак перед перехрестям\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"70.0\" viewBox=\"0 0 100 100\"><polygon points=\"94.3,68.4 68.4,94.3 31.6,94.3 5.7,68.4 5.7,31.6 31.6,5.7 68.4,5.7 94.3,31.6\" fill=\"#9ca3af\"/><polygon points=\"92.5,67.6 67.6,92.5 32.4,92.5 7.5,67.6 7.5,32.4 32.4,7.5 67.6,7.5 92.5,32.4\" fill=\"#d7191f\" stroke=\"#ffffff\" stroke-width=\"3\"/><text x=\"50\" y=\"59\" font-size=\"25\" font-weight=\"800\" fill=\"#ffffff\" text-anchor=\"middle\">STOP</text></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1161,29 +1384,35 @@ window.DGT_DATA = {
    "tag": "other",
    "q": {
     "en": "Under this sign, may you overtake a car by using the oncoming lane?",
-    "es": "Bajo esta señal, ¿puedes adelantar a un turismo invadiendo el carril contrario?"
+    "es": "Bajo esta señal, ¿puedes adelantar a un turismo invadiendo el carril contrario?",
+    "uk": "Під цим знаком чи можна обігнати легковик, виїхавши на зустрічну смугу?"
    },
    "o": [
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Yes, on a moped.",
-     "es": "Sí, en ciclomotor."
+     "es": "Sí, en ciclomotor.",
+     "uk": "Так, на мопеді."
     },
     {
      "en": "Yes, if it is slow.",
-     "es": "Sí, si va despacio."
+     "es": "Sí, si va despacio.",
+     "uk": "Так, якщо він повільний."
     }
    ],
    "why": {
     "en": "R-305 bans overtaking motor vehicles when you must use the oncoming side.",
-    "es": "La R-305 prohíbe adelantar a vehículos de motor si hay que invadir el sentido contrario."
+    "es": "La R-305 prohíbe adelantar a vehículos de motor si hay que invadir el sentido contrario.",
+    "uk": "R-305 забороняє обганяти механічні ТЗ, коли треба виїхати на зустрічну сторону."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A sign on an interurban road\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(34 50) scale(0.72 0.72)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#d7191f\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#d7191f\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#d7191f\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#d7191f\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g><g transform=\"translate(66 50) scale(0.72 0.72)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#111111\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#111111\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal en una vía interurbana\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(34 50) scale(0.72 0.72)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#d7191f\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#d7191f\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#d7191f\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#d7191f\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g><g transform=\"translate(66 50) scale(0.72 0.72)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#111111\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#111111\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal en una vía interurbana\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(34 50) scale(0.72 0.72)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#d7191f\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#d7191f\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#d7191f\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#d7191f\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g><g transform=\"translate(66 50) scale(0.72 0.72)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#111111\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#111111\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Знак на заміській дорозі\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"12\"/><g transform=\"translate(34 50) scale(0.72 0.72)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#d7191f\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#d7191f\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#d7191f\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#d7191f\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g><g transform=\"translate(66 50) scale(0.72 0.72)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#111111\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#111111\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#ffffff\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#111111\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#ffffff\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1191,25 +1420,30 @@ window.DGT_DATA = {
    "tag": "other",
    "q": {
     "en": "Does R-304 (no U-turn) also forbid turning left?",
-    "es": "¿La R-304 (media vuelta prohibida) prohíbe también girar a la izquierda?"
+    "es": "¿La R-304 (media vuelta prohibida) prohíbe también girar a la izquierda?",
+    "uk": "Чи забороняє R-304 (розворот заборонено) також поворот ліворуч?"
    },
    "o": [
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Yes.",
-     "es": "Sí."
+     "es": "Sí.",
+     "uk": "Так."
     },
     {
      "en": "Only in town.",
-     "es": "Solo en poblado."
+     "es": "Solo en poblado.",
+     "uk": "Лише в місті."
     }
    ],
    "why": {
     "en": "R-303 (no left turn) is the one that includes U-turns.",
-    "es": "La R-303 (giro a la izquierda prohibido) es la que incluye el cambio de sentido."
+    "es": "La R-303 (giro a la izquierda prohibido) es la que incluye el cambio de sentido.",
+    "uk": "Розворот включає саме R-303 (поворот ліворуч заборонено)."
    }
   },
   {
@@ -1217,29 +1451,35 @@ window.DGT_DATA = {
    "tag": "other",
    "q": {
     "en": "What must you do at this sign?",
-    "es": "¿Qué debes hacer ante esta señal?"
+    "es": "¿Qué debes hacer ante esta señal?",
+    "uk": "Що ви мусите робити біля цього знака?"
    },
    "o": [
     {
      "en": "Switch on the dipped beam, by day too.",
-     "es": "Encender la luz de cruce, también de día."
+     "es": "Encender la luz de cruce, también de día.",
+     "uk": "Увімкнути ближнє світло, і вдень теж."
     },
     {
      "en": "Use the main beam.",
-     "es": "Usar la luz de carretera."
+     "es": "Usar la luz de carretera.",
+     "uk": "Увімкнути дальнє світло."
     },
     {
      "en": "Switch on fog lights.",
-     "es": "Encender las antiniebla."
+     "es": "Encender las antiniebla.",
+     "uk": "Увімкнути протитуманні вогні."
     }
    ],
    "why": {
     "en": "R-413 applies to everyone, mopeds included.",
-    "es": "La R-413 obliga a todos, ciclomotores incluidos."
+    "es": "La R-413 obliga a todos, ciclomotores incluidos.",
+    "uk": "R-413 стосується всіх, мопеди теж."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A sign on an interurban road by day\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(52 50) scale(1.6 1.6)\"><path d=\"M2 -12 Q14 -12 14 0 Q14 12 2 12 Z\" fill=\"#ffffff\"/><line x1=\"-16\" y1=\"-9\" x2=\"-3\" y2=\"-6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"-3\" x2=\"-3\" y2=\"0\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"3\" x2=\"-3\" y2=\"6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"9\" x2=\"-3\" y2=\"12\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal en una vía interurbana de día\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(52 50) scale(1.6 1.6)\"><path d=\"M2 -12 Q14 -12 14 0 Q14 12 2 12 Z\" fill=\"#ffffff\"/><line x1=\"-16\" y1=\"-9\" x2=\"-3\" y2=\"-6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"-3\" x2=\"-3\" y2=\"0\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"3\" x2=\"-3\" y2=\"6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"9\" x2=\"-3\" y2=\"12\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal en una vía interurbana de día\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(52 50) scale(1.6 1.6)\"><path d=\"M2 -12 Q14 -12 14 0 Q14 12 2 12 Z\" fill=\"#ffffff\"/><line x1=\"-16\" y1=\"-9\" x2=\"-3\" y2=\"-6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"-3\" x2=\"-3\" y2=\"0\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"3\" x2=\"-3\" y2=\"6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"9\" x2=\"-3\" y2=\"12\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Знак на заміській дорозі вдень\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(52 50) scale(1.6 1.6)\"><path d=\"M2 -12 Q14 -12 14 0 Q14 12 2 12 Z\" fill=\"#ffffff\"/><line x1=\"-16\" y1=\"-9\" x2=\"-3\" y2=\"-6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"-3\" x2=\"-3\" y2=\"0\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"3\" x2=\"-3\" y2=\"6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-16\" y1=\"9\" x2=\"-3\" y2=\"12\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1247,25 +1487,30 @@ window.DGT_DATA = {
    "tag": "other",
    "q": {
     "en": "Under R-307 (no stopping or parking), may you stop briefly to drop off a passenger?",
-    "es": "Bajo la R-307 (parada y estacionamiento prohibido), ¿puedes parar un momento para dejar a tu pasajero?"
+    "es": "Bajo la R-307 (parada y estacionamiento prohibido), ¿puedes parar un momento para dejar a tu pasajero?",
+    "uk": "Під R-307 (зупинку й стоянку заборонено) чи можна на мить зупинитися, щоб висадити пасажира?"
    },
    "o": [
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Yes, for under 2 minutes.",
-     "es": "Sí, menos de 2 minutos."
+     "es": "Sí, menos de 2 minutos.",
+     "uk": "Так, менш ніж на 2 хвилини."
     },
     {
      "en": "Yes, on a moped.",
-     "es": "Sí, en ciclomotor."
+     "es": "Sí, en ciclomotor.",
+     "uk": "Так, на мопеді."
     }
    ],
    "why": {
     "en": "R-307 forbids stopping too; R-308 forbids only parking.",
-    "es": "La R-307 prohíbe también parar; la R-308 solo estacionar."
+    "es": "La R-307 prohíbe también parar; la R-308 solo estacionar.",
+    "uk": "R-307 забороняє й зупинку; R-308 — лише стоянку."
    }
   },
   {
@@ -1273,25 +1518,30 @@ window.DGT_DATA = {
    "tag": "other",
    "q": {
     "en": "A sign shows 30 in a red ring. On your moped you…",
-    "es": "Una señal muestra 30 en un círculo rojo. En tu ciclomotor…"
+    "es": "Una señal muestra 30 en un círculo rojo. En tu ciclomotor…",
+    "uk": "На знаку — 30 у червоній облямівці. На мопеді ви…"
    },
    "o": [
     {
      "en": "Must not exceed 30 km/h.",
-     "es": "No debes superar 30 km/h."
+     "es": "No debes superar 30 km/h.",
+     "uk": "Не можете перевищувати 30 км/год."
     },
     {
      "en": "Must ride at least at 30.",
-     "es": "Debes ir al menos a 30."
+     "es": "Debes ir al menos a 30.",
+     "uk": "Мусите їхати щонайменше 30."
     },
     {
      "en": "May ignore it: you are slower than cars.",
-     "es": "Puedes ignorarla: vas más lento que los turismos."
+     "es": "Puedes ignorarla: vas más lento que los turismos.",
+     "uk": "Можете його ігнорувати: ви повільніші за легковики."
     }
    ],
    "why": {
     "en": "A red ring with a figure is a maximum (R-301).",
-    "es": "Un círculo rojo con una cifra es un máximo (R-301)."
+    "es": "Un círculo rojo con una cifra es un máximo (R-301).",
+    "uk": "Червона облямівка з числом — це максимум (R-301)."
    }
   },
   {
@@ -1299,29 +1549,35 @@ window.DGT_DATA = {
    "tag": "info",
    "q": {
     "en": "On a moped, may you ride past this sign?",
-    "es": "En ciclomotor, ¿puedes pasar esta señal?"
+    "es": "En ciclomotor, ¿puedes pasar esta señal?",
+    "uk": "Чи можна на мопеді проїхати за цей знак?"
    },
    "o": [
     {
      "en": "No, mopeds may not use autopistas.",
-     "es": "No, el ciclomotor no puede circular por autopistas."
+     "es": "No, el ciclomotor no puede circular por autopistas.",
+     "uk": "Ні, мопедам не можна на autopistas."
     },
     {
      "en": "Yes, on the shoulder.",
-     "es": "Sí, por el arcén."
+     "es": "Sí, por el arcén.",
+     "uk": "Так, узбіччям."
     },
     {
      "en": "Yes, at 45 km/h.",
-     "es": "Sí, a 45 km/h."
+     "es": "Sí, a 45 km/h.",
+     "uk": "Так, на 45 км/год."
     }
    ],
    "why": {
     "en": "S-1 autopista and S-1a autovía: no mopeds.",
-    "es": "S-1 autopista y S-1a autovía: prohibidas al ciclomotor."
+    "es": "S-1 autopista y S-1a autovía: prohibidas al ciclomotor.",
+    "uk": "S-1 autopista і S-1a autovía: мопедам не можна."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A sign at the start of a road\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"91.0\" viewBox=\"0 0 100 130\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"126\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><path d=\"M14 118 L40 34 L46 34 L38 118 Z\" fill=\"#ffffff\"/><path d=\"M86 118 L60 34 L54 34 L62 118 Z\" fill=\"#ffffff\"/><rect x=\"18\" y=\"30\" width=\"64\" height=\"7\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M47 118 L49 50 L51 50 L53 118 Z\" fill=\"#ffffff\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal al comienzo de una vía\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"91.0\" viewBox=\"0 0 100 130\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"126\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><path d=\"M14 118 L40 34 L46 34 L38 118 Z\" fill=\"#ffffff\"/><path d=\"M86 118 L60 34 L54 34 L62 118 Z\" fill=\"#ffffff\"/><rect x=\"18\" y=\"30\" width=\"64\" height=\"7\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M47 118 L49 50 L51 50 L53 118 Z\" fill=\"#ffffff\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal al comienzo de una vía\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"91.0\" viewBox=\"0 0 100 130\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"126\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><path d=\"M14 118 L40 34 L46 34 L38 118 Z\" fill=\"#ffffff\"/><path d=\"M86 118 L60 34 L54 34 L62 118 Z\" fill=\"#ffffff\"/><rect x=\"18\" y=\"30\" width=\"64\" height=\"7\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M47 118 L49 50 L51 50 L53 118 Z\" fill=\"#ffffff\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Знак на початку дороги\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"91.0\" viewBox=\"0 0 100 130\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"126\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><path d=\"M14 118 L40 34 L46 34 L38 118 Z\" fill=\"#ffffff\"/><path d=\"M86 118 L60 34 L54 34 L62 118 Z\" fill=\"#ffffff\"/><rect x=\"18\" y=\"30\" width=\"64\" height=\"7\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M47 118 L49 50 L51 50 L53 118 Z\" fill=\"#ffffff\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1329,29 +1585,35 @@ window.DGT_DATA = {
    "tag": "info",
    "q": {
     "en": "This sign marks a zone where…",
-    "es": "Esta señal indica una zona en la que…"
+    "es": "Esta señal indica una zona en la que…",
+    "uk": "Цей знак позначає зону, де…"
    },
    "o": [
     {
      "en": "The limit is 10 km/h and pedestrians may use the whole street.",
-     "es": "El límite es 10 km/h y los peatones pueden usar toda la calle."
+     "es": "El límite es 10 km/h y los peatones pueden usar toda la calle.",
+     "uk": "Обмеження 10 км/год і пішоходи можуть ходити всією вулицею."
     },
     {
      "en": "Mopeds are forbidden.",
-     "es": "Se prohíbe el ciclomotor."
+     "es": "Se prohíbe el ciclomotor.",
+     "uk": "Мопеди заборонені."
     },
     {
      "en": "The limit is 30 km/h.",
-     "es": "El límite es 30 km/h."
+     "es": "El límite es 30 km/h.",
+     "uk": "Обмеження 30 км/год."
     }
    ],
    "why": {
     "en": "S-28 residential zone: 10 km/h, games allowed.",
-    "es": "S-28 calle residencial: 10 km/h, juegos permitidos."
+    "es": "S-28 calle residencial: 10 km/h, juegos permitidos.",
+    "uk": "S-28, житлова зона: 10 км/год, ігри дозволені."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A sign at the entrance of a street\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"294.5\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"242\" y=\"18\" width=\"110\" height=\"59.2\" viewBox=\"0 0 130 70\"><rect x=\"2\" y=\"2\" width=\"126\" height=\"66\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(22 44) scale(0.9 0.9)\"><circle cx=\"2\" cy=\"-17\" r=\"4.3\" fill=\"#ffffff\"/><path d=\"M1 -11 L-1 3\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-1 3 L-7 20 M-1 3 L6 11 L8 20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M1 -9 L-6 0 M1 -9 L7 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(58 22) scale(0.55 0.55)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#ffffff\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#ffffff\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#1447c8\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#ffffff\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#ffffff\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#1447c8\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#1447c8\"/></g><path d=\"M90 14 L104 4 L118 14 L118 30 L90 30 Z\" fill=\"#ffffff\"/><rect x=\"100\" y=\"20\" width=\"7\" height=\"10\" rx=\"0\" fill=\"#1447c8\"/><g transform=\"translate(64 52) rotate(-10) scale(0.55 0.55)\"><circle cx=\"2\" cy=\"-17\" r=\"4.3\" fill=\"#ffffff\"/><path d=\"M1 -11 L-1 3\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-1 3 L-7 20 M-1 3 L6 11 L8 20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M1 -9 L-6 0 M1 -9 L7 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"46\" cy=\"56\" r=\"3\" fill=\"#ffffff\"/><path d=\"M118 34 Q100 52 112 64\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal a la entrada de una calle\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"294.5\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"242\" y=\"18\" width=\"110\" height=\"59.2\" viewBox=\"0 0 130 70\"><rect x=\"2\" y=\"2\" width=\"126\" height=\"66\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(22 44) scale(0.9 0.9)\"><circle cx=\"2\" cy=\"-17\" r=\"4.3\" fill=\"#ffffff\"/><path d=\"M1 -11 L-1 3\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-1 3 L-7 20 M-1 3 L6 11 L8 20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M1 -9 L-6 0 M1 -9 L7 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(58 22) scale(0.55 0.55)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#ffffff\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#ffffff\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#1447c8\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#ffffff\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#ffffff\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#1447c8\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#1447c8\"/></g><path d=\"M90 14 L104 4 L118 14 L118 30 L90 30 Z\" fill=\"#ffffff\"/><rect x=\"100\" y=\"20\" width=\"7\" height=\"10\" rx=\"0\" fill=\"#1447c8\"/><g transform=\"translate(64 52) rotate(-10) scale(0.55 0.55)\"><circle cx=\"2\" cy=\"-17\" r=\"4.3\" fill=\"#ffffff\"/><path d=\"M1 -11 L-1 3\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-1 3 L-7 20 M-1 3 L6 11 L8 20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M1 -9 L-6 0 M1 -9 L7 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"46\" cy=\"56\" r=\"3\" fill=\"#ffffff\"/><path d=\"M118 34 Q100 52 112 64\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal a la entrada de una calle\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"294.5\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"242\" y=\"18\" width=\"110\" height=\"59.2\" viewBox=\"0 0 130 70\"><rect x=\"2\" y=\"2\" width=\"126\" height=\"66\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(22 44) scale(0.9 0.9)\"><circle cx=\"2\" cy=\"-17\" r=\"4.3\" fill=\"#ffffff\"/><path d=\"M1 -11 L-1 3\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-1 3 L-7 20 M-1 3 L6 11 L8 20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M1 -9 L-6 0 M1 -9 L7 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(58 22) scale(0.55 0.55)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#ffffff\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#ffffff\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#1447c8\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#ffffff\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#ffffff\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#1447c8\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#1447c8\"/></g><path d=\"M90 14 L104 4 L118 14 L118 30 L90 30 Z\" fill=\"#ffffff\"/><rect x=\"100\" y=\"20\" width=\"7\" height=\"10\" rx=\"0\" fill=\"#1447c8\"/><g transform=\"translate(64 52) rotate(-10) scale(0.55 0.55)\"><circle cx=\"2\" cy=\"-17\" r=\"4.3\" fill=\"#ffffff\"/><path d=\"M1 -11 L-1 3\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-1 3 L-7 20 M-1 3 L6 11 L8 20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M1 -9 L-6 0 M1 -9 L7 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"46\" cy=\"56\" r=\"3\" fill=\"#ffffff\"/><path d=\"M118 34 Q100 52 112 64\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Знак на в’їзді на вулицю\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"294.5\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"242\" y=\"18\" width=\"110\" height=\"59.2\" viewBox=\"0 0 130 70\"><rect x=\"2\" y=\"2\" width=\"126\" height=\"66\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(22 44) scale(0.9 0.9)\"><circle cx=\"2\" cy=\"-17\" r=\"4.3\" fill=\"#ffffff\"/><path d=\"M1 -11 L-1 3\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-1 3 L-7 20 M-1 3 L6 11 L8 20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M1 -9 L-6 0 M1 -9 L7 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(58 22) scale(0.55 0.55)\"><path d=\"M-13 -4 L-9 -13 Q-8 -15 -5 -15 L5 -15 Q8 -15 9 -13 L13 -4 Z\" fill=\"#ffffff\"/><rect x=\"-20\" y=\"-5\" width=\"40\" height=\"13\" rx=\"3\" fill=\"#ffffff\"/><path d=\"M-10 -5 L-7 -12 L7 -12 L10 -5 Z\" fill=\"#1447c8\"/><rect x=\"-18\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#ffffff\"/><rect x=\"10\" y=\"7\" width=\"8\" height=\"8\" rx=\"1.5\" fill=\"#ffffff\"/><circle cx=\"-13\" cy=\"1.5\" r=\"2.6\" fill=\"#1447c8\"/><circle cx=\"13\" cy=\"1.5\" r=\"2.6\" fill=\"#1447c8\"/></g><path d=\"M90 14 L104 4 L118 14 L118 30 L90 30 Z\" fill=\"#ffffff\"/><rect x=\"100\" y=\"20\" width=\"7\" height=\"10\" rx=\"0\" fill=\"#1447c8\"/><g transform=\"translate(64 52) rotate(-10) scale(0.55 0.55)\"><circle cx=\"2\" cy=\"-17\" r=\"4.3\" fill=\"#ffffff\"/><path d=\"M1 -11 L-1 3\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"5.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-1 3 L-7 20 M-1 3 L6 11 L8 20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M1 -9 L-6 0 M1 -9 L7 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><circle cx=\"46\" cy=\"56\" r=\"3\" fill=\"#ffffff\"/><path d=\"M118 34 Q100 52 112 64\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1359,25 +1621,30 @@ window.DGT_DATA = {
    "tag": "info",
    "q": {
     "en": "What is the speed limit in a coexistence zone (S-47)?",
-    "es": "¿Cuál es el límite en una zona de coexistencia (S-47)?"
+    "es": "¿Cuál es el límite en una zona de coexistencia (S-47)?",
+    "uk": "Яке обмеження швидкості в зоні спільного користування (S-47)?"
    },
    "o": [
     {
      "en": "20 km/h.",
-     "es": "20 km/h."
+     "es": "20 km/h.",
+     "uk": "20 км/год."
     },
     {
      "en": "10 km/h.",
-     "es": "10 km/h."
+     "es": "10 km/h.",
+     "uk": "10 км/год."
     },
     {
      "en": "30 km/h.",
-     "es": "30 km/h."
+     "es": "30 km/h.",
+     "uk": "30 км/год."
     }
    ],
    "why": {
     "en": "S-28 is 10 km/h; S-47 is 20 km/h.",
-    "es": "La S-28 es 10 km/h; la S-47, 20 km/h."
+    "es": "La S-28 es 10 km/h; la S-47, 20 km/h.",
+    "uk": "S-28 — 10 км/год; S-47 — 20 км/год."
    }
   },
   {
@@ -1385,25 +1652,30 @@ window.DGT_DATA = {
    "tag": "info",
    "q": {
     "en": "A blue square sign with a speed figure (S-7) means…",
-    "es": "Una señal cuadrada azul con una cifra de velocidad (S-7) indica…"
+    "es": "Una señal cuadrada azul con una cifra de velocidad (S-7) indica…",
+    "uk": "Синій квадратний знак із числом швидкості (S-7) означає…"
    },
    "o": [
     {
      "en": "An advised speed.",
-     "es": "Una velocidad aconsejada."
+     "es": "Una velocidad aconsejada.",
+     "uk": "Рекомендовану швидкість."
     },
     {
      "en": "A maximum speed.",
-     "es": "Una velocidad máxima."
+     "es": "Una velocidad máxima.",
+     "uk": "Максимальну швидкість."
     },
     {
      "en": "A minimum speed.",
-     "es": "Una velocidad mínima."
+     "es": "Una velocidad mínima.",
+     "uk": "Мінімальну швидкість."
     }
    ],
    "why": {
     "en": "The red ring R-301 is the limit; the blue square is advice.",
-    "es": "El círculo rojo R-301 es el límite; el cuadrado azul, un consejo."
+    "es": "El círculo rojo R-301 es el límite; el cuadrado azul, un consejo.",
+    "uk": "Обмеження — червона облямівка R-301; синій квадрат — порада."
    }
   },
   {
@@ -1411,25 +1683,30 @@ window.DGT_DATA = {
    "tag": "info",
    "q": {
     "en": "May you ride your moped in a bus lane signed S-51?",
-    "es": "¿Puedes circular en ciclomotor por un carril bus señalizado con S-51?"
+    "es": "¿Puedes circular en ciclomotor por un carril bus señalizado con S-51?",
+    "uk": "Чи можна їхати на мопеді автобусною смугою зі знаком S-51?"
    },
    "o": [
     {
      "en": "Only if the sign admits mopeds.",
-     "es": "Solo si la señal admite ciclomotores."
+     "es": "Solo si la señal admite ciclomotores.",
+     "uk": "Лише якщо знак дозволяє мопеди."
     },
     {
      "en": "Yes, always.",
-     "es": "Sí, siempre."
+     "es": "Sí, siempre.",
+     "uk": "Так, завжди."
     },
     {
      "en": "Yes, at night.",
-     "es": "Sí, de noche."
+     "es": "Sí, de noche.",
+     "uk": "Так, уночі."
     }
    ],
    "why": {
     "en": "Only the vehicles drawn on the sign may use it.",
-    "es": "Solo los vehículos dibujados en la señal pueden usarlo."
+    "es": "Solo los vehículos dibujados en la señal pueden usarlo.",
+    "uk": "Нею можуть їхати лише ТЗ, намальовані на знаку."
    }
   },
   {
@@ -1437,29 +1714,35 @@ window.DGT_DATA = {
    "tag": "info",
    "q": {
     "en": "What does this sign announce?",
-    "es": "¿Qué anuncia esta señal?"
+    "es": "¿Qué anuncia esta señal?",
+    "uk": "Про що попереджає цей знак?"
    },
    "o": [
     {
      "en": "An advanced stop box for motorcycles, mopeds and cycles.",
-     "es": "Una zona de espera adelantada para motos, ciclomotores y ciclos."
+     "es": "Una zona de espera adelantada para motos, ciclomotores y ciclos.",
+     "uk": "Зону попереду перед стоп-лінією для мотоциклів, мопедів і циклів."
     },
     {
      "en": "A moped track.",
-     "es": "Una vía para ciclomotores."
+     "es": "Una vía para ciclomotores.",
+     "uk": "Доріжку для мопедів."
     },
     {
      "en": "A motorcycle parking.",
-     "es": "Un aparcamiento de motos."
+     "es": "Un aparcamiento de motos.",
+     "uk": "Стоянку для мотоциклів."
     }
    ],
    "why": {
     "en": "S-49: the motorcycle pictogram also covers mopeds.",
-    "es": "S-49: el pictograma de motocicleta incluye a los ciclomotores."
+    "es": "S-49: el pictograma de motocicleta incluye a los ciclomotores.",
+    "uk": "S-49: піктограма мотоцикла охоплює й мопеди."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A sign before a junction with traffic lights\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"91.0\" viewBox=\"0 0 100 130\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"126\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(30 22) scale(0.75 0.75)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#ffffff\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#ffffff\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(70 22) scale(0.75 0.75)\"><circle cx=\"-13\" cy=\"5\" r=\"7.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\"/><circle cx=\"13\" cy=\"5\" r=\"7.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\"/><path d=\"M-13 5 L-5 -5 L8 -5 L13 5 M-5 -5 L0 5 L8 -5 M-13 5 L0 5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"-8\" y1=\"-8\" x2=\"-2\" y2=\"-8\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-5\" y1=\"-8\" x2=\"-5\" y2=\"-5\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M8 -5 L6 -10 L11 -10\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"4\" y=\"44\" width=\"92\" height=\"5\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M50.0 118.0 L50.0 74.8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/><path d=\"M50.0 62.0 L62.0 78.0 L38.0 78.0 Z\" fill=\"#ffffff\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal antes de una intersección con semáforo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"91.0\" viewBox=\"0 0 100 130\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"126\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(30 22) scale(0.75 0.75)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#ffffff\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#ffffff\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(70 22) scale(0.75 0.75)\"><circle cx=\"-13\" cy=\"5\" r=\"7.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\"/><circle cx=\"13\" cy=\"5\" r=\"7.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\"/><path d=\"M-13 5 L-5 -5 L8 -5 L13 5 M-5 -5 L0 5 L8 -5 M-13 5 L0 5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"-8\" y1=\"-8\" x2=\"-2\" y2=\"-8\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-5\" y1=\"-8\" x2=\"-5\" y2=\"-5\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M8 -5 L6 -10 L11 -10\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"4\" y=\"44\" width=\"92\" height=\"5\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M50.0 118.0 L50.0 74.8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/><path d=\"M50.0 62.0 L62.0 78.0 L38.0 78.0 Z\" fill=\"#ffffff\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal antes de una intersección con semáforo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"91.0\" viewBox=\"0 0 100 130\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"126\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(30 22) scale(0.75 0.75)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#ffffff\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#ffffff\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(70 22) scale(0.75 0.75)\"><circle cx=\"-13\" cy=\"5\" r=\"7.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\"/><circle cx=\"13\" cy=\"5\" r=\"7.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\"/><path d=\"M-13 5 L-5 -5 L8 -5 L13 5 M-5 -5 L0 5 L8 -5 M-13 5 L0 5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"-8\" y1=\"-8\" x2=\"-2\" y2=\"-8\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-5\" y1=\"-8\" x2=\"-5\" y2=\"-5\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M8 -5 L6 -10 L11 -10\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"4\" y=\"44\" width=\"92\" height=\"5\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M50.0 118.0 L50.0 74.8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/><path d=\"M50.0 62.0 L62.0 78.0 L38.0 78.0 Z\" fill=\"#ffffff\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Знак перед перехрестям зі світлофором\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"297.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"70\" height=\"91.0\" viewBox=\"0 0 100 130\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"126\" rx=\"7\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(30 22) scale(0.75 0.75)\"><circle cx=\"-14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\"/><circle cx=\"14\" cy=\"8\" r=\"6.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\"/><path d=\"M-14 8 L-6 1 L6 1 L14 8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-8 0 L8 0 L11 -4 L-2 -4 Z\" fill=\"#ffffff\"/><line x1=\"14\" y1=\"8\" x2=\"10\" y2=\"-6\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"1\" cy=\"-11.5\" r=\"3.6\" fill=\"#ffffff\"/><path d=\"M0 -8 L-4 -1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -7 L9 -5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-4 -1 L3 2 L2 7\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(70 22) scale(0.75 0.75)\"><circle cx=\"-13\" cy=\"5\" r=\"7.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\"/><circle cx=\"13\" cy=\"5\" r=\"7.5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\"/><path d=\"M-13 5 L-5 -5 L8 -5 L13 5 M-5 -5 L0 5 L8 -5 M-13 5 L0 5\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"-8\" y1=\"-8\" x2=\"-2\" y2=\"-8\" stroke=\"#ffffff\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"-5\" y1=\"-8\" x2=\"-5\" y2=\"-5\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M8 -5 L6 -10 L11 -10\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"4\" y=\"44\" width=\"92\" height=\"5\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M50.0 118.0 L50.0 74.8\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"butt\"/><path d=\"M50.0 62.0 L62.0 78.0 L38.0 78.0 Z\" fill=\"#ffffff\"/></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1467,25 +1750,30 @@ window.DGT_DATA = {
    "tag": "info",
    "q": {
     "en": "What colour are the signs of autopistas and autovías?",
-    "es": "¿De qué color son las señales de autopistas y autovías?"
+    "es": "¿De qué color son las señales de autopistas y autovías?",
+    "uk": "Якого кольору знаки на autopistas та autovías?"
    },
    "o": [
     {
      "en": "Blue.",
-     "es": "Azules."
+     "es": "Azules.",
+     "uk": "Сині."
     },
     {
      "en": "Green.",
-     "es": "Verdes."
+     "es": "Verdes.",
+     "uk": "Зелені."
     },
     {
      "en": "White.",
-     "es": "Blancas."
+     "es": "Blancas.",
+     "uk": "Білі."
     }
    ],
    "why": {
     "en": "Blue for autopistas and autovías, roads you may not use on a moped.",
-    "es": "Azul para autopistas y autovías, vías por las que no puedes circular en ciclomotor."
+    "es": "Azul para autopistas y autovías, vías por las que no puedes circular en ciclomotor.",
+    "uk": "Сині — на autopistas та autovías, дорогах, якими не можна їхати на мопеді."
    }
   },
   {
@@ -1493,25 +1781,30 @@ window.DGT_DATA = {
    "tag": "marks",
    "q": {
     "en": "A continuous white line runs along the middle of the road. May you cross it to overtake?",
-    "es": "Una línea blanca continua recorre el centro de la vía. ¿Puedes cruzarla para adelantar?"
+    "es": "Una línea blanca continua recorre el centro de la vía. ¿Puedes cruzarla para adelantar?",
+    "uk": "Посередині дороги — суцільна біла лінія. Чи можна перетнути її, щоб обігнати?"
    },
    "o": [
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Yes, if no one is coming.",
-     "es": "Sí, si no viene nadie."
+     "es": "Sí, si no viene nadie.",
+     "uk": "Так, якщо нікого немає."
     },
     {
      "en": "Yes, on a moped.",
-     "es": "Sí, en ciclomotor."
+     "es": "Sí, en ciclomotor.",
+     "uk": "Так, на мопеді."
     }
    ],
    "why": {
     "en": "A continuous line must not be crossed or ridden on.",
-    "es": "La línea continua no se puede atravesar ni circular sobre ella."
+    "es": "La línea continua no se puede atravesar ni circular sobre ella.",
+    "uk": "Суцільну лінію не можна перетинати чи їхати по ній."
    }
   },
   {
@@ -1519,25 +1812,30 @@ window.DGT_DATA = {
    "tag": "marks",
    "q": {
     "en": "A continuous and a broken line run side by side. On your side is the broken one. May you cross?",
-    "es": "Una línea continua y una discontinua van juntas. De tu lado está la discontinua. ¿Puedes cruzarlas?"
+    "es": "Una línea continua y una discontinua van juntas. De tu lado está la discontinua. ¿Puedes cruzarlas?",
+    "uk": "Поруч ідуть суцільна й переривчаста лінії. З вашого боку — переривчаста. Чи можна її перетнути?"
    },
    "o": [
     {
      "en": "Yes, you obey the line on your side.",
-     "es": "Sí, se obedece la de tu lado."
+     "es": "Sí, se obedece la de tu lado.",
+     "uk": "Так, ви виконуєте лінію зі свого боку."
     },
     {
      "en": "No, never.",
-     "es": "No, nunca."
+     "es": "No, nunca.",
+     "uk": "Ні, ніколи."
     },
     {
      "en": "Only to turn.",
-     "es": "Solo para girar."
+     "es": "Solo para girar.",
+     "uk": "Лише щоб повернути."
     }
    ],
    "why": {
     "en": "The other side may not cross back over its continuous line.",
-    "es": "Los del otro lado no pueden cruzar su línea continua."
+    "es": "Los del otro lado no pueden cruzar su línea continua.",
+    "uk": "Інший бік не може перетинати свою суцільну лінію, щоб повернутися."
    }
   },
   {
@@ -1545,29 +1843,35 @@ window.DGT_DATA = {
    "tag": "marks",
    "q": {
     "en": "May a moped enter this marked area?",
-    "es": "¿Puede un ciclomotor entrar en esta zona marcada?"
+    "es": "¿Puede un ciclomotor entrar en esta zona marcada?",
+    "uk": "Чи може мопед заїхати в цю розмічену зону?"
    },
    "o": [
     {
      "en": "Yes, as a vehicle obliged to use the shoulder.",
-     "es": "Sí, como vehículo obligado a circular por el arcén."
+     "es": "Sí, como vehículo obligado a circular por el arcén.",
+     "uk": "Так, як ТЗ, що мусить їхати узбіччям."
     },
     {
      "en": "No, nobody may.",
-     "es": "No, nadie puede."
+     "es": "No, nadie puede.",
+     "uk": "Ні, нікому не можна."
     },
     {
      "en": "Only to park.",
-     "es": "Solo para estacionar."
+     "es": "Solo para estacionar.",
+     "uk": "Лише щоб стати на стоянку."
     }
    ],
    "why": {
     "en": "Hatched area: closed to all except those who must use the shoulder.",
-    "es": "Cebreado: cerrado a todos salvo a los obligados a circular por el arcén."
+    "es": "Cebreado: cerrado a todos salvo a los obligados a circular por el arcén.",
+    "uk": "Зона з косою штриховкою: закрита для всіх, крім тих, хто мусить їхати узбіччям."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A marking on the road, seen from above\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"105.0\" y=\"16\" width=\"150\" height=\"100.0\" viewBox=\"0 0 120 80\"><rect x=\"0\" y=\"0\" width=\"120\" height=\"80\" rx=\"6\" fill=\"#4b5563\"/><path d=\"M20 70 L60 10 L100 70 Z\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"64\" x2=\"52\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"46\" y1=\"64\" x2=\"62\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"56\" y1=\"64\" x2=\"72\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"66\" y1=\"64\" x2=\"82\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"76\" y1=\"64\" x2=\"92\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/></svg></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una marca en la calzada, vista desde arriba\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"105.0\" y=\"16\" width=\"150\" height=\"100.0\" viewBox=\"0 0 120 80\"><rect x=\"0\" y=\"0\" width=\"120\" height=\"80\" rx=\"6\" fill=\"#4b5563\"/><path d=\"M20 70 L60 10 L100 70 Z\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"64\" x2=\"52\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"46\" y1=\"64\" x2=\"62\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"56\" y1=\"64\" x2=\"72\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"66\" y1=\"64\" x2=\"82\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"76\" y1=\"64\" x2=\"92\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/></svg></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una marca en la calzada, vista desde arriba\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"105.0\" y=\"16\" width=\"150\" height=\"100.0\" viewBox=\"0 0 120 80\"><rect x=\"0\" y=\"0\" width=\"120\" height=\"80\" rx=\"6\" fill=\"#4b5563\"/><path d=\"M20 70 L60 10 L100 70 Z\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"64\" x2=\"52\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"46\" y1=\"64\" x2=\"62\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"56\" y1=\"64\" x2=\"72\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"66\" y1=\"64\" x2=\"82\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"76\" y1=\"64\" x2=\"92\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/></svg></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Розмітка на дорозі, вигляд згори\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><svg x=\"105.0\" y=\"16\" width=\"150\" height=\"100.0\" viewBox=\"0 0 120 80\"><rect x=\"0\" y=\"0\" width=\"120\" height=\"80\" rx=\"6\" fill=\"#4b5563\"/><path d=\"M20 70 L60 10 L100 70 Z\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"64\" x2=\"52\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"46\" y1=\"64\" x2=\"62\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"56\" y1=\"64\" x2=\"72\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"66\" y1=\"64\" x2=\"82\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/><line x1=\"76\" y1=\"64\" x2=\"92\" y2=\"40\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"butt\"/></svg></svg>"
    }
   },
   {
@@ -1575,25 +1879,30 @@ window.DGT_DATA = {
    "tag": "marks",
    "q": {
     "en": "At a continuous stop line with STOP, where do you stop?",
-    "es": "En una línea de detención continua con STOP, ¿dónde te detienes?"
+    "es": "En una línea de detención continua con STOP, ¿dónde te detienes?",
+    "uk": "Біля суцільної стоп-лінії зі STOP де ви зупиняєтеся?"
    },
    "o": [
     {
      "en": "At the line, and again further on if you still can’t see.",
-     "es": "En la línea, y de nuevo más adelante si aún no ves."
+     "es": "En la línea, y de nuevo más adelante si aún no ves.",
+     "uk": "Біля лінії, а потім ще раз далі, якщо все ще не бачите."
     },
     {
      "en": "Wherever you can see.",
-     "es": "Donde veas bien."
+     "es": "Donde veas bien.",
+     "uk": "Там, звідки видно."
     },
     {
      "en": "Only if a car is coming.",
-     "es": "Solo si viene un coche."
+     "es": "Solo si viene un coche.",
+     "uk": "Лише якщо їде автомобіль."
     }
    ],
    "why": {
     "en": "Stop line: stop, then stop again where you can see.",
-    "es": "Línea de detención: parar, y volver a parar donde haya visibilidad."
+    "es": "Línea de detención: parar, y volver a parar donde haya visibilidad.",
+    "uk": "Стоп-лінія: зупиніться, потім зупиніться ще раз там, звідки видно."
    }
   },
   {
@@ -1601,25 +1910,30 @@ window.DGT_DATA = {
    "tag": "marks",
    "q": {
     "en": "At a broken give-way line across the road, may you edge forward to see?",
-    "es": "Ante una línea discontinua transversal de ceda el paso, ¿puedes avanzar despacio para ver?"
+    "es": "Ante una línea discontinua transversal de ceda el paso, ¿puedes avanzar despacio para ver?",
+    "uk": "Біля переривчастої поперечної лінії «Дати дорогу» чи можна потроху просунутися вперед, щоб побачити?"
    },
    "o": [
     {
      "en": "Yes, without stopping if nobody is coming.",
-     "es": "Sí, sin detenerte si no viene nadie."
+     "es": "Sí, sin detenerte si no viene nadie.",
+     "uk": "Так, без зупинки, якщо нікого немає."
     },
     {
      "en": "No, you must stop.",
-     "es": "No, debes detenerte."
+     "es": "No, debes detenerte.",
+     "uk": "Ні, ви мусите зупинитися."
     },
     {
      "en": "Only at night.",
-     "es": "Solo de noche."
+     "es": "Solo de noche.",
+     "uk": "Лише вночі."
     }
    ],
    "why": {
     "en": "Give way does not require a stop.",
-    "es": "El ceda el paso no obliga a detenerse."
+    "es": "El ceda el paso no obliga a detenerse.",
+    "uk": "«Дати дорогу» не вимагає зупинки."
    }
   },
   {
@@ -1627,25 +1941,30 @@ window.DGT_DATA = {
    "tag": "marks",
    "q": {
     "en": "How far apart are the two lines of an advanced stop box?",
-    "es": "¿Qué separación tienen las dos líneas de un avanza-motos?"
+    "es": "¿Qué separación tienen las dos líneas de un avanza-motos?",
+    "uk": "На якій відстані одна від одної дві лінії зони попереду (avanza-motos)?"
    },
    "o": [
     {
      "en": "4 m.",
-     "es": "4 m."
+     "es": "4 m.",
+     "uk": "4 м."
     },
     {
      "en": "1 m.",
-     "es": "1 m."
+     "es": "1 m.",
+     "uk": "1 м."
     },
     {
      "en": "10 m.",
-     "es": "10 m."
+     "es": "10 m.",
+     "uk": "10 м."
     }
    ],
    "why": {
     "en": "Two continuous lines across the road, 4 m apart.",
-    "es": "Dos marcas transversales continuas separadas 4 m."
+    "es": "Dos marcas transversales continuas separadas 4 m.",
+    "uk": "Дві суцільні поперечні лінії на відстані 4 м."
    }
   },
   {
@@ -1653,25 +1972,30 @@ window.DGT_DATA = {
    "tag": "marks",
    "q": {
     "en": "Painted markings on the road, when wet…",
-    "es": "Las marcas pintadas en la calzada, mojadas…"
+    "es": "Las marcas pintadas en la calzada, mojadas…",
+    "uk": "Намальована на дорозі розмітка, коли вона мокра…"
    },
    "o": [
     {
      "en": "Grip less than asphalt: cross them upright.",
-     "es": "Agarran menos que el asfalto: písalas con el vehículo recto."
+     "es": "Agarran menos que el asfalto: písalas con el vehículo recto.",
+     "uk": "Тримає гірше за асфальт: перетинайте її рівно."
     },
     {
      "en": "Grip more.",
-     "es": "Agarran más."
+     "es": "Agarran más.",
+     "uk": "Тримає краще."
     },
     {
      "en": "Are the same.",
-     "es": "Son iguales."
+     "es": "Son iguales.",
+     "uk": "Тримає так само."
     }
    ],
    "why": {
     "en": "Avoid braking or leaning hard on them.",
-    "es": "Evita frenar o inclinarte con fuerza sobre ellas."
+    "es": "Evita frenar o inclinarte con fuerza sobre ellas.",
+    "uk": "Уникайте різкого гальмування чи сильного нахилу на ній."
    }
   },
   {
@@ -1679,25 +2003,30 @@ window.DGT_DATA = {
    "tag": "marks",
    "q": {
     "en": "What colour are the edge posts on your left?",
-    "es": "¿De qué color son los hitos de arista a tu izquierda?"
+    "es": "¿De qué color son los hitos de arista a tu izquierda?",
+    "uk": "Якого кольору напрямні стовпчики ліворуч від вас?"
    },
    "o": [
     {
      "en": "White.",
-     "es": "Blancos."
+     "es": "Blancos.",
+     "uk": "Білі."
     },
     {
      "en": "Yellow.",
-     "es": "Amarillos."
+     "es": "Amarillos.",
+     "uk": "Жовті."
     },
     {
      "en": "Red.",
-     "es": "Rojos."
+     "es": "Rojos.",
+     "uk": "Червоні."
     }
    ],
    "why": {
     "en": "White on the left, white or yellow on the right.",
-    "es": "Blancos a la izquierda; blancos o amarillos a la derecha."
+    "es": "Blancos a la izquierda; blancos o amarillos a la derecha.",
+    "uk": "Ліворуч білі, праворуч білі чи жовті."
    }
   },
   {
@@ -1705,29 +2034,35 @@ window.DGT_DATA = {
    "tag": "moped",
    "q": {
     "en": "Riding a moped, what must you do at this sign?",
-    "es": "En ciclomotor, ¿qué debes hacer ante esta señal?"
+    "es": "En ciclomotor, ¿qué debes hacer ante esta señal?",
+    "uk": "Що ви мусите робити на мопеді біля цього знака?"
    },
    "o": [
     {
      "en": "Use that track.",
-     "es": "Circular por esa vía."
+     "es": "Circular por esa vía.",
+     "uk": "Їхати цією доріжкою."
     },
     {
      "en": "Avoid it.",
-     "es": "Evitarla."
+     "es": "Evitarla.",
+     "uk": "Уникати її."
     },
     {
      "en": "Push the moped.",
-     "es": "Empujar el ciclomotor."
+     "es": "Empujar el ciclomotor.",
+     "uk": "Вести мопед поруч."
     }
    ],
    "why": {
     "en": "R-407b: reserved and compulsory for mopeds.",
-    "es": "R-407b: reservada y obligatoria para ciclomotores."
+    "es": "R-407b: reservada y obligatoria para ciclomotores.",
+    "uk": "R-407b: відведена й обов’язкова для мопедів."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A sign at the start of a track\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(50 52) scale(1.2 1.2)\"><circle cx=\"-13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\"/><circle cx=\"13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\"/><path d=\"M-20 5 A8 8 0 0 1 -5 1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -1 L-4 -1 L1 6 L-9 6 Z\" fill=\"#ffffff\"/><rect x=\"-16\" y=\"-6\" width=\"11\" height=\"3.5\" rx=\"1.5\" fill=\"#ffffff\"/><line x1=\"13\" y1=\"7\" x2=\"9\" y2=\"-11\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-11\" x2=\"12\" y2=\"-11\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"5\" x2=\"9\" y2=\"-3\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal al comienzo de una vía\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(50 52) scale(1.2 1.2)\"><circle cx=\"-13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\"/><circle cx=\"13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\"/><path d=\"M-20 5 A8 8 0 0 1 -5 1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -1 L-4 -1 L1 6 L-9 6 Z\" fill=\"#ffffff\"/><rect x=\"-16\" y=\"-6\" width=\"11\" height=\"3.5\" rx=\"1.5\" fill=\"#ffffff\"/><line x1=\"13\" y1=\"7\" x2=\"9\" y2=\"-11\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-11\" x2=\"12\" y2=\"-11\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"5\" x2=\"9\" y2=\"-3\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal al comienzo de una vía\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(50 52) scale(1.2 1.2)\"><circle cx=\"-13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\"/><circle cx=\"13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\"/><path d=\"M-20 5 A8 8 0 0 1 -5 1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -1 L-4 -1 L1 6 L-9 6 Z\" fill=\"#ffffff\"/><rect x=\"-16\" y=\"-6\" width=\"11\" height=\"3.5\" rx=\"1.5\" fill=\"#ffffff\"/><line x1=\"13\" y1=\"7\" x2=\"9\" y2=\"-11\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-11\" x2=\"12\" y2=\"-11\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"5\" x2=\"9\" y2=\"-3\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Знак на початку доріжки\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><rect x=\"301.9179104477612\" y=\"60\" width=\"5\" height=\"110\" rx=\"2\" fill=\"#94a3b8\"/><svg x=\"265.4179104477612\" y=\"18\" width=\"78\" height=\"78.0\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"46\" fill=\"#1447c8\" stroke=\"#ffffff\" stroke-width=\"2.5\"/><g transform=\"translate(50 52) scale(1.2 1.2)\"><circle cx=\"-13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\"/><circle cx=\"13\" cy=\"7\" r=\"6\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.4\"/><path d=\"M-20 5 A8 8 0 0 1 -5 1\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-17 -1 L-4 -1 L1 6 L-9 6 Z\" fill=\"#ffffff\"/><rect x=\"-16\" y=\"-6\" width=\"11\" height=\"3.5\" rx=\"1.5\" fill=\"#ffffff\"/><line x1=\"13\" y1=\"7\" x2=\"9\" y2=\"-11\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"6\" y1=\"-11\" x2=\"12\" y2=\"-11\" stroke=\"#ffffff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"5\" x2=\"9\" y2=\"-3\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/></g></svg><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1735,25 +2070,30 @@ window.DGT_DATA = {
    "tag": "moped",
    "q": {
     "en": "May you ride your moped on a cycle track (R-407a)?",
-    "es": "¿Puedes circular en ciclomotor por una vía ciclista (R-407a)?"
+    "es": "¿Puedes circular en ciclomotor por una vía ciclista (R-407a)?",
+    "uk": "Чи можна їхати на мопеді велосипедною доріжкою (R-407a)?"
    },
    "o": [
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Yes, at walking speed.",
-     "es": "Sí, al paso."
+     "es": "Sí, al paso.",
+     "uk": "Так, зі швидкістю пішохода."
     },
     {
      "en": "Yes, if it is electric.",
-     "es": "Sí, si es eléctrico."
+     "es": "Sí, si es eléctrico.",
+     "uk": "Так, якщо він електричний."
     }
    ],
    "why": {
     "en": "Cycle and VMP tracks are closed to mopeds.",
-    "es": "Las vías para ciclos y VMP están cerradas al ciclomotor."
+    "es": "Las vías para ciclos y VMP están cerradas al ciclomotor.",
+    "uk": "Доріжки для циклів і VMP закриті для мопедів."
    }
   },
   {
@@ -1761,25 +2101,30 @@ window.DGT_DATA = {
    "tag": "moped",
    "q": {
     "en": "The light is red and there is an advanced stop box with a motorcycle painted in it. On a moped…",
-    "es": "Semáforo en rojo y un avanza-motos con una motocicleta pintada. En ciclomotor…"
+    "es": "Semáforo en rojo y un avanza-motos con una motocicleta pintada. En ciclomotor…",
+    "uk": "Світло червоне, і є зона попереду з намальованим мотоциклом. На мопеді…"
    },
    "o": [
     {
      "en": "You may wait inside the box.",
-     "es": "Puedes esperar dentro de la zona."
+     "es": "Puedes esperar dentro de la zona.",
+     "uk": "Можна чекати в зоні."
     },
     {
      "en": "You must stop at the first line.",
-     "es": "Debes detenerte en la primera línea."
+     "es": "Debes detenerte en la primera línea.",
+     "uk": "Треба зупинитися біля першої лінії."
     },
     {
      "en": "You may go through on red.",
-     "es": "Puedes pasar en rojo."
+     "es": "Puedes pasar en rojo.",
+     "uk": "Можна проїхати на червоне."
     }
    ],
    "why": {
     "en": "The motorcycle pictogram also covers mopeds.",
-    "es": "El pictograma de motocicleta incluye a los ciclomotores."
+    "es": "El pictograma de motocicleta incluye a los ciclomotores.",
+    "uk": "Піктограма мотоцикла охоплює й мопеди."
    }
   },
   {
@@ -1787,25 +2132,30 @@ window.DGT_DATA = {
    "tag": "moped",
    "q": {
     "en": "The advanced stop box shows only a bicycle. On a moped…",
-    "es": "El avanza-motos solo tiene pintada una bicicleta. En ciclomotor…"
+    "es": "El avanza-motos solo tiene pintada una bicicleta. En ciclomotor…",
+    "uk": "У зоні попереду намальовано лише велосипед. На мопеді…"
    },
    "o": [
     {
      "en": "Stop at the first line.",
-     "es": "Te detienes en la primera línea."
+     "es": "Te detienes en la primera línea.",
+     "uk": "Зупиняюся біля першої лінії."
     },
     {
      "en": "Wait inside the box.",
-     "es": "Esperas dentro."
+     "es": "Esperas dentro.",
+     "uk": "Чекаю в зоні."
     },
     {
      "en": "Go round the cars.",
-     "es": "Rodeas a los coches."
+     "es": "Rodeas a los coches.",
+     "uk": "Об’їжджаю автомобілі."
     }
    ],
    "why": {
     "en": "Only the vehicles painted in it may use the box.",
-    "es": "Solo los vehículos pintados pueden ocupar la zona."
+    "es": "Solo los vehículos pintados pueden ocupar la zona.",
+    "uk": "Зоною можуть користуватися лише ТЗ, намальовані в ній."
    }
   },
   {
@@ -1813,25 +2163,30 @@ window.DGT_DATA = {
    "tag": "moped",
    "q": {
     "en": "What does sign S-891 remind drivers of?",
-    "es": "¿Qué recuerda la señal S-891 a los conductores?"
+    "es": "¿Qué recuerda la señal S-891 a los conductores?",
+    "uk": "Про що нагадує водіям табличка S-891?"
    },
    "o": [
     {
      "en": "To leave at least 1.5 m when overtaking cycles or mopeds.",
-     "es": "Dejar al menos 1,5 m al adelantar a ciclos o ciclomotores."
+     "es": "Dejar al menos 1,5 m al adelantar a ciclos o ciclomotores.",
+     "uk": "Залишати щонайменше 1,5 м під час обгону циклів чи мопедів."
     },
     {
      "en": "A 1.5 m height limit.",
-     "es": "Un límite de altura de 1,5 m."
+     "es": "Un límite de altura de 1,5 m.",
+     "uk": "Обмеження висоти 1,5 м."
     },
     {
      "en": "A minimum distance of 15 m.",
-     "es": "Una distancia mínima de 15 m."
+     "es": "Una distancia mínima de 15 m.",
+     "uk": "Мінімальну дистанцію 15 м."
     }
    ],
    "why": {
     "en": "It protects you when others overtake.",
-    "es": "Te protege cuando te adelantan."
+    "es": "Te protege cuando te adelantan.",
+    "uk": "Вона захищає вас, коли вас обганяють."
    }
   },
   {
@@ -1839,25 +2194,30 @@ window.DGT_DATA = {
    "tag": "moped",
    "q": {
     "en": "May a car overtake your moped on a stretch with R-305 (no overtaking)?",
-    "es": "¿Puede un turismo adelantar a tu ciclomotor en un tramo con R-305 (adelantamiento prohibido)?"
+    "es": "¿Puede un turismo adelantar a tu ciclomotor en un tramo con R-305 (adelantamiento prohibido)?",
+    "uk": "Чи може легковик обігнати ваш мопед на ділянці з R-305 (обгін заборонено)?"
    },
    "o": [
     {
      "en": "R-305 bans overtaking motor vehicles, so it doesn’t ban it — if it can be done safely.",
-     "es": "La R-305 prohíbe adelantar a vehículos de motor, así que no lo prohíbe, si puede hacerse con seguridad."
+     "es": "La R-305 prohíbe adelantar a vehículos de motor, así que no lo prohíbe, si puede hacerse con seguridad.",
+     "uk": "R-305 забороняє обганяти механічні ТЗ, тож цього не забороняє — якщо це можна зробити безпечно."
     },
     {
      "en": "No, never.",
-     "es": "No, nunca."
+     "es": "No, nunca.",
+     "uk": "Ні, ніколи."
     },
     {
      "en": "Yes, without any gap.",
-     "es": "Sí, sin separación."
+     "es": "Sí, sin separación.",
+     "uk": "Так, без жодного інтервалу."
     }
    ],
    "why": {
     "en": "The overtaker still needs room, visibility and 1.5 m.",
-    "es": "Quien adelanta sigue necesitando espacio, visibilidad y 1,5 m."
+    "es": "Quien adelanta sigue necesitando espacio, visibilidad y 1,5 m.",
+    "uk": "Тому, хто обганяє, однаково потрібні місце, видимість і 1,5 м."
    }
   },
   {
@@ -1865,29 +2225,35 @@ window.DGT_DATA = {
    "tag": "vsigns",
    "q": {
     "en": "You got your AM, your first licence, two months ago. What must you carry on your moped?",
-    "es": "Obtuviste el AM, tu primer permiso, hace dos meses. ¿Qué debes llevar en el ciclomotor?"
+    "es": "Obtuviste el AM, tu primer permiso, hace dos meses. ¿Qué debes llevar en el ciclomotor?",
+    "uk": "Ви отримали AM, своє перше посвідчення, два місяці тому. Що ви мусите мати на мопеді?"
    },
    "o": [
     {
      "en": "The V-13 “L” sign, at the rear.",
-     "es": "La señal V-13 «L», detrás."
+     "es": "La señal V-13 «L», detrás.",
+     "uk": "Знак V-13 «L» ззаду."
     },
     {
      "en": "Nothing: the AM doesn’t count.",
-     "es": "Nada: el AM no cuenta."
+     "es": "Nada: el AM no cuenta.",
+     "uk": "Нічого: AM не рахується."
     },
     {
      "en": "A V-4 speed sign.",
-     "es": "Una señal V-4 de velocidad."
+     "es": "Una señal V-4 de velocidad.",
+     "uk": "Знак швидкості V-4."
     }
    ],
    "why": {
     "en": "The AM is a driving licence; the L is carried during the first year.",
-    "es": "El AM es un permiso de conducción; la L se lleva durante el primer año."
+    "es": "El AM es un permiso de conducción; la L se lleva durante el primer año.",
+    "uk": "AM — посвідчення водія; L возять протягом першого року."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A sign on the back of a moped\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#4b5563\"/><g transform=\"translate(190 146) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><rect x=\"98\" y=\"104\" width=\"26\" height=\"32\" rx=\"3\" fill=\"#16a34a\"/><text x=\"111\" y=\"128\" font-size=\"24\" font-weight=\"900\" fill=\"#fff\" text-anchor=\"middle\">L</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal en la parte trasera de un ciclomotor\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#4b5563\"/><g transform=\"translate(190 146) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><rect x=\"98\" y=\"104\" width=\"26\" height=\"32\" rx=\"3\" fill=\"#16a34a\"/><text x=\"111\" y=\"128\" font-size=\"24\" font-weight=\"900\" fill=\"#fff\" text-anchor=\"middle\">L</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una señal en la parte trasera de un ciclomotor\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#4b5563\"/><g transform=\"translate(190 146) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><rect x=\"98\" y=\"104\" width=\"26\" height=\"32\" rx=\"3\" fill=\"#16a34a\"/><text x=\"111\" y=\"128\" font-size=\"24\" font-weight=\"900\" fill=\"#fff\" text-anchor=\"middle\">L</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Знак на задній частині мопеда\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><rect x=\"0\" y=\"176\" width=\"360\" height=\"44\" rx=\"0\" fill=\"#4b5563\"/><g transform=\"translate(190 146) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><rect x=\"98\" y=\"104\" width=\"26\" height=\"32\" rx=\"3\" fill=\"#16a34a\"/><text x=\"111\" y=\"128\" font-size=\"24\" font-weight=\"900\" fill=\"#fff\" text-anchor=\"middle\">L</text></svg>"
    }
   },
   {
@@ -1895,25 +2261,30 @@ window.DGT_DATA = {
    "tag": "vsigns",
    "q": {
     "en": "For how long must a novice carry the V-13?",
-    "es": "¿Durante cuánto tiempo debe llevar un novel la V-13?"
+    "es": "¿Durante cuánto tiempo debe llevar un novel la V-13?",
+    "uk": "Як довго початківець мусить мати V-13?"
    },
    "o": [
     {
      "en": "One year.",
-     "es": "Un año."
+     "es": "Un año.",
+     "uk": "Один рік."
     },
     {
      "en": "Two years.",
-     "es": "Dos años."
+     "es": "Dos años.",
+     "uk": "Два роки."
     },
     {
      "en": "Six months.",
-     "es": "Seis meses."
+     "es": "Seis meses.",
+     "uk": "Шість місяців."
     }
    ],
    "why": {
     "en": "If the licence is suspended, the year is extended by that time.",
-    "es": "Si se suspende el permiso, el año se amplía en ese tiempo."
+    "es": "Si se suspende el permiso, el año se amplía en ese tiempo.",
+    "uk": "Якщо посвідчення призупинили, рік подовжується на цей час."
    }
   },
   {
@@ -1921,29 +2292,35 @@ window.DGT_DATA = {
    "tag": "vsigns",
    "q": {
     "en": "What does this light mean?",
-    "es": "¿Qué indica esta luz?"
+    "es": "¿Qué indica esta luz?",
+    "uk": "Що означає цей вогонь?"
    },
    "o": [
     {
      "en": "A vehicle working on the road, stopped or slow (40 km/h or less).",
-     "es": "Un vehículo trabajando en la vía, parado o lento (40 km/h o menos)."
+     "es": "Un vehículo trabajando en la vía, parado o lento (40 km/h o menos).",
+     "uk": "Транспортний засіб, що працює на дорозі, стоїть чи їде повільно (40 км/год і менше)."
     },
     {
      "en": "A priority vehicle.",
-     "es": "Un vehículo prioritario."
+     "es": "Un vehículo prioritario.",
+     "uk": "Транспортний засіб із пріоритетом."
     },
     {
      "en": "A broken-down vehicle.",
-     "es": "Un vehículo averiado."
+     "es": "Un vehículo averiado.",
+     "uk": "Зламаний транспортний засіб."
     }
    ],
    "why": {
     "en": "V-2: amber, vehicle-obstacle.",
-    "es": "V-2: amarillo auto, vehículo-obstáculo."
+    "es": "V-2: amarillo auto, vehículo-obstáculo.",
+    "uk": "V-2: жовтий, транспорт-перешкода."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A works vehicle ahead of you, with this light on its roof\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><g transform=\"translate(180 158) scale(1.5)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><circle cx=\"180\" cy=\"66\" r=\"24\" fill=\"#fde68a\" opacity=\"0.35\"/><path d=\"M164 78 L164 62 Q180 42 196 62 L196 78 Z\" fill=\"#f59e0b\"/><rect x=\"158\" y=\"78\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#1f2937\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un vehículo de servicio delante de ti, con esta luz en el techo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><g transform=\"translate(180 158) scale(1.5)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><circle cx=\"180\" cy=\"66\" r=\"24\" fill=\"#fde68a\" opacity=\"0.35\"/><path d=\"M164 78 L164 62 Q180 42 196 62 L196 78 Z\" fill=\"#f59e0b\"/><rect x=\"158\" y=\"78\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#1f2937\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un vehículo de servicio delante de ti, con esta luz en el techo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><g transform=\"translate(180 158) scale(1.5)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><circle cx=\"180\" cy=\"66\" r=\"24\" fill=\"#fde68a\" opacity=\"0.35\"/><path d=\"M164 78 L164 62 Q180 42 196 62 L196 78 Z\" fill=\"#f59e0b\"/><rect x=\"158\" y=\"78\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#1f2937\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Робоча машина попереду з таким вогнем на даху\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><g transform=\"translate(180 158) scale(1.5)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><circle cx=\"180\" cy=\"66\" r=\"24\" fill=\"#fde68a\" opacity=\"0.35\"/><path d=\"M164 78 L164 62 Q180 42 196 62 L196 78 Z\" fill=\"#f59e0b\"/><rect x=\"158\" y=\"78\" width=\"44\" height=\"10\" rx=\"3\" fill=\"#1f2937\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1951,29 +2328,35 @@ window.DGT_DATA = {
    "tag": "vsigns",
    "q": {
     "en": "What does this blue light mean?",
-    "es": "¿Qué indica esta luz azul?"
+    "es": "¿Qué indica esta luz azul?",
+    "uk": "Що означає цей синій вогонь?"
    },
    "o": [
     {
      "en": "A priority vehicle on urgent service.",
-     "es": "Un vehículo prioritario en servicio urgente."
+     "es": "Un vehículo prioritario en servicio urgente.",
+     "uk": "Транспортний засіб із пріоритетом на терміновому виклику."
     },
     {
      "en": "A slow vehicle.",
-     "es": "Un vehículo lento."
+     "es": "Un vehículo lento.",
+     "uk": "Повільний транспортний засіб."
     },
     {
      "en": "A driving-school vehicle.",
-     "es": "Un vehículo de autoescuela."
+     "es": "Un vehículo de autoescuela.",
+     "uk": "Транспортний засіб автошколи."
     }
    ],
    "why": {
     "en": "Give way and make its passage easier.",
-    "es": "Cédele el paso y facilita su marcha."
+    "es": "Cédele el paso y facilita su marcha.",
+    "uk": "Поступіться й полегшіть йому проїзд."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A vehicle ahead of you with this blue light on its roof\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><g transform=\"translate(180 158) scale(1.5)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><ellipse cx=\"180\" cy=\"76\" rx=\"44\" ry=\"20\" fill=\"#93c5fd\" opacity=\"0.4\"/><rect x=\"142\" y=\"67\" width=\"76\" height=\"18\" rx=\"9\" fill=\"#1e3a8a\"/><rect x=\"148\" y=\"70\" width=\"26\" height=\"12\" rx=\"5\" fill=\"#3b82f6\"/><rect x=\"186\" y=\"70\" width=\"26\" height=\"12\" rx=\"5\" fill=\"#3b82f6\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un vehículo delante de ti con esta luz azul en el techo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><g transform=\"translate(180 158) scale(1.5)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><ellipse cx=\"180\" cy=\"76\" rx=\"44\" ry=\"20\" fill=\"#93c5fd\" opacity=\"0.4\"/><rect x=\"142\" y=\"67\" width=\"76\" height=\"18\" rx=\"9\" fill=\"#1e3a8a\"/><rect x=\"148\" y=\"70\" width=\"26\" height=\"12\" rx=\"5\" fill=\"#3b82f6\"/><rect x=\"186\" y=\"70\" width=\"26\" height=\"12\" rx=\"5\" fill=\"#3b82f6\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un vehículo delante de ti con esta luz azul en el techo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><g transform=\"translate(180 158) scale(1.5)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><ellipse cx=\"180\" cy=\"76\" rx=\"44\" ry=\"20\" fill=\"#93c5fd\" opacity=\"0.4\"/><rect x=\"142\" y=\"67\" width=\"76\" height=\"18\" rx=\"9\" fill=\"#1e3a8a\"/><rect x=\"148\" y=\"70\" width=\"26\" height=\"12\" rx=\"5\" fill=\"#3b82f6\"/><rect x=\"186\" y=\"70\" width=\"26\" height=\"12\" rx=\"5\" fill=\"#3b82f6\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Транспортний засіб попереду з таким синім вогнем на даху\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"86\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"86\" width=\"360\" height=\"134\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,86 173.0,86\" fill=\"#4b5563\"/><polygon points=\"175.98,220 184.02,220 183.417,198.56 176.583,198.56\" fill=\"#ffffff\"/><polygon points=\"177.27051648,176.98278399999998 182.72948352,176.98278399999998 182.320060992,162.42553855999998 177.679939008,162.42553855999998\" fill=\"#ffffff\"/><polygon points=\"178.1467461975245,147.77512674918398 181.8532538024755,147.77512674918398 181.57526573210419,137.89110646931454 178.42473426789581,137.89110646931454\" fill=\"#ffffff\"/><polygon points=\"178.7416851462104,127.94382845965396 181.2583148537896,127.94382845965396 181.06956762572116,121.23281590610932 178.93043237427884,121.23281590610932\" fill=\"#ffffff\"/><polygon points=\"179.14563441383333,114.478852872222 180.85436558616667,114.478852872222 180.72621074824167,109.92223641266648 179.27378925175833,109.92223641266648\" fill=\"#ffffff\"/><polygon points=\"179.2,105.33645760776982 180.8,105.33645760776982 180.68,102.24262439052664 179.32,102.24262439052664\" fill=\"#ffffff\"/><polygon points=\"179.2,98.63324106880233 180.8,98.63324106880233 180.68,95.63324106880233 179.32,95.63324106880233\" fill=\"#ffffff\"/><polygon points=\"179.2,92.03324106880234 180.8,92.03324106880234 180.68,89.03324106880234 179.32,89.03324106880234\" fill=\"#ffffff\"/><g transform=\"translate(180 158) scale(1.5)\"><rect x=\"-30\" y=\"-34\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-24\" y=\"-48\" width=\"48\" height=\"16\" rx=\"6\" fill=\"#e5e7eb\"/><rect x=\"-20\" y=\"-45\" width=\"40\" height=\"11\" rx=\"3\" fill=\"#cbd5e1\"/><rect x=\"-28\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"18\" y=\"-26\" width=\"10\" height=\"6\" rx=\"2\" fill=\"#ef4444\"/><rect x=\"-10\" y=\"-16\" width=\"20\" height=\"6\" rx=\"1\" fill=\"#f8fafc\"/><rect x=\"-28\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/><rect x=\"18\" y=\"-6\" width=\"10\" height=\"7\" rx=\"2\" fill=\"#1e293b\"/></g><ellipse cx=\"180\" cy=\"76\" rx=\"44\" ry=\"20\" fill=\"#93c5fd\" opacity=\"0.4\"/><rect x=\"142\" y=\"67\" width=\"76\" height=\"18\" rx=\"9\" fill=\"#1e3a8a\"/><rect x=\"148\" y=\"70\" width=\"26\" height=\"12\" rx=\"5\" fill=\"#3b82f6\"/><rect x=\"186\" y=\"70\" width=\"26\" height=\"12\" rx=\"5\" fill=\"#3b82f6\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1981,25 +2364,30 @@ window.DGT_DATA = {
    "tag": "vsigns",
    "q": {
     "en": "Must a moped carry a V-16 warning light?",
-    "es": "¿Debe llevar un ciclomotor la señal V-16?"
+    "es": "¿Debe llevar un ciclomotor la señal V-16?",
+    "uk": "Чи мусить мопед мати аварійний маяк V-16?"
    },
    "o": [
     {
      "en": "No, it is not compulsory.",
-     "es": "No, no es obligatoria."
+     "es": "No, no es obligatoria.",
+     "uk": "Ні, він не обов’язковий."
     },
     {
      "en": "Yes, always.",
-     "es": "Sí, siempre."
+     "es": "Sí, siempre.",
+     "uk": "Так, завжди."
     },
     {
      "en": "Only on interurban roads.",
-     "es": "Solo en vías interurbanas."
+     "es": "Solo en vías interurbanas.",
+     "uk": "Лише на заміських дорогах."
     }
    ],
    "why": {
     "en": "It is compulsory on cars, vans, buses and lorries.",
-    "es": "Es obligatoria en turismos, furgonetas, autobuses y camiones."
+    "es": "Es obligatoria en turismos, furgonetas, autobuses y camiones.",
+    "uk": "Він обов’язковий для легковиків, фургонів, автобусів і вантажівок."
    }
   },
   {
@@ -2007,25 +2395,30 @@ window.DGT_DATA = {
    "tag": "vsigns",
    "q": {
     "en": "What does a V-16 light on a car mean?",
-    "es": "¿Qué indica una V-16 encendida en un turismo?"
+    "es": "¿Qué indica una V-16 encendida en un turismo?",
+    "uk": "Що означає маяк V-16 на легковику?"
    },
    "o": [
     {
      "en": "It is immobilised on the carriageway, or its load fell onto it.",
-     "es": "Está inmovilizado en la calzada o su carga ha caído sobre ella."
+     "es": "Está inmovilizado en la calzada o su carga ha caído sobre ella.",
+     "uk": "Він знерухомлений на проїзній частині або на неї впав його вантаж."
     },
     {
      "en": "It is a slow vehicle.",
-     "es": "Es un vehículo lento."
+     "es": "Es un vehículo lento.",
+     "uk": "Це повільний транспортний засіб."
     },
     {
      "en": "It carries goods.",
-     "es": "Transporta mercancías."
+     "es": "Transporta mercancías.",
+     "uk": "Він везе вантаж."
     }
    ],
    "why": {
     "en": "Slow down and be ready to go round it.",
-    "es": "Reduce y prepárate para rodearlo."
+    "es": "Reduce y prepárate para rodearlo.",
+    "uk": "Сповільніться й будьте готові його об’їхати."
    }
   },
   {
@@ -2033,25 +2426,30 @@ window.DGT_DATA = {
    "tag": "vsigns",
    "q": {
     "en": "Must your moped carry a V-20 panel if a load sticks out behind?",
-    "es": "¿Debe llevar tu ciclomotor un panel V-20 si la carga sobresale por detrás?"
+    "es": "¿Debe llevar tu ciclomotor un panel V-20 si la carga sobresale por detrás?",
+    "uk": "Чи мусить ваш мопед мати табличку V-20, якщо вантаж виступає ззаду?"
    },
    "o": [
     {
      "en": "No, it is not used on vehicles under 1 m wide.",
-     "es": "No, no se usa en vehículos de menos de 1 m de ancho."
+     "es": "No, no se usa en vehículos de menos de 1 m de ancho.",
+     "uk": "Ні, її не використовують на ТЗ шириною менше 1 м."
     },
     {
      "en": "Yes, always.",
-     "es": "Sí, siempre."
+     "es": "Sí, siempre.",
+     "uk": "Так, завжди."
     },
     {
      "en": "Only at night.",
-     "es": "Solo de noche."
+     "es": "Solo de noche.",
+     "uk": "Лише вночі."
     }
    ],
    "why": {
     "en": "On a moped the load may stick out only 0.25 m behind (Topic 6).",
-    "es": "En ciclomotor la carga solo puede sobresalir 0,25 m por detrás (Tema 6)."
+    "es": "En ciclomotor la carga solo puede sobresalir 0,25 m por detrás (Tema 6).",
+    "uk": "На мопеді вантаж може виступати ззаду лише на 0,25 м (тема 6)."
    }
   },
   {
@@ -2059,25 +2457,30 @@ window.DGT_DATA = {
    "tag": "vsigns",
    "q": {
     "en": "A long vehicle (V-6) is ahead. How long is it at least?",
-    "es": "Delante va un vehículo largo (V-6). ¿Cuánto mide como mínimo?"
+    "es": "Delante va un vehículo largo (V-6). ¿Cuánto mide como mínimo?",
+    "uk": "Попереду довгий транспортний засіб (V-6). Яка його довжина щонайменше?"
    },
    "o": [
     {
      "en": "More than 12 m.",
-     "es": "Más de 12 m."
+     "es": "Más de 12 m.",
+     "uk": "Понад 12 м."
     },
     {
      "en": "More than 6 m.",
-     "es": "Más de 6 m."
+     "es": "Más de 6 m.",
+     "uk": "Понад 6 м."
     },
     {
      "en": "More than 20 m.",
-     "es": "Más de 20 m."
+     "es": "Más de 20 m.",
+     "uk": "Понад 20 м."
     }
    ],
    "why": {
     "en": "Overtaking it takes longer.",
-    "es": "Adelantarlo lleva más tiempo."
+    "es": "Adelantarlo lleva más tiempo.",
+    "uk": "Обгін займе більше часу."
    }
   },
   {
@@ -2085,25 +2488,30 @@ window.DGT_DATA = {
    "tag": "vsigns",
    "q": {
     "en": "What does a blind-spot sticker on a lorry warn you about?",
-    "es": "¿De qué te advierte la señal de ángulos muertos de un camión?"
+    "es": "¿De qué te advierte la señal de ángulos muertos de un camión?",
+    "uk": "Про що попереджає вас наліпка «мертві зони» на вантажівці?"
    },
    "o": [
     {
      "en": "Its driver may not see you beside it.",
-     "es": "De que su conductor puede no verte a su lado."
+     "es": "De que su conductor puede no verte a su lado.",
+     "uk": "Її водій може не бачити вас поруч."
     },
     {
      "en": "It turns slowly.",
-     "es": "De que gira despacio."
+     "es": "De que gira despacio.",
+     "uk": "Вона повільно повертає."
     },
     {
      "en": "It carries dangerous goods.",
-     "es": "De que lleva mercancías peligrosas."
+     "es": "De que lleva mercancías peligrosas.",
+     "uk": "Вона везе небезпечні вантажі."
     }
    ],
    "why": {
     "en": "Never wait beside its front corner.",
-    "es": "Nunca esperes junto a su esquina delantera."
+    "es": "Nunca esperes junto a su esquina delantera.",
+    "uk": "Ніколи не чекайте біля її переднього кута."
    }
   }
  ],
@@ -2112,297 +2520,363 @@ window.DGT_DATA = {
    "sec": 1,
    "en": "Order of priority and where signs apply",
    "es": "Orden de prioridad y aplicación",
+   "uk": "Порядок переваги й де діють знаки",
    "recap": [
     [
      "Agent → temporary signs → traffic light → upright sign → marking.",
-     "Agente → señalización circunstancial → semáforo → señal vertical → marca vial."
+     "Agente → señalización circunstancial → semáforo → señal vertical → marca vial.",
+     "Регулювальник → тимчасові знаки → світлофор → вертикальний знак → розмітка."
     ],
     [
      "Same group, contradicting: the most restrictive.",
-     "Mismo grupo y contradictorias: la más restrictiva."
+     "Mismo grupo y contradictorias: la más restrictiva.",
+     "Одна група, суперечать: найсуворіший."
     ],
     [
      "A sign on the left binds only those going straight on or left.",
-     "Una señal a la izquierda solo obliga a quien sigue recto o gira a la izquierda."
+     "Una señal a la izquierda solo obliga a quien sigue recto o gira a la izquierda.",
+     "Знак ліворуч зобов’язує лише тих, хто їде прямо чи ліворуч."
     ],
     [
      "Signs beat general rules.",
-     "Las señales prevalecen sobre las normas generales."
+     "Las señales prevalecen sobre las normas generales.",
+     "Знаки переважають над загальними правилами."
     ]
    ],
    "trap": [
     "Obeying the traffic light when an agent says otherwise.",
-    "Obedecer al semáforo cuando el agente indica otra cosa."
+    "Obedecer al semáforo cuando el agente indica otra cosa.",
+    "Виконувати світлофор, коли регулювальник показує інше."
    ]
   },
   "agents": {
    "sec": 2,
    "en": "Agents’ signals",
    "es": "Señales de los agentes",
+   "uk": "Сигнали регулювальників",
    "recap": [
     [
      "Arm raised vertically: everyone approaching stops.",
-     "Brazo en alto: se detienen todos los que se acercan."
+     "Brazo en alto: se detienen todos los que se acercan.",
+     "Рука піднята вертикально: усі, хто наближається, зупиняються."
     ],
     [
      "Arms out sideways: those crossing their line stop.",
-     "Brazos extendidos: se detienen quienes cortan su dirección."
+     "Brazos extendidos: se detienen quienes cortan su dirección.",
+     "Руки розведені в боки: зупиняються ті, хто перетинає їхню лінію."
     ],
     [
      "Arm out moving up and down: slow down.",
-     "Brazo extendido arriba y abajo: reducir la velocidad."
+     "Brazo extendido arriba y abajo: reducir la velocidad.",
+     "Рука вбік рухається вгору-вниз: сповільніться."
     ],
     [
      "Short whistle blasts: stop; one long blast: go.",
-     "Toques cortos de silbato: detenerse; uno largo: reanudar la marcha."
+     "Toques cortos de silbato: detenerse; uno largo: reanudar la marcha.",
+     "Короткі свистки: зупинитися; один довгий: їхати."
     ]
    ],
    "trap": [
     "Stopping inside the junction when the arm goes up.",
-    "Detenerse dentro del cruce cuando el agente levanta el brazo."
+    "Detenerse dentro del cruce cuando el agente levanta el brazo.",
+    "Зупинятися посеред перехрестя, коли рука піднімається."
    ]
   },
   "beacon": {
    "sec": 3,
    "en": "Temporary signs and beaconing",
    "es": "Señalización circunstancial y balizamiento",
+   "uk": "Тимчасові знаки й огородження",
    "recap": [
     [
      "Yellow-background signs: roadworks; they beat the white ones.",
-     "Señales de fondo amarillo: obras; prevalecen sobre las blancas."
+     "Señales de fondo amarillo: obras; prevalecen sobre las blancas.",
+     "Знаки на жовтому тлі: дорожні роботи; вони переважають над білими."
     ],
     [
      "Variable message signs: at most two alternating messages.",
-     "Paneles de mensaje variable: como máximo dos mensajes alternos."
+     "Paneles de mensaje variable: como máximo dos mensajes alternos.",
+     "Табло зі змінною інформацією: не більше двох повідомлень по черзі."
     ],
     [
      "Helpers of the agents: visible from 150 m.",
-     "Auxiliares de los agentes: visibles a 150 m."
+     "Auxiliares de los agentes: visibles a 150 m.",
+     "Помічники регулювальників: видимі з 150 м."
     ],
     [
      "Red flag: road closed; yellow flag: extreme care.",
-     "Bandera roja: vía cerrada; amarilla: extremar la precaución."
+     "Bandera roja: vía cerrada; amarilla: extremar la precaución.",
+     "Червоний прапорець: дорогу перекрито; жовтий: особлива обережність."
     ]
    ],
    "trap": [
     "Following the white sign instead of the yellow one at roadworks.",
-    "Seguir la señal blanca en lugar de la amarilla en obras."
+    "Seguir la señal blanca en lugar de la amarilla en obras.",
+    "Виконувати білий знак замість жовтого на дорожніх роботах."
    ]
   },
   "lights": {
    "sec": 4,
    "en": "Traffic lights",
    "es": "Semáforos",
+   "uk": "Світлофори",
    "recap": [
     [
      "Steady amber: stop as for red, unless you can’t stop safely.",
-     "Amarillo fijo: detenerse como en rojo, salvo que no puedas hacerlo con seguridad."
+     "Amarillo fijo: detenerse como en rojo, salvo que no puedas hacerlo con seguridad.",
+     "Постійний жовтий: зупиніться, як на червоний, якщо можете зробити це безпечно."
     ],
     [
      "Flashing amber: extreme care, give way if needed.",
-     "Amarillo intermitente: extremar la precaución y ceder el paso si procede."
+     "Amarillo intermitente: extremar la precaución y ceder el paso si procede.",
+     "Миготливий жовтий: особлива обережність, поступіться, якщо треба."
     ],
     [
      "Flashing red: no passing for now (level crossings…).",
-     "Rojo intermitente: prohibido pasar de momento (pasos a nivel…)."
+     "Rojo intermitente: prohibido pasar de momento (pasos a nivel…).",
+     "Миготливий червоний: проїзд поки заборонено (переїзди…)."
     ],
     [
      "Red cross over a lane: don’t use it.",
-     "Aspa roja sobre un carril: no ocuparlo."
+     "Aspa roja sobre un carril: no ocuparlo.",
+     "Червоний хрест над смугою: не користуйтеся нею."
     ]
    ],
    "trap": [
     "Taking flashing amber as permission to ignore a STOP.",
-    "Tomar el amarillo intermitente como permiso para saltarse un STOP."
+    "Tomar el amarillo intermitente como permiso para saltarse un STOP.",
+    "Сприймати миготливий жовтий як дозвіл ігнорувати STOP."
    ]
   },
   "warn": {
    "sec": 5,
    "en": "Warning signs",
    "es": "Señales de advertencia",
+   "uk": "Попереджувальні знаки",
    "recap": [
     [
      "Red-bordered triangle: danger ahead.",
-     "Triángulo con borde rojo: peligro próximo."
+     "Triángulo con borde rojo: peligro próximo.",
+     "Трикутник із червоною облямівкою: небезпека попереду."
     ],
     [
      "P-19 slippery, P-28 chippings, P-29 crosswind.",
-     "P-19 deslizante, P-28 gravilla, P-29 viento transversal."
+     "P-19 deslizante, P-28 gravilla, P-29 viento transversal.",
+     "P-19 слизько, P-28 гравій, P-29 боковий вітер."
     ],
     [
      "P-29 does not say which side the wind comes from.",
-     "La P-29 no indica de qué lado sopla el viento."
+     "La P-29 no indica de qué lado sopla el viento.",
+     "P-29 не показує, з якого боку вітер."
     ],
     [
      "On two wheels, grip and balance signs matter most.",
-     "Sobre dos ruedas importan sobre todo las de adherencia y equilibrio."
+     "Sobre dos ruedas importan sobre todo las de adherencia y equilibrio.",
+     "На двох колесах найважливіші знаки про зчеплення й рівновагу."
     ]
    ],
    "trap": [
     "Thinking the windsock shows the wind’s side.",
-    "Pensar que la manga indica de qué lado sopla el viento."
+    "Pensar que la manga indica de qué lado sopla el viento.",
+    "Думати, що вітровий конус показує бік вітру."
    ]
   },
   "noentry": {
    "sec": 6,
    "en": "No-entry signs on a moped",
    "es": "Prohibición de entrada en ciclomotor",
+   "uk": "Знаки заборони в’їзду на мопеді",
    "recap": [
     [
      "R-100 and R-101 stop everyone.",
-     "La R-100 y la R-101 detienen a todos."
+     "La R-100 y la R-101 detienen a todos.",
+     "R-100 і R-101 зупиняють усіх."
     ],
     [
      "R-102 and R-103 ban motor vehicles: not mopeds.",
-     "La R-102 y la R-103 prohíben vehículos de motor: no el ciclomotor."
+     "La R-102 y la R-103 prohíben vehículos de motor: no el ciclomotor.",
+     "R-102 і R-103 забороняють механічні ТЗ: не мопеди."
     ],
     [
      "R-104 bans motorcycles, not mopeds.",
-     "La R-104 prohíbe motocicletas, no ciclomotores."
+     "La R-104 prohíbe motocicletas, no ciclomotores.",
+     "R-104 забороняє мотоцикли, не мопеди."
     ],
     [
      "R-105 bans mopeds.",
-     "La R-105 prohíbe ciclomotores."
+     "La R-105 prohíbe ciclomotores.",
+     "R-105 забороняє мопеди."
     ]
    ],
    "trap": [
     "Thinking a moped is a motor vehicle.",
-    "Pensar que el ciclomotor es un vehículo de motor."
+    "Pensar que el ciclomotor es un vehículo de motor.",
+    "Думати, що мопед — механічний ТЗ."
    ]
   },
   "other": {
    "sec": 6,
    "en": "Other regulatory signs",
    "es": "Otras señales de reglamentación",
+   "uk": "Інші заборонні й наказові знаки",
    "recap": [
     [
      "STOP: stop at the line and give way.",
-     "STOP: detenerse en la línea y ceder el paso."
+     "STOP: detenerse en la línea y ceder el paso.",
+     "STOP: зупиніться біля лінії й поступіться."
     ],
     [
      "R-303 no left turn includes U-turns; R-304 lets you turn left.",
-     "La R-303 incluye el cambio de sentido; la R-304 permite girar a la izquierda."
+     "La R-303 incluye el cambio de sentido; la R-304 permite girar a la izquierda.",
+     "R-303 (поворот ліворуч заборонено) включає розворот; R-304 дозволяє повернути ліворуч."
     ],
     [
      "R-305: no overtaking motor vehicles if you must use the oncoming side.",
-     "R-305: no adelantar a vehículos de motor invadiendo el sentido contrario."
+     "R-305: no adelantar a vehículos de motor invadiendo el sentido contrario.",
+     "R-305: не обганяти механічні ТЗ, якщо треба виїхати на зустрічну сторону."
     ],
     [
      "R-413: dipped beam for everyone.",
-     "R-413: luz de cruce para todos."
+     "R-413: luz de cruce para todos.",
+     "R-413: ближнє світло для всіх."
     ]
    ],
    "trap": [
     "Thinking R-304 also bans turning left.",
-    "Pensar que la R-304 también prohíbe girar a la izquierda."
+    "Pensar que la R-304 también prohíbe girar a la izquierda.",
+    "Думати, що R-304 забороняє й поворот ліворуч."
    ]
   },
   "info": {
    "sec": 7,
    "en": "Indication signs",
    "es": "Señales de indicación",
+   "uk": "Інформаційні знаки",
    "recap": [
     [
      "S-1 and S-1a: no mopeds.",
-     "S-1 y S-1a: prohibidas al ciclomotor."
+     "S-1 y S-1a: prohibidas al ciclomotor.",
+     "S-1 і S-1a: мопедам не можна."
     ],
     [
      "S-28: 10 km/h, games allowed; S-47: 20 km/h.",
-     "S-28: 10 km/h, juegos permitidos; S-47: 20 km/h."
+     "S-28: 10 km/h, juegos permitidos; S-47: 20 km/h.",
+     "S-28: 10 км/год, ігри дозволені; S-47: 20 км/год."
     ],
     [
      "S-51 lanes: only the vehicles drawn.",
-     "Carriles S-51: solo los vehículos dibujados."
+     "Carriles S-51: solo los vehículos dibujados.",
+     "Смуги S-51: лише для намальованих ТЗ."
     ],
     [
      "Blue squares advise; red rings order.",
-     "Los cuadrados azules aconsejan; los círculos rojos obligan."
+     "Los cuadrados azules aconsejan; los círculos rojos obligan.",
+     "Сині квадрати радять; червоні облямівки наказують."
     ]
    ],
    "trap": [
     "Riding a moped onto an autovía.",
-    "Entrar con el ciclomotor en una autovía."
+    "Entrar con el ciclomotor en una autovía.",
+    "Виїхати на мопеді на autovía."
    ]
   },
   "marks": {
    "sec": 8,
    "en": "Road markings",
    "es": "Marcas viales",
+   "uk": "Дорожня розмітка",
    "recap": [
     [
      "Continuous line: don’t cross it.",
-     "Línea continua: no se cruza."
+     "Línea continua: no se cruza.",
+     "Суцільна лінія: не перетинайте."
     ],
     [
      "Continuous + broken: obey the line on your side.",
-     "Continua + discontinua: se obedece la de tu lado."
+     "Continua + discontinua: se obedece la de tu lado.",
+     "Суцільна + переривчаста: виконуйте лінію зі свого боку."
     ],
     [
      "Stop line: stop; give-way line: edge forward to see.",
-     "Línea de detención: parar; de ceda el paso: avanzar para ver."
+     "Línea de detención: parar; de ceda el paso: avanzar para ver.",
+     "Стоп-лінія: зупиніться; лінія «Дати дорогу»: просуньтеся, щоб побачити."
     ],
     [
      "Hatched area: only those obliged to use the shoulder.",
-     "Cebreado: solo los obligados a circular por el arcén."
+     "Cebreado: solo los obligados a circular por el arcén.",
+     "Зона з косою штриховкою: лише для тих, хто мусить їхати узбіччям."
     ]
    ],
    "trap": [
     "Thinking a moped can never enter a hatched area.",
-    "Pensar que el ciclomotor nunca puede entrar en un cebreado."
+    "Pensar que el ciclomotor nunca puede entrar en un cebreado.",
+    "Думати, що мопед ніколи не може заїхати в зону з косою штриховкою."
    ]
   },
   "moped": {
    "sec": 9,
    "en": "Signs that single out the moped",
    "es": "Señales que distinguen al ciclomotor",
+   "uk": "Знаки, що виокремлюють мопед",
    "recap": [
     [
      "R-407b: compulsory for mopeds.",
-     "R-407b: obligatoria para ciclomotores."
+     "R-407b: obligatoria para ciclomotores.",
+     "R-407b: обов’язкова для мопедів."
     ],
     [
      "Cycle and VMP tracks: closed to mopeds.",
-     "Vías para ciclos y VMP: cerradas al ciclomotor."
+     "Vías para ciclos y VMP: cerradas al ciclomotor.",
+     "Доріжки для циклів і VMP: закриті для мопедів."
     ],
     [
      "Advanced stop box with a motorcycle: mopeds too.",
-     "Avanza-motos con motocicleta: también ciclomotores."
+     "Avanza-motos con motocicleta: también ciclomotores.",
+     "Зона попереду з мотоциклом: і для мопедів."
     ],
     [
      "S-891: 1.5 m for you when others overtake.",
-     "S-891: 1,5 m para ti cuando te adelantan."
+     "S-891: 1,5 m para ti cuando te adelantan.",
+     "S-891: 1,5 м для вас, коли вас обганяють."
     ]
    ],
    "trap": [
     "Riding a moped on a cycle track.",
-    "Circular en ciclomotor por una vía ciclista."
+    "Circular en ciclomotor por una vía ciclista.",
+    "Їхати на мопеді велосипедною доріжкою."
    ]
   },
   "vsigns": {
    "sec": 10,
    "en": "Signs on vehicles",
    "es": "Señales en los vehículos",
+   "uk": "Знаки на транспортних засобах",
    "recap": [
     [
      "V-1 blue: priority vehicle on urgent service.",
-     "V-1 azul: prioritario en servicio urgente."
+     "V-1 azul: prioritario en servicio urgente.",
+     "V-1 синій: транспорт із пріоритетом на терміновому виклику."
     ],
     [
      "V-2 amber: obstacle or slow work vehicle.",
-     "V-2 amarillo: obstáculo o vehículo de trabajo lento."
+     "V-2 amarillo: obstáculo o vehículo de trabajo lento.",
+     "V-2 жовтий: перешкода чи повільна робоча машина."
     ],
     [
      "V-13 “L”: first licence, AM included, for a year.",
-     "V-13 «L»: primer permiso, también el AM, durante un año."
+     "V-13 «L»: primer permiso, también el AM, durante un año.",
+     "V-13 «L»: перше посвідчення, AM теж, на рік."
     ],
     [
      "V-16: not compulsory on mopeds; V-20: not under 1 m wide.",
-     "V-16: no obligatoria en ciclomotor; V-20: no en menos de 1 m de ancho."
+     "V-16: no obligatoria en ciclomotor; V-20: no en menos de 1 m de ancho.",
+     "V-16: на мопедах не обов’язковий; V-20: не на ТЗ шириною менше 1 м."
     ]
    ],
    "trap": [
     "Thinking the AM doesn’t count as a first licence.",
-    "Pensar que el AM no cuenta como primer permiso."
+    "Pensar que el AM no cuenta como primer permiso.",
+    "Думати, що AM не рахується як перше посвідчення."
    ]
   }
  }
