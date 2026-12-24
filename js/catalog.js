@@ -538,9 +538,12 @@ window.DGT_CATALOG = {
       "en": "Carrying people and goods",
       "es": "Transporte de personas y mercancías"
      },
-     "page": null,
-     "questions": 0,
-     "langs": []
+     "page": "topics/am-06.html",
+     "questions": 66,
+     "langs": [
+      "en",
+      "es"
+     ]
     },
     {
      "id": "am-07",
