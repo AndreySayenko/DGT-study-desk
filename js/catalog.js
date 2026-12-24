@@ -500,13 +500,15 @@ window.DGT_CATALOG = {
      "n": 3,
      "title": {
       "en": "Speed",
-      "es": "La velocidad"
+      "es": "La velocidad",
+      "uk": "Швидкість"
      },
      "page": "topics/am-03.html",
      "questions": 67,
      "langs": [
       "en",
-      "es"
+      "es",
+      "uk"
      ]
     },
     {

@@ -52,7 +52,7 @@ CATEGORIES = [
          exam=dict(n=20, max_err=2),
          titles={1: T("Definitions and general concepts", "Definiciones y conceptos generales", "Визначення та загальні поняття"),
                  2: T("Use of the road", "Uso de las vías", "Користування дорогами"),
-                 3: T("Speed", "La velocidad"),
+                 3: T("Speed", "La velocidad", "Швидкість"),
                  4: T("Priority", "La prioridad"),
                  5: T("Manoeuvres", "Las maniobras"),
                  6: T("Carrying people and goods", "Transporte de personas y mercancías"),
