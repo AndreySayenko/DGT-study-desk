@@ -580,9 +580,12 @@ window.DGT_CATALOG = {
       "en": "Documentation",
       "es": "Documentación"
      },
-     "page": null,
-     "questions": 0,
-     "langs": []
+     "page": "topics/am-09.html",
+     "questions": 85,
+     "langs": [
+      "en",
+      "es"
+     ]
     },
     {
      "id": "am-10",
