@@ -1,6 +1,6 @@
 # Category AM in Ukrainian: design
 
-Date: 2026-12-24. Branch `features/am-uk`, started from `features/am-course` (pull request #5, not merged yet).
+Date: 2026-12-24. Branch `features/am-course`, the branch of pull request #5 (not merged yet). The user asked for the Ukrainian work and the review to go into that same pull request.
 
 ## Intent
 
@@ -21,8 +21,36 @@ Ukrainian speakers can study for AM the same way they can for B and A1/A2, and t
 
 ## Non-goals
 
-- No change to AM's English or Spanish content, facts, figures or questions. A mistake found while translating is recorded and reported to the user, not fixed on this branch.
+- While translating, AM's English and Spanish content, facts, figures and questions stay as they are. A mistake found in them goes in the ledger, and the review passes below fix it.
 - No new translation of B or A1/A2 text, and no new tooling in the repo.
+
+## Review of the whole course (user's request)
+
+Once Ukrainian is done, the user asked for the whole AM course to be checked three times for errors. Each pass covers all 13 topics in English, Spanish and Ukrainian and looks for a different kind of error. Errors are fixed, and the next pass also re-checks the fixes.
+
+1. **Automated pass.** Every check runs on every topic:
+   - the build
+   - `i18n.py check`
+   - the page checks in all languages
+   - the Latin-text scan
+   - PDF page counts
+   - `npm test`
+
+   An audit script then compares each question and study text across the three languages: the same numbers, three options that differ from each other, no empty field, no English words in the Spanish, no Latin-only text in the Ukrainian.
+2. **Content pass.** Every question, option and explanation is read in all three languages, and so is the study text:
+   - the marked answer is correct according to the topic's text and sources
+   - each wrong option is clearly wrong
+   - the explanation supports the answer
+   - each picture matches its question
+   - the three languages say the same thing.
+
+   A table of the key numbers (ages, speeds, alcohol limits, points, fines) is checked across all topics, so that no two topics contradict each other.
+3. **Rendered pass.** After the fixes:
+   - everything is rebuilt and the automated pass runs again
+   - every AM PDF page in every language is looked at on contact sheets, and the pages that raise a doubt at full size
+   - every topic page is looked at in Ukrainian at phone width.
+
+At the end, the branch is pushed to pull request #5 and the pull request's description is updated: Ukrainian, the review passes and what they fixed.
 
 ## Anti-goals
 
