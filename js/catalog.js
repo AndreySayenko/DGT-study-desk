@@ -636,9 +636,12 @@ window.DGT_CATALOG = {
       "en": "Maintenance and accessories",
       "es": "Mantenimiento del vehículo y accesorios"
      },
-     "page": null,
-     "questions": 0,
-     "langs": []
+     "page": "topics/am-13.html",
+     "questions": 89,
+     "langs": [
+      "en",
+      "es"
+     ]
     }
    ]
   }
