@@ -516,13 +516,15 @@ window.DGT_CATALOG = {
      "n": 4,
      "title": {
       "en": "Priority",
-      "es": "La prioridad"
+      "es": "La prioridad",
+      "uk": "Перевага в русі"
      },
      "page": "topics/am-04.html",
      "questions": 62,
      "langs": [
       "en",
-      "es"
+      "es",
+      "uk"
      ]
     },
     {
