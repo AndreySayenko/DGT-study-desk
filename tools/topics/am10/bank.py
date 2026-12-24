@@ -413,4 +413,4 @@ Q("wt7", "weather", "What is aquaplaning?", "¿Qué es el aquaplaning?",
   "Worse with too much speed, worn tyres and on two wheels.", "Peor con exceso de velocidad, neumáticos gastados y en dos ruedas.")
 Q("wt8", "weather", "The road is icy. What is the best advice for a moped rider?", "La calzada tiene hielo. ¿Cuál es el mejor consejo para un conductor de ciclomotor?",
   [("Not to ride.", "No circular."), ("Ride fast to cross the ice quickly.", "Ir rápido para pasar pronto el hielo."), ("Brake firmly to test the grip.", "Frenar fuerte para probar la adherencia.")],
-  "Ice is the most dangerous situation: stopping distance ×10.", "El hielo es la situación más peligrosa: distancia de detención ×10.")
+  "Ice is the most dangerous situation: braking distance ×10.", "El hielo es la situación más peligrosa: distancia de frenado ×10.")

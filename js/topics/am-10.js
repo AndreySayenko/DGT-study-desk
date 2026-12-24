@@ -2778,9 +2778,9 @@ window.DGT_DATA = {
     }
    ],
    "why": {
-    "en": "Ice is the most dangerous situation: stopping distance ×10.",
-    "es": "El hielo es la situación más peligrosa: distancia de detención ×10.",
-    "uk": "Лід — найнебезпечніша ситуація: зупинний шлях ×10."
+    "en": "Ice is the most dangerous situation: braking distance ×10.",
+    "es": "El hielo es la situación más peligrosa: distancia de frenado ×10.",
+    "uk": "Лід — найнебезпечніша ситуація: гальмівний шлях ×10."
    }
   }
  ],

@@ -12,7 +12,16 @@ from ..b03.diagrams import max_sign, _street, GRID
 from ..b03.diagrams import pedestrian_risk  # noqa: F401  (shared with Topic B3)
 from ..b12.diagrams import time_gap  # noqa: F401  (shared with Topic B12)
 from ..b02.diagrams import distances  # noqa: F401  (shared with Topic B2)
-from ..a10.diagrams import stop_moto  # noqa: F401  (shared with Topic A10)
+from ..a10.diagrams import stop_moto as _a10_stop_moto
+
+
+def stop_moto(lang):
+    """The stopping-distance figure from A1/A2 Topic 10, with its accessible name saying moped instead of motorcycle."""
+    old = 'aria-label="%s"' % L(lang, "Stopping distance on a motorcycle", "Distancia de detención en moto")
+    new = 'aria-label="%s"' % L(lang, "Stopping distance on a moped", "Distancia de detención en ciclomotor")
+    s = _a10_stop_moto(lang)
+    assert s.count(old) == 1, "A10's stop_moto title changed"
+    return s.replace(old, new)
 
 M = 0.5     # moped size in the question pictures
 PAVE = "#e5e7eb"

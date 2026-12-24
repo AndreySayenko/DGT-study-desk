@@ -113,7 +113,7 @@ def blocks():
         ("Many scooters link the two brakes (<b>CBS</b>) and some have <b>ABS</b>: they help, but you still brake <b>progressively</b> and <b>upright</b>.", "Muchos scooters combinan los dos frenos (<b>CBS</b>) y algunos llevan <b>ABS</b>: ayudan, pero sigues frenando <b>progresivo</b> y <b>recto</b>."),
     ]))
     B.append(BOX("trap", "On a wet road", "Con el suelo mojado", [
-        ("Brake <b>earlier and more gently</b>, more on the <b>rear</b> than when dry, and never on painted lines, manhole covers or tram rails. Stopping takes about <b>twice as far</b> (Topic 10).",
+        ("Brake <b>earlier and more gently</b>, more on the <b>rear</b> than when dry, and never on painted lines, manhole covers or tram rails. The braking distance is about <b>twice as long</b> (Topic 10).",
          "Frena <b>antes y con más suavidad</b>, con algo más de <b>trasero</b> que en seco, y nunca sobre marcas pintadas, tapas de alcantarilla o raíles. La distancia de frenado se <b>duplica</b> (Tema 10)."),
     ]))
 

@@ -40,9 +40,9 @@ def blocks():
          "<b>distractions</b>, <b>alcohol and drugs</b>, and the <b>road surface and the weather</b>.",
          "Por qué se lesionan los conductores de ciclomotor y cómo evitarlo: la <b>inexperiencia</b> y la <b>toma de decisiones</b>, <b>ver y ser visto</b> (ángulos muertos), la <b>velocidad</b>, la <b>fatiga</b>, "
          "las <b>enfermedades y los medicamentos</b>, las <b>distracciones</b>, el <b>alcohol y las drogas</b>, y el <b>estado de la vía y la meteorología</b>."),
-        ("The exam loves: the <b>human factor 70–90 %</b>, the <b>reaction time 0.75 s</b> and stopping distance (rain <b>×2</b>, ice <b>×10</b>), breaks <b>every 2 hours or 200 km</b>, "
+        ("The exam loves: the <b>human factor 70–90 %</b>, the <b>reaction time 0.75 s</b> and braking distance (rain <b>×2</b>, ice <b>×10</b>), breaks <b>every 2 hours or 200 km</b>, "
          "<b>0.0 alcohol under 18</b> (then 0.15 mg/l in the first two years), the <b>phone</b> (6 points) and <b>earphones</b> (3 points), and <b>crossing slippery spots upright</b>.",
-         "El examen pregunta sobre todo: el <b>factor humano 70–90 %</b>, el <b>tiempo de reacción de 0,75 s</b> y la distancia de detención (lluvia <b>×2</b>, hielo <b>×10</b>), los descansos <b>cada 2 horas o 200 km</b>, "
+         "El examen pregunta sobre todo: el <b>factor humano 70–90 %</b>, el <b>tiempo de reacción de 0,75 s</b> y la distancia de frenado (lluvia <b>×2</b>, hielo <b>×10</b>), los descansos <b>cada 2 horas o 200 km</b>, "
          "la <b>tasa 0,0 para menores</b> (después 0,15 mg/l los dos primeros años), el <b>móvil</b> (6 puntos) y los <b>auriculares</b> (3 puntos), y <b>pasar enderezado</b> por las zonas deslizantes."),
         ("The texts that are the same for every driver come from <b>Category B, Topic 10</b> and <b>Category A1/A2, Topic 10</b>. What is special about a moped is flagged <b>“On a moped”</b>. "
          "Spanish exam terms are in <i>italics</i>, and a glossary closes the topic.",
@@ -314,8 +314,8 @@ def blocks():
                "A velocidad excesiva el neumático <b>flota sobre el agua</b> y deja de obedecer a la dirección y a los frenos; peor con <b>neumáticos gastados</b> y en <b>dos ruedas</b>. Evita los charcos: esconden baches. "
                "Tras pasar por agua, <b>seca los frenos</b> con pequeñas frenadas.")],
             [T("<b>Snow and ice</b>", "<b>Nieve y hielo</b>"),
-             T("<b>Ice</b> is the most dangerous: grip almost nil, stopping distance <b>×10</b>. It forms near 0 °C, at night and at dawn, on <b>bridges</b>, in <b>shade</b> and in dips. On a moped, the best advice is <b>not to ride</b>.",
-               "El <b>hielo</b> es lo más peligroso: adherencia casi nula, distancia de detención <b>×10</b>. Se forma cerca de 0 °C, de noche y al amanecer, en <b>puentes</b>, <b>zonas de sombra</b> y hondonadas. En ciclomotor, lo recomendable es <b>no circular</b>.")],
+             T("<b>Ice</b> is the most dangerous: grip almost nil, braking distance <b>×10</b>. It forms near 0 °C, at night and at dawn, on <b>bridges</b>, in <b>shade</b> and in dips. On a moped, the best advice is <b>not to ride</b>.",
+               "El <b>hielo</b> es lo más peligroso: adherencia casi nula, distancia de frenado <b>×10</b>. Se forma cerca de 0 °C, de noche y al amanecer, en <b>puentes</b>, <b>zonas de sombra</b> y hondonadas. En ciclomotor, lo recomendable es <b>no circular</b>.")],
         ],
         widths=["24%", "76%"],
     ))

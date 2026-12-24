@@ -145,7 +145,7 @@ Q("bk9", "brake", "On a long descent on an automatic scooter, how do you brake?"
 Q("bk10", "brake", "The road is wet. How do you brake?", "La calzada está mojada. ¿Cómo frenas?",
   [("Earlier and more gently, and never on painted lines or manhole covers.", "Antes y con más suavidad, y nunca sobre marcas pintadas ni tapas de alcantarilla."), ("Exactly as on a dry road.", "Exactamente igual que en seco."),
    ("Only with the front brake, hard.", "Solo con el delantero, fuerte.")],
-  "On a wet road you need about twice as far to stop.", "Con lluvia necesitas el doble de distancia para detenerte.")
+  "On a wet road the braking distance is about twice as long.", "Con lluvia la distancia de frenado es aproximadamente el doble.")
 Q("bk11", "brake", "Your scooter has ABS. How do you brake?", "Tu scooter tiene ABS. ¿Cómo frenas?",
   [("Still progressively and upright.", "Igualmente de forma progresiva y recto."), ("As hard as you can, even in the middle of a bend.", "Lo más fuerte posible, incluso en mitad de una curva."),
    ("Only with the rear brake.", "Solo con el freno trasero.")],

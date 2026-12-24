@@ -616,9 +616,9 @@ window.DGT_DATA = {
     }
    ],
    "why": {
-    "en": "On a wet road you need about twice as far to stop.",
-    "es": "Con lluvia necesitas el doble de distancia para detenerte.",
-    "uk": "На мокрій дорозі зупинний шлях приблизно вдвічі довший."
+    "en": "On a wet road the braking distance is about twice as long.",
+    "es": "Con lluvia la distancia de frenado es aproximadamente el doble.",
+    "uk": "На мокрій дорозі гальмівний шлях приблизно вдвічі довший."
    }
   },
   {

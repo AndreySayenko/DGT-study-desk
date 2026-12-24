@@ -386,7 +386,7 @@ Q("lb6", "liable", "You carry a 10-year-old passenger who is not your child, wit
   "A passenger under the minimum age: the rider answers.", "Pasajero sin la edad mínima: responde el conductor.")
 
 # ---------------------------------------------------------------- nolic
-Q("nl1", "nolic", "A 14-year-old rides a moped on the road. What is it?", "Un menor de 14 años conduce un ciclomotor por la vía. ¿Qué es?",
+Q("nl1", "nolic", "A 14-year-old rides a moped on the road. What is it?", "Alguien de 14 años conduce un ciclomotor por la vía. ¿Qué es?",
   [("A crime: riding without ever having obtained a licence.", "Un delito: conducir sin haber obtenido nunca permiso."), ("A minor offence.", "Una infracción leve."), ("Allowed in town.", "Está permitido en poblado.")],
   "Penal Code, art. 384, also for mopeds.", "Código Penal, art. 384, también para ciclomotores.")
 Q("nl2", "nolic", "Your licence has been declared to have lost its validity because you lost all your points. You keep riding your moped. That is…", "Te han declarado la pérdida de vigencia del permiso por perder todos los puntos. Sigues conduciendo el ciclomotor. Eso es…",

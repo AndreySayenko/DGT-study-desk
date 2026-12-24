@@ -2654,7 +2654,7 @@ window.DGT_DATA = {
    "tag": "nolic",
    "q": {
     "en": "A 14-year-old rides a moped on the road. What is it?",
-    "es": "Un menor de 14 años conduce un ciclomotor por la vía. ¿Qué es?",
+    "es": "Alguien de 14 años conduce un ciclomotor por la vía. ¿Qué es?",
     "uk": "14-річний їде на мопеді дорогою. Що це?"
    },
    "o": [
