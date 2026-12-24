@@ -13,11 +13,13 @@ window.DGT_DATA = {
  },
  "langs": [
   "en",
-  "es"
+  "es",
+  "uk"
  ],
  "title": {
   "en": "Topic 9 · Documentation",
-  "es": "Tema 9 · Documentación"
+  "es": "Tema 9 · Documentación",
+  "uk": "Тема 9 · Документи"
  },
  "bank": [
   {
@@ -25,25 +27,30 @@ window.DGT_DATA = {
    "tag": "docs",
    "q": {
     "en": "Which documents must you carry when riding a moped?",
-    "es": "¿Qué documentos debes llevar al conducir un ciclomotor?"
+    "es": "¿Qué documentos debes llevar al conducir un ciclomotor?",
+    "uk": "Які документи ви мусите мати при собі, коли їдете на мопеді?"
    },
    "o": [
     {
      "en": "Your licence, the registration certificate and the certificate of characteristics (or ITV card).",
-     "es": "Tu permiso, la licencia de circulación y el certificado de características (o tarjeta ITV)."
+     "es": "Tu permiso, la licencia de circulación y el certificado de características (o tarjeta ITV).",
+     "uk": "Посвідчення, свідоцтво про реєстрацію і свідоцтво про характеристики (чи картку техогляду)."
     },
     {
      "en": "Only your identity card.",
-     "es": "Solo el documento de identidad."
+     "es": "Solo el documento de identidad.",
+     "uk": "Лише посвідчення особи."
     },
     {
      "en": "Only the insurance receipt.",
-     "es": "Solo el recibo del seguro."
+     "es": "Solo el recibo del seguro.",
+     "uk": "Лише квитанцію страховки."
     }
    ],
    "why": {
     "en": "The rider’s licence and the moped’s papers, valid and in force.",
-    "es": "El permiso del conductor y los documentos del ciclomotor, válidos y vigentes."
+    "es": "El permiso del conductor y los documentos del ciclomotor, válidos y vigentes.",
+    "uk": "Посвідчення водія й документи мопеда, чинні й дійсні."
    }
   },
   {
@@ -51,25 +58,30 @@ window.DGT_DATA = {
    "tag": "docs",
    "q": {
     "en": "May you show your licence in the DGT’s miDGT app?",
-    "es": "¿Puedes mostrar tu permiso en la app miDGT de la DGT?"
+    "es": "¿Puedes mostrar tu permiso en la app miDGT de la DGT?",
+    "uk": "Чи можна показати посвідчення в застосунку DGT miDGT?"
    },
    "o": [
     {
      "en": "Yes, in Spain; abroad, take the physical document.",
-     "es": "Sí, en España; en el extranjero, lleva el documento físico."
+     "es": "Sí, en España; en el extranjero, lleva el documento físico.",
+     "uk": "Так, в Іспанії; за кордоном беріть фізичний документ."
     },
     {
      "en": "No, only the original card.",
-     "es": "No, solo la tarjeta original."
+     "es": "No, solo la tarjeta original.",
+     "uk": "Ні, лише оригінал картки."
     },
     {
      "en": "Yes, in any country.",
-     "es": "Sí, en cualquier país."
+     "es": "Sí, en cualquier país.",
+     "uk": "Так, у будь-якій країні."
     }
    ],
    "why": {
     "en": "The app is as valid as paper for traffic purposes, but only in Spain.",
-    "es": "La app vale como el papel a efectos de tráfico, pero solo en España."
+    "es": "La app vale como el papel a efectos de tráfico, pero solo en España.",
+    "uk": "Для цілей дорожнього руху застосунок має таку саму силу, як папір, але лише в Іспанії."
    }
   },
   {
@@ -77,25 +89,30 @@ window.DGT_DATA = {
    "tag": "docs",
    "q": {
     "en": "How many driving licences issued by EU countries may one person hold?",
-    "es": "¿Cuántos permisos de conducción expedidos por países de la UE puede tener una persona?"
+    "es": "¿Cuántos permisos de conducción expedidos por países de la UE puede tener una persona?",
+    "uk": "Скільки посвідчень водія, виданих країнами ЄС, може мати одна людина?"
    },
    "o": [
     {
      "en": "One, with all their classes on it.",
-     "es": "Uno, con todas sus clases."
+     "es": "Uno, con todas sus clases.",
+     "uk": "Одне, з усіма її категоріями."
     },
     {
      "en": "One per class.",
-     "es": "Uno por cada clase."
+     "es": "Uno por cada clase.",
+     "uk": "Одне на кожну категорію."
     },
     {
      "en": "Two at most.",
-     "es": "Dos como máximo."
+     "es": "Dos como máximo.",
+     "uk": "Не більше двох."
     }
    ],
    "why": {
     "en": "All your classes (AM, A1, B…) go on one single licence.",
-    "es": "Todas tus clases (AM, A1, B…) constan en un único permiso."
+    "es": "Todas tus clases (AM, A1, B…) constan en un único permiso.",
+    "uk": "Усі ваші категорії (AM, A1, B…) вносять в одне посвідчення."
    }
   },
   {
@@ -103,25 +120,30 @@ window.DGT_DATA = {
    "tag": "docs",
    "q": {
     "en": "An illness takes away the fitness you need to ride, but your licence is still in force. May you ride?",
-    "es": "Una enfermedad te quita las aptitudes necesarias para conducir, pero tu permiso sigue vigente. ¿Puedes conducir?"
+    "es": "Una enfermedad te quita las aptitudes necesarias para conducir, pero tu permiso sigue vigente. ¿Puedes conducir?",
+    "uk": "Хвороба позбавила вас потрібної для їзди придатності, але посвідчення ще чинне. Чи можна їздити?"
    },
    "o": [
     {
      "en": "No, not until you recover the fitness.",
-     "es": "No, hasta que recuperes las aptitudes."
+     "es": "No, hasta que recuperes las aptitudes.",
+     "uk": "Ні, доки не відновите придатність."
     },
     {
      "en": "Yes, while the licence is in force.",
-     "es": "Sí, mientras el permiso esté vigente."
+     "es": "Sí, mientras el permiso esté vigente.",
+     "uk": "Так, поки посвідчення чинне."
     },
     {
      "en": "Only in town.",
-     "es": "Solo en poblado."
+     "es": "Solo en poblado.",
+     "uk": "Лише в місті."
     }
    ],
    "why": {
     "en": "Without the required fitness you may not ride, whatever the licence says.",
-    "es": "Sin las aptitudes exigidas no se puede conducir, diga lo que diga el permiso."
+    "es": "Sin las aptitudes exigidas no se puede conducir, diga lo que diga el permiso.",
+    "uk": "Без потрібної придатності їздити не можна, хоч би що було в посвідченні."
    }
   },
   {
@@ -129,29 +151,35 @@ window.DGT_DATA = {
    "tag": "docs",
    "q": {
     "en": "Which of these documents belongs to the rider, not to the moped?",
-    "es": "¿Cuál de estos documentos es del conductor y no del ciclomotor?"
+    "es": "¿Cuál de estos documentos es del conductor y no del ciclomotor?",
+    "uk": "Який із цих документів належить водієві, а не мопеду?"
    },
    "o": [
     {
      "en": "Number 1.",
-     "es": "El número 1."
+     "es": "El número 1.",
+     "uk": "Номер 1."
     },
     {
      "en": "Number 2.",
-     "es": "El número 2."
+     "es": "El número 2.",
+     "uk": "Номер 2."
     },
     {
      "en": "Number 4.",
-     "es": "El número 4."
+     "es": "El número 4.",
+     "uk": "Номер 4."
     }
    ],
    "why": {
     "en": "The licence is yours; the registration certificate, certificate of characteristics and insurance belong to the moped.",
-    "es": "El permiso es tuyo; la licencia de circulación, el certificado y el seguro son del ciclomotor."
+    "es": "El permiso es tuyo; la licencia de circulación, el certificado y el seguro son del ciclomotor.",
+    "uk": "Посвідчення — ваше; свідоцтво про реєстрацію, свідоцтво про характеристики й страховка — мопеда."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Four documents, numbered 1 to 4\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"6\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"47\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"47\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(47 90)\"><rect x=\"-30.0\" y=\"-19.0\" width=\"60.0\" height=\"38.0\" rx=\"5.0\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.4\"/><rect x=\"-25.0\" y=\"-12.0\" width=\"16.0\" height=\"20.0\" rx=\"2.0\" fill=\"#f8fafc\"/><line x1=\"-4.0\" y1=\"-8.0\" x2=\"24.0\" y2=\"-8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"0\" x2=\"20.0\" y2=\"0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"8.0\" x2=\"14.0\" y2=\"8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g><text x=\"47\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Driving</text><text x=\"47\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">licence</text><rect x=\"95\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"136\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(136 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/></g><text x=\"136\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Registration</text><text x=\"136\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">certificate</text><rect x=\"184\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"225\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"225\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><g transform=\"translate(225 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#f0fdf4\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><circle cx=\"14.249999999999998\" cy=\"19.949999999999996\" r=\"8.549999999999999\" fill=\"#0b7548\"/><path d=\"M9.249999999999998 19.949999999999996 L12.749999999999998 23.949999999999996 L19.75 15.449999999999996\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"225\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Certificate of</text><text x=\"225\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">characteristics</text><rect x=\"273\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"314\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"314\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">4</text><g transform=\"translate(314 90)\"><path d=\"M0 -28.0 L24.0 -18.0 L22.0 6.0 Q16.0 22.0 0 30.0 Q-16.0 22.0 -22.0 6.0 L-24.0 -18.0 Z\" fill=\"#dbeafe\" stroke=\"#12355b\" stroke-width=\"2.0\"/><circle cx=\"0\" cy=\"0\" r=\"11.0\" fill=\"#0b7548\"/><path d=\"M-5 0 L-1.5 4 L5.5 -4.5\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"314\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Insurance</text><text x=\"314\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">receipt</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Cuatro documentos, numerados del 1 al 4\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"6\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"47\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"47\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(47 90)\"><rect x=\"-30.0\" y=\"-19.0\" width=\"60.0\" height=\"38.0\" rx=\"5.0\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.4\"/><rect x=\"-25.0\" y=\"-12.0\" width=\"16.0\" height=\"20.0\" rx=\"2.0\" fill=\"#f8fafc\"/><line x1=\"-4.0\" y1=\"-8.0\" x2=\"24.0\" y2=\"-8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"0\" x2=\"20.0\" y2=\"0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"8.0\" x2=\"14.0\" y2=\"8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g><text x=\"47\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Permiso de</text><text x=\"47\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">conducción</text><rect x=\"95\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"136\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(136 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/></g><text x=\"136\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Licencia de</text><text x=\"136\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">circulación</text><rect x=\"184\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"225\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"225\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><g transform=\"translate(225 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#f0fdf4\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><circle cx=\"14.249999999999998\" cy=\"19.949999999999996\" r=\"8.549999999999999\" fill=\"#0b7548\"/><path d=\"M9.249999999999998 19.949999999999996 L12.749999999999998 23.949999999999996 L19.75 15.449999999999996\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"225\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Certificado de</text><text x=\"225\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">características</text><rect x=\"273\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"314\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"314\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">4</text><g transform=\"translate(314 90)\"><path d=\"M0 -28.0 L24.0 -18.0 L22.0 6.0 Q16.0 22.0 0 30.0 Q-16.0 22.0 -22.0 6.0 L-24.0 -18.0 Z\" fill=\"#dbeafe\" stroke=\"#12355b\" stroke-width=\"2.0\"/><circle cx=\"0\" cy=\"0\" r=\"11.0\" fill=\"#0b7548\"/><path d=\"M-5 0 L-1.5 4 L5.5 -4.5\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"314\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Recibo del</text><text x=\"314\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">seguro</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Cuatro documentos, numerados del 1 al 4\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"6\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"47\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"47\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(47 90)\"><rect x=\"-30.0\" y=\"-19.0\" width=\"60.0\" height=\"38.0\" rx=\"5.0\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.4\"/><rect x=\"-25.0\" y=\"-12.0\" width=\"16.0\" height=\"20.0\" rx=\"2.0\" fill=\"#f8fafc\"/><line x1=\"-4.0\" y1=\"-8.0\" x2=\"24.0\" y2=\"-8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"0\" x2=\"20.0\" y2=\"0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"8.0\" x2=\"14.0\" y2=\"8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g><text x=\"47\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Permiso de</text><text x=\"47\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">conducción</text><rect x=\"95\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"136\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(136 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/></g><text x=\"136\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Licencia de</text><text x=\"136\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">circulación</text><rect x=\"184\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"225\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"225\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><g transform=\"translate(225 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#f0fdf4\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><circle cx=\"14.249999999999998\" cy=\"19.949999999999996\" r=\"8.549999999999999\" fill=\"#0b7548\"/><path d=\"M9.249999999999998 19.949999999999996 L12.749999999999998 23.949999999999996 L19.75 15.449999999999996\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"225\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Certificado de</text><text x=\"225\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">características</text><rect x=\"273\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"314\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"314\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">4</text><g transform=\"translate(314 90)\"><path d=\"M0 -28.0 L24.0 -18.0 L22.0 6.0 Q16.0 22.0 0 30.0 Q-16.0 22.0 -22.0 6.0 L-24.0 -18.0 Z\" fill=\"#dbeafe\" stroke=\"#12355b\" stroke-width=\"2.0\"/><circle cx=\"0\" cy=\"0\" r=\"11.0\" fill=\"#0b7548\"/><path d=\"M-5 0 L-1.5 4 L5.5 -4.5\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"314\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Recibo del</text><text x=\"314\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">seguro</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Чотири документи з номерами від 1 до 4\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"6\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"47\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"47\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(47 90)\"><rect x=\"-30.0\" y=\"-19.0\" width=\"60.0\" height=\"38.0\" rx=\"5.0\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.4\"/><rect x=\"-25.0\" y=\"-12.0\" width=\"16.0\" height=\"20.0\" rx=\"2.0\" fill=\"#f8fafc\"/><line x1=\"-4.0\" y1=\"-8.0\" x2=\"24.0\" y2=\"-8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"0\" x2=\"20.0\" y2=\"0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"8.0\" x2=\"14.0\" y2=\"8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g><text x=\"47\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Посвідчення</text><text x=\"47\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">водія</text><rect x=\"95\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"136\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(136 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/></g><text x=\"136\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Свідоцтво про</text><text x=\"136\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">реєстрацію</text><rect x=\"184\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"225\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"225\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><g transform=\"translate(225 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#f0fdf4\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><circle cx=\"14.249999999999998\" cy=\"19.949999999999996\" r=\"8.549999999999999\" fill=\"#0b7548\"/><path d=\"M9.249999999999998 19.949999999999996 L12.749999999999998 23.949999999999996 L19.75 15.449999999999996\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"225\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Свідоцтво</text><text x=\"225\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">характеристик</text><rect x=\"273\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"314\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"314\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">4</text><g transform=\"translate(314 90)\"><path d=\"M0 -28.0 L24.0 -18.0 L22.0 6.0 Q16.0 22.0 0 30.0 Q-16.0 22.0 -22.0 6.0 L-24.0 -18.0 Z\" fill=\"#dbeafe\" stroke=\"#12355b\" stroke-width=\"2.0\"/><circle cx=\"0\" cy=\"0\" r=\"11.0\" fill=\"#0b7548\"/><path d=\"M-5 0 L-1.5 4 L5.5 -4.5\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"314\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Квитанція</text><text x=\"314\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">страховки</text></svg>"
    }
   },
   {
@@ -159,29 +187,35 @@ window.DGT_DATA = {
    "tag": "docs",
    "q": {
     "en": "Which of these can agents check in the insured-vehicles database (FIVA)?",
-    "es": "¿Cuál de estos pueden consultar los agentes en el fichero de vehículos asegurados (FIVA)?"
+    "es": "¿Cuál de estos pueden consultar los agentes en el fichero de vehículos asegurados (FIVA)?",
+    "uk": "Що з цього поліцейські можуть перевірити в базі застрахованих ТЗ (FIVA)?"
    },
    "o": [
     {
      "en": "Number 4.",
-     "es": "El número 4."
+     "es": "El número 4.",
+     "uk": "Номер 4."
     },
     {
      "en": "Number 1.",
-     "es": "El número 1."
+     "es": "El número 1.",
+     "uk": "Номер 1."
     },
     {
      "en": "Number 3.",
-     "es": "El número 3."
+     "es": "El número 3.",
+     "uk": "Номер 3."
     }
    ],
    "why": {
     "en": "Agents check the insurance in the FIVA; if they cannot, you show the receipt.",
-    "es": "Los agentes comprueban el seguro en el FIVA; si no pueden, muestras el recibo."
+    "es": "Los agentes comprueban el seguro en el FIVA; si no pueden, muestras el recibo.",
+    "uk": "Поліцейські перевіряють страховку в FIVA; якщо не можуть, ви показуєте квитанцію."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Four documents, numbered 1 to 4\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"6\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"47\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"47\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(47 90)\"><rect x=\"-30.0\" y=\"-19.0\" width=\"60.0\" height=\"38.0\" rx=\"5.0\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.4\"/><rect x=\"-25.0\" y=\"-12.0\" width=\"16.0\" height=\"20.0\" rx=\"2.0\" fill=\"#f8fafc\"/><line x1=\"-4.0\" y1=\"-8.0\" x2=\"24.0\" y2=\"-8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"0\" x2=\"20.0\" y2=\"0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"8.0\" x2=\"14.0\" y2=\"8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g><text x=\"47\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Driving</text><text x=\"47\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">licence</text><rect x=\"95\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"136\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(136 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/></g><text x=\"136\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Registration</text><text x=\"136\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">certificate</text><rect x=\"184\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"225\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"225\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><g transform=\"translate(225 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#f0fdf4\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><circle cx=\"14.249999999999998\" cy=\"19.949999999999996\" r=\"8.549999999999999\" fill=\"#0b7548\"/><path d=\"M9.249999999999998 19.949999999999996 L12.749999999999998 23.949999999999996 L19.75 15.449999999999996\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"225\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Certificate of</text><text x=\"225\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">characteristics</text><rect x=\"273\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"314\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"314\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">4</text><g transform=\"translate(314 90)\"><path d=\"M0 -28.0 L24.0 -18.0 L22.0 6.0 Q16.0 22.0 0 30.0 Q-16.0 22.0 -22.0 6.0 L-24.0 -18.0 Z\" fill=\"#dbeafe\" stroke=\"#12355b\" stroke-width=\"2.0\"/><circle cx=\"0\" cy=\"0\" r=\"11.0\" fill=\"#0b7548\"/><path d=\"M-5 0 L-1.5 4 L5.5 -4.5\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"314\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Insurance</text><text x=\"314\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">receipt</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Cuatro documentos, numerados del 1 al 4\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"6\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"47\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"47\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(47 90)\"><rect x=\"-30.0\" y=\"-19.0\" width=\"60.0\" height=\"38.0\" rx=\"5.0\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.4\"/><rect x=\"-25.0\" y=\"-12.0\" width=\"16.0\" height=\"20.0\" rx=\"2.0\" fill=\"#f8fafc\"/><line x1=\"-4.0\" y1=\"-8.0\" x2=\"24.0\" y2=\"-8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"0\" x2=\"20.0\" y2=\"0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"8.0\" x2=\"14.0\" y2=\"8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g><text x=\"47\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Permiso de</text><text x=\"47\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">conducción</text><rect x=\"95\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"136\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(136 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/></g><text x=\"136\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Licencia de</text><text x=\"136\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">circulación</text><rect x=\"184\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"225\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"225\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><g transform=\"translate(225 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#f0fdf4\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><circle cx=\"14.249999999999998\" cy=\"19.949999999999996\" r=\"8.549999999999999\" fill=\"#0b7548\"/><path d=\"M9.249999999999998 19.949999999999996 L12.749999999999998 23.949999999999996 L19.75 15.449999999999996\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"225\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Certificado de</text><text x=\"225\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">características</text><rect x=\"273\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"314\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"314\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">4</text><g transform=\"translate(314 90)\"><path d=\"M0 -28.0 L24.0 -18.0 L22.0 6.0 Q16.0 22.0 0 30.0 Q-16.0 22.0 -22.0 6.0 L-24.0 -18.0 Z\" fill=\"#dbeafe\" stroke=\"#12355b\" stroke-width=\"2.0\"/><circle cx=\"0\" cy=\"0\" r=\"11.0\" fill=\"#0b7548\"/><path d=\"M-5 0 L-1.5 4 L5.5 -4.5\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"314\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Recibo del</text><text x=\"314\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">seguro</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Cuatro documentos, numerados del 1 al 4\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"6\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"47\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"47\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(47 90)\"><rect x=\"-30.0\" y=\"-19.0\" width=\"60.0\" height=\"38.0\" rx=\"5.0\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.4\"/><rect x=\"-25.0\" y=\"-12.0\" width=\"16.0\" height=\"20.0\" rx=\"2.0\" fill=\"#f8fafc\"/><line x1=\"-4.0\" y1=\"-8.0\" x2=\"24.0\" y2=\"-8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"0\" x2=\"20.0\" y2=\"0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"8.0\" x2=\"14.0\" y2=\"8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g><text x=\"47\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Permiso de</text><text x=\"47\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">conducción</text><rect x=\"95\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"136\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(136 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/></g><text x=\"136\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Licencia de</text><text x=\"136\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">circulación</text><rect x=\"184\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"225\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"225\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><g transform=\"translate(225 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#f0fdf4\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><circle cx=\"14.249999999999998\" cy=\"19.949999999999996\" r=\"8.549999999999999\" fill=\"#0b7548\"/><path d=\"M9.249999999999998 19.949999999999996 L12.749999999999998 23.949999999999996 L19.75 15.449999999999996\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"225\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Certificado de</text><text x=\"225\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">características</text><rect x=\"273\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"314\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"314\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">4</text><g transform=\"translate(314 90)\"><path d=\"M0 -28.0 L24.0 -18.0 L22.0 6.0 Q16.0 22.0 0 30.0 Q-16.0 22.0 -22.0 6.0 L-24.0 -18.0 Z\" fill=\"#dbeafe\" stroke=\"#12355b\" stroke-width=\"2.0\"/><circle cx=\"0\" cy=\"0\" r=\"11.0\" fill=\"#0b7548\"/><path d=\"M-5 0 L-1.5 4 L5.5 -4.5\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"314\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Recibo del</text><text x=\"314\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">seguro</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Чотири документи з номерами від 1 до 4\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"6\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"47\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"47\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(47 90)\"><rect x=\"-30.0\" y=\"-19.0\" width=\"60.0\" height=\"38.0\" rx=\"5.0\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.4\"/><rect x=\"-25.0\" y=\"-12.0\" width=\"16.0\" height=\"20.0\" rx=\"2.0\" fill=\"#f8fafc\"/><line x1=\"-4.0\" y1=\"-8.0\" x2=\"24.0\" y2=\"-8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"0\" x2=\"20.0\" y2=\"0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><line x1=\"-4.0\" y1=\"8.0\" x2=\"14.0\" y2=\"8.0\" stroke=\"#db2777\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g><text x=\"47\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Посвідчення</text><text x=\"47\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">водія</text><rect x=\"95\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"136\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"136\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(136 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/></g><text x=\"136\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Свідоцтво про</text><text x=\"136\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">реєстрацію</text><rect x=\"184\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"225\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"225\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><g transform=\"translate(225 90)\"><path d=\"M-21.849999999999998 -27.549999999999997 L10.45 -27.549999999999997 L21.849999999999998 -16.15 L21.849999999999998 27.549999999999997 L-21.849999999999998 27.549999999999997 Z\" fill=\"#f0fdf4\" stroke=\"#475569\" stroke-width=\"1.52\"/><path d=\"M10.45 -27.549999999999997 L10.45 -16.15 L21.849999999999998 -16.15\" fill=\"none\" stroke=\"#475569\" stroke-width=\"1.3299999999999998\"/><line x1=\"-15.2\" y1=\"-10.45\" x2=\"14.249999999999998\" y2=\"-10.45\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"-1.8999999999999986\" x2=\"14.249999999999998\" y2=\"-1.8999999999999986\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"6.649999999999999\" x2=\"14.249999999999998\" y2=\"6.649999999999999\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><line x1=\"-15.2\" y1=\"15.200000000000003\" x2=\"14.249999999999998\" y2=\"15.200000000000003\" stroke=\"#94a3b8\" stroke-width=\"1.9\" stroke-linecap=\"round\"/><circle cx=\"14.249999999999998\" cy=\"19.949999999999996\" r=\"8.549999999999999\" fill=\"#0b7548\"/><path d=\"M9.249999999999998 19.949999999999996 L12.749999999999998 23.949999999999996 L19.75 15.449999999999996\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"225\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Свідоцтво</text><text x=\"225\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">характеристик</text><rect x=\"273\" y=\"26\" width=\"82\" height=\"170\" rx=\"10\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><circle cx=\"314\" cy=\"26\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"314\" y=\"30.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">4</text><g transform=\"translate(314 90)\"><path d=\"M0 -28.0 L24.0 -18.0 L22.0 6.0 Q16.0 22.0 0 30.0 Q-16.0 22.0 -22.0 6.0 L-24.0 -18.0 Z\" fill=\"#dbeafe\" stroke=\"#12355b\" stroke-width=\"2.0\"/><circle cx=\"0\" cy=\"0\" r=\"11.0\" fill=\"#0b7548\"/><path d=\"M-5 0 L-1.5 4 L5.5 -4.5\" stroke=\"#fff\" stroke-width=\"2.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"314\" y=\"150\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">Квитанція</text><text x=\"314\" y=\"164\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\" text-anchor=\"middle\">страховки</text></svg>"
    }
   },
   {
@@ -189,25 +223,30 @@ window.DGT_DATA = {
    "tag": "licence",
    "q": {
     "en": "From what age can you get the AM licence?",
-    "es": "¿Desde qué edad se puede obtener el permiso AM?"
+    "es": "¿Desde qué edad se puede obtener el permiso AM?",
+    "uk": "З якого віку можна отримати посвідчення AM?"
    },
    "o": [
     {
      "en": "15.",
-     "es": "15 años."
+     "es": "15 años.",
+     "uk": "15."
     },
     {
      "en": "14.",
-     "es": "14 años."
+     "es": "14 años.",
+     "uk": "14."
     },
     {
      "en": "16.",
-     "es": "16 años."
+     "es": "16 años.",
+     "uk": "16."
     }
    ],
    "why": {
     "en": "AM: 15 years.",
-    "es": "AM: 15 años cumplidos."
+    "es": "AM: 15 años cumplidos.",
+    "uk": "AM: 15 років."
    }
   },
   {
@@ -215,25 +254,30 @@ window.DGT_DATA = {
    "tag": "licence",
    "q": {
     "en": "Which vehicles does the AM licence let you drive?",
-    "es": "¿Qué vehículos permite conducir el permiso AM?"
+    "es": "¿Qué vehículos permite conducir el permiso AM?",
+    "uk": "Якими ТЗ дозволяє керувати посвідчення AM?"
    },
    "o": [
     {
      "en": "Two- and three-wheel mopeds and light quadricycles.",
-     "es": "Ciclomotores de dos y tres ruedas y cuatriciclos ligeros."
+     "es": "Ciclomotores de dos y tres ruedas y cuatriciclos ligeros.",
+     "uk": "Дво- й триколісними мопедами та легкими квадрициклами."
     },
     {
      "en": "Motorcycles up to 125 cc.",
-     "es": "Motocicletas de hasta 125 c.c."
+     "es": "Motocicletas de hasta 125 c.c.",
+     "uk": "Мотоциклами до 125 см³."
     },
     {
      "en": "Only two-wheel mopeds.",
-     "es": "Solo ciclomotores de dos ruedas."
+     "es": "Solo ciclomotores de dos ruedas.",
+     "uk": "Лише двоколісними мопедами."
     }
    ],
    "why": {
     "en": "Also vehicles for people with reduced mobility.",
-    "es": "También vehículos para personas de movilidad reducida."
+    "es": "También vehículos para personas de movilidad reducida.",
+    "uk": "А також ТЗ для осіб з обмеженою рухливістю."
    }
   },
   {
@@ -241,29 +285,35 @@ window.DGT_DATA = {
    "tag": "licence",
    "q": {
     "en": "Your licence shows AM with code 79.02. Which vehicle may you drive?",
-    "es": "Tu permiso muestra AM con el código 79.02. ¿Qué vehículo puedes conducir?"
+    "es": "Tu permiso muestra AM con el código 79.02. ¿Qué vehículo puedes conducir?",
+    "uk": "У вашому посвідченні — AM з кодом 79.02. Яким ТЗ можна керувати?"
    },
    "o": [
     {
      "en": "A light quadricycle.",
-     "es": "Un cuatriciclo ligero."
+     "es": "Un cuatriciclo ligero.",
+     "uk": "Легким квадрициклом."
     },
     {
      "en": "A two-wheel moped.",
-     "es": "Un ciclomotor de dos ruedas."
+     "es": "Un ciclomotor de dos ruedas.",
+     "uk": "Двоколісним мопедом."
     },
     {
      "en": "A 125 cc motorcycle.",
-     "es": "Una motocicleta de 125 c.c."
+     "es": "Una motocicleta de 125 c.c.",
+     "uk": "Мотоциклом 125 см³."
     }
    ],
    "why": {
     "en": "79.02 limits the AM to three-wheel mopeds and light quadricycles.",
-    "es": "El 79.02 limita el AM a ciclomotores de tres ruedas y cuatriciclos ligeros."
+    "es": "El 79.02 limita el AM a ciclomotores de tres ruedas y cuatriciclos ligeros.",
+    "uk": "79.02 обмежує AM триколісними мопедами й легкими квадрициклами."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"An AM licence with code 79.02\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">DRIVING LICENCE · SPECIMEN</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Issued</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">02-02-2026</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Valid until</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">02-02-2036</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><rect x=\"217\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\"/><text x=\"223\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">12.</text><text x=\"263\" y=\"139\" font-size=\"13\" font-weight=\"900\" fill=\"#b42318\" text-anchor=\"middle\">79.02</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Categories and codes on the back</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un permiso AM con el código 79.02\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">PERMISO DE CONDUCCIÓN · MODELO</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Expedición</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">02-02-2026</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Válido hasta</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">02-02-2036</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><rect x=\"217\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\"/><text x=\"223\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">12.</text><text x=\"263\" y=\"139\" font-size=\"13\" font-weight=\"900\" fill=\"#b42318\" text-anchor=\"middle\">79.02</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Categorías y códigos al dorso</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un permiso AM con el código 79.02\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">PERMISO DE CONDUCCIÓN · MODELO</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Expedición</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">02-02-2026</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Válido hasta</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">02-02-2036</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><rect x=\"217\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\"/><text x=\"223\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">12.</text><text x=\"263\" y=\"139\" font-size=\"13\" font-weight=\"900\" fill=\"#b42318\" text-anchor=\"middle\">79.02</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Categorías y códigos al dorso</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Посвідчення AM з кодом 79.02\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">ПОСВІДЧЕННЯ ВОДІЯ · ЗРАЗОК</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Видано</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">02-02-2026</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Дійсне до</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">02-02-2036</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><rect x=\"217\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#b42318\" stroke-width=\"2\"/><text x=\"223\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">12.</text><text x=\"263\" y=\"139\" font-size=\"13\" font-weight=\"900\" fill=\"#b42318\" text-anchor=\"middle\">79,02</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Категорії та коди на звороті</text></svg>"
    }
   },
   {
@@ -271,25 +321,30 @@ window.DGT_DATA = {
    "tag": "licence",
    "q": {
     "en": "Which tests do you take for the AM?",
-    "es": "¿Qué pruebas se hacen para el AM?"
+    "es": "¿Qué pruebas se hacen para el AM?",
+    "uk": "Які іспити ви складаєте на AM?"
    },
    "o": [
     {
      "en": "A medical check, a theory test and a closed-circuit test.",
-     "es": "Un reconocimiento, una prueba teórica y una prueba en circuito cerrado."
+     "es": "Un reconocimiento, una prueba teórica y una prueba en circuito cerrado.",
+     "uk": "Медичний огляд, теоретичний іспит та іспит на закритому майданчику."
     },
     {
      "en": "Only the theory test.",
-     "es": "Solo la prueba teórica."
+     "es": "Solo la prueba teórica.",
+     "uk": "Лише теоретичний іспит."
     },
     {
      "en": "Theory, closed circuit and a test in open traffic.",
-     "es": "Teórica, circuito cerrado y una prueba en vías abiertas."
+     "es": "Teórica, circuito cerrado y una prueba en vías abiertas.",
+     "uk": "Теорію, закритий майданчик та іспит у міському русі."
     }
    ],
    "why": {
     "en": "The AM has no test in open traffic.",
-    "es": "El AM no tiene prueba en vías abiertas."
+    "es": "El AM no tiene prueba en vías abiertas.",
+    "uk": "Іспиту на відкритій дорозі для AM немає."
    }
   },
   {
@@ -297,25 +352,30 @@ window.DGT_DATA = {
    "tag": "licence",
    "q": {
     "en": "Does the A1 licence let you ride a moped?",
-    "es": "¿El permiso A1 permite conducir un ciclomotor?"
+    "es": "¿El permiso A1 permite conducir un ciclomotor?",
+    "uk": "Чи дозволяє посвідчення A1 їздити на мопеді?"
    },
    "o": [
     {
      "en": "Yes, the A1 includes the AM.",
-     "es": "Sí, el A1 incluye el AM."
+     "es": "Sí, el A1 incluye el AM.",
+     "uk": "Так, A1 включає AM."
     },
     {
      "en": "No, you need the AM as well.",
-     "es": "No, hace falta también el AM."
+     "es": "No, hace falta también el AM.",
+     "uk": "Ні, потрібне ще й AM."
     },
     {
      "en": "Only after two years.",
-     "es": "Solo tras dos años."
+     "es": "Solo tras dos años.",
+     "uk": "Лише через два роки."
     }
    ],
    "why": {
     "en": "Getting the A1 grants the AM.",
-    "es": "La obtención del A1 implica la del AM."
+    "es": "La obtención del A1 implica la del AM.",
+    "uk": "Отримавши A1, ви отримуєте й AM."
    }
   },
   {
@@ -323,25 +383,30 @@ window.DGT_DATA = {
    "tag": "licence",
    "q": {
     "en": "With a B licence, may you drive a light quadricycle?",
-    "es": "Con el permiso B, ¿puedes conducir un cuatriciclo ligero?"
+    "es": "Con el permiso B, ¿puedes conducir un cuatriciclo ligero?",
+    "uk": "Чи можна з посвідченням B керувати легким квадрициклом?"
    },
    "o": [
     {
      "en": "Yes.",
-     "es": "Sí."
+     "es": "Sí.",
+     "uk": "Так."
     },
     {
      "en": "No, you need the AM.",
-     "es": "No, necesitas el AM."
+     "es": "No, necesitas el AM.",
+     "uk": "Ні, потрібне AM."
     },
     {
      "en": "Only with code 79.02.",
-     "es": "Solo con el código 79.02."
+     "es": "Solo con el código 79.02.",
+     "uk": "Лише з кодом 79.02."
     }
    ],
    "why": {
     "en": "The B covers mopeds and quadricycles.",
-    "es": "El B autoriza ciclomotores y cuatriciclos."
+    "es": "El B autoriza ciclomotores y cuatriciclos.",
+    "uk": "B охоплює мопеди й квадрицикли."
    }
   },
   {
@@ -349,25 +414,30 @@ window.DGT_DATA = {
    "tag": "licence",
    "q": {
     "en": "Does the AM let you ride a 125 cc motorcycle?",
-    "es": "¿El AM permite conducir una motocicleta de 125 c.c.?"
+    "es": "¿El AM permite conducir una motocicleta de 125 c.c.?",
+    "uk": "Чи дозволяє AM їздити мотоциклом 125 см³?"
    },
    "o": [
     {
      "en": "No, motorcycles need at least the A1.",
-     "es": "No, las motocicletas exigen al menos el A1."
+     "es": "No, las motocicletas exigen al menos el A1.",
+     "uk": "Ні, для мотоциклів потрібне щонайменше A1."
     },
     {
      "en": "Yes, up to 125 cc.",
-     "es": "Sí, hasta 125 c.c."
+     "es": "Sí, hasta 125 c.c.",
+     "uk": "Так, до 125 см³."
     },
     {
      "en": "Yes, but only in Spain.",
-     "es": "Sí, pero solo en España."
+     "es": "Sí, pero solo en España.",
+     "uk": "Так, але лише в Іспанії."
     }
    ],
    "why": {
     "en": "The AM covers mopeds and light quadricycles only.",
-    "es": "El AM solo cubre ciclomotores y cuatriciclos ligeros."
+    "es": "El AM solo cubre ciclomotores y cuatriciclos ligeros.",
+    "uk": "AM охоплює лише мопеди й легкі квадрицикли."
    }
   },
   {
@@ -375,25 +445,30 @@ window.DGT_DATA = {
    "tag": "licence",
    "q": {
     "en": "Is the AM licence valid in other EU countries?",
-    "es": "¿El permiso AM vale en otros países de la UE?"
+    "es": "¿El permiso AM vale en otros países de la UE?",
+    "uk": "Чи дійсне посвідчення AM в інших країнах ЄС?"
    },
    "o": [
     {
      "en": "Yes, it is an EU category.",
-     "es": "Sí, es una categoría europea."
+     "es": "Sí, es una categoría europea.",
+     "uk": "Так, це категорія ЄС."
     },
     {
      "en": "No, only in Spain.",
-     "es": "No, solo en España."
+     "es": "No, solo en España.",
+     "uk": "Ні, лише в Іспанії."
     },
     {
      "en": "Only in neighbouring countries.",
-     "es": "Solo en los países vecinos."
+     "es": "Solo en los países vecinos.",
+     "uk": "Лише в сусідніх країнах."
     }
    ],
    "why": {
     "en": "Unlike the old moped licence, the AM is recognised across the EU.",
-    "es": "A diferencia de la antigua licencia de ciclomotores, el AM se reconoce en toda la UE."
+    "es": "A diferencia de la antigua licencia de ciclomotores, el AM se reconoce en toda la UE.",
+    "uk": "На відміну від старого посвідчення на мопед, AM визнають у всьому ЄС."
    }
   },
   {
@@ -401,25 +476,30 @@ window.DGT_DATA = {
    "tag": "licence",
    "q": {
     "en": "What is the old moped licence (licencia de conducción de ciclomotores) worth today?",
-    "es": "¿Qué vale hoy la antigua licencia de conducción de ciclomotores?"
+    "es": "¿Qué vale hoy la antigua licencia de conducción de ciclomotores?",
+    "uk": "Чого варте сьогодні старе посвідчення на мопед (licencia de conducción de ciclomotores)?"
    },
    "o": [
     {
      "en": "The same as an AM.",
-     "es": "Lo mismo que un AM."
+     "es": "Lo mismo que un AM.",
+     "uk": "Того самого, що й AM."
     },
     {
      "en": "Nothing: it has lapsed.",
-     "es": "Nada: ha caducado."
+     "es": "Nada: ha caducado.",
+     "uk": "Нічого: воно втратило чинність."
     },
     {
      "en": "The same as an A1.",
-     "es": "Lo mismo que un A1."
+     "es": "Lo mismo que un A1.",
+     "uk": "Того самого, що й A1."
     }
    ],
    "why": {
     "en": "The regulation makes it equivalent to the AM.",
-    "es": "El reglamento la hace equivalente al AM."
+    "es": "El reglamento la hace equivalente al AM.",
+    "uk": "Регламент прирівнює його до AM."
    }
   },
   {
@@ -427,25 +507,30 @@ window.DGT_DATA = {
    "tag": "licence",
    "q": {
     "en": "How many questions does the AM theory test have, and how many mistakes are allowed?",
-    "es": "¿Cuántas preguntas tiene la prueba teórica del AM y cuántos fallos se permiten?"
+    "es": "¿Cuántas preguntas tiene la prueba teórica del AM y cuántos fallos se permiten?",
+    "uk": "Скільки питань у теоретичному іспиті AM і скільки помилок дозволено?"
    },
    "o": [
     {
      "en": "20 questions, at most 2 mistakes.",
-     "es": "20 preguntas, como máximo 2 fallos."
+     "es": "20 preguntas, como máximo 2 fallos.",
+     "uk": "20 питань, щонайбільше 2 помилки."
     },
     {
      "en": "30 questions, at most 3 mistakes.",
-     "es": "30 preguntas, como máximo 3 fallos."
+     "es": "30 preguntas, como máximo 3 fallos.",
+     "uk": "30 питань, щонайбільше 3 помилки."
     },
     {
      "en": "40 questions, at most 4 mistakes.",
-     "es": "40 preguntas, como máximo 4 fallos."
+     "es": "40 preguntas, como máximo 4 fallos.",
+     "uk": "40 питань, щонайбільше 4 помилки."
     }
    ],
    "why": {
     "en": "The AM has its own, shorter theory test.",
-    "es": "El AM tiene su propia prueba teórica, más corta."
+    "es": "El AM tiene su propia prueba teórica, más corta.",
+    "uk": "AM має власний, коротший теоретичний іспит."
    }
   },
   {
@@ -453,25 +538,30 @@ window.DGT_DATA = {
    "tag": "licence",
    "q": {
     "en": "Is there a test in open traffic to get the AM?",
-    "es": "¿Hay una prueba en vías abiertas para obtener el AM?"
+    "es": "¿Hay una prueba en vías abiertas para obtener el AM?",
+    "uk": "Чи є іспит у відкритому русі, щоб отримати AM?"
    },
    "o": [
     {
      "en": "No, only the closed-circuit test.",
-     "es": "No, solo la prueba en circuito cerrado."
+     "es": "No, solo la prueba en circuito cerrado.",
+     "uk": "Ні, лише іспит на закритому майданчику."
     },
     {
      "en": "Yes, always.",
-     "es": "Sí, siempre."
+     "es": "Sí, siempre.",
+     "uk": "Так, завжди."
     },
     {
      "en": "Only for light quadricycles.",
-     "es": "Solo para cuatriciclos ligeros."
+     "es": "Solo para cuatriciclos ligeros.",
+     "uk": "Лише для легких квадрициклів."
     }
    ],
    "why": {
     "en": "AM: slalom at low speed and a narrow strip, in a closed circuit.",
-    "es": "AM: zigzag a velocidad reducida y franja estrecha, en circuito cerrado."
+    "es": "AM: zigzag a velocidad reducida y franja estrecha, en circuito cerrado.",
+    "uk": "AM: слалом на малій швидкості й вузька смуга на закритому майданчику."
    }
   },
   {
@@ -479,25 +569,30 @@ window.DGT_DATA = {
    "tag": "valid",
    "q": {
     "en": "How long is the AM licence valid while you are under 65?",
-    "es": "¿Cuánto tiempo es válido el permiso AM mientras tienes menos de 65 años?"
+    "es": "¿Cuánto tiempo es válido el permiso AM mientras tienes menos de 65 años?",
+    "uk": "Скільки діє посвідчення AM, поки вам менше 65?"
    },
    "o": [
     {
      "en": "10 years.",
-     "es": "10 años."
+     "es": "10 años.",
+     "uk": "10 років."
     },
     {
      "en": "5 years.",
-     "es": "5 años."
+     "es": "5 años.",
+     "uk": "5 років."
     },
     {
      "en": "For life.",
-     "es": "De por vida."
+     "es": "De por vida.",
+     "uk": "Довічно."
     }
    ],
    "why": {
     "en": "AM, A1, A2, A, B: 10 years; 5 from age 65.",
-    "es": "AM, A1, A2, A, B: 10 años; 5 desde los 65."
+    "es": "AM, A1, A2, A, B: 10 años; 5 desde los 65.",
+    "uk": "AM, A1, A2, A, B: 10 років; з 65 — 5."
    }
   },
   {
@@ -505,29 +600,35 @@ window.DGT_DATA = {
    "tag": "valid",
    "q": {
     "en": "It is December 2026. May you ride a moped with this licence?",
-    "es": "Es diciembre de 2026. ¿Puedes conducir un ciclomotor con este permiso?"
+    "es": "Es diciembre de 2026. ¿Puedes conducir un ciclomotor con este permiso?",
+    "uk": "Зараз грудень 2026 року. Чи можна їздити на мопеді з цим посвідченням?"
    },
    "o": [
     {
      "en": "No: it has expired, and if you use it, it is withdrawn on the spot.",
-     "es": "No: ha caducado y, si lo usas, se interviene en el acto."
+     "es": "No: ha caducado y, si lo usas, se interviene en el acto.",
+     "uk": "Ні: строк дії минув, і якщо ним користуватися, його вилучають на місці."
     },
     {
      "en": "Yes, there is a six-month grace period.",
-     "es": "Sí, hay seis meses de margen."
+     "es": "Sí, hay seis meses de margen.",
+     "uk": "Так, є пільговий період шість місяців."
     },
     {
      "en": "Yes, but only in town.",
-     "es": "Sí, pero solo en poblado."
+     "es": "Sí, pero solo en poblado.",
+     "uk": "Так, але лише в місті."
     }
    ],
    "why": {
     "en": "An expired licence does not let you drive.",
-    "es": "Un permiso caducado no autoriza a conducir."
+    "es": "Un permiso caducado no autoriza a conducir.",
+    "uk": "Прострочене посвідчення не дає права керувати."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"An AM licence valid until 15 March 2026\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">DRIVING LICENCE · SPECIMEN</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Issued</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">15-03-2016</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Valid until</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">15-03-2026</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Categories and codes on the back</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un permiso AM válido hasta el 15 de marzo de 2026\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">PERMISO DE CONDUCCIÓN · MODELO</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Expedición</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">15-03-2016</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Válido hasta</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">15-03-2026</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Categorías y códigos al dorso</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un permiso AM válido hasta el 15 de marzo de 2026\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">PERMISO DE CONDUCCIÓN · MODELO</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Expedición</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">15-03-2016</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Válido hasta</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">15-03-2026</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Categorías y códigos al dorso</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Посвідчення AM, дійсне до 15 березня 2026 року\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">ПОСВІДЧЕННЯ ВОДІЯ · ЗРАЗОК</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Видано</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">15-03-2016</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Дійсне до</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">15-03-2026</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Категорії та коди на звороті</text></svg>"
    }
   },
   {
@@ -535,25 +636,30 @@ window.DGT_DATA = {
    "tag": "valid",
    "q": {
     "en": "From what age is the licence renewed every 5 years?",
-    "es": "¿Desde qué edad se renueva el permiso cada 5 años?"
+    "es": "¿Desde qué edad se renueva el permiso cada 5 años?",
+    "uk": "З якого віку посвідчення продовжують кожні 5 років?"
    },
    "o": [
     {
      "en": "65.",
-     "es": "65 años."
+     "es": "65 años.",
+     "uk": "65."
     },
     {
      "en": "70.",
-     "es": "70 años."
+     "es": "70 años.",
+     "uk": "70."
     },
     {
      "en": "60.",
-     "es": "60 años."
+     "es": "60 años.",
+     "uk": "60."
     }
    ],
    "why": {
     "en": "Under 65: every 10 years; from 65: every 5.",
-    "es": "Hasta los 65: cada 10 años; desde los 65: cada 5."
+    "es": "Hasta los 65: cada 10 años; desde los 65: cada 5.",
+    "uk": "До 65 — кожні 10 років; з 65 — кожні 5."
    }
   },
   {
@@ -561,25 +667,30 @@ window.DGT_DATA = {
    "tag": "valid",
    "q": {
     "en": "How long before it expires can you ask to renew your licence?",
-    "es": "¿Con cuánta antelación puedes pedir la prórroga del permiso?"
+    "es": "¿Con cuánta antelación puedes pedir la prórroga del permiso?",
+    "uk": "За скільки до закінчення строку можна просити продовжити посвідчення?"
    },
    "o": [
     {
      "en": "Up to 3 months before.",
-     "es": "Hasta 3 meses antes."
+     "es": "Hasta 3 meses antes.",
+     "uk": "До 3 місяців."
     },
     {
      "en": "Only after it has expired.",
-     "es": "Solo cuando ya ha caducado."
+     "es": "Solo cuando ya ha caducado.",
+     "uk": "Лише після закінчення строку."
     },
     {
      "en": "Up to 1 year before.",
-     "es": "Hasta 1 año antes."
+     "es": "Hasta 1 año antes.",
+     "uk": "До 1 року."
     }
    ],
    "why": {
     "en": "The new period counts from the expiry date.",
-    "es": "El nuevo periodo se cuenta desde la fecha de caducidad."
+    "es": "El nuevo periodo se cuenta desde la fecha de caducidad.",
+    "uk": "Новий строк рахують від дати закінчення."
    }
   },
   {
@@ -587,25 +698,30 @@ window.DGT_DATA = {
    "tag": "valid",
    "q": {
     "en": "A detail on your licence changes. Within how long must you tell the Traffic Office?",
-    "es": "Cambia un dato de tu permiso. ¿En qué plazo debes comunicarlo a la Jefatura?"
+    "es": "Cambia un dato de tu permiso. ¿En qué plazo debes comunicarlo a la Jefatura?",
+    "uk": "Змінилися дані у вашому посвідченні. Протягом якого строку треба повідомити Управління дорожнього руху?"
    },
    "o": [
     {
      "en": "15 days.",
-     "es": "15 días."
+     "es": "15 días.",
+     "uk": "15 днів."
     },
     {
      "en": "30 days.",
-     "es": "30 días."
+     "es": "30 días.",
+     "uk": "30 днів."
     },
     {
      "en": "3 months.",
-     "es": "3 meses."
+     "es": "3 meses.",
+     "uk": "3 місяці."
     }
    ],
    "why": {
     "en": "15 days, to get a duplicate.",
-    "es": "15 días, para obtener un duplicado."
+    "es": "15 días, para obtener un duplicado.",
+    "uk": "15 днів, щоб отримати дублікат."
    }
   },
   {
@@ -613,25 +729,30 @@ window.DGT_DATA = {
    "tag": "valid",
    "q": {
     "en": "You lose your licence card. What should you do?",
-    "es": "Pierdes la tarjeta del permiso. ¿Qué debes hacer?"
+    "es": "Pierdes la tarjeta del permiso. ¿Qué debes hacer?",
+    "uk": "Ви загубили картку посвідчення. Що робити?"
    },
    "o": [
     {
      "en": "Ask the Traffic Office for a duplicate.",
-     "es": "Pedir un duplicado a la Jefatura."
+     "es": "Pedir un duplicado a la Jefatura.",
+     "uk": "Попросити дублікат в Управлінні дорожнього руху."
     },
     {
      "en": "Nothing until it expires.",
-     "es": "Nada hasta que caduque."
+     "es": "Nada hasta que caduque.",
+     "uk": "Нічого, доки не мине строк."
     },
     {
      "en": "Take the AM tests again.",
-     "es": "Volver a hacer las pruebas del AM."
+     "es": "Volver a hacer las pruebas del AM.",
+     "uk": "Знову скласти іспити AM."
     }
    ],
    "why": {
     "en": "Theft, loss or damage: duplicate.",
-    "es": "Sustracción, extravío o deterioro: duplicado."
+    "es": "Sustracción, extravío o deterioro: duplicado.",
+    "uk": "Крадіжка, втрата чи пошкодження: дублікат."
    }
   },
   {
@@ -639,25 +760,30 @@ window.DGT_DATA = {
    "tag": "valid",
    "q": {
     "en": "What happens to your licence if you lose all your points?",
-    "es": "¿Qué le pasa a tu permiso si pierdes todos los puntos?"
+    "es": "¿Qué le pasa a tu permiso si pierdes todos los puntos?",
+    "uk": "Що буде з вашим посвідченням, якщо ви втратите всі бали?"
    },
    "o": [
     {
      "en": "It loses its validity.",
-     "es": "Pierde su vigencia."
+     "es": "Pierde su vigencia.",
+     "uk": "Воно втрачає чинність."
     },
     {
      "en": "Nothing: you may still ride mopeds.",
-     "es": "Nada: puedes seguir conduciendo ciclomotores."
+     "es": "Nada: puedes seguir conduciendo ciclomotores.",
+     "uk": "Нічого: мопедом їздити можна."
     },
     {
      "en": "It becomes an AM with code 79.02.",
-     "es": "Se convierte en un AM con el código 79.02."
+     "es": "Se convierte en un AM con el código 79.02.",
+     "uk": "Воно стає AM з кодом 79.02."
     }
    ],
    "why": {
     "en": "The Traffic Office declares the loss of validity.",
-    "es": "La Jefatura declara la pérdida de vigencia."
+    "es": "La Jefatura declara la pérdida de vigencia.",
+    "uk": "Управління дорожнього руху оголошує втрату чинності."
    }
   },
   {
@@ -665,29 +791,35 @@ window.DGT_DATA = {
    "tag": "novice",
    "q": {
     "en": "It is December 2026 and this is your first licence. What must your moped carry?",
-    "es": "Es diciembre de 2026 y este es tu primer permiso. ¿Qué debe llevar tu ciclomotor?"
+    "es": "Es diciembre de 2026 y este es tu primer permiso. ¿Qué debe llevar tu ciclomotor?",
+    "uk": "Зараз грудень 2026 року, і це ваше перше посвідчення. Що має бути на вашому мопеді?"
    },
    "o": [
     {
      "en": "The V-13 “L” plate, visible at the rear.",
-     "es": "La señal V-13 «L», visible detrás."
+     "es": "La señal V-13 «L», visible detrás.",
+     "uk": "Знак V-13 «L», на видноті ззаду."
     },
     {
      "en": "Nothing: the “L” is only for cars.",
-     "es": "Nada: la «L» es solo para turismos."
+     "es": "Nada: la «L» es solo para turismos.",
+     "uk": "Нічого: «L» — лише для легковиків."
     },
     {
      "en": "An “L” on the front.",
-     "es": "Una «L» delante."
+     "es": "Una «L» delante.",
+     "uk": "«L» спереду."
     }
    ],
    "why": {
     "en": "First licence, first year: the V-13, AM included.",
-    "es": "Primer permiso, primer año: la V-13, también con el AM."
+    "es": "Primer permiso, primer año: la V-13, también con el AM.",
+    "uk": "Перше посвідчення, перший рік: V-13, AM теж."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Your first licence: AM, issued 10 July 2026\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">DRIVING LICENCE · SPECIMEN</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Issued</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">10-07-2026</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Valid until</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">10-07-2036</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Categories and codes on the back</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu primer permiso: AM, expedido el 10 de julio de 2026\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">PERMISO DE CONDUCCIÓN · MODELO</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Expedición</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">10-07-2026</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Válido hasta</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">10-07-2036</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Categorías y códigos al dorso</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu primer permiso: AM, expedido el 10 de julio de 2026\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">PERMISO DE CONDUCCIÓN · MODELO</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Expedición</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">10-07-2026</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Válido hasta</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">10-07-2036</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Categorías y códigos al dorso</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ваше перше посвідчення: AM, видане 10 липня 2026 року\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#fbcfe8\" stroke=\"#db2777\" stroke-width=\"1.5\"/><rect x=\"55\" y=\"34\" width=\"250\" height=\"30\" rx=\"12\" fill=\"#f9a8d4\"/><rect x=\"55\" y=\"52\" width=\"250\" height=\"12\" rx=\"0\" fill=\"#f9a8d4\"/><text x=\"69\" y=\"55\" font-size=\"11\" font-weight=\"800\" fill=\"#831843\" text-anchor=\"start\">ПОСВІДЧЕННЯ ВОДІЯ · ЗРАЗОК</text><rect x=\"69\" y=\"76\" width=\"54\" height=\"66\" rx=\"6\" fill=\"#f8fafc\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"96\" y=\"116\" font-size=\"26\" font-weight=\"800\" fill=\"#cbd5e1\" text-anchor=\"middle\">?</text><text x=\"135\" y=\"86\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4a. Видано</text><text x=\"293\" y=\"86\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">10-07-2026</text><text x=\"135\" y=\"105\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">4b. Дійсне до</text><text x=\"293\" y=\"105\" font-size=\"11\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">10-07-2036</text><rect x=\"135\" y=\"120\" width=\"76\" height=\"26\" rx=\"6\" fill=\"#ffffff\" stroke=\"#db2777\" stroke-width=\"1\"/><text x=\"143\" y=\"138\" font-size=\"10\" font-weight=\"600\" fill=\"#831843\" text-anchor=\"start\">9.</text><text x=\"159\" y=\"139\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">AM</text><text x=\"69\" y=\"168\" font-size=\"10\" font-weight=\"500\" fill=\"#9d174d\" text-anchor=\"start\">Категорії та коди на звороті</text></svg>"
    }
   },
   {
@@ -695,25 +827,30 @@ window.DGT_DATA = {
    "tag": "novice",
    "q": {
     "en": "For how long must a new rider display the V-13?",
-    "es": "¿Durante cuánto tiempo debe llevar la V-13 un conductor novel?"
+    "es": "¿Durante cuánto tiempo debe llevar la V-13 un conductor novel?",
+    "uk": "Як довго новий водій мусить показувати V-13?"
    },
    "o": [
     {
      "en": "1 year.",
-     "es": "1 año."
+     "es": "1 año.",
+     "uk": "1 рік."
     },
     {
      "en": "2 years.",
-     "es": "2 años."
+     "es": "2 años.",
+     "uk": "2 роки."
     },
     {
      "en": "6 months.",
-     "es": "6 meses."
+     "es": "6 meses.",
+     "uk": "6 місяців."
     }
    ],
    "why": {
     "en": "The first year of the first licence.",
-    "es": "El primer año del primer permiso."
+    "es": "El primer año del primer permiso.",
+    "uk": "Перший рік першого посвідчення."
    }
   },
   {
@@ -721,25 +858,30 @@ window.DGT_DATA = {
    "tag": "novice",
    "q": {
     "en": "What does the V-13 look like?",
-    "es": "¿Cómo es la señal V-13?"
+    "es": "¿Cómo es la señal V-13?",
+    "uk": "Який вигляд має V-13?"
    },
    "o": [
     {
      "en": "Green with a white “L”.",
-     "es": "Verde con una «L» blanca."
+     "es": "Verde con una «L» blanca.",
+     "uk": "Зелений з білою «L»."
     },
     {
      "en": "White with a green “L”.",
-     "es": "Blanca con una «L» verde."
+     "es": "Blanca con una «L» verde.",
+     "uk": "Білий із зеленою «L»."
     },
     {
      "en": "Blue with a white “L”.",
-     "es": "Azul con una «L» blanca."
+     "es": "Azul con una «L» blanca.",
+     "uk": "Синій з білою «L»."
     }
    ],
    "why": {
     "en": "Retroreflective green background, white L.",
-    "es": "Fondo verde reflectante, L blanca."
+    "es": "Fondo verde reflectante, L blanca.",
+    "uk": "Світловідбивне зелене тло, біла L."
    }
   },
   {
@@ -747,25 +889,30 @@ window.DGT_DATA = {
    "tag": "novice",
    "q": {
     "en": "You have had the AM for two years and now get the B. Must your car carry the “L”?",
-    "es": "Tienes el AM desde hace dos años y ahora obtienes el B. ¿Debe llevar tu coche la «L»?"
+    "es": "Tienes el AM desde hace dos años y ahora obtienes el B. ¿Debe llevar tu coche la «L»?",
+    "uk": "AM у вас уже два роки, і тепер ви отримуєте B. Чи мусить ваш легковик мати «L»?"
    },
    "o": [
     {
      "en": "No: you have held another licence for at least a year.",
-     "es": "No: has tenido otro permiso durante al menos un año."
+     "es": "No: has tenido otro permiso durante al menos un año.",
+     "uk": "Ні: ви вже щонайменше рік маєте інше посвідчення."
     },
     {
      "en": "Yes, for a year.",
-     "es": "Sí, durante un año."
+     "es": "Sí, durante un año.",
+     "uk": "Так, протягом року."
     },
     {
      "en": "Only on motorways.",
-     "es": "Solo en autopista."
+     "es": "Solo en autopista.",
+     "uk": "Лише на autopistas."
     }
    ],
    "why": {
     "en": "Only a first licence counts as novice.",
-    "es": "Solo el primer permiso cuenta como novel."
+    "es": "Solo el primer permiso cuenta como novel.",
+    "uk": "Початківцем вважається лише власник першого посвідчення."
    }
   },
   {
@@ -773,25 +920,30 @@ window.DGT_DATA = {
    "tag": "novice",
    "q": {
     "en": "Where does the V-13 go on a moped?",
-    "es": "¿Dónde se coloca la V-13 en un ciclomotor?"
+    "es": "¿Dónde se coloca la V-13 en un ciclomotor?",
+    "uk": "Де розміщують V-13 на мопеді?"
    },
    "o": [
     {
      "en": "Somewhere visible at the rear.",
-     "es": "En un sitio visible de la parte posterior."
+     "es": "En un sitio visible de la parte posterior.",
+     "uk": "Будь-де на видноті ззаду."
     },
     {
      "en": "On the front mudguard.",
-     "es": "En el guardabarros delantero."
+     "es": "En el guardabarros delantero.",
+     "uk": "На передньому крилі."
     },
     {
      "en": "On the helmet.",
-     "es": "En el casco."
+     "es": "En el casco.",
+     "uk": "На шоломі."
     }
    ],
    "why": {
     "en": "Two- and three-wheelers: visible at the rear.",
-    "es": "Vehículos de dos y tres ruedas: visible detrás."
+    "es": "Vehículos de dos y tres ruedas: visible detrás.",
+    "uk": "Двоколісні й триколісні ТЗ: на видноті ззаду."
    }
   },
   {
@@ -799,25 +951,30 @@ window.DGT_DATA = {
    "tag": "novice",
    "q": {
     "en": "During your novice year your licence is suspended for 2 months. What happens to the year?",
-    "es": "Durante tu año de novel te suspenden el permiso 2 meses. ¿Qué pasa con el año?"
+    "es": "Durante tu año de novel te suspenden el permiso 2 meses. ¿Qué pasa con el año?",
+    "uk": "У рік початківця ваше посвідчення призупинили на 2 місяці. Що буде з роком?"
    },
    "o": [
     {
      "en": "The count stops and the year is completed later.",
-     "es": "El cómputo se detiene y el año se completa después."
+     "es": "El cómputo se detiene y el año se completa después.",
+     "uk": "Відлік зупиняється, і рік добувають пізніше."
     },
     {
      "en": "It ends on the original date anyway.",
-     "es": "Termina en la fecha prevista de todos modos."
+     "es": "Termina en la fecha prevista de todos modos.",
+     "uk": "Він однаково закінчується в початкову дату."
     },
     {
      "en": "A new full year starts.",
-     "es": "Empieza un año completo nuevo."
+     "es": "Empieza un año completo nuevo.",
+     "uk": "Починається новий повний рік."
     }
    ],
    "why": {
     "en": "The suspension time does not count towards the year.",
-    "es": "El tiempo de suspensión no cuenta para el año."
+    "es": "El tiempo de suspensión no cuenta para el año.",
+    "uk": "Час призупинення в рік не зараховують."
    }
   },
   {
@@ -825,25 +982,30 @@ window.DGT_DATA = {
    "tag": "moped",
    "q": {
     "en": "In the Reglamento General de Vehículos, a moped’s registration certificate is called…",
-    "es": "En el Reglamento General de Vehículos, el documento de circulación del ciclomotor se llama…"
+    "es": "En el Reglamento General de Vehículos, el documento de circulación del ciclomotor se llama…",
+    "uk": "У Загальному регламенті про транспортні засоби свідоцтво про реєстрацію мопеда називається…"
    },
    "o": [
     {
      "en": "licencia de circulación.",
-     "es": "licencia de circulación."
+     "es": "licencia de circulación.",
+     "uk": "licencia de circulación."
     },
     {
      "en": "tarjeta de transporte.",
-     "es": "tarjeta de transporte."
+     "es": "tarjeta de transporte.",
+     "uk": "tarjeta de transporte."
     },
     {
      "en": "certificado de aptitud.",
-     "es": "certificado de aptitud."
+     "es": "certificado de aptitud.",
+     "uk": "certificado de aptitud."
     }
    ],
    "why": {
     "en": "Cars have a permiso de circulación; mopeds, a licencia de circulación.",
-    "es": "Los turismos tienen permiso de circulación; los ciclomotores, licencia de circulación."
+    "es": "Los turismos tienen permiso de circulación; los ciclomotores, licencia de circulación.",
+    "uk": "Легковики мають permiso de circulación; мопеди — licencia de circulación."
    }
   },
   {
@@ -851,25 +1013,30 @@ window.DGT_DATA = {
    "tag": "moped",
    "q": {
     "en": "Which document proves that your moped matches an approved type?",
-    "es": "¿Qué documento acredita que tu ciclomotor corresponde a un tipo homologado?"
+    "es": "¿Qué documento acredita que tu ciclomotor corresponde a un tipo homologado?",
+    "uk": "Який документ підтверджує, що ваш мопед відповідає затвердженому типу?"
    },
    "o": [
     {
      "en": "The certificate of characteristics.",
-     "es": "El certificado de características."
+     "es": "El certificado de características.",
+     "uk": "Свідоцтво про характеристики."
     },
     {
      "en": "The insurance receipt.",
-     "es": "El recibo del seguro."
+     "es": "El recibo del seguro.",
+     "uk": "Квитанція страховки."
     },
     {
      "en": "The driving licence.",
-     "es": "El permiso de conducción."
+     "es": "El permiso de conducción.",
+     "uk": "Посвідчення водія."
     }
    ],
    "why": {
     "en": "Issued by the manufacturer or the regional industry office.",
-    "es": "Lo expide el fabricante o el órgano de Industria de la comunidad autónoma."
+    "es": "Lo expide el fabricante o el órgano de Industria de la comunidad autónoma.",
+    "uk": "Його видає виробник чи регіональний орган промисловості."
    }
   },
   {
@@ -877,25 +1044,30 @@ window.DGT_DATA = {
    "tag": "moped",
    "q": {
     "en": "Where is a moped registered?",
-    "es": "¿Dónde se matricula un ciclomotor?"
+    "es": "¿Dónde se matricula un ciclomotor?",
+    "uk": "Де реєструють мопед?"
    },
    "o": [
     {
      "en": "At the Traffic Office of the owner’s address.",
-     "es": "En la Jefatura de Tráfico del domicilio del titular."
+     "es": "En la Jefatura de Tráfico del domicilio del titular.",
+     "uk": "В Управлінні дорожнього руху за адресою власника."
     },
     {
      "en": "At the ITV station.",
-     "es": "En la estación de ITV."
+     "es": "En la estación de ITV.",
+     "uk": "На станції техогляду."
     },
     {
      "en": "At the insurance company.",
-     "es": "En la compañía de seguros."
+     "es": "En la compañía de seguros.",
+     "uk": "У страховій компанії."
     }
    ],
    "why": {
     "en": "The Traffic Office registers it and issues the licencia de circulación.",
-    "es": "La Jefatura lo matricula y expide la licencia de circulación."
+    "es": "La Jefatura lo matricula y expide la licencia de circulación.",
+    "uk": "Управління дорожнього руху реєструє його й видає licencia de circulación."
    }
   },
   {
@@ -903,29 +1075,35 @@ window.DGT_DATA = {
    "tag": "moped",
    "q": {
     "en": "You buy this second-hand moped. How long do you have to apply for the papers in your name?",
-    "es": "Compras este ciclomotor de segunda mano. ¿Qué plazo tienes para pedir la documentación a tu nombre?"
+    "es": "Compras este ciclomotor de segunda mano. ¿Qué plazo tienes para pedir la documentación a tu nombre?",
+    "uk": "Ви купуєте цей вживаний мопед. Скільки у вас часу, щоб переоформити документи на себе?"
    },
    "o": [
     {
      "en": "30 days.",
-     "es": "30 días."
+     "es": "30 días.",
+     "uk": "30 днів."
     },
     {
      "en": "10 days.",
-     "es": "10 días."
+     "es": "10 días.",
+     "uk": "10 днів."
     },
     {
      "en": "3 months.",
-     "es": "3 meses."
+     "es": "3 meses.",
+     "uk": "3 місяці."
     }
    ],
    "why": {
     "en": "Buyer: 30 days. Otherwise the moped may be immobilised.",
-    "es": "Comprador: 30 días. Si no, el ciclomotor puede ser inmovilizado."
+    "es": "Comprador: 30 días. Si no, el ciclomotor puede ser inmovilizado.",
+    "uk": "Покупець: 30 днів. Інакше мопед можуть знерухомити."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A second-hand moped for sale\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(170 150) scale(1.4 1.4)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"118\" y=\"112\" width=\"76\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"156\" y=\"134\" font-size=\"13\" font-weight=\"900\" fill=\"#dc2626\" text-anchor=\"middle\">FOR SALE</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor de segunda mano en venta\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(170 150) scale(1.4 1.4)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"118\" y=\"112\" width=\"76\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"156\" y=\"134\" font-size=\"13\" font-weight=\"900\" fill=\"#dc2626\" text-anchor=\"middle\">SE VENDE</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor de segunda mano en venta\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(170 150) scale(1.4 1.4)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"118\" y=\"112\" width=\"76\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"156\" y=\"134\" font-size=\"13\" font-weight=\"900\" fill=\"#dc2626\" text-anchor=\"middle\">SE VENDE</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Вживаний мопед на продаж\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(170 150) scale(1.4 1.4)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"118\" y=\"112\" width=\"76\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><text x=\"156\" y=\"134\" font-size=\"13\" font-weight=\"900\" fill=\"#dc2626\" text-anchor=\"middle\">ПРОДАЮ</text></svg>"
    }
   },
   {
@@ -933,25 +1111,30 @@ window.DGT_DATA = {
    "tag": "moped",
    "q": {
     "en": "You sell your moped. Within how many days must you notify the Traffic Office?",
-    "es": "Vendes tu ciclomotor. ¿En cuántos días debes notificarlo a la Jefatura?"
+    "es": "Vendes tu ciclomotor. ¿En cuántos días debes notificarlo a la Jefatura?",
+    "uk": "Ви продаєте мопед. Протягом скількох днів треба повідомити Управління дорожнього руху?"
    },
    "o": [
     {
      "en": "10 days.",
-     "es": "10 días."
+     "es": "10 días.",
+     "uk": "10 днів."
     },
     {
      "en": "30 days.",
-     "es": "30 días."
+     "es": "30 días.",
+     "uk": "30 днів."
     },
     {
      "en": "You need not: the buyer does it.",
-     "es": "No hace falta: lo hace el comprador."
+     "es": "No hace falta: lo hace el comprador.",
+     "uk": "Не треба: це робить покупець."
     }
    ],
    "why": {
     "en": "Seller: 10 days; buyer: 30 days.",
-    "es": "Vendedor: 10 días; comprador: 30 días."
+    "es": "Vendedor: 10 días; comprador: 30 días.",
+    "uk": "Продавець: 10 днів; покупець: 30 днів."
    }
   },
   {
@@ -959,29 +1142,35 @@ window.DGT_DATA = {
    "tag": "plate",
    "q": {
     "en": "Which vehicle carries a number plate like this one?",
-    "es": "¿Qué vehículo lleva una placa de matrícula como esta?"
+    "es": "¿Qué vehículo lleva una placa de matrícula como esta?",
+    "uk": "Який транспортний засіб має такий номерний знак?"
    },
    "o": [
     {
      "en": "A moped.",
-     "es": "Un ciclomotor."
+     "es": "Un ciclomotor.",
+     "uk": "Мопед."
     },
     {
      "en": "A motorcycle.",
-     "es": "Una motocicleta."
+     "es": "Una motocicleta.",
+     "uk": "Мотоцикл."
     },
     {
      "en": "A trailer over 750 kg.",
-     "es": "Un remolque de más de 750 kg."
+     "es": "Un remolque de más de 750 kg.",
+     "uk": "Причіп понад 750 кг."
     }
    ],
    "why": {
     "en": "Yellow with black characters and the letter C: a moped (or a light quadricycle).",
-    "es": "Amarilla con caracteres negros y la letra C: un ciclomotor (o un cuatriciclo ligero)."
+    "es": "Amarilla con caracteres negros y la letra C: un ciclomotor (o un cuatriciclo ligero).",
+    "uk": "Жовтий із чорними символами й літерою C: мопед (чи легкий квадрицикл)."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A yellow number plate with black characters\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"110.0\" y=\"54.0\" width=\"140.0\" height=\"112.0\" rx=\"8.0\" fill=\"#facc15\" stroke=\"#1f2937\" stroke-width=\"3.2\"/><text x=\"180\" y=\"104.0\" font-size=\"34.0\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">C 1234</text><text x=\"180\" y=\"148.0\" font-size=\"34.0\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">BCD</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una placa amarilla con caracteres negros\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"110.0\" y=\"54.0\" width=\"140.0\" height=\"112.0\" rx=\"8.0\" fill=\"#facc15\" stroke=\"#1f2937\" stroke-width=\"3.2\"/><text x=\"180\" y=\"104.0\" font-size=\"34.0\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">C 1234</text><text x=\"180\" y=\"148.0\" font-size=\"34.0\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">BCD</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una placa amarilla con caracteres negros\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"110.0\" y=\"54.0\" width=\"140.0\" height=\"112.0\" rx=\"8.0\" fill=\"#facc15\" stroke=\"#1f2937\" stroke-width=\"3.2\"/><text x=\"180\" y=\"104.0\" font-size=\"34.0\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">C 1234</text><text x=\"180\" y=\"148.0\" font-size=\"34.0\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">BCD</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Жовтий номерний знак із чорними символами\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"110.0\" y=\"54.0\" width=\"140.0\" height=\"112.0\" rx=\"8.0\" fill=\"#facc15\" stroke=\"#1f2937\" stroke-width=\"3.2\"/><text x=\"180\" y=\"104.0\" font-size=\"34.0\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">C 1234</text><text x=\"180\" y=\"148.0\" font-size=\"34.0\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">BCD</text></svg>"
    }
   },
   {
@@ -989,25 +1178,30 @@ window.DGT_DATA = {
    "tag": "plate",
    "q": {
     "en": "How many number plates does a two-wheel moped carry?",
-    "es": "¿Cuántas placas de matrícula lleva un ciclomotor de dos ruedas?"
+    "es": "¿Cuántas placas de matrícula lleva un ciclomotor de dos ruedas?",
+    "uk": "Скільки номерних знаків має двоколісний мопед?"
    },
    "o": [
     {
      "en": "One, at the rear.",
-     "es": "Una, detrás."
+     "es": "Una, detrás.",
+     "uk": "Один, ззаду."
     },
     {
      "en": "Two, front and rear.",
-     "es": "Dos, delante y detrás."
+     "es": "Dos, delante y detrás.",
+     "uk": "Два, спереду й ззаду."
     },
     {
      "en": "One, at the front.",
-     "es": "Una, delante."
+     "es": "Una, delante.",
+     "uk": "Один, спереду."
     }
    ],
    "why": {
     "en": "Mopeds and motorcycles: one plate, at the rear.",
-    "es": "Ciclomotores y motocicletas: una placa, detrás."
+    "es": "Ciclomotores y motocicletas: una placa, detrás.",
+    "uk": "Мопеди й мотоцикли: один знак, ззаду."
    }
   },
   {
@@ -1015,29 +1209,35 @@ window.DGT_DATA = {
    "tag": "plate",
    "q": {
     "en": "Who is responsible that this plate can be read?",
-    "es": "¿Quién es responsable de que esta placa se pueda leer?"
+    "es": "¿Quién es responsable de que esta placa se pueda leer?",
+    "uk": "Хто відповідає за те, щоб цей номерний знак можна було прочитати?"
    },
    "o": [
     {
      "en": "The rider.",
-     "es": "El conductor."
+     "es": "El conductor.",
+     "uk": "Водій."
     },
     {
      "en": "Only the owner, at the ITV.",
-     "es": "Solo el titular, en la ITV."
+     "es": "Solo el titular, en la ITV.",
+     "uk": "Лише власник, на техогляді."
     },
     {
      "en": "Nobody, if it is only a bag.",
-     "es": "Nadie, si solo es una bolsa."
+     "es": "Nadie, si solo es una bolsa.",
+     "uk": "Ніхто, якщо це лише пакет."
     }
    ],
    "why": {
     "en": "Nothing may hinder reading the plate; the rider sees to it.",
-    "es": "Nada puede dificultar la lectura de la placa; se encarga el conductor."
+    "es": "Nada puede dificultar la lectura de la placa; se encarga el conductor.",
+    "uk": "Ніщо не може заважати прочитати номер; стежить за цим водій."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A bag hangs over the moped’s number plate\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"206\" width=\"360\" height=\"14\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"206\" x2=\"360\" y2=\"206\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(180 206) scale(1.15 1.15)\"><line x1=\"-62\" y1=\"-122\" x2=\"62\" y2=\"-122\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"-56\" y1=\"-122\" x2=\"-62\" y2=\"-138\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"-122\" x2=\"62\" y2=\"-138\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-62\" cy=\"-144\" r=\"8\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"-144\" r=\"8\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"-10\" y=\"-56\" width=\"20\" height=\"56\" rx=\"8\" fill=\"#1f2937\"/><rect x=\"-40\" y=\"-104\" width=\"80\" height=\"52\" rx=\"14\" fill=\"#64748b\"/><rect x=\"-34\" y=\"-114\" width=\"68\" height=\"14\" rx=\"6\" fill=\"#0f172a\"/><rect x=\"-12\" y=\"-96\" width=\"24\" height=\"10\" rx=\"3\" fill=\"#ef4444\"/><rect x=\"-38\" y=\"-92\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#f59e0b\"/><rect x=\"28\" y=\"-92\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#f59e0b\"/><rect x=\"-19.25\" y=\"-83.4\" width=\"38.5\" height=\"30.800000000000004\" rx=\"2.2\" fill=\"#facc15\" stroke=\"#1f2937\" stroke-width=\"0.8800000000000001\"/><text x=\"0\" y=\"-69.65\" font-size=\"9.350000000000001\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">C 1234</text><text x=\"0\" y=\"-57.55\" font-size=\"9.350000000000001\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">BCD</text><rect x=\"-34\" y=\"-154\" width=\"68\" height=\"40\" rx=\"8\" fill=\"#334155\"/><rect x=\"-12\" y=\"-160\" width=\"24\" height=\"8\" rx=\"3\" fill=\"#1f2937\"/><path d=\"M6 -90 Q12 -116 20 -90 M24 -90 Q30 -116 38 -90\" stroke=\"#0f766e\" stroke-width=\"3\" fill=\"none\"/><rect x=\"-2\" y=\"-90\" width=\"44\" height=\"46\" rx=\"6\" fill=\"#0f766e\"/></g></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una bolsa tapa la placa de matrícula del ciclomotor\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"206\" width=\"360\" height=\"14\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"206\" x2=\"360\" y2=\"206\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(180 206) scale(1.15 1.15)\"><line x1=\"-62\" y1=\"-122\" x2=\"62\" y2=\"-122\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"-56\" y1=\"-122\" x2=\"-62\" y2=\"-138\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"-122\" x2=\"62\" y2=\"-138\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-62\" cy=\"-144\" r=\"8\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"-144\" r=\"8\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"-10\" y=\"-56\" width=\"20\" height=\"56\" rx=\"8\" fill=\"#1f2937\"/><rect x=\"-40\" y=\"-104\" width=\"80\" height=\"52\" rx=\"14\" fill=\"#64748b\"/><rect x=\"-34\" y=\"-114\" width=\"68\" height=\"14\" rx=\"6\" fill=\"#0f172a\"/><rect x=\"-12\" y=\"-96\" width=\"24\" height=\"10\" rx=\"3\" fill=\"#ef4444\"/><rect x=\"-38\" y=\"-92\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#f59e0b\"/><rect x=\"28\" y=\"-92\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#f59e0b\"/><rect x=\"-19.25\" y=\"-83.4\" width=\"38.5\" height=\"30.800000000000004\" rx=\"2.2\" fill=\"#facc15\" stroke=\"#1f2937\" stroke-width=\"0.8800000000000001\"/><text x=\"0\" y=\"-69.65\" font-size=\"9.350000000000001\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">C 1234</text><text x=\"0\" y=\"-57.55\" font-size=\"9.350000000000001\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">BCD</text><rect x=\"-34\" y=\"-154\" width=\"68\" height=\"40\" rx=\"8\" fill=\"#334155\"/><rect x=\"-12\" y=\"-160\" width=\"24\" height=\"8\" rx=\"3\" fill=\"#1f2937\"/><path d=\"M6 -90 Q12 -116 20 -90 M24 -90 Q30 -116 38 -90\" stroke=\"#0f766e\" stroke-width=\"3\" fill=\"none\"/><rect x=\"-2\" y=\"-90\" width=\"44\" height=\"46\" rx=\"6\" fill=\"#0f766e\"/></g></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una bolsa tapa la placa de matrícula del ciclomotor\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"206\" width=\"360\" height=\"14\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"206\" x2=\"360\" y2=\"206\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(180 206) scale(1.15 1.15)\"><line x1=\"-62\" y1=\"-122\" x2=\"62\" y2=\"-122\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"-56\" y1=\"-122\" x2=\"-62\" y2=\"-138\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"-122\" x2=\"62\" y2=\"-138\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-62\" cy=\"-144\" r=\"8\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"-144\" r=\"8\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"-10\" y=\"-56\" width=\"20\" height=\"56\" rx=\"8\" fill=\"#1f2937\"/><rect x=\"-40\" y=\"-104\" width=\"80\" height=\"52\" rx=\"14\" fill=\"#64748b\"/><rect x=\"-34\" y=\"-114\" width=\"68\" height=\"14\" rx=\"6\" fill=\"#0f172a\"/><rect x=\"-12\" y=\"-96\" width=\"24\" height=\"10\" rx=\"3\" fill=\"#ef4444\"/><rect x=\"-38\" y=\"-92\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#f59e0b\"/><rect x=\"28\" y=\"-92\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#f59e0b\"/><rect x=\"-19.25\" y=\"-83.4\" width=\"38.5\" height=\"30.800000000000004\" rx=\"2.2\" fill=\"#facc15\" stroke=\"#1f2937\" stroke-width=\"0.8800000000000001\"/><text x=\"0\" y=\"-69.65\" font-size=\"9.350000000000001\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">C 1234</text><text x=\"0\" y=\"-57.55\" font-size=\"9.350000000000001\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">BCD</text><rect x=\"-34\" y=\"-154\" width=\"68\" height=\"40\" rx=\"8\" fill=\"#334155\"/><rect x=\"-12\" y=\"-160\" width=\"24\" height=\"8\" rx=\"3\" fill=\"#1f2937\"/><path d=\"M6 -90 Q12 -116 20 -90 M24 -90 Q30 -116 38 -90\" stroke=\"#0f766e\" stroke-width=\"3\" fill=\"none\"/><rect x=\"-2\" y=\"-90\" width=\"44\" height=\"46\" rx=\"6\" fill=\"#0f766e\"/></g></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Пакет звисає на номерний знак мопеда\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"206\" width=\"360\" height=\"14\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"206\" x2=\"360\" y2=\"206\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(180 206) scale(1.15 1.15)\"><line x1=\"-62\" y1=\"-122\" x2=\"62\" y2=\"-122\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"-56\" y1=\"-122\" x2=\"-62\" y2=\"-138\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"56\" y1=\"-122\" x2=\"62\" y2=\"-138\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"-62\" cy=\"-144\" r=\"8\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"62\" cy=\"-144\" r=\"8\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"-10\" y=\"-56\" width=\"20\" height=\"56\" rx=\"8\" fill=\"#1f2937\"/><rect x=\"-40\" y=\"-104\" width=\"80\" height=\"52\" rx=\"14\" fill=\"#64748b\"/><rect x=\"-34\" y=\"-114\" width=\"68\" height=\"14\" rx=\"6\" fill=\"#0f172a\"/><rect x=\"-12\" y=\"-96\" width=\"24\" height=\"10\" rx=\"3\" fill=\"#ef4444\"/><rect x=\"-38\" y=\"-92\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#f59e0b\"/><rect x=\"28\" y=\"-92\" width=\"10\" height=\"8\" rx=\"2\" fill=\"#f59e0b\"/><rect x=\"-19.25\" y=\"-83.4\" width=\"38.5\" height=\"30.800000000000004\" rx=\"2.2\" fill=\"#facc15\" stroke=\"#1f2937\" stroke-width=\"0.8800000000000001\"/><text x=\"0\" y=\"-69.65\" font-size=\"9.350000000000001\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">C 1234</text><text x=\"0\" y=\"-57.55\" font-size=\"9.350000000000001\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">BCD</text><rect x=\"-34\" y=\"-154\" width=\"68\" height=\"40\" rx=\"8\" fill=\"#334155\"/><rect x=\"-12\" y=\"-160\" width=\"24\" height=\"8\" rx=\"3\" fill=\"#1f2937\"/><path d=\"M6 -90 Q12 -116 20 -90 M24 -90 Q30 -116 38 -90\" stroke=\"#0f766e\" stroke-width=\"3\" fill=\"none\"/><rect x=\"-2\" y=\"-90\" width=\"44\" height=\"46\" rx=\"6\" fill=\"#0f766e\"/></g></svg>"
    }
   },
   {
@@ -1045,25 +1245,30 @@ window.DGT_DATA = {
    "tag": "plate",
    "q": {
     "en": "What colour is a moped’s number plate?",
-    "es": "¿De qué color es la placa de matrícula de un ciclomotor?"
+    "es": "¿De qué color es la placa de matrícula de un ciclomotor?",
+    "uk": "Якого кольору номерний знак мопеда?"
    },
    "o": [
     {
      "en": "Yellow with black characters.",
-     "es": "Amarilla con caracteres negros."
+     "es": "Amarilla con caracteres negros.",
+     "uk": "Жовтий із чорними символами."
     },
     {
      "en": "White with black characters.",
-     "es": "Blanca con caracteres negros."
+     "es": "Blanca con caracteres negros.",
+     "uk": "Білий із чорними символами."
     },
     {
      "en": "Red with white characters.",
-     "es": "Roja con caracteres blancos."
+     "es": "Roja con caracteres blancos.",
+     "uk": "Червоний з білими символами."
     }
    ],
    "why": {
     "en": "Retroreflective yellow, matt black characters.",
-    "es": "Amarilla reflectante, caracteres en negro mate."
+    "es": "Amarilla reflectante, caracteres en negro mate.",
+    "uk": "Світловідбивний жовтий, матові чорні символи."
    }
   },
   {
@@ -1071,25 +1276,30 @@ window.DGT_DATA = {
    "tag": "plate",
    "q": {
     "en": "May a light quadricycle carry a plate at the front?",
-    "es": "¿Puede llevar un cuatriciclo ligero placa delantera?"
+    "es": "¿Puede llevar un cuatriciclo ligero placa delantera?",
+    "uk": "Чи може легкий квадрицикл мати номерний знак спереду?"
    },
    "o": [
     {
      "en": "Yes, as an option, the same as the rear one.",
-     "es": "Sí, de forma opcional, igual que la trasera."
+     "es": "Sí, de forma opcional, igual que la trasera.",
+     "uk": "Так, за бажанням, такий самий, як задній."
     },
     {
      "en": "No, never.",
-     "es": "No, nunca."
+     "es": "No, nunca.",
+     "uk": "Ні, ніколи."
     },
     {
      "en": "Yes, and it must be red.",
-     "es": "Sí, y debe ser roja."
+     "es": "Sí, y debe ser roja.",
+     "uk": "Так, і він має бути червоним."
     }
    ],
    "why": {
     "en": "Quadricycles may add an optional front plate.",
-    "es": "Los cuatriciclos pueden llevar opcionalmente placa delantera."
+    "es": "Los cuatriciclos pueden llevar opcionalmente placa delantera.",
+    "uk": "Квадрицикли можуть додати необов’язковий передній знак."
    }
   },
   {
@@ -1097,25 +1307,30 @@ window.DGT_DATA = {
    "tag": "plate",
    "q": {
     "en": "A moped’s number starts with the letter…",
-    "es": "La matrícula de un ciclomotor empieza por la letra…"
+    "es": "La matrícula de un ciclomotor empieza por la letra…",
+    "uk": "Номер мопеда починається з літери…"
    },
    "o": [
     {
      "en": "C.",
-     "es": "C."
+     "es": "C.",
+     "uk": "C."
     },
     {
      "en": "M.",
-     "es": "M."
+     "es": "M.",
+     "uk": "M."
     },
     {
      "en": "R.",
-     "es": "R."
+     "es": "R.",
+     "uk": "R."
     }
    ],
    "why": {
     "en": "C, four digits and three letters.",
-    "es": "C, cuatro cifras y tres letras."
+    "es": "C, cuatro cifras y tres letras.",
+    "uk": "C, чотири цифри й три літери."
    }
   },
   {
@@ -1123,29 +1338,35 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "It is December 2026. Should this moped already have passed an ITV?",
-    "es": "Es diciembre de 2026. ¿Debería este ciclomotor haber pasado ya una ITV?"
+    "es": "Es diciembre de 2026. ¿Debería este ciclomotor haber pasado ya una ITV?",
+    "uk": "Зараз грудень 2026 року. Чи мав цей мопед уже пройти техогляд?"
    },
    "o": [
     {
      "en": "Yes: a two-wheel moped goes for the first time at 3 years.",
-     "es": "Sí: el ciclomotor de dos ruedas va por primera vez a los 3 años."
+     "es": "Sí: el ciclomotor de dos ruedas va por primera vez a los 3 años.",
+     "uk": "Так: двоколісний мопед уперше проходить його в 3 роки."
     },
     {
      "en": "No: mopeds never go to the ITV.",
-     "es": "No: los ciclomotores nunca pasan la ITV."
+     "es": "No: los ciclomotores nunca pasan la ITV.",
+     "uk": "Ні: мопеди ніколи не проходять техогляд."
     },
     {
      "en": "No: the first ITV is at 4 years.",
-     "es": "No: la primera ITV es a los 4 años."
+     "es": "No: la primera ITV es a los 4 años.",
+     "uk": "Ні: перший техогляд — у 4 роки."
     }
    ],
    "why": {
     "en": "Registered in March 2023: first ITV due in March 2026.",
-    "es": "Matriculado en marzo de 2023: primera ITV en marzo de 2026."
+    "es": "Matriculado en marzo de 2023: primera ITV en marzo de 2026.",
+    "uk": "Зареєстровано в березні 2023 року: перший техогляд — у березні 2026-го."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Two-wheel moped registered in March 2023, no ITV yet\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(92 166)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"186\" y=\"22\" width=\"162\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"186\" y=\"22\" width=\"162\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"186\" y=\"36\" width=\"162\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"196\" y=\"38.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">VEHICLE DATA</text><text x=\"196\" y=\"62.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Wheels</text><text x=\"338\" y=\"62.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">2</text><line x1=\"194\" y1=\"70.5\" x2=\"340\" y2=\"70.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"83.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Registered</text><text x=\"338\" y=\"83.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">03-2023</text><line x1=\"194\" y1=\"91.0\" x2=\"340\" y2=\"91.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"103.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">ITV passed</text><text x=\"338\" y=\"103.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">none</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ciclomotor de dos ruedas matriculado en marzo de 2023, sin ITV\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(92 166)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"186\" y=\"22\" width=\"162\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"186\" y=\"22\" width=\"162\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"186\" y=\"36\" width=\"162\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"196\" y=\"38.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">DATOS DEL VEHÍCULO</text><text x=\"196\" y=\"62.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Ruedas</text><text x=\"338\" y=\"62.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">2</text><line x1=\"194\" y1=\"70.5\" x2=\"340\" y2=\"70.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"83.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Matriculado</text><text x=\"338\" y=\"83.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">03-2023</text><line x1=\"194\" y1=\"91.0\" x2=\"340\" y2=\"91.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"103.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">ITV pasadas</text><text x=\"338\" y=\"103.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">ninguna</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ciclomotor de dos ruedas matriculado en marzo de 2023, sin ITV\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(92 166)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"186\" y=\"22\" width=\"162\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"186\" y=\"22\" width=\"162\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"186\" y=\"36\" width=\"162\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"196\" y=\"38.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">DATOS DEL VEHÍCULO</text><text x=\"196\" y=\"62.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Ruedas</text><text x=\"338\" y=\"62.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">2</text><line x1=\"194\" y1=\"70.5\" x2=\"340\" y2=\"70.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"83.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Matriculado</text><text x=\"338\" y=\"83.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">03-2023</text><line x1=\"194\" y1=\"91.0\" x2=\"340\" y2=\"91.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"103.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">ITV pasadas</text><text x=\"338\" y=\"103.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">ninguna</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Двоколісний мопед, зареєстрований у березні 2023 року, техогляду ще не було\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(92 166)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"186\" y=\"22\" width=\"162\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"186\" y=\"22\" width=\"162\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"186\" y=\"36\" width=\"162\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"196\" y=\"38.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">ДАНІ ТЗ</text><text x=\"196\" y=\"62.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Колеса</text><text x=\"338\" y=\"62.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">2</text><line x1=\"194\" y1=\"70.5\" x2=\"340\" y2=\"70.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"83.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Зареєстровано</text><text x=\"338\" y=\"83.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">03-2023</text><line x1=\"194\" y1=\"91.0\" x2=\"340\" y2=\"91.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"103.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Техоглядів</text><text x=\"338\" y=\"103.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">жодного</text></svg>"
    }
   },
   {
@@ -1153,29 +1374,35 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "It is December 2026. Should this light quadricycle already have passed an ITV?",
-    "es": "Es diciembre de 2026. ¿Debería este cuatriciclo ligero haber pasado ya una ITV?"
+    "es": "Es diciembre de 2026. ¿Debería este cuatriciclo ligero haber pasado ya una ITV?",
+    "uk": "Зараз грудень 2026 року. Чи мав цей легкий квадрицикл уже пройти техогляд?"
    },
    "o": [
     {
      "en": "No: its first ITV is at 4 years.",
-     "es": "No: su primera ITV es a los 4 años."
+     "es": "No: su primera ITV es a los 4 años.",
+     "uk": "Ні: його перший техогляд — у 4 роки."
     },
     {
      "en": "Yes: at 3 years, like any moped.",
-     "es": "Sí: a los 3 años, como cualquier ciclomotor."
+     "es": "Sí: a los 3 años, como cualquier ciclomotor.",
+     "uk": "Так: у 3 роки, як будь-який мопед."
     },
     {
      "en": "No: light quadricycles never go.",
-     "es": "No: los cuatriciclos ligeros nunca van."
+     "es": "No: los cuatriciclos ligeros nunca van.",
+     "uk": "Ні: легкі квадрицикли ніколи не проходять."
     }
    ],
    "why": {
     "en": "Registered in May 2023: first ITV in May 2027.",
-    "es": "Matriculado en mayo de 2023: primera ITV en mayo de 2027."
+    "es": "Matriculado en mayo de 2023: primera ITV en mayo de 2027.",
+    "uk": "Зареєстровано в травні 2023 року: перший техогляд — у травні 2027-го."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Light quadricycle registered in May 2023, no ITV yet\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(92 166)\"><g transform=\"translate(0 0) scale(0.9 0.9)\"><path d=\"M-56 18 L-56 -10 Q-56 -20 -46 -22 L-30 -24 L-14 -44 Q-10 -48 -2 -48 L22 -48 Q30 -48 34 -40 L46 -14 L56 -10 Q62 -8 62 0 L62 18 Z\" fill=\"#64748b\"/><path d=\"M-8 -42 L20 -42 Q24 -42 26 -38 L36 -16 L-24 -16 Z\" fill=\"#dbeafe\"/><line x1=\"6\" y1=\"-42\" x2=\"6\" y2=\"-16\" stroke=\"#64748b\" stroke-width=\"4\"/><circle cx=\"-34\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"40\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><rect x=\"54\" y=\"-6\" width=\"8\" height=\"7\" rx=\"2\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g></g><rect x=\"186\" y=\"22\" width=\"162\" height=\"108.0\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"186\" y=\"22\" width=\"162\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"186\" y=\"36\" width=\"162\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"196\" y=\"38.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">VEHICLE DATA</text><text x=\"196\" y=\"62.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Type</text><text x=\"338\" y=\"77.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">light quadricycle</text><line x1=\"194\" y1=\"85.0\" x2=\"340\" y2=\"85.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"97.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Registered</text><text x=\"338\" y=\"97.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">05-2023</text><line x1=\"194\" y1=\"105.5\" x2=\"340\" y2=\"105.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"118.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">ITV passed</text><text x=\"338\" y=\"118.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">none</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Cuatriciclo ligero matriculado en mayo de 2023, sin ITV\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(92 166)\"><g transform=\"translate(0 0) scale(0.9 0.9)\"><path d=\"M-56 18 L-56 -10 Q-56 -20 -46 -22 L-30 -24 L-14 -44 Q-10 -48 -2 -48 L22 -48 Q30 -48 34 -40 L46 -14 L56 -10 Q62 -8 62 0 L62 18 Z\" fill=\"#64748b\"/><path d=\"M-8 -42 L20 -42 Q24 -42 26 -38 L36 -16 L-24 -16 Z\" fill=\"#dbeafe\"/><line x1=\"6\" y1=\"-42\" x2=\"6\" y2=\"-16\" stroke=\"#64748b\" stroke-width=\"4\"/><circle cx=\"-34\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"40\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><rect x=\"54\" y=\"-6\" width=\"8\" height=\"7\" rx=\"2\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g></g><rect x=\"186\" y=\"22\" width=\"162\" height=\"108.0\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"186\" y=\"22\" width=\"162\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"186\" y=\"36\" width=\"162\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"196\" y=\"38.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">DATOS DEL VEHÍCULO</text><text x=\"196\" y=\"62.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Tipo</text><text x=\"338\" y=\"77.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">cuatriciclo ligero</text><line x1=\"194\" y1=\"85.0\" x2=\"340\" y2=\"85.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"97.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Matriculado</text><text x=\"338\" y=\"97.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">05-2023</text><line x1=\"194\" y1=\"105.5\" x2=\"340\" y2=\"105.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"118.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">ITV pasadas</text><text x=\"338\" y=\"118.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">ninguna</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Cuatriciclo ligero matriculado en mayo de 2023, sin ITV\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(92 166)\"><g transform=\"translate(0 0) scale(0.9 0.9)\"><path d=\"M-56 18 L-56 -10 Q-56 -20 -46 -22 L-30 -24 L-14 -44 Q-10 -48 -2 -48 L22 -48 Q30 -48 34 -40 L46 -14 L56 -10 Q62 -8 62 0 L62 18 Z\" fill=\"#64748b\"/><path d=\"M-8 -42 L20 -42 Q24 -42 26 -38 L36 -16 L-24 -16 Z\" fill=\"#dbeafe\"/><line x1=\"6\" y1=\"-42\" x2=\"6\" y2=\"-16\" stroke=\"#64748b\" stroke-width=\"4\"/><circle cx=\"-34\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"40\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><rect x=\"54\" y=\"-6\" width=\"8\" height=\"7\" rx=\"2\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g></g><rect x=\"186\" y=\"22\" width=\"162\" height=\"108.0\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"186\" y=\"22\" width=\"162\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"186\" y=\"36\" width=\"162\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"196\" y=\"38.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">DATOS DEL VEHÍCULO</text><text x=\"196\" y=\"62.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Tipo</text><text x=\"338\" y=\"77.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">cuatriciclo ligero</text><line x1=\"194\" y1=\"85.0\" x2=\"340\" y2=\"85.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"97.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Matriculado</text><text x=\"338\" y=\"97.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">05-2023</text><line x1=\"194\" y1=\"105.5\" x2=\"340\" y2=\"105.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"118.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">ITV pasadas</text><text x=\"338\" y=\"118.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">ninguna</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Легкий квадрицикл, зареєстрований у травні 2023 року, техогляду ще не було\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(92 166)\"><g transform=\"translate(0 0) scale(0.9 0.9)\"><path d=\"M-56 18 L-56 -10 Q-56 -20 -46 -22 L-30 -24 L-14 -44 Q-10 -48 -2 -48 L22 -48 Q30 -48 34 -40 L46 -14 L56 -10 Q62 -8 62 0 L62 18 Z\" fill=\"#64748b\"/><path d=\"M-8 -42 L20 -42 Q24 -42 26 -38 L36 -16 L-24 -16 Z\" fill=\"#dbeafe\"/><line x1=\"6\" y1=\"-42\" x2=\"6\" y2=\"-16\" stroke=\"#64748b\" stroke-width=\"4\"/><circle cx=\"-34\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"40\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><rect x=\"54\" y=\"-6\" width=\"8\" height=\"7\" rx=\"2\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g></g><rect x=\"186\" y=\"22\" width=\"162\" height=\"108.0\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"186\" y=\"22\" width=\"162\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"186\" y=\"36\" width=\"162\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"196\" y=\"38.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">ДАНІ ТЗ</text><text x=\"196\" y=\"62.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Тип</text><text x=\"338\" y=\"77.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">легкий квадрицикл</text><line x1=\"194\" y1=\"85.0\" x2=\"340\" y2=\"85.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"97.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Зареєстровано</text><text x=\"338\" y=\"97.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">05-2023</text><line x1=\"194\" y1=\"105.5\" x2=\"340\" y2=\"105.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"196\" y=\"118.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Техоглядів</text><text x=\"338\" y=\"118.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">жодного</text></svg>"
    }
   },
   {
@@ -1183,25 +1410,30 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "After its first ITV, how often does a moped go?",
-    "es": "Después de su primera ITV, ¿cada cuánto va un ciclomotor?"
+    "es": "Después de su primera ITV, ¿cada cuánto va un ciclomotor?",
+    "uk": "Після першого техогляду як часто його проходить мопед?"
    },
    "o": [
     {
      "en": "Every 2 years.",
-     "es": "Cada 2 años."
+     "es": "Cada 2 años.",
+     "uk": "Кожні 2 роки."
     },
     {
      "en": "Every year.",
-     "es": "Cada año."
+     "es": "Cada año.",
+     "uk": "Щороку."
     },
     {
      "en": "Every 5 years.",
-     "es": "Cada 5 años."
+     "es": "Cada 5 años.",
+     "uk": "Кожні 5 років."
     }
    ],
    "why": {
     "en": "Mopeds and light quadricycles: every 2 years.",
-    "es": "Ciclomotores y cuatriciclos ligeros: cada 2 años."
+    "es": "Ciclomotores y cuatriciclos ligeros: cada 2 años.",
+    "uk": "Мопеди й легкі квадрицикли: кожні 2 роки."
    }
   },
   {
@@ -1209,25 +1441,30 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "When does a three-wheel moped pass its first ITV?",
-    "es": "¿Cuándo pasa su primera ITV un ciclomotor de tres ruedas?"
+    "es": "¿Cuándo pasa su primera ITV un ciclomotor de tres ruedas?",
+    "uk": "Коли триколісний мопед проходить перший техогляд?"
    },
    "o": [
     {
      "en": "At 4 years.",
-     "es": "A los 4 años."
+     "es": "A los 4 años.",
+     "uk": "У 4 роки."
     },
     {
      "en": "At 3 years.",
-     "es": "A los 3 años."
+     "es": "A los 3 años.",
+     "uk": "У 3 роки."
     },
     {
      "en": "At 2 years.",
-     "es": "A los 2 años."
+     "es": "A los 2 años.",
+     "uk": "У 2 роки."
     }
    ],
    "why": {
     "en": "Only the two-wheel moped goes at 3.",
-    "es": "Solo el de dos ruedas va a los 3."
+    "es": "Solo el de dos ruedas va a los 3.",
+    "uk": "Лише двоколісний мопед — у 3."
    }
   },
   {
@@ -1235,29 +1472,35 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "Where must the V-19 ITV sticker go on this light quadricycle?",
-    "es": "¿Dónde debe ir el distintivo V-19 de la ITV en este cuatriciclo ligero?"
+    "es": "¿Dónde debe ir el distintivo V-19 de la ITV en este cuatriciclo ligero?",
+    "uk": "Де має бути наліпка техогляду V-19 на цьому легкому квадрициклі?"
    },
    "o": [
     {
      "en": "Position 1.",
-     "es": "Posición 1."
+     "es": "Posición 1.",
+     "uk": "Місце 1."
     },
     {
      "en": "Position 2.",
-     "es": "Posición 2."
+     "es": "Posición 2.",
+     "uk": "Місце 2."
     },
     {
      "en": "Position 3.",
-     "es": "Posición 3."
+     "es": "Posición 3.",
+     "uk": "Місце 3."
     }
    ],
    "why": {
     "en": "With a windscreen: top right corner, on the inside.",
-    "es": "Con parabrisas: ángulo superior derecho, por la cara interior."
+    "es": "Con parabrisas: ángulo superior derecho, por la cara interior.",
+    "uk": "З лобовим склом: правий верхній кут, зсередини."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A light quadricycle’s windscreen, seen from the driver’s seat\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><path d=\"M44 150 L316 150 L288 28 L72 28 Z\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"156\" width=\"360\" height=\"64\" rx=\"0\" fill=\"#334155\"/><circle cx=\"104\" cy=\"214\" r=\"46\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"12\"/><rect x=\"170\" y=\"34\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#475569\"/><rect x=\"253\" y=\"41\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"266\" cy=\"30\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"34.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><rect x=\"81\" y=\"41\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"94\" cy=\"30\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"94\" y=\"34.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><rect x=\"167\" y=\"115\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"180\" cy=\"130\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"134.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El parabrisas de un cuatriciclo ligero, visto desde el asiento del conductor\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><path d=\"M44 150 L316 150 L288 28 L72 28 Z\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"156\" width=\"360\" height=\"64\" rx=\"0\" fill=\"#334155\"/><circle cx=\"104\" cy=\"214\" r=\"46\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"12\"/><rect x=\"170\" y=\"34\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#475569\"/><rect x=\"253\" y=\"41\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"266\" cy=\"30\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"34.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><rect x=\"81\" y=\"41\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"94\" cy=\"30\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"94\" y=\"34.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><rect x=\"167\" y=\"115\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"180\" cy=\"130\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"134.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El parabrisas de un cuatriciclo ligero, visto desde el asiento del conductor\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><path d=\"M44 150 L316 150 L288 28 L72 28 Z\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"156\" width=\"360\" height=\"64\" rx=\"0\" fill=\"#334155\"/><circle cx=\"104\" cy=\"214\" r=\"46\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"12\"/><rect x=\"170\" y=\"34\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#475569\"/><rect x=\"253\" y=\"41\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"266\" cy=\"30\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"34.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><rect x=\"81\" y=\"41\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"94\" cy=\"30\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"94\" y=\"34.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><rect x=\"167\" y=\"115\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"180\" cy=\"130\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"134.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Лобове скло легкого квадрицикла, вигляд із місця водія\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><path d=\"M44 150 L316 150 L288 28 L72 28 Z\" fill=\"#dbeafe\" stroke=\"#475569\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"156\" width=\"360\" height=\"64\" rx=\"0\" fill=\"#334155\"/><circle cx=\"104\" cy=\"214\" r=\"46\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"12\"/><rect x=\"170\" y=\"34\" width=\"20\" height=\"14\" rx=\"3\" fill=\"#475569\"/><rect x=\"253\" y=\"41\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"266\" cy=\"30\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"34.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><rect x=\"81\" y=\"41\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"94\" cy=\"30\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"94\" y=\"34.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><rect x=\"167\" y=\"115\" width=\"26\" height=\"26\" rx=\"4\" fill=\"#ffffff\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><circle cx=\"180\" cy=\"130\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"134.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
    }
   },
   {
@@ -1265,25 +1508,30 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "Where does the V-19 go on a moped without a windscreen?",
-    "es": "¿Dónde va el V-19 en un ciclomotor sin parabrisas?"
+    "es": "¿Dónde va el V-19 en un ciclomotor sin parabrisas?",
+    "uk": "Де розміщують V-19 на мопеді без лобового скла?"
    },
    "o": [
     {
      "en": "Somewhere clearly visible.",
-     "es": "En un sitio bien visible."
+     "es": "En un sitio bien visible.",
+     "uk": "На добре видному місці."
     },
     {
      "en": "Under the seat.",
-     "es": "Debajo del asiento."
+     "es": "Debajo del asiento.",
+     "uk": "Під сидінням."
     },
     {
      "en": "With the documents.",
-     "es": "Con la documentación."
+     "es": "Con la documentación.",
+     "uk": "Разом із документами."
     }
    ],
    "why": {
     "en": "No windscreen: a clearly visible place.",
-    "es": "Sin parabrisas: en un sitio bien visible."
+    "es": "Sin parabrisas: en un sitio bien visible.",
+    "uk": "Без лобового скла: на добре видному місці."
    }
   },
   {
@@ -1291,25 +1539,30 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "How early may you pass the ITV without losing time?",
-    "es": "¿Con cuánta antelación puedes pasar la ITV sin perder tiempo?"
+    "es": "¿Con cuánta antelación puedes pasar la ITV sin perder tiempo?",
+    "uk": "Наскільки раніше можна пройти техогляд, не втрачаючи часу?"
    },
    "o": [
     {
      "en": "Up to 30 days.",
-     "es": "Hasta 30 días."
+     "es": "Hasta 30 días.",
+     "uk": "До 30 днів."
     },
     {
      "en": "Up to 6 months.",
-     "es": "Hasta 6 meses."
+     "es": "Hasta 6 meses.",
+     "uk": "До 6 місяців."
     },
     {
      "en": "Not at all.",
-     "es": "Con ninguna."
+     "es": "Con ninguna.",
+     "uk": "Взагалі не можна."
     }
    ],
    "why": {
     "en": "The next date still counts from the one you were due.",
-    "es": "La fecha siguiente se cuenta desde la que tocaba."
+    "es": "La fecha siguiente se cuenta desde la que tocaba.",
+    "uk": "Наступну дату однаково рахують від тієї, що мала бути."
    }
   },
   {
@@ -1317,25 +1570,30 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "The ITV result is “negative”. How does the moped leave the station?",
-    "es": "El resultado de la ITV es «negativo». ¿Cómo sale el ciclomotor de la estación?"
+    "es": "El resultado de la ITV es «negativo». ¿Cómo sale el ciclomotor de la estación?",
+    "uk": "Результат техогляду «негативний». Як мопед покидає станцію?"
    },
    "o": [
     {
      "en": "Not ridden: by other means, such as a tow truck.",
-     "es": "Sin circular: por otros medios, como una grúa."
+     "es": "Sin circular: por otros medios, como una grúa.",
+     "uk": "Не своїм ходом: іншим способом, наприклад на евакуаторі."
     },
     {
      "en": "Ridden straight to the workshop.",
-     "es": "Circulando directamente al taller."
+     "es": "Circulando directamente al taller.",
+     "uk": "Своїм ходом просто до майстерні."
     },
     {
      "en": "Ridden home.",
-     "es": "Circulando a casa."
+     "es": "Circulando a casa.",
+     "uk": "Своїм ходом додому."
     }
    ],
    "why": {
     "en": "Negative: a danger on the road; it may not be ridden.",
-    "es": "Negativa: peligro en la vía; no puede circular."
+    "es": "Negativa: peligro en la vía; no puede circular.",
+    "uk": "Негативний: небезпека на дорозі; їхати ним не можна."
    }
   },
   {
@@ -1343,25 +1601,30 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "The ITV result is “unfavourable”. What may you do?",
-    "es": "El resultado de la ITV es «desfavorable». ¿Qué puedes hacer?"
+    "es": "El resultado de la ITV es «desfavorable». ¿Qué puedes hacer?",
+    "uk": "Результат техогляду «несприятливий». Що можна робити?"
    },
    "o": [
     {
      "en": "Ride it only to the workshop and back to the ITV.",
-     "es": "Llevarlo solo al taller y de vuelta a la ITV."
+     "es": "Llevarlo solo al taller y de vuelta a la ITV.",
+     "uk": "Їхати ним лише до майстерні й назад на техогляд."
     },
     {
      "en": "Ride normally for 2 months.",
-     "es": "Circular con normalidad 2 meses."
+     "es": "Circular con normalidad 2 meses.",
+     "uk": "Їздити як завжди 2 місяці."
     },
     {
      "en": "Nothing: it may not move at all.",
-     "es": "Nada: no puede moverse."
+     "es": "Nada: no puede moverse.",
+     "uk": "Нічого: його взагалі не можна рухати."
     }
    ],
    "why": {
     "en": "Unfavourable: workshop and back, within 2 months.",
-    "es": "Desfavorable: taller y vuelta, en un máximo de 2 meses."
+    "es": "Desfavorable: taller y vuelta, en un máximo de 2 meses.",
+    "uk": "Несприятливий: майстерня й назад, протягом 2 місяців."
    }
   },
   {
@@ -1369,25 +1632,30 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "Agents find that your moped’s ITV is out of date. What happens?",
-    "es": "Los agentes comprueban que tu ciclomotor tiene la ITV caducada. ¿Qué ocurre?"
+    "es": "Los agentes comprueban que tu ciclomotor tiene la ITV caducada. ¿Qué ocurre?",
+    "uk": "Поліцейські виявили, що техогляд вашого мопеда прострочений. Що буде?"
    },
    "o": [
     {
      "en": "They report it and give you a slip with 10 days to pass it.",
-     "es": "Lo denuncian y te dan un volante con 10 días para pasarla."
+     "es": "Lo denuncian y te dan un volante con 10 días para pasarla.",
+     "uk": "Складуть протокол і видадуть документ із 10 днями, щоб пройти техогляд."
     },
     {
      "en": "Nothing, if it is insured.",
-     "es": "Nada, si está asegurado."
+     "es": "Nada, si está asegurado.",
+     "uk": "Нічого, якщо він застрахований."
     },
     {
      "en": "They withdraw your licence.",
-     "es": "Te retiran el permiso."
+     "es": "Te retiran el permiso.",
+     "uk": "Вилучать ваше посвідчення."
     }
    ],
    "why": {
     "en": "They keep the registration certificate and give a temporary slip.",
-    "es": "Retienen la licencia de circulación y entregan un volante provisional."
+    "es": "Retienen la licencia de circulación y entregan un volante provisional.",
+    "uk": "Вони забирають свідоцтво про реєстрацію й видають тимчасовий документ."
    }
   },
   {
@@ -1395,29 +1663,35 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "Agents find that your moped is noisier than allowed. What may they do?",
-    "es": "Los agentes comprueban que tu ciclomotor hace más ruido del permitido. ¿Qué pueden hacer?"
+    "es": "Los agentes comprueban que tu ciclomotor hace más ruido del permitido. ¿Qué pueden hacer?",
+    "uk": "Поліцейські виявили, що ваш мопед гучніший, ніж дозволено. Що вони можуть зробити?"
    },
    "o": [
     {
      "en": "Immobilise it until a workshop certifies the fault is gone.",
-     "es": "Inmovilizarlo hasta que un taller certifique que el defecto ha desaparecido."
+     "es": "Inmovilizarlo hasta que un taller certifique que el defecto ha desaparecido.",
+     "uk": "Знерухомити його, доки майстерня не засвідчить, що несправність усунуто."
     },
     {
      "en": "Nothing: noise is not checked on mopeds.",
-     "es": "Nada: el ruido no se controla en los ciclomotores."
+     "es": "Nada: el ruido no se controla en los ciclomotores.",
+     "uk": "Нічого: шум мопедів не перевіряють."
     },
     {
      "en": "Only give you a warning.",
-     "es": "Solo advertirte."
+     "es": "Solo advertirte.",
+     "uk": "Лише попередити вас."
     }
    ],
    "why": {
     "en": "Noise or emissions over the limits: immobilisation.",
-    "es": "Ruido o emisiones por encima de los límites: inmovilización."
+    "es": "Ruido o emisiones por encima de los límites: inmovilización.",
+    "uk": "Шум чи викиди понад норму: знерухомлення."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A moped with a very loud exhaust\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(200 150) scale(1.4 1.4)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><rect x=\"112\" y=\"158\" width=\"44\" height=\"10\" rx=\"4\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M86 128 Q74 150 86 172\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M70 118 Q56 150 70 182\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M54 108 Q38 150 54 192\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"44.64\" y=\"34\" width=\"50.72\" height=\"24\" rx=\"12.0\" fill=\"#b42318\"/><text x=\"70\" y=\"51\" font-size=\"14\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">dB !</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor con un escape muy ruidoso\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(200 150) scale(1.4 1.4)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><rect x=\"112\" y=\"158\" width=\"44\" height=\"10\" rx=\"4\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M86 128 Q74 150 86 172\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M70 118 Q56 150 70 182\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M54 108 Q38 150 54 192\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"44.64\" y=\"34\" width=\"50.72\" height=\"24\" rx=\"12.0\" fill=\"#b42318\"/><text x=\"70\" y=\"51\" font-size=\"14\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">dB !</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor con un escape muy ruidoso\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(200 150) scale(1.4 1.4)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><rect x=\"112\" y=\"158\" width=\"44\" height=\"10\" rx=\"4\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M86 128 Q74 150 86 172\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M70 118 Q56 150 70 182\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M54 108 Q38 150 54 192\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"44.64\" y=\"34\" width=\"50.72\" height=\"24\" rx=\"12.0\" fill=\"#b42318\"/><text x=\"70\" y=\"51\" font-size=\"14\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">dB !</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Мопед із дуже гучним вихлопом\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(200 150) scale(1.4 1.4)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><rect x=\"112\" y=\"158\" width=\"44\" height=\"10\" rx=\"4\" fill=\"#94a3b8\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M86 128 Q74 150 86 172\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M70 118 Q56 150 70 182\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M54 108 Q38 150 54 192\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><rect x=\"44.64\" y=\"34\" width=\"50.72\" height=\"24\" rx=\"12.0\" fill=\"#b42318\"/><text x=\"70\" y=\"51\" font-size=\"14\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">dB !</text></svg>"
    }
   },
   {
@@ -1425,25 +1699,30 @@ window.DGT_DATA = {
    "tag": "itv",
    "q": {
     "en": "You fit an exhaust that lets your moped reach 60 km/h. What happens?",
-    "es": "Pones un escape con el que tu ciclomotor llega a 60 km/h. ¿Qué ocurre?"
+    "es": "Pones un escape con el que tu ciclomotor llega a 60 km/h. ¿Qué ocurre?",
+    "uk": "Ви встановили вихлоп, з яким мопед розганяється до 60 км/год. Що буде?"
    },
    "o": [
     {
      "en": "It no longer matches its certificate and will not pass the ITV.",
-     "es": "Deja de coincidir con su certificado y no pasará la ITV."
+     "es": "Deja de coincidir con su certificado y no pasará la ITV.",
+     "uk": "Він більше не відповідає своєму свідоцтву й не пройде техогляд."
     },
     {
      "en": "Nothing, as long as you ride at 45 km/h.",
-     "es": "Nada, mientras circules a 45 km/h."
+     "es": "Nada, mientras circules a 45 km/h.",
+     "uk": "Нічого, якщо їздите на 45 км/год."
     },
     {
      "en": "Nothing, if the exhaust is new.",
-     "es": "Nada, si el escape es nuevo."
+     "es": "Nada, si el escape es nuevo.",
+     "uk": "Нічого, якщо вихлоп новий."
     }
    ],
    "why": {
     "en": "A moped is built for 45 km/h at most; a “tuned” one is an illegal modification.",
-    "es": "El ciclomotor está construido para 45 km/h como máximo; uno «trucado» es una reforma ilegal."
+    "es": "El ciclomotor está construido para 45 km/h como máximo; uno «trucado» es una reforma ilegal.",
+    "uk": "Мопед зроблено щонайбільше на 45 км/год; «тюнінгований» — це незаконне переобладнання."
    }
   },
   {
@@ -1451,25 +1730,30 @@ window.DGT_DATA = {
    "tag": "insure",
    "q": {
     "en": "Who must take out the moped’s compulsory insurance?",
-    "es": "¿Quién debe contratar el seguro obligatorio del ciclomotor?"
+    "es": "¿Quién debe contratar el seguro obligatorio del ciclomotor?",
+    "uk": "Хто мусить укласти обов’язкове страхування мопеда?"
    },
    "o": [
     {
      "en": "The owner.",
-     "es": "El propietario."
+     "es": "El propietario.",
+     "uk": "Власник."
     },
     {
      "en": "Only the usual rider.",
-     "es": "Solo el conductor habitual."
+     "es": "Solo el conductor habitual.",
+     "uk": "Лише постійний водій."
     },
     {
      "en": "The seller.",
-     "es": "El vendedor."
+     "es": "El vendedor.",
+     "uk": "Продавець."
     }
    ],
    "why": {
     "en": "The owner, even if someone else signs as policyholder.",
-    "es": "El propietario, aunque firme otro como tomador."
+    "es": "El propietario, aunque firme otro como tomador.",
+    "uk": "Власник, навіть якщо страхувальником підписується хтось інший."
    }
   },
   {
@@ -1477,29 +1761,35 @@ window.DGT_DATA = {
    "tag": "insure",
    "q": {
     "en": "You fall on your own, through your fault. Whose injuries does your compulsory insurance pay?",
-    "es": "Te caes solo, por tu culpa. ¿Las lesiones de quién paga tu seguro obligatorio?"
+    "es": "Te caes solo, por tu culpa. ¿Las lesiones de quién paga tu seguro obligatorio?",
+    "uk": "Ви падаєте самі, з власної вини. Чиї травми оплачує ваше обов’язкове страхування?"
    },
    "o": [
     {
      "en": "Only those of the passenger (2).",
-     "es": "Solo las del pasajero (2)."
+     "es": "Solo las del pasajero (2).",
+     "uk": "Лише пасажира (2)."
     },
     {
      "en": "Only yours (1).",
-     "es": "Solo las tuyas (1)."
+     "es": "Solo las tuyas (1).",
+     "uk": "Лише ваші (1)."
     },
     {
      "en": "Both.",
-     "es": "Las de los dos."
+     "es": "Las de los dos.",
+     "uk": "Обох."
     }
    ],
    "why": {
     "en": "The guilty rider’s own injuries are never covered; the passenger’s are.",
-    "es": "Las lesiones del conductor culpable nunca están cubiertas; las del pasajero, sí."
+    "es": "Las lesiones del conductor culpable nunca están cubiertas; las del pasajero, sí.",
+    "uk": "Власні травми винного водія ніколи не покривають; травми пасажира — покривають."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A moped with its rider (1) and a passenger (2)\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(186 152) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-34 -61 A9 9 0 0 1 -25 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"171\" cy=\"34\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"171\" y=\"38.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"135\" cy=\"34\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"135\" y=\"38.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor con su conductor (1) y un pasajero (2)\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(186 152) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-34 -61 A9 9 0 0 1 -25 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"171\" cy=\"34\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"171\" y=\"38.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"135\" cy=\"34\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"135\" y=\"38.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor con su conductor (1) y un pasajero (2)\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(186 152) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-34 -61 A9 9 0 0 1 -25 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"171\" cy=\"34\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"171\" y=\"38.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"135\" cy=\"34\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"135\" y=\"38.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Мопед із водієм (1) і пасажиром (2)\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(186 152) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-34 -61 A9 9 0 0 1 -25 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"171\" cy=\"34\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"171\" y=\"38.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"135\" cy=\"34\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"135\" y=\"38.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
    }
   },
   {
@@ -1507,25 +1797,30 @@ window.DGT_DATA = {
    "tag": "insure",
    "q": {
     "en": "Your passenger is your brother. Are his injuries covered by your compulsory insurance?",
-    "es": "Tu pasajero es tu hermano. ¿Cubre tu seguro obligatorio sus lesiones?"
+    "es": "Tu pasajero es tu hermano. ¿Cubre tu seguro obligatorio sus lesiones?",
+    "uk": "Ваш пасажир — ваш брат. Чи покриває ваше обов’язкове страхування його травми?"
    },
    "o": [
     {
      "en": "Yes: the exclusion for relatives is only for their property.",
-     "es": "Sí: la exclusión de los parientes es solo para sus bienes."
+     "es": "Sí: la exclusión de los parientes es solo para sus bienes.",
+     "uk": "Так: виняток для родичів стосується лише їхнього майна."
     },
     {
      "en": "No, relatives are never covered.",
-     "es": "No, los parientes nunca están cubiertos."
+     "es": "No, los parientes nunca están cubiertos.",
+     "uk": "Ні, родичів ніколи не покривають."
     },
     {
      "en": "Only if he is under 18.",
-     "es": "Solo si es menor de 18 años."
+     "es": "Solo si es menor de 18 años.",
+     "uk": "Лише якщо йому менше 18."
     }
    ],
    "why": {
     "en": "Injuries of relatives are covered; their property is not.",
-    "es": "Las lesiones de los parientes están cubiertas; sus bienes, no."
+    "es": "Las lesiones de los parientes están cubiertas; sus bienes, no.",
+    "uk": "Травми родичів покривають; їхнє майно — ні."
    }
   },
   {
@@ -1533,25 +1828,30 @@ window.DGT_DATA = {
    "tag": "insure",
    "q": {
     "en": "Does your compulsory insurance pay for the damage to your own moped?",
-    "es": "¿Paga tu seguro obligatorio los daños de tu propio ciclomotor?"
+    "es": "¿Paga tu seguro obligatorio los daños de tu propio ciclomotor?",
+    "uk": "Чи оплачує ваше обов’язкове страхування пошкодження вашого власного мопеда?"
    },
    "o": [
     {
      "en": "No, only voluntary cover does.",
-     "es": "No, solo una cobertura voluntaria."
+     "es": "No, solo una cobertura voluntaria.",
+     "uk": "Ні, лише добровільне страхування."
     },
     {
      "en": "Yes, always.",
-     "es": "Sí, siempre."
+     "es": "Sí, siempre.",
+     "uk": "Так, завжди."
     },
     {
      "en": "Yes, up to 3,000 €.",
-     "es": "Sí, hasta 3.000 €."
+     "es": "Sí, hasta 3.000 €.",
+     "uk": "Так, до 3 000 €."
     }
    ],
    "why": {
     "en": "Compulsory insurance covers others, not your own vehicle.",
-    "es": "El seguro obligatorio cubre a los demás, no a tu vehículo."
+    "es": "El seguro obligatorio cubre a los demás, no a tu vehículo.",
+    "uk": "Обов’язкове страхування покриває інших, а не ваш транспортний засіб."
    }
   },
   {
@@ -1559,29 +1859,35 @@ window.DGT_DATA = {
    "tag": "insure",
    "q": {
     "en": "You have not used this moped for months, but it is parked in the street. Must it be insured?",
-    "es": "No usas este ciclomotor desde hace meses, pero está aparcado en la calle. ¿Debe estar asegurado?"
+    "es": "No usas este ciclomotor desde hace meses, pero está aparcado en la calle. ¿Debe estar asegurado?",
+    "uk": "Ви місяцями не користуєтеся цим мопедом, але він стоїть на вулиці. Чи має він бути застрахований?"
    },
    "o": [
     {
      "en": "Yes.",
-     "es": "Sí."
+     "es": "Sí.",
+     "uk": "Так."
     },
     {
      "en": "No, only when it is ridden.",
-     "es": "No, solo cuando circula."
+     "es": "No, solo cuando circula.",
+     "uk": "Ні, лише коли ним їздять."
     },
     {
      "en": "Only if it is over 3 years old.",
-     "es": "Solo si tiene más de 3 años."
+     "es": "Solo si tiene más de 3 años.",
+     "uk": "Лише якщо йому понад 3 роки."
     }
    ],
    "why": {
     "en": "The owner must keep it insured, even when it is not ridden.",
-    "es": "El propietario debe mantenerlo asegurado aunque no circule."
+    "es": "El propietario debe mantenerlo asegurado aunque no circule.",
+    "uk": "Власник мусить тримати його застрахованим, навіть коли ним не їздять."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A moped parked in the street, unused for months\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"172\" width=\"360\" height=\"48\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"160\" width=\"360\" height=\"14\" rx=\"0\" fill=\"#cbd5e1\"/><line x1=\"0\" y1=\"160\" x2=\"360\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(168 142) scale(1.3 1.3)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><line x1=\"150\" y1=\"168\" x2=\"142\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"297.5\" y=\"70\" width=\"5\" height=\"102\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"284\" y=\"40\" width=\"32\" height=\"32\" rx=\"4\" fill=\"#1d4ed8\"/><text x=\"300\" y=\"64\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\" text-anchor=\"middle\">P</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor aparcado en la calle, sin usar desde hace meses\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"172\" width=\"360\" height=\"48\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"160\" width=\"360\" height=\"14\" rx=\"0\" fill=\"#cbd5e1\"/><line x1=\"0\" y1=\"160\" x2=\"360\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(168 142) scale(1.3 1.3)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><line x1=\"150\" y1=\"168\" x2=\"142\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"297.5\" y=\"70\" width=\"5\" height=\"102\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"284\" y=\"40\" width=\"32\" height=\"32\" rx=\"4\" fill=\"#1d4ed8\"/><text x=\"300\" y=\"64\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\" text-anchor=\"middle\">P</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor aparcado en la calle, sin usar desde hace meses\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"172\" width=\"360\" height=\"48\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"160\" width=\"360\" height=\"14\" rx=\"0\" fill=\"#cbd5e1\"/><line x1=\"0\" y1=\"160\" x2=\"360\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(168 142) scale(1.3 1.3)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><line x1=\"150\" y1=\"168\" x2=\"142\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"297.5\" y=\"70\" width=\"5\" height=\"102\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"284\" y=\"40\" width=\"32\" height=\"32\" rx=\"4\" fill=\"#1d4ed8\"/><text x=\"300\" y=\"64\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\" text-anchor=\"middle\">P</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Мопед на вулиці, яким місяцями не користуються\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"172\" width=\"360\" height=\"48\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"160\" width=\"360\" height=\"14\" rx=\"0\" fill=\"#cbd5e1\"/><line x1=\"0\" y1=\"160\" x2=\"360\" y2=\"160\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(168 142) scale(1.3 1.3)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><line x1=\"150\" y1=\"168\" x2=\"142\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"297.5\" y=\"70\" width=\"5\" height=\"102\" rx=\"2\" fill=\"#94a3b8\"/><rect x=\"284\" y=\"40\" width=\"32\" height=\"32\" rx=\"4\" fill=\"#1d4ed8\"/><text x=\"300\" y=\"64\" font-size=\"22\" font-weight=\"900\" fill=\"#fff\" text-anchor=\"middle\">P</text></svg>"
    }
   },
   {
@@ -1589,25 +1895,30 @@ window.DGT_DATA = {
    "tag": "insure",
    "q": {
     "en": "You ride a moped without insurance. What may the agents do?",
-    "es": "Circulas con un ciclomotor sin seguro. ¿Qué pueden hacer los agentes?"
+    "es": "Circulas con un ciclomotor sin seguro. ¿Qué pueden hacer los agentes?",
+    "uk": "Ви їдете на мопеді без страховки. Що можуть зробити поліцейські?"
    },
    "o": [
     {
      "en": "Immobilise it, and you will be fined.",
-     "es": "Inmovilizarlo, y te multarán."
+     "es": "Inmovilizarlo, y te multarán.",
+     "uk": "Знерухомити його, і вас оштрафують."
     },
     {
      "en": "Nothing, if the moped is new.",
-     "es": "Nada, si el ciclomotor es nuevo."
+     "es": "Nada, si el ciclomotor es nuevo.",
+     "uk": "Нічого, якщо мопед новий."
     },
     {
      "en": "Only give you a warning.",
-     "es": "Solo advertirte."
+     "es": "Solo advertirte.",
+     "uk": "Лише попередити вас."
     }
    ],
    "why": {
     "en": "Uninsured: banned from the road, impounded or sealed, and a fine.",
-    "es": "Sin seguro: no puede circular, se inmoviliza o precinta, y hay multa."
+    "es": "Sin seguro: no puede circular, se inmoviliza o precinta, y hay multa.",
+    "uk": "Без страховки: заборона руху, евакуація чи опломбування, і штраф."
    }
   },
   {
@@ -1615,25 +1926,30 @@ window.DGT_DATA = {
    "tag": "insure",
    "q": {
     "en": "How do agents usually check whether a moped is insured?",
-    "es": "¿Cómo comprueban normalmente los agentes si un ciclomotor está asegurado?"
+    "es": "¿Cómo comprueban normalmente los agentes si un ciclomotor está asegurado?",
+    "uk": "Як поліцейські зазвичай перевіряють, чи застрахований мопед?"
    },
    "o": [
     {
      "en": "In the insured-vehicles database (FIVA).",
-     "es": "En el fichero de vehículos asegurados (FIVA)."
+     "es": "En el fichero de vehículos asegurados (FIVA).",
+     "uk": "У базі застрахованих ТЗ (FIVA)."
     },
     {
      "en": "By phoning the owner.",
-     "es": "Llamando al titular."
+     "es": "Llamando al titular.",
+     "uk": "Телефонуючи власникові."
     },
     {
      "en": "By looking at the V-19.",
-     "es": "Mirando el V-19."
+     "es": "Mirando el V-19.",
+     "uk": "Дивлячись на V-19."
     }
    ],
    "why": {
     "en": "If the FIVA cannot be checked, you show the receipt.",
-    "es": "Si no se puede consultar el FIVA, muestras el recibo."
+    "es": "Si no se puede consultar el FIVA, muestras el recibo.",
+    "uk": "Якщо FIVA перевірити не можна, ви показуєте квитанцію."
    }
   },
   {
@@ -1641,25 +1957,30 @@ window.DGT_DATA = {
    "tag": "insure",
    "q": {
     "en": "A drunk rider causes a crash. Does the insurer pay the victims?",
-    "es": "Un conductor ebrio causa un accidente. ¿Paga la aseguradora a las víctimas?"
+    "es": "Un conductor ebrio causa un accidente. ¿Paga la aseguradora a las víctimas?",
+    "uk": "П’яний водій спричиняє аварію. Чи платить страховик потерпілим?"
    },
    "o": [
     {
      "en": "Yes, and it can then claim the money back from the rider.",
-     "es": "Sí, y después puede reclamar el dinero al conductor."
+     "es": "Sí, y después puede reclamar el dinero al conductor.",
+     "uk": "Так, а потім може стягнути гроші з водія."
     },
     {
      "en": "No, never.",
-     "es": "No, nunca."
+     "es": "No, nunca.",
+     "uk": "Ні, ніколи."
     },
     {
      "en": "Only if the rider is over 18.",
-     "es": "Solo si el conductor es mayor de 18."
+     "es": "Solo si el conductor es mayor de 18.",
+     "uk": "Лише якщо водієві понад 18."
     }
    ],
    "why": {
     "en": "Victims are paid first; the insurer recovers it from the rider.",
-    "es": "Primero se paga a las víctimas; la aseguradora lo repite contra el conductor."
+    "es": "Primero se paga a las víctimas; la aseguradora lo repite contra el conductor.",
+    "uk": "Спершу платять потерпілим; страховик стягує це з водія."
    }
   },
   {
@@ -1667,25 +1988,30 @@ window.DGT_DATA = {
    "tag": "insure",
    "q": {
     "en": "A stolen moped injures someone. Who pays the victim?",
-    "es": "Un ciclomotor robado lesiona a alguien. ¿Quién paga a la víctima?"
+    "es": "Un ciclomotor robado lesiona a alguien. ¿Quién paga a la víctima?",
+    "uk": "Викрадений мопед травмує людину. Хто платить потерпілому?"
    },
    "o": [
     {
      "en": "The Consorcio de Compensación de Seguros.",
-     "es": "El Consorcio de Compensación de Seguros."
+     "es": "El Consorcio de Compensación de Seguros.",
+     "uk": "Consorcio de Compensación de Seguros."
     },
     {
      "en": "The owner of the stolen moped.",
-     "es": "El titular del ciclomotor robado."
+     "es": "El titular del ciclomotor robado.",
+     "uk": "Власник викраденого мопеда."
     },
     {
      "en": "Nobody.",
-     "es": "Nadie."
+     "es": "Nadie.",
+     "uk": "Ніхто."
     }
    ],
    "why": {
     "en": "Stolen vehicle: the Consorcio pays the victims.",
-    "es": "Vehículo robado: paga el Consorcio."
+    "es": "Vehículo robado: paga el Consorcio.",
+    "uk": "Викрадений ТЗ: потерпілим платить Consorcio."
    }
   },
   {
@@ -1693,25 +2019,30 @@ window.DGT_DATA = {
    "tag": "points",
    "q": {
     "en": "How many points does a new AM licence start with?",
-    "es": "¿Con cuántos puntos empieza un permiso AM nuevo?"
+    "es": "¿Con cuántos puntos empieza un permiso AM nuevo?",
+    "uk": "Зі скількох балів починається нове посвідчення AM?"
    },
    "o": [
     {
      "en": "8.",
-     "es": "8."
+     "es": "8.",
+     "uk": "8."
     },
     {
      "en": "12.",
-     "es": "12."
+     "es": "12.",
+     "uk": "12."
     },
     {
      "en": "15.",
-     "es": "15."
+     "es": "15.",
+     "uk": "15."
     }
    ],
    "why": {
     "en": "A new licence (up to three years old) starts with 8.",
-    "es": "Un permiso nuevo (de hasta tres años) empieza con 8."
+    "es": "Un permiso nuevo (de hasta tres años) empieza con 8.",
+    "uk": "Нове посвідчення (до трьох років) починається з 8."
    }
   },
   {
@@ -1719,29 +2050,35 @@ window.DGT_DATA = {
    "tag": "points",
    "q": {
     "en": "This is your balance. Why 8 points and not 12?",
-    "es": "Este es tu saldo. ¿Por qué 8 puntos y no 12?"
+    "es": "Este es tu saldo. ¿Por qué 8 puntos y no 12?",
+    "uk": "Це ваш баланс. Чому 8 балів, а не 12?"
    },
    "o": [
     {
      "en": "New licences start with 8; you get 12 after 2 years without losing points.",
-     "es": "Los permisos nuevos empiezan con 8; a los 2 años sin perder puntos pasas a 12."
+     "es": "Los permisos nuevos empiezan con 8; a los 2 años sin perder puntos pasas a 12.",
+     "uk": "Нові посвідчення починаються з 8; 12 — після 2 років без втрати балів."
     },
     {
      "en": "You must have lost 4 points.",
-     "es": "Has debido de perder 4 puntos."
+     "es": "Has debido de perder 4 puntos.",
+     "uk": "Ви, мабуть, втратили 4 бали."
     },
     {
      "en": "AM licences never have more than 8.",
-     "es": "El AM nunca tiene más de 8."
+     "es": "El AM nunca tiene más de 8.",
+     "uk": "Посвідчення AM ніколи не мають більше 8."
     }
    ],
    "why": {
     "en": "14 months with no offences: still the initial 8.",
-    "es": "14 meses sin infracciones: aún los 8 iniciales."
+    "es": "14 meses sin infracciones: aún los 8 iniciales.",
+    "uk": "14 місяців без порушень: досі початкові 8."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Your points balance: 8\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"172\" rx=\"16\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"34\" rx=\"16\" fill=\"#12355b\"/><rect x=\"70\" y=\"44\" width=\"220\" height=\"14\" rx=\"0\" fill=\"#12355b\"/><text x=\"180\" y=\"47\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">POINTS BALANCE</text><text x=\"180\" y=\"128\" font-size=\"64\" font-weight=\"900\" fill=\"#12355b\" text-anchor=\"middle\">8</text><text x=\"180\" y=\"156\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"middle\">AM licence, held for 14 months</text><text x=\"180\" y=\"172\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"middle\">No offences so far</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu saldo de puntos: 8\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"172\" rx=\"16\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"34\" rx=\"16\" fill=\"#12355b\"/><rect x=\"70\" y=\"44\" width=\"220\" height=\"14\" rx=\"0\" fill=\"#12355b\"/><text x=\"180\" y=\"47\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">SALDO DE PUNTOS</text><text x=\"180\" y=\"128\" font-size=\"64\" font-weight=\"900\" fill=\"#12355b\" text-anchor=\"middle\">8</text><text x=\"180\" y=\"156\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"middle\">Permiso AM desde hace 14 meses</text><text x=\"180\" y=\"172\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"middle\">Sin infracciones</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu saldo de puntos: 8\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"172\" rx=\"16\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"34\" rx=\"16\" fill=\"#12355b\"/><rect x=\"70\" y=\"44\" width=\"220\" height=\"14\" rx=\"0\" fill=\"#12355b\"/><text x=\"180\" y=\"47\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">SALDO DE PUNTOS</text><text x=\"180\" y=\"128\" font-size=\"64\" font-weight=\"900\" fill=\"#12355b\" text-anchor=\"middle\">8</text><text x=\"180\" y=\"156\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"middle\">Permiso AM desde hace 14 meses</text><text x=\"180\" y=\"172\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"middle\">Sin infracciones</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ваш баланс балів: 8\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"172\" rx=\"16\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"24\" width=\"220\" height=\"34\" rx=\"16\" fill=\"#12355b\"/><rect x=\"70\" y=\"44\" width=\"220\" height=\"14\" rx=\"0\" fill=\"#12355b\"/><text x=\"180\" y=\"47\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">БАЛАНС БАЛІВ</text><text x=\"180\" y=\"128\" font-size=\"64\" font-weight=\"900\" fill=\"#12355b\" text-anchor=\"middle\">8</text><text x=\"180\" y=\"156\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"middle\">Посвідчення AM уже 14 місяців</text><text x=\"180\" y=\"172\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"middle\">Порушень досі немає</text></svg>"
    }
   },
   {
@@ -1749,25 +2086,30 @@ window.DGT_DATA = {
    "tag": "points",
    "q": {
     "en": "A new rider keeps a clean record. When does the balance become 12?",
-    "es": "Un conductor novel no comete infracciones. ¿Cuándo pasa su saldo a 12?"
+    "es": "Un conductor novel no comete infracciones. ¿Cuándo pasa su saldo a 12?",
+    "uk": "Новий водій їздить без порушень. Коли баланс стає 12?"
    },
    "o": [
     {
      "en": "After 2 years without a firm sanction that takes points.",
-     "es": "Tras 2 años sin sanción firme que reste puntos."
+     "es": "Tras 2 años sin sanción firme que reste puntos.",
+     "uk": "Через 2 роки без остаточної санкції зі зняттям балів."
     },
     {
      "en": "After 1 year.",
-     "es": "Tras 1 año."
+     "es": "Tras 1 año.",
+     "uk": "Через 1 рік."
     },
     {
      "en": "At age 18.",
-     "es": "Al cumplir 18 años."
+     "es": "Al cumplir 18 años.",
+     "uk": "У 18 років."
     }
    ],
    "why": {
     "en": "8 → 12 after two clean years.",
-    "es": "8 → 12 tras dos años sin sanciones."
+    "es": "8 → 12 tras dos años sin sanciones.",
+    "uk": "8 → 12 після двох років без порушень."
    }
   },
   {
@@ -1775,25 +2117,30 @@ window.DGT_DATA = {
    "tag": "points",
    "q": {
     "en": "What is the highest points balance you can reach?",
-    "es": "¿Cuál es el saldo de puntos más alto que se puede alcanzar?"
+    "es": "¿Cuál es el saldo de puntos más alto que se puede alcanzar?",
+    "uk": "Який найбільший баланс балів можна мати?"
    },
    "o": [
     {
      "en": "15.",
-     "es": "15."
+     "es": "15.",
+     "uk": "15."
     },
     {
      "en": "12.",
-     "es": "12."
+     "es": "12.",
+     "uk": "12."
     },
     {
      "en": "20.",
-     "es": "20."
+     "es": "20.",
+     "uk": "20."
     }
    ],
    "why": {
     "en": "+2 after 3 clean years, +1 after 3 more.",
-    "es": "+2 tras 3 años sin sanciones, +1 tras otros 3."
+    "es": "+2 tras 3 años sin sanciones, +1 tras otros 3.",
+    "uk": "+2 після 3 років без порушень, +1 ще через 3."
    }
   },
   {
@@ -1801,25 +2148,30 @@ window.DGT_DATA = {
    "tag": "points",
    "q": {
     "en": "You got the AM at 15 and the B at 18. How many points balances do you have?",
-    "es": "Obtuviste el AM a los 15 y el B a los 18. ¿Cuántos saldos de puntos tienes?"
+    "es": "Obtuviste el AM a los 15 y el B a los 18. ¿Cuántos saldos de puntos tienes?",
+    "uk": "Ви отримали AM у 15 і B у 18. Скільки у вас балансів балів?"
    },
    "o": [
     {
      "en": "One, for all your licences.",
-     "es": "Uno, para todos tus permisos."
+     "es": "Uno, para todos tus permisos.",
+     "uk": "Один, для всіх ваших посвідчень."
     },
     {
      "en": "Two, one per licence.",
-     "es": "Dos, uno por permiso."
+     "es": "Dos, uno por permiso.",
+     "uk": "Два, по одному на посвідчення."
     },
     {
      "en": "One per vehicle you own.",
-     "es": "Uno por vehículo que tengas."
+     "es": "Uno por vehículo que tengas.",
+     "uk": "По одному на кожен ваш ТЗ."
     }
    ],
    "why": {
     "en": "The points credit is single for every licence you hold.",
-    "es": "El crédito de puntos es único para todas tus autorizaciones."
+    "es": "El crédito de puntos es único para todas tus autorizaciones.",
+    "uk": "Баланс балів один для всіх ваших посвідчень."
    }
   },
   {
@@ -1827,25 +2179,30 @@ window.DGT_DATA = {
    "tag": "points",
    "q": {
     "en": "How many points can you lose at most in one day?",
-    "es": "¿Cuántos puntos puedes perder como máximo en un día?"
+    "es": "¿Cuántos puntos puedes perder como máximo en un día?",
+    "uk": "Скільки балів щонайбільше можна втратити за один день?"
    },
    "o": [
     {
      "en": "8, unless one offence is very serious.",
-     "es": "8, salvo que una infracción sea muy grave."
+     "es": "8, salvo que una infracción sea muy grave.",
+     "uk": "8, якщо немає дуже серйозного порушення."
     },
     {
      "en": "12.",
-     "es": "12."
+     "es": "12.",
+     "uk": "12."
     },
     {
      "en": "4.",
-     "es": "4."
+     "es": "4.",
+     "uk": "4."
     }
    ],
    "why": {
     "en": "With certain very serious offences you lose all the points that apply.",
-    "es": "Con ciertas infracciones muy graves se pierden todos los puntos que correspondan."
+    "es": "Con ciertas infracciones muy graves se pierden todos los puntos que correspondan.",
+    "uk": "За певні дуже серйозні порушення ви втрачаєте всі відповідні бали."
    }
   },
   {
@@ -1853,25 +2210,30 @@ window.DGT_DATA = {
    "tag": "points",
    "q": {
     "en": "A partial points-recovery course gives back at most…",
-    "es": "Un curso de recuperación parcial de puntos devuelve como máximo…"
+    "es": "Un curso de recuperación parcial de puntos devuelve como máximo…",
+    "uk": "Курс часткового відновлення балів повертає щонайбільше…"
    },
    "o": [
     {
      "en": "4 points.",
-     "es": "4 puntos."
+     "es": "4 puntos.",
+     "uk": "4 бали."
     },
     {
      "en": "8 points.",
-     "es": "8 puntos."
+     "es": "8 puntos.",
+     "uk": "8 балів."
     },
     {
      "en": "All of them.",
-     "es": "Todos."
+     "es": "Todos.",
+     "uk": "Усі."
     }
    ],
    "why": {
     "en": "10 hours, up to 4 points, once every 2 years.",
-    "es": "10 horas, hasta 4 puntos, una vez cada 2 años."
+    "es": "10 horas, hasta 4 puntos, una vez cada 2 años.",
+    "uk": "10 годин, до 4 балів, раз на 2 роки."
    }
   },
   {
@@ -1879,25 +2241,30 @@ window.DGT_DATA = {
    "tag": "offence",
    "q": {
     "en": "Riding without a helmet costs…",
-    "es": "Circular sin casco cuesta…"
+    "es": "Circular sin casco cuesta…",
+    "uk": "Їзда без шолома коштує…"
    },
    "o": [
     {
      "en": "4 points.",
-     "es": "4 puntos."
+     "es": "4 puntos.",
+     "uk": "4 бали."
     },
     {
      "en": "2 points.",
-     "es": "2 puntos."
+     "es": "2 puntos.",
+     "uk": "2 бали."
     },
     {
      "en": "No points, only a fine.",
-     "es": "Ningún punto, solo multa."
+     "es": "Ningún punto, solo multa.",
+     "uk": "Без балів, лише штраф."
     }
    ],
    "why": {
     "en": "Helmet and other compulsory protection: 4 points.",
-    "es": "Casco y demás elementos de protección obligatorios: 4 puntos."
+    "es": "Casco y demás elementos de protección obligatorios: 4 puntos.",
+    "uk": "Шолом та інший обов’язковий захист: 4 бали."
    }
   },
   {
@@ -1905,29 +2272,35 @@ window.DGT_DATA = {
    "tag": "offence",
    "q": {
     "en": "Riding like this costs…",
-    "es": "Conducir así cuesta…"
+    "es": "Conducir así cuesta…",
+    "uk": "Їзда отак коштує…"
    },
    "o": [
     {
      "en": "3 points.",
-     "es": "3 puntos."
+     "es": "3 puntos.",
+     "uk": "3 бали."
     },
     {
      "en": "6 points.",
-     "es": "6 puntos."
+     "es": "6 puntos.",
+     "uk": "6 балів."
     },
     {
      "en": "No points: it is hands-free.",
-     "es": "Ningún punto: es manos libres."
+     "es": "Ningún punto: es manos libres.",
+     "uk": "Без балів: це вільні руки."
     }
    ],
    "why": {
     "en": "A phone held between helmet and head: 3 points.",
-    "es": "Móvil sujeto entre el casco y la cabeza: 3 puntos."
+    "es": "Móvil sujeto entre el casco y la cabeza: 3 puntos.",
+    "uk": "Телефон, затиснутий між шоломом і головою: 3 бали."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A phone tucked inside the helmet while riding\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"146\" y=\"168\" width=\"96\" height=\"52\" rx=\"18\" fill=\"#475569\"/><circle cx=\"190\" cy=\"112\" r=\"62\" fill=\"#1f2937\"/><path d=\"M212 72 Q252 84 250 124 L214 126 Q206 98 212 72 Z\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"3\"/><rect x=\"232\" y=\"132\" width=\"26\" height=\"30\" rx=\"8\" fill=\"#1f2937\"/><g transform=\"rotate(-12 166 122)\"><rect x=\"156\" y=\"98\" width=\"22\" height=\"42\" rx=\"4\" fill=\"#0f172a\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><rect x=\"159\" y=\"103\" width=\"16\" height=\"30\" rx=\"2\" fill=\"#38bdf8\"/></g><path d=\"M122 96 Q110 122 122 148\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M110 88 Q96 122 110 156\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M98 80 Q82 122 98 164\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un móvil metido dentro del casco mientras se conduce\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"146\" y=\"168\" width=\"96\" height=\"52\" rx=\"18\" fill=\"#475569\"/><circle cx=\"190\" cy=\"112\" r=\"62\" fill=\"#1f2937\"/><path d=\"M212 72 Q252 84 250 124 L214 126 Q206 98 212 72 Z\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"3\"/><rect x=\"232\" y=\"132\" width=\"26\" height=\"30\" rx=\"8\" fill=\"#1f2937\"/><g transform=\"rotate(-12 166 122)\"><rect x=\"156\" y=\"98\" width=\"22\" height=\"42\" rx=\"4\" fill=\"#0f172a\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><rect x=\"159\" y=\"103\" width=\"16\" height=\"30\" rx=\"2\" fill=\"#38bdf8\"/></g><path d=\"M122 96 Q110 122 122 148\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M110 88 Q96 122 110 156\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M98 80 Q82 122 98 164\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un móvil metido dentro del casco mientras se conduce\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"146\" y=\"168\" width=\"96\" height=\"52\" rx=\"18\" fill=\"#475569\"/><circle cx=\"190\" cy=\"112\" r=\"62\" fill=\"#1f2937\"/><path d=\"M212 72 Q252 84 250 124 L214 126 Q206 98 212 72 Z\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"3\"/><rect x=\"232\" y=\"132\" width=\"26\" height=\"30\" rx=\"8\" fill=\"#1f2937\"/><g transform=\"rotate(-12 166 122)\"><rect x=\"156\" y=\"98\" width=\"22\" height=\"42\" rx=\"4\" fill=\"#0f172a\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><rect x=\"159\" y=\"103\" width=\"16\" height=\"30\" rx=\"2\" fill=\"#38bdf8\"/></g><path d=\"M122 96 Q110 122 122 148\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M110 88 Q96 122 110 156\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M98 80 Q82 122 98 164\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Телефон, засунутий у шолом під час їзди\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"146\" y=\"168\" width=\"96\" height=\"52\" rx=\"18\" fill=\"#475569\"/><circle cx=\"190\" cy=\"112\" r=\"62\" fill=\"#1f2937\"/><path d=\"M212 72 Q252 84 250 124 L214 126 Q206 98 212 72 Z\" fill=\"#93c5fd\" stroke=\"#0f172a\" stroke-width=\"3\"/><rect x=\"232\" y=\"132\" width=\"26\" height=\"30\" rx=\"8\" fill=\"#1f2937\"/><g transform=\"rotate(-12 166 122)\"><rect x=\"156\" y=\"98\" width=\"22\" height=\"42\" rx=\"4\" fill=\"#0f172a\" stroke=\"#e2e8f0\" stroke-width=\"2\"/><rect x=\"159\" y=\"103\" width=\"16\" height=\"30\" rx=\"2\" fill=\"#38bdf8\"/></g><path d=\"M122 96 Q110 122 122 148\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M110 88 Q96 122 110 156\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M98 80 Q82 122 98 164\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>"
    }
   },
   {
@@ -1935,25 +2308,30 @@ window.DGT_DATA = {
    "tag": "offence",
    "q": {
     "en": "Holding the phone in your hand while riding costs…",
-    "es": "Sujetar el móvil con la mano mientras conduces cuesta…"
+    "es": "Sujetar el móvil con la mano mientras conduces cuesta…",
+    "uk": "Їзда з телефоном у руці коштує…"
    },
    "o": [
     {
      "en": "6 points.",
-     "es": "6 puntos."
+     "es": "6 puntos.",
+     "uk": "6 балів."
     },
     {
      "en": "3 points.",
-     "es": "3 puntos."
+     "es": "3 puntos.",
+     "uk": "3 бали."
     },
     {
      "en": "4 points.",
-     "es": "4 puntos."
+     "es": "4 puntos.",
+     "uk": "4 бали."
     }
    ],
    "why": {
     "en": "Phone in hand: 6 points.",
-    "es": "Móvil en la mano: 6 puntos."
+    "es": "Móvil en la mano: 6 puntos.",
+    "uk": "Телефон у руці: 6 балів."
    }
   },
   {
@@ -1961,25 +2339,30 @@ window.DGT_DATA = {
    "tag": "offence",
    "q": {
     "en": "Are intercoms in the helmet allowed?",
-    "es": "¿Están permitidos los intercomunicadores en el casco?"
+    "es": "¿Están permitidos los intercomunicadores en el casco?",
+    "uk": "Чи дозволені переговорні пристрої в шоломі?"
    },
    "o": [
     {
      "en": "Yes, certified ones built into the helmet, for intercom or navigation.",
-     "es": "Sí, los certificados integrados en el casco, para intercomunicación o navegación."
+     "es": "Sí, los certificados integrados en el casco, para intercomunicación o navegación.",
+     "uk": "Так, сертифіковані, вбудовані в шолом, для зв’язку чи навігації."
     },
     {
      "en": "No, never.",
-     "es": "No, nunca."
+     "es": "No, nunca.",
+     "uk": "Ні, ніколи."
     },
     {
      "en": "Yes, any earphones.",
-     "es": "Sí, cualquier auricular."
+     "es": "Sí, cualquier auricular.",
+     "uk": "Так, будь-які навушники."
     }
    ],
    "why": {
     "en": "They must not affect safety.",
-    "es": "No deben afectar a la seguridad."
+    "es": "No deben afectar a la seguridad.",
+    "uk": "Вони не мають впливати на безпеку."
    }
   },
   {
@@ -1987,25 +2370,30 @@ window.DGT_DATA = {
    "tag": "offence",
    "q": {
     "en": "Since 1 October 2026, riding a moped out of town without protective gloves is…",
-    "es": "Desde el 1 de octubre de 2026, circular en ciclomotor por vía interurbana sin guantes de protección es…"
+    "es": "Desde el 1 de octubre de 2026, circular en ciclomotor por vía interurbana sin guantes de protección es…",
+    "uk": "З 1 жовтня 2026 року їзда на мопеді за містом без захисних рукавичок — це…"
    },
    "o": [
     {
      "en": "A serious offence: 200 €.",
-     "es": "Una infracción grave: 200 €."
+     "es": "Una infracción grave: 200 €.",
+     "uk": "Серйозне порушення: 200 €."
     },
     {
      "en": "Allowed in summer.",
-     "es": "Permitido en verano."
+     "es": "Permitido en verano.",
+     "uk": "Дозволено влітку."
     },
     {
      "en": "A minor offence: 80 €.",
-     "es": "Una infracción leve: 80 €."
+     "es": "Una infracción leve: 80 €.",
+     "uk": "Незначне порушення: 80 €."
     }
    ],
    "why": {
     "en": "Gloves out of town and closed shoes on every road.",
-    "es": "Guantes en interurbanas y calzado cerrado en todas las vías."
+    "es": "Guantes en interurbanas y calzado cerrado en todas las vías.",
+    "uk": "Рукавички за містом і закрите взуття на будь-якій дорозі."
    }
   },
   {
@@ -2013,25 +2401,30 @@ window.DGT_DATA = {
    "tag": "offence",
    "q": {
     "en": "Apart from the fine and points, what may agents do if you ride without a helmet?",
-    "es": "Además de la multa y los puntos, ¿qué pueden hacer los agentes si circulas sin casco?"
+    "es": "Además de la multa y los puntos, ¿qué pueden hacer los agentes si circulas sin casco?",
+    "uk": "Що, крім штрафу й балів, можуть зробити поліцейські, якщо ви їдете без шолома?"
    },
    "o": [
     {
      "en": "Immobilise the moped.",
-     "es": "Inmovilizar el ciclomotor."
+     "es": "Inmovilizar el ciclomotor.",
+     "uk": "Знерухомити мопед."
     },
     {
      "en": "Withdraw your licence for a year.",
-     "es": "Retirarte el permiso un año."
+     "es": "Retirarte el permiso un año.",
+     "uk": "Вилучити ваше посвідчення на рік."
     },
     {
      "en": "Nothing else.",
-     "es": "Nada más."
+     "es": "Nada más.",
+     "uk": "Більше нічого."
     }
    ],
    "why": {
     "en": "No helmet is a cause for immobilisation (not for cyclists).",
-    "es": "No llevar casco es causa de inmovilización (salvo ciclistas)."
+    "es": "No llevar casco es causa de inmovilización (salvo ciclistas).",
+    "uk": "Відсутність шолома — підстава для знерухомлення (крім велосипедистів)."
    }
   },
   {
@@ -2039,25 +2432,30 @@ window.DGT_DATA = {
    "tag": "offence",
    "q": {
     "en": "Not stopping at a STOP sign costs…",
-    "es": "No detenerse en una señal de STOP cuesta…"
+    "es": "No detenerse en una señal de STOP cuesta…",
+    "uk": "Не зупинитися біля знака STOP коштує…"
    },
    "o": [
     {
      "en": "4 points.",
-     "es": "4 puntos."
+     "es": "4 puntos.",
+     "uk": "4 бали."
     },
     {
      "en": "2 points.",
-     "es": "2 puntos."
+     "es": "2 puntos.",
+     "uk": "2 бали."
     },
     {
      "en": "6 points.",
-     "es": "6 puntos."
+     "es": "6 puntos.",
+     "uk": "6 балів."
     }
    ],
    "why": {
     "en": "STOP, give way and red light: 4 points.",
-    "es": "STOP, ceda el paso y semáforo en rojo: 4 puntos."
+    "es": "STOP, ceda el paso y semáforo en rojo: 4 puntos.",
+    "uk": "STOP, «Дати дорогу» й червоне світло: 4 бали."
    }
   },
   {
@@ -2065,29 +2463,35 @@ window.DGT_DATA = {
    "tag": "liable",
    "q": {
     "en": "Who answers for this passenger riding without a helmet?",
-    "es": "¿Quién responde de que este pasajero vaya sin casco?"
+    "es": "¿Quién responde de que este pasajero vaya sin casco?",
+    "uk": "Хто відповідає за те, що цей пасажир їде без шолома?"
    },
    "o": [
     {
      "en": "The rider.",
-     "es": "El conductor."
+     "es": "El conductor.",
+     "uk": "Водій."
     },
     {
      "en": "Only the passenger.",
-     "es": "Solo el pasajero."
+     "es": "Solo el pasajero.",
+     "uk": "Лише пасажир."
     },
     {
      "en": "The owner of the moped.",
-     "es": "El titular del ciclomotor."
+     "es": "El titular del ciclomotor.",
+     "uk": "Власник мопеда."
     }
    ],
    "why": {
     "en": "The rider is liable for the passenger’s helmet.",
-    "es": "El conductor responde del casco del pasajero."
+    "es": "El conductor responde del casco del pasajero.",
+    "uk": "Водій відповідає за шолом пасажира."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The rider wears a helmet; the passenger does not\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(186 152) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"8\" fill=\"#f1c27d\"/><path d=\"M-42 -53 Q-36 -65 -26 -56\" fill=\"none\" stroke=\"#78350f\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El conductor lleva casco; el pasajero, no\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(186 152) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"8\" fill=\"#f1c27d\"/><path d=\"M-42 -53 Q-36 -65 -26 -56\" fill=\"none\" stroke=\"#78350f\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El conductor lleva casco; el pasajero, no\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(186 152) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"8\" fill=\"#f1c27d\"/><path d=\"M-42 -53 Q-36 -65 -26 -56\" fill=\"none\" stroke=\"#78350f\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Водій у шоломі, пасажир — без\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e5e7eb\"/><line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(186 152) scale(1.5 1.5)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#0f172a\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M-36 -12 L-36 -40\" stroke=\"#0f172a\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-34\" cy=\"-52\" r=\"8\" fill=\"#f1c27d\"/><path d=\"M-42 -53 Q-36 -65 -26 -56\" fill=\"none\" stroke=\"#78350f\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M-36 -12 L-22 -8 L-20 8\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-35 -36 L-22 -22\" stroke=\"#0f172a\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g></svg>"
    }
   },
   {
@@ -2095,25 +2499,30 @@ window.DGT_DATA = {
    "tag": "liable",
    "q": {
     "en": "A 16-year-old rider is fined. Who must pay?",
-    "es": "Multan a un conductor de 16 años. ¿Quién debe pagar?"
+    "es": "Multan a un conductor de 16 años. ¿Quién debe pagar?",
+    "uk": "16-річного водія оштрафували. Хто мусить платити?"
    },
    "o": [
     {
      "en": "The rider, and the parents or guardians are jointly liable.",
-     "es": "El conductor, y los padres o tutores responden solidariamente."
+     "es": "El conductor, y los padres o tutores responden solidariamente.",
+     "uk": "Водій, а батьки чи опікуни відповідають солідарно."
     },
     {
      "en": "Only the parents; the rider loses nothing.",
-     "es": "Solo los padres; el conductor no pierde nada."
+     "es": "Solo los padres; el conductor no pierde nada.",
+     "uk": "Лише батьки; водій нічого не втрачає."
     },
     {
      "en": "Nobody: minors are not fined.",
-     "es": "Nadie: a los menores no se les multa."
+     "es": "Nadie: a los menores no se les multa.",
+     "uk": "Ніхто: неповнолітніх не штрафують."
     }
    ],
    "why": {
     "en": "Under 18: parents, guardians or carers answer jointly for the fine.",
-    "es": "Menor de 18: padres, tutores o guardadores responden solidariamente de la multa."
+    "es": "Menor de 18: padres, tutores o guardadores responden solidariamente de la multa.",
+    "uk": "До 18: батьки, опікуни чи ті, хто доглядає, солідарно відповідають за штраф."
    }
   },
   {
@@ -2121,25 +2530,30 @@ window.DGT_DATA = {
    "tag": "liable",
    "q": {
     "en": "The moped’s ITV is out of date. Who is liable?",
-    "es": "El ciclomotor tiene la ITV caducada. ¿Quién es responsable?"
+    "es": "El ciclomotor tiene la ITV caducada. ¿Quién es responsable?",
+    "uk": "Техогляд мопеда прострочений. Хто відповідає?"
    },
    "o": [
     {
      "en": "The owner.",
-     "es": "El titular."
+     "es": "El titular.",
+     "uk": "Власник."
     },
     {
      "en": "The ITV station.",
-     "es": "La estación de ITV."
+     "es": "La estación de ITV.",
+     "uk": "Станція техогляду."
     },
     {
      "en": "The passenger.",
-     "es": "El pasajero."
+     "es": "El pasajero.",
+     "uk": "Пасажир."
     }
    ],
    "why": {
     "en": "Papers, inspections and condition of the vehicle: the owner.",
-    "es": "Documentación, inspecciones y estado del vehículo: el titular."
+    "es": "Documentación, inspecciones y estado del vehículo: el titular.",
+    "uk": "Документи, техогляди й стан транспортного засобу: власник."
    }
   },
   {
@@ -2147,25 +2561,30 @@ window.DGT_DATA = {
    "tag": "liable",
    "q": {
     "en": "A parent without a licence registers a moped in their name for their 15-year-old. What must they do?",
-    "es": "Un padre o una madre sin permiso matricula a su nombre un ciclomotor para su hijo de 15 años. ¿Qué debe hacer?"
+    "es": "Un padre o una madre sin permiso matricula a su nombre un ciclomotor para su hijo de 15 años. ¿Qué debe hacer?",
+    "uk": "Батько чи мати без посвідчення реєструє мопед на себе для своєї 15-річної дитини. Що вони мусять зробити?"
    },
    "o": [
     {
      "en": "Name a habitual driver with the DGT.",
-     "es": "Designar ante la DGT un conductor habitual."
+     "es": "Designar ante la DGT un conductor habitual.",
+     "uk": "Вказати постійного водія в DGT."
     },
     {
      "en": "Get an AM themselves.",
-     "es": "Sacarse el AM."
+     "es": "Sacarse el AM.",
+     "uk": "Самим отримати AM."
     },
     {
      "en": "Nothing more.",
-     "es": "Nada más."
+     "es": "Nada más.",
+     "uk": "Більше нічого."
     }
    ],
    "why": {
     "en": "Compulsory since 1 October 2026 for owners without a licence.",
-    "es": "Obligatorio desde el 1 de octubre de 2026 para titulares sin permiso."
+    "es": "Obligatorio desde el 1 de octubre de 2026 para titulares sin permiso.",
+    "uk": "Обов’язково з 1 жовтня 2026 року для власників без посвідчення."
    }
   },
   {
@@ -2173,25 +2592,30 @@ window.DGT_DATA = {
    "tag": "liable",
    "q": {
     "en": "A camera catches a moped that is not stopped. It has a registered habitual driver. Who is liable?",
-    "es": "Una cámara capta un ciclomotor que no es detenido. Tiene un conductor habitual designado. ¿Quién responde?"
+    "es": "Una cámara capta un ciclomotor que no es detenido. Tiene un conductor habitual designado. ¿Quién responde?",
+    "uk": "Камера фіксує мопед, який не зупинили. Він має зареєстрованого постійного водія. Хто відповідає?"
    },
    "o": [
     {
      "en": "The habitual driver, unless they prove someone else was riding or it was stolen.",
-     "es": "El conductor habitual, salvo que acredite que conducía otro o que fue robado."
+     "es": "El conductor habitual, salvo que acredite que conducía otro o que fue robado.",
+     "uk": "Постійний водій, якщо не доведе, що їхав хтось інший чи мопед викрали."
     },
     {
      "en": "Always the owner.",
-     "es": "Siempre el titular."
+     "es": "Siempre el titular.",
+     "uk": "Завжди власник."
     },
     {
      "en": "Nobody, as it was not stopped.",
-     "es": "Nadie, porque no fue detenido."
+     "es": "Nadie, porque no fue detenido.",
+     "uk": "Ніхто, бо його не зупинили."
     }
    ],
    "why": {
     "en": "No stop and a habitual driver: the habitual driver.",
-    "es": "Sin detención y con conductor habitual: el conductor habitual."
+    "es": "Sin detención y con conductor habitual: el conductor habitual.",
+    "uk": "Без зупинки й з постійним водієм: постійний водій."
    }
   },
   {
@@ -2199,25 +2623,30 @@ window.DGT_DATA = {
    "tag": "liable",
    "q": {
     "en": "You carry a 10-year-old passenger who is not your child, without the parents’ authorisation. Who is liable?",
-    "es": "Llevas de pasajero a un niño de 10 años que no es tu hijo, sin autorización de sus padres. ¿Quién responde?"
+    "es": "Llevas de pasajero a un niño de 10 años que no es tu hijo, sin autorización de sus padres. ¿Quién responde?",
+    "uk": "Ви везете 10-річного пасажира, що не є вашою дитиною, без дозволу батьків. Хто відповідає?"
    },
    "o": [
     {
      "en": "You, the rider.",
-     "es": "Tú, el conductor."
+     "es": "Tú, el conductor.",
+     "uk": "Ви, водій."
     },
     {
      "en": "The child’s parents.",
-     "es": "Los padres del niño."
+     "es": "Los padres del niño.",
+     "uk": "Батьки дитини."
     },
     {
      "en": "Nobody.",
-     "es": "Nadie."
+     "es": "Nadie.",
+     "uk": "Ніхто."
     }
    ],
    "why": {
     "en": "A passenger under the minimum age: the rider answers.",
-    "es": "Pasajero sin la edad mínima: responde el conductor."
+    "es": "Pasajero sin la edad mínima: responde el conductor.",
+    "uk": "Пасажир, молодший за мінімальний вік: відповідає водій."
    }
   },
   {
@@ -2225,25 +2654,30 @@ window.DGT_DATA = {
    "tag": "nolic",
    "q": {
     "en": "A 14-year-old rides a moped on the road. What is it?",
-    "es": "Un menor de 14 años conduce un ciclomotor por la vía. ¿Qué es?"
+    "es": "Un menor de 14 años conduce un ciclomotor por la vía. ¿Qué es?",
+    "uk": "14-річний їде на мопеді дорогою. Що це?"
    },
    "o": [
     {
      "en": "A crime: riding without ever having obtained a licence.",
-     "es": "Un delito: conducir sin haber obtenido nunca permiso."
+     "es": "Un delito: conducir sin haber obtenido nunca permiso.",
+     "uk": "Злочин: керування без жодного отриманого посвідчення."
     },
     {
      "en": "A minor offence.",
-     "es": "Una infracción leve."
+     "es": "Una infracción leve.",
+     "uk": "Незначне порушення."
     },
     {
      "en": "Allowed in town.",
-     "es": "Está permitido en poblado."
+     "es": "Está permitido en poblado.",
+     "uk": "Дозволено в місті."
     }
    ],
    "why": {
     "en": "Penal Code, art. 384, also for mopeds.",
-    "es": "Código Penal, art. 384, también para ciclomotores."
+    "es": "Código Penal, art. 384, también para ciclomotores.",
+    "uk": "Кримінальний кодекс, ст. 384, також для мопедів."
    }
   },
   {
@@ -2251,25 +2685,30 @@ window.DGT_DATA = {
    "tag": "nolic",
    "q": {
     "en": "Your licence has been declared to have lost its validity because you lost all your points. You keep riding your moped. That is…",
-    "es": "Te han declarado la pérdida de vigencia del permiso por perder todos los puntos. Sigues conduciendo el ciclomotor. Eso es…"
+    "es": "Te han declarado la pérdida de vigencia del permiso por perder todos los puntos. Sigues conduciendo el ciclomotor. Eso es…",
+    "uk": "Ваше посвідчення втратило чинність, бо ви втратили всі бали. Ви далі їздите на мопеді. Це…"
    },
    "o": [
     {
      "en": "A crime.",
-     "es": "Un delito."
+     "es": "Un delito.",
+     "uk": "Злочин."
     },
     {
      "en": "A minor offence.",
-     "es": "Una infracción leve."
+     "es": "Una infracción leve.",
+     "uk": "Незначне порушення."
     },
     {
      "en": "Allowed with the miDGT app.",
-     "es": "Permitido con la app miDGT."
+     "es": "Permitido con la app miDGT.",
+     "uk": "Дозволено із застосунком miDGT."
     }
    ],
    "why": {
     "en": "Same crime as never having had a licence.",
-    "es": "El mismo delito que no haber tenido nunca permiso."
+    "es": "El mismo delito que no haber tenido nunca permiso.",
+    "uk": "Той самий злочин, що й без жодного посвідчення."
    }
   },
   {
@@ -2277,25 +2716,30 @@ window.DGT_DATA = {
    "tag": "nolic",
    "q": {
     "en": "What penalty can a court give for riding a moped without ever having had a licence?",
-    "es": "¿Qué pena puede imponer un juez por conducir un ciclomotor sin haber tenido nunca permiso?"
+    "es": "¿Qué pena puede imponer un juez por conducir un ciclomotor sin haber tenido nunca permiso?",
+    "uk": "Яке покарання може призначити суд за їзду на мопеді без жодного посвідчення?"
    },
    "o": [
     {
      "en": "Prison of 3–6 months, or a fine of 12–24 months, or community work.",
-     "es": "Prisión de 3 a 6 meses, o multa de 12 a 24 meses, o trabajos en beneficio de la comunidad."
+     "es": "Prisión de 3 a 6 meses, o multa de 12 a 24 meses, o trabajos en beneficio de la comunidad.",
+     "uk": "Позбавлення волі на 3–6 місяців, або штраф на 12–24 місяці, або громадські роботи."
     },
     {
      "en": "Only a 100 € fine.",
-     "es": "Solo una multa de 100 €."
+     "es": "Solo una multa de 100 €.",
+     "uk": "Лише штраф 100 €."
     },
     {
      "en": "None: mopeds need no licence.",
-     "es": "Ninguna: los ciclomotores no necesitan permiso."
+     "es": "Ninguna: los ciclomotores no necesitan permiso.",
+     "uk": "Жодного: для мопедів посвідчення не потрібне."
     }
    ],
    "why": {
     "en": "Community work: 31 to 90 days.",
-    "es": "Trabajos en beneficio de la comunidad: de 31 a 90 días."
+    "es": "Trabajos en beneficio de la comunidad: de 31 a 90 días.",
+    "uk": "Громадські роботи: від 31 до 90 днів."
    }
   }
  ],
@@ -2304,324 +2748,396 @@ window.DGT_DATA = {
    "sec": 1,
    "en": "Carrying your documents",
    "es": "Llevar la documentación",
+   "uk": "Документи при собі",
    "recap": [
     [
      "Licence and the moped’s papers, valid and in force, shown when agents ask.",
-     "Permiso y documentos del ciclomotor, válidos y vigentes, a disposición de los agentes."
+     "Permiso y documentos del ciclomotor, válidos y vigentes, a disposición de los agentes.",
+     "Посвідчення й документи мопеда, чинні й дійсні, показуєте на вимогу поліцейських."
     ],
     [
      "Original, certified photocopy or the miDGT app (the app only in Spain).",
-     "Original, fotocopia compulsada o la app miDGT (la app, solo en España)."
+     "Original, fotocopia compulsada o la app miDGT (la app, solo en España).",
+     "Оригінал, засвідчена копія чи застосунок miDGT (застосунок — лише в Іспанії)."
     ],
     [
      "One single licence with all your classes.",
-     "Un único permiso con todas tus clases."
+     "Un único permiso con todas tus clases.",
+     "Одне посвідчення з усіма вашими категоріями."
     ],
     [
      "Without the required fitness, no riding, even with a valid licence.",
-     "Sin las aptitudes exigidas no se conduce, aunque el permiso esté vigente."
+     "Sin las aptitudes exigidas no se conduce, aunque el permiso esté vigente.",
+     "Без потрібної придатності не керуєте, навіть із чинним посвідченням."
     ]
    ],
    "trap": [
     "Thinking the app is valid abroad.",
-    "Creer que la app vale en el extranjero."
+    "Creer que la app vale en el extranjero.",
+    "Думати, що застосунок дійсний за кордоном."
    ]
   },
   "licence": {
    "sec": 1,
    "en": "The AM licence",
    "es": "El permiso AM",
+   "uk": "Посвідчення AM",
    "recap": [
     [
      "AM from 15: two- and three-wheel mopeds and light quadricycles.",
-     "AM desde los 15: ciclomotores de dos y tres ruedas y cuatriciclos ligeros."
+     "AM desde los 15: ciclomotores de dos y tres ruedas y cuatriciclos ligeros.",
+     "AM з 15: дво- й триколісні мопеди та легкі квадрицикли."
     ],
     [
      "Code 79.02: only three-wheel mopeds and light quadricycles.",
-     "Código 79.02: solo ciclomotores de tres ruedas y cuatriciclos ligeros."
+     "Código 79.02: solo ciclomotores de tres ruedas y cuatriciclos ligeros.",
+     "Код 79.02: лише триколісні мопеди й легкі квадрицикли."
     ],
     [
      "Tests: medical check, theory test (20 questions, ≤ 2 mistakes) and closed circuit.",
-     "Pruebas: reconocimiento, teórica (20 preguntas, ≤ 2 fallos) y circuito cerrado."
+     "Pruebas: reconocimiento, teórica (20 preguntas, ≤ 2 fallos) y circuito cerrado.",
+     "Іспити: медичний огляд, теорія (20 питань, ≤ 2 помилки) і закритий майданчик."
     ],
     [
      "A1, A2, A and B also cover mopeds; the old moped licence counts as AM.",
-     "A1, A2, A y B también permiten ciclomotores; la antigua licencia equivale al AM."
+     "A1, A2, A y B también permiten ciclomotores; la antigua licencia equivale al AM.",
+     "A1, A2, A і B теж охоплюють мопеди; старе посвідчення на мопед дорівнює AM."
     ]
    ],
    "trap": [
     "Thinking the AM covers 125 cc motorcycles.",
-    "Creer que el AM permite motos de 125 c.c."
+    "Creer que el AM permite motos de 125 c.c.",
+    "Думати, що AM охоплює мотоцикли 125 см³."
    ]
   },
   "valid": {
    "sec": 1,
    "en": "Validity, changes and loss",
    "es": "Vigencia, cambios y pérdida",
+   "uk": "Строк дії, зміни й втрата",
    "recap": [
     [
      "10 years; 5 years from age 65.",
-     "10 años; 5 años desde los 65."
+     "10 años; 5 años desde los 65.",
+     "10 років; 5 років з 65."
     ],
     [
      "Renewal can be asked up to 3 months before expiry.",
-     "La prórroga se puede pedir hasta 3 meses antes de caducar."
+     "La prórroga se puede pedir hasta 3 meses antes de caducar.",
+     "Продовження можна просити за 3 місяці до закінчення строку."
     ],
     [
      "Change of details or a lost licence: Traffic Office, duplicate, within 15 days for changes.",
-     "Cambio de datos o pérdida: Jefatura, duplicado; los cambios, en 15 días."
+     "Cambio de datos o pérdida: Jefatura, duplicado; los cambios, en 15 días.",
+     "Зміна даних чи втрачене посвідчення: Управління дорожнього руху, дублікат; про зміни — протягом 15 днів."
     ],
     [
      "Expired licence: no riding; it is withdrawn on the spot.",
-     "Permiso caducado: no se conduce; se interviene en el acto."
+     "Permiso caducado: no se conduce; se interviene en el acto.",
+     "Прострочене посвідчення: керувати не можна; його вилучають на місці."
     ]
    ],
    "trap": [
     "Believing there is a grace period after expiry.",
-    "Creer que hay un plazo de gracia tras caducar."
+    "Creer que hay un plazo de gracia tras caducar.",
+    "Вірити, що після закінчення строку є пільговий період."
    ]
   },
   "novice": {
    "sec": 1,
    "en": "New riders and the “L”",
    "es": "Noveles y la «L»",
+   "uk": "Нові водії й «L»",
    "recap": [
     [
      "V-13: first year of your first licence, AM included.",
-     "V-13: primer año del primer permiso, AM incluido."
+     "V-13: primer año del primer permiso, AM incluido.",
+     "V-13: перший рік вашого першого посвідчення, AM теж."
     ],
     [
      "Green with a white “L”, retroreflective; on a moped, visible at the rear.",
-     "Verde con «L» blanca, reflectante; en ciclomotor, visible detrás."
+     "Verde con «L» blanca, reflectante; en ciclomotor, visible detrás.",
+     "Зелений з білою «L», світловідбивний; на мопеді — на видноті ззаду."
     ],
     [
      "Not needed if you held another licence for at least a year.",
-     "No hace falta si has tenido otro permiso al menos un año."
+     "No hace falta si has tenido otro permiso al menos un año.",
+     "Не потрібен, якщо ви мали інше посвідчення щонайменше рік."
     ],
     [
      "Suspension during that year stops the count.",
-     "Una suspensión durante ese año detiene el cómputo."
+     "Una suspensión durante ese año detiene el cómputo.",
+     "Призупинення протягом цього року зупиняє відлік."
     ]
    ],
    "trap": [
     "Thinking the “L” is only for cars.",
-    "Creer que la «L» es solo para turismos."
+    "Creer que la «L» es solo para turismos.",
+    "Думати, що «L» — лише для легковиків."
    ]
   },
   "moped": {
    "sec": 2,
    "en": "The moped’s papers",
    "es": "Los documentos del ciclomotor",
+   "uk": "Документи мопеда",
    "recap": [
     [
      "Registration certificate: for mopeds, the licencia de circulación.",
-     "Licencia de circulación (o permiso de circulación) del ciclomotor."
+     "Licencia de circulación (o permiso de circulación) del ciclomotor.",
+     "Свідоцтво про реєстрацію: для мопедів — licencia de circulación."
     ],
     [
      "Certificate of characteristics: the moped matches an approved type.",
-     "Certificado de características: el ciclomotor corresponde a un tipo homologado."
+     "Certificado de características: el ciclomotor corresponde a un tipo homologado.",
+     "Свідоцтво про характеристики: мопед відповідає затвердженому типу."
     ],
     [
      "Registered at the Traffic Office of the owner’s address.",
-     "Se matricula en la Jefatura del domicilio del titular."
+     "Se matricula en la Jefatura del domicilio del titular.",
+     "Реєструють в Управлінні дорожнього руху за адресою власника."
     ],
     [
      "Sale: seller 10 days, buyer 30 days.",
-     "Venta: vendedor 10 días, comprador 30 días."
+     "Venta: vendedor 10 días, comprador 30 días.",
+     "Продаж: продавець 10 днів, покупець 30 днів."
     ]
    ],
    "trap": [
     "Mixing up the seller’s 10 days and the buyer’s 30.",
-    "Confundir los 10 días del vendedor con los 30 del comprador."
+    "Confundir los 10 días del vendedor con los 30 del comprador.",
+    "Плутати 10 днів продавця й 30 днів покупця."
    ]
   },
   "plate": {
    "sec": 2,
    "en": "The number plate",
    "es": "La placa de matrícula",
+   "uk": "Номерний знак",
    "recap": [
     [
      "Yellow, retroreflective, black characters.",
-     "Amarilla, reflectante, caracteres negros."
+     "Amarilla, reflectante, caracteres negros.",
+     "Жовтий, світловідбивний, чорні символи."
     ],
     [
      "C + four digits + three letters.",
-     "C + cuatro cifras + tres letras."
+     "C + cuatro cifras + tres letras.",
+     "C + чотири цифри + три літери."
     ],
     [
      "One plate, at the rear; a light quadricycle may add one in front.",
-     "Una placa, detrás; el cuatriciclo ligero puede llevar otra delante."
+     "Una placa, detrás; el cuatriciclo ligero puede llevar otra delante.",
+     "Один знак, ззаду; легкий квадрицикл може мати й передній."
     ],
     [
      "The rider keeps it readable.",
-     "El conductor la mantiene legible."
+     "El conductor la mantiene legible.",
+     "Водій стежить, щоб його було видно."
     ]
    ],
    "trap": [
     "Thinking a moped carries a white plate like a car.",
-    "Creer que el ciclomotor lleva placa blanca como un turismo."
+    "Creer que el ciclomotor lleva placa blanca como un turismo.",
+    "Думати, що мопед має білий номерний знак, як легковик."
    ]
   },
   "itv": {
    "sec": 2,
    "en": "The ITV",
    "es": "La ITV",
+   "uk": "Техогляд (ITV)",
    "recap": [
     [
      "Two-wheel moped: first at 3 years, then every 2.",
-     "Ciclomotor de dos ruedas: primera a los 3 años, después cada 2."
+     "Ciclomotor de dos ruedas: primera a los 3 años, después cada 2.",
+     "Двоколісний мопед: уперше в 3 роки, далі кожні 2."
     ],
     [
      "Three-wheel moped and light quadricycle: first at 4, then every 2.",
-     "De tres ruedas y cuatriciclo ligero: primera a los 4, después cada 2."
+     "De tres ruedas y cuatriciclo ligero: primera a los 4, después cada 2.",
+     "Триколісний мопед і легкий квадрицикл: уперше в 4, далі кожні 2."
     ],
     [
      "V-19: visible without a windscreen; top right of the windscreen, inside.",
-     "V-19: visible si no hay parabrisas; arriba a la derecha del parabrisas, por dentro."
+     "V-19: visible si no hay parabrisas; arriba a la derecha del parabrisas, por dentro.",
+     "V-19: на видноті без лобового скла; у правому верхньому куті скла, зсередини."
     ],
     [
      "Unfavourable: ride only to the workshop; negative: tow truck.",
-     "Desfavorable: solo al taller; negativa: en grúa."
+     "Desfavorable: solo al taller; negativa: en grúa.",
+     "Несприятливий: лише до майстерні; негативний: евакуатор."
     ]
    ],
    "trap": [
     "Thinking mopeds never go to the ITV.",
-    "Creer que los ciclomotores no pasan la ITV."
+    "Creer que los ciclomotores no pasan la ITV.",
+    "Думати, що мопеди ніколи не проходять техогляд."
    ]
   },
   "insure": {
    "sec": 2,
    "en": "Compulsory insurance",
    "es": "Seguro obligatorio",
+   "uk": "Обов’язкове страхування",
    "recap": [
     [
      "The owner insures the moped, even when parked and unused.",
-     "El propietario asegura el ciclomotor, aunque esté aparcado y sin usar."
+     "El propietario asegura el ciclomotor, aunque esté aparcado y sin usar.",
+     "Власник страхує мопед, навіть якщо він стоїть і ним не їздять."
     ],
     [
      "It pays other people’s injuries, the passenger’s included.",
-     "Paga las lesiones de los demás, también las del pasajero."
+     "Paga las lesiones de los demás, también las del pasajero.",
+     "Воно оплачує травми інших людей, і пасажира теж."
     ],
     [
      "Never the guilty rider’s own injuries or moped.",
-     "Nunca las lesiones del conductor culpable ni su ciclomotor."
+     "Nunca las lesiones del conductor culpable ni su ciclomotor.",
+     "Ніколи не власні травми винного водія чи його мопед."
     ],
     [
      "Uninsured: immobilised and fined. Agents check the FIVA.",
-     "Sin seguro: inmovilización y multa. Los agentes consultan el FIVA."
+     "Sin seguro: inmovilización y multa. Los agentes consultan el FIVA.",
+     "Без страховки: знерухомлення й штраф. Поліцейські перевіряють FIVA."
     ]
    ],
    "trap": [
     "Thinking a passenger who is a relative is not covered.",
-    "Creer que un pasajero familiar no está cubierto."
+    "Creer que un pasajero familiar no está cubierto.",
+    "Думати, що пасажир-родич не застрахований."
    ]
   },
   "points": {
    "sec": 3,
    "en": "The points balance",
    "es": "El saldo de puntos",
+   "uk": "Баланс балів",
    "recap": [
     [
      "New licence: 8 points; 12 after 2 years without a sanction that takes points.",
-     "Permiso nuevo: 8 puntos; 12 tras 2 años sin sanción que reste puntos."
+     "Permiso nuevo: 8 puntos; 12 tras 2 años sin sanción que reste puntos.",
+     "Нове посвідчення: 8 балів; 12 через 2 роки без санкції зі зняттям балів."
     ],
     [
      "Bonus up to 15 with a clean record.",
-     "Bonificación hasta 15 sin sanciones."
+     "Bonificación hasta 15 sin sanciones.",
+     "Бонус до 15 за бездоганну їзду."
     ],
     [
      "One balance for all your licences; at most 8 points a day.",
-     "Un solo saldo para todos tus permisos; como máximo 8 puntos al día."
+     "Un solo saldo para todos tus permisos; como máximo 8 puntos al día.",
+     "Один баланс для всіх посвідчень; щонайбільше 8 балів за день."
     ],
     [
      "Partial course: up to 4 points, once every 2 years.",
-     "Curso parcial: hasta 4 puntos, una vez cada 2 años."
+     "Curso parcial: hasta 4 puntos, una vez cada 2 años.",
+     "Частковий курс: до 4 балів, раз на 2 роки."
     ]
    ],
    "trap": [
     "Thinking each licence has its own points.",
-    "Creer que cada permiso tiene sus propios puntos."
+    "Creer que cada permiso tiene sus propios puntos.",
+    "Думати, що кожне посвідчення має власні бали."
    ]
   },
   "offence": {
    "sec": 3,
    "en": "Offences on a moped",
    "es": "Infracciones en ciclomotor",
+   "uk": "Порушення на мопеді",
    "recap": [
     [
      "No helmet: 4 points and the moped can be immobilised.",
-     "Sin casco: 4 puntos y el ciclomotor puede inmovilizarse."
+     "Sin casco: 4 puntos y el ciclomotor puede inmovilizarse.",
+     "Без шолома: 4 бали, і мопед можуть знерухомити."
     ],
     [
      "Phone in hand: 6 points; inside the helmet or headphones: 3.",
-     "Móvil en la mano: 6 puntos; dentro del casco o auriculares: 3."
+     "Móvil en la mano: 6 puntos; dentro del casco o auriculares: 3.",
+     "Телефон у руці: 6 балів; у шоломі чи навушники: 3."
     ],
     [
      "Certified helmet intercoms are allowed.",
-     "Los intercomunicadores certificados integrados en el casco están permitidos."
+     "Los intercomunicadores certificados integrados en el casco están permitidos.",
+     "Сертифіковані переговорні пристрої в шоломі дозволені."
     ],
     [
      "Gloves out of town and closed shoes: 200 € since 1-10-2026.",
-     "Guantes en interurbanas y calzado cerrado: 200 € desde el 1-10-2026."
+     "Guantes en interurbanas y calzado cerrado: 200 € desde el 1-10-2026.",
+     "Рукавички за містом і закрите взуття: 200 € з 1-10-2026."
     ]
    ],
    "trap": [
     "Thinking a phone tucked in the helmet counts as hands-free.",
-    "Creer que el móvil metido en el casco cuenta como manos libres."
+    "Creer que el móvil metido en el casco cuenta como manos libres.",
+    "Думати, що телефон, засунутий у шолом, — це «вільні руки»."
    ]
   },
   "liable": {
    "sec": 4,
    "en": "Who is liable",
    "es": "Quién responde",
+   "uk": "Хто відповідає",
    "recap": [
     [
      "Passenger without a helmet or under age: the rider.",
-     "Pasajero sin casco o sin la edad mínima: el conductor."
+     "Pasajero sin casco o sin la edad mínima: el conductor.",
+     "Пасажир без шолома чи замолодий: водій."
     ],
     [
      "Rider under 18: parents or guardians jointly liable for the fine.",
-     "Conductor menor de 18: padres o tutores responden solidariamente de la multa."
+     "Conductor menor de 18: padres o tutores responden solidariamente de la multa.",
+     "Водій, молодший за 18: батьки чи опікуни солідарно відповідають за штраф."
     ],
     [
      "Papers, ITV and condition of the moped: the owner.",
-     "Documentación, ITV y estado del ciclomotor: el titular."
+     "Documentación, ITV y estado del ciclomotor: el titular.",
+     "Документи, техогляд і стан мопеда: власник."
     ],
     [
      "Owner without a licence: must name a habitual driver.",
-     "Titular sin permiso: debe designar un conductor habitual."
+     "Titular sin permiso: debe designar un conductor habitual.",
+     "Власник без посвідчення: мусить вказати постійного водія."
     ]
    ],
    "trap": [
     "Thinking minors cannot be fined.",
-    "Creer que a los menores no se les multa."
+    "Creer que a los menores no se les multa.",
+    "Думати, що неповнолітніх не можна оштрафувати."
    ]
   },
   "nolic": {
    "sec": 4,
    "en": "Riding without a licence",
    "es": "Conducir sin permiso",
+   "uk": "Керування без посвідчення",
    "recap": [
     [
      "Never had a licence: a crime (Penal Code, art. 384).",
-     "Sin haber tenido nunca permiso: delito (Código Penal, art. 384)."
+     "Sin haber tenido nunca permiso: delito (Código Penal, art. 384).",
+     "Ніколи не мали посвідчення: злочин (Кримінальний кодекс, ст. 384)."
     ],
     [
      "Same crime after losing all points or during a court ban.",
-     "El mismo delito tras perder todos los puntos o con privación judicial."
+     "El mismo delito tras perder todos los puntos o con privación judicial.",
+     "Той самий злочин після втрати всіх балів чи під час судової заборони."
     ],
     [
      "Penalty: prison 3–6 months, or fine 12–24 months, or community work 31–90 days.",
-     "Pena: prisión de 3 a 6 meses, o multa de 12 a 24 meses, o trabajos de 31 a 90 días."
+     "Pena: prisión de 3 a 6 meses, o multa de 12 a 24 meses, o trabajos de 31 a 90 días.",
+     "Покарання: позбавлення волі 3–6 місяців, або штраф 12–24 місяці, або громадські роботи 31–90 днів."
     ],
     [
      "A licence of another class: administrative offence, 4 points.",
-     "Permiso de otra clase: infracción administrativa, 4 puntos."
+     "Permiso de otra clase: infracción administrativa, 4 puntos.",
+     "Посвідчення іншої категорії: адміністративне порушення, 4 бали."
     ]
    ],
    "trap": [
     "Thinking riding a moped without a licence is only a fine.",
-    "Creer que conducir un ciclomotor sin permiso es solo una multa."
+    "Creer que conducir un ciclomotor sin permiso es solo una multa.",
+    "Думати, що їзда на мопеді без посвідчення — лише штраф."
    ]
   }
  }

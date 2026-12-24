@@ -58,7 +58,7 @@ CATEGORIES = [
                  6: T("Carrying people and goods", "Transporte de personas y mercancías", "Перевезення людей і вантажів"),
                  7: T("Lights", "Las luces", "Світлові прилади"),
                  8: T("Signs and signals", "Las señales", "Знаки та сигнали"),
-                 9: T("Documentation", "Documentación"),
+                 9: T("Documentation", "Documentación", "Документи"),
                  10: T("Accidents and their factors", "Los accidentes y sus factores"),
                  11: T("First aid", "Primeros auxilios"),
                  12: T("Riding techniques", "Técnicas de conducción"),
