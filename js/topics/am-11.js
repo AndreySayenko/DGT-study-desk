@@ -13,11 +13,13 @@ window.DGT_DATA = {
  },
  "langs": [
   "en",
-  "es"
+  "es",
+  "uk"
  ],
  "title": {
   "en": "Topic 11 · First aid",
-  "es": "Tema 11 · Primeros auxilios"
+  "es": "Tema 11 · Primeros auxilios",
+  "uk": "Тема 11 · Перша допомога"
  },
  "bank": [
   {
@@ -25,25 +27,30 @@ window.DGT_DATA = {
    "tag": "duty",
    "q": {
     "en": "Who must help at a traffic accident?",
-    "es": "¿Quién debe auxiliar en un accidente de tráfico?"
+    "es": "¿Quién debe auxiliar en un accidente de tráfico?",
+    "uk": "Хто мусить допомогти на місці ДТП?"
    },
    "o": [
     {
      "en": "Those involved, and anyone who knows about it even if not involved.",
-     "es": "Los implicados, y cualquiera que tenga conocimiento de él aunque no esté implicado."
+     "es": "Los implicados, y cualquiera que tenga conocimiento de él aunque no esté implicado.",
+     "uk": "Причетні, а також ті, хто знає про ДТП, навіть якщо не причетні."
     },
     {
      "en": "Only those involved.",
-     "es": "Solo los implicados."
+     "es": "Solo los implicados.",
+     "uk": "Лише причетні."
     },
     {
      "en": "Only doctors and agents.",
-     "es": "Solo los médicos y los agentes."
+     "es": "Solo los médicos y los agentes.",
+     "uk": "Лише лікарі й регулювальники."
     }
    ],
    "why": {
     "en": "Help, or call for help, and avoid further danger.",
-    "es": "Auxiliar o pedir auxilio, y evitar mayores peligros."
+    "es": "Auxiliar o pedir auxilio, y evitar mayores peligros.",
+    "uk": "Допоможіть чи викличте допомогу й уникайте нової небезпеки."
    }
   },
   {
@@ -51,25 +58,30 @@ window.DGT_DATA = {
    "tag": "duty",
    "q": {
     "en": "Not helping someone helpless and in serious danger, when you could do it without risk, is…",
-    "es": "No socorrer a una persona desamparada y en peligro grave, pudiendo hacerlo sin riesgo, es…"
+    "es": "No socorrer a una persona desamparada y en peligro grave, pudiendo hacerlo sin riesgo, es…",
+    "uk": "Не допомогти безпорадній людині в серйозній небезпеці, коли ви могли зробити це без ризику, — це…"
    },
    "o": [
     {
      "en": "A crime: failure to help.",
-     "es": "Un delito: omisión del deber de socorro."
+     "es": "Un delito: omisión del deber de socorro.",
+     "uk": "Злочин: ненадання допомоги."
     },
     {
      "en": "A minor offence.",
-     "es": "Una infracción leve."
+     "es": "Una infracción leve.",
+     "uk": "Незначне порушення."
     },
     {
      "en": "Allowed if you are in a hurry.",
-     "es": "Está permitido si tienes prisa."
+     "es": "Está permitido si tienes prisa.",
+     "uk": "Дозволено, якщо поспішаєте."
     }
    ],
    "why": {
     "en": "If you can’t help, you must urgently call for help.",
-    "es": "Si no puedes socorrer, debes pedir auxilio con urgencia."
+    "es": "Si no puedes socorrer, debes pedir auxilio con urgencia.",
+    "uk": "Якщо допомогти не можете, мусите терміново викликати допомогу."
    }
   },
   {
@@ -77,25 +89,30 @@ window.DGT_DATA = {
    "tag": "duty",
    "q": {
     "en": "You come across an accident. The agents are already there and are dealing with it. What do you do?",
-    "es": "Encuentras un accidente. Los agentes ya están allí y lo atienden. ¿Qué haces?"
+    "es": "Encuentras un accidente. Los agentes ya están allí y lo atienden. ¿Qué haces?",
+    "uk": "Ви натрапили на ДТП. Регулювальники вже на місці й усім займаються. Що ви робите?"
    },
    "o": [
     {
      "en": "Ride on carefully, unless they ask for help.",
-     "es": "Sigo la marcha con precaución, salvo que pidan ayuda."
+     "es": "Sigo la marcha con precaución, salvo que pidan ayuda.",
+     "uk": "Обережно їду далі, якщо вони не просять допомоги."
     },
     {
      "en": "Stop and help anyway.",
-     "es": "Me detengo y ayudo igualmente."
+     "es": "Me detengo y ayudo igualmente.",
+     "uk": "Однаково зупиняюся й допомагаю."
     },
     {
      "en": "Stop on the carriageway to look.",
-     "es": "Me detengo en la calzada a mirar."
+     "es": "Me detengo en la calzada a mirar.",
+     "uk": "Зупиняюся на проїзній частині, щоб подивитися."
     }
    ],
    "why": {
     "en": "Non-involved users need not stop when the authorities are already there.",
-    "es": "Los no implicados no tienen que detenerse si la autoridad ya está presente."
+    "es": "Los no implicados no tienen que detenerse si la autoridad ya está presente.",
+    "uk": "Непричетні учасники руху можуть не зупинятися, коли органи влади вже на місці."
    }
   },
   {
@@ -103,25 +120,30 @@ window.DGT_DATA = {
    "tag": "duty",
    "q": {
     "en": "In an accident with a dead or seriously injured person, what must you NOT do?",
-    "es": "En un accidente con un muerto o herido grave, ¿qué NO debes hacer?"
+    "es": "En un accidente con un muerto o herido grave, ¿qué NO debes hacer?",
+    "uk": "Чого НЕ можна робити на ДТП із загиблим чи тяжко травмованим?"
    },
    "o": [
     {
      "en": "Change the marks or evidence, unless it is needed for safety.",
-     "es": "Alterar las huellas o pruebas, salvo que sea necesario por seguridad."
+     "es": "Alterar las huellas o pruebas, salvo que sea necesario por seguridad.",
+     "uk": "Змінювати сліди чи докази, якщо цього не вимагає безпека."
     },
     {
      "en": "Call the agents.",
-     "es": "Avisar a los agentes."
+     "es": "Avisar a los agentes.",
+     "uk": "Викликати регулювальників."
     },
     {
      "en": "Stay at the scene.",
-     "es": "Permanecer en el lugar."
+     "es": "Permanecer en el lugar.",
+     "uk": "Залишатися на місці."
     }
    ],
    "why": {
     "en": "The evidence helps establish who was responsible.",
-    "es": "Las pruebas sirven para determinar la responsabilidad."
+    "es": "Las pruebas sirven para determinar la responsabilidad.",
+    "uk": "Докази допомагають встановити, хто відповідальний."
    }
   },
   {
@@ -129,25 +151,30 @@ window.DGT_DATA = {
    "tag": "duty",
    "q": {
     "en": "You are involved in an accident and another person involved asks for your details. What must you give?",
-    "es": "Estás implicado en un accidente y otro implicado te pide tus datos. ¿Qué debes darle?"
+    "es": "Estás implicado en un accidente y otro implicado te pide tus datos. ¿Qué debes darle?",
+    "uk": "Ви причетні до ДТП, і інший причетний просить ваші дані. Що ви мусите дати?"
    },
    "o": [
     {
      "en": "Your identity and your vehicle’s details.",
-     "es": "Tu identidad y los datos de tu vehículo."
+     "es": "Tu identidad y los datos de tu vehículo.",
+     "uk": "Свої особисті дані й дані свого ТЗ."
     },
     {
      "en": "Only your phone number.",
-     "es": "Solo tu teléfono."
+     "es": "Solo tu teléfono.",
+     "uk": "Лише номер телефону."
     },
     {
      "en": "Nothing: only the police may ask.",
-     "es": "Nada: solo puede pedirlos la policía."
+     "es": "Nada: solo puede pedirlos la policía.",
+     "uk": "Нічого: питати може лише поліція."
     }
    ],
    "why": {
     "en": "Name, ID number, number plate…",
-    "es": "Nombre, DNI, matrícula…"
+    "es": "Nombre, DNI, matrícula…",
+    "uk": "Ім’я, номер документа, номерний знак…"
    }
   },
   {
@@ -155,25 +182,30 @@ window.DGT_DATA = {
    "tag": "duty",
    "q": {
     "en": "A driver who caused an accident with a seriously injured person deliberately leaves the scene. That is…",
-    "es": "Un conductor que ha causado un accidente con un herido grave abandona voluntariamente el lugar. Eso es…"
+    "es": "Un conductor que ha causado un accidente con un herido grave abandona voluntariamente el lugar. Eso es…",
+    "uk": "Водій, який спричинив ДТП з тяжко травмованим, навмисно залишає місце події. Це…"
    },
    "o": [
     {
      "en": "A crime: leaving the scene of an accident.",
-     "es": "Un delito: abandono del lugar del accidente."
+     "es": "Un delito: abandono del lugar del accidente.",
+     "uk": "Злочин: залишення місця ДТП."
     },
     {
      "en": "No offence if they phone later.",
-     "es": "Nada, si llama más tarde."
+     "es": "Nada, si llama más tarde.",
+     "uk": "Не порушення, якщо він потім зателефонує."
     },
     {
      "en": "A minor offence.",
-     "es": "Una infracción leve."
+     "es": "Una infracción leve.",
+     "uk": "Незначне порушення."
     }
    ],
    "why": {
     "en": "Código Penal, art. 382 bis: prison and a driving ban.",
-    "es": "Código Penal, art. 382 bis: prisión y privación del permiso."
+    "es": "Código Penal, art. 382 bis: prisión y privación del permiso.",
+    "uk": "Кримінальний кодекс, ст. 382 bis: позбавлення волі й права керувати."
    }
   },
   {
@@ -181,25 +213,30 @@ window.DGT_DATA = {
    "tag": "duty",
    "q": {
     "en": "A minor collision with no injuries. What is the sensible thing to do?",
-    "es": "Un choque leve sin heridos. ¿Qué es lo sensato?"
+    "es": "Un choque leve sin heridos. ¿Qué es lo sensato?",
+    "uk": "Незначне зіткнення без травмованих. Що розумно зробити?"
    },
    "o": [
     {
      "en": "Agree, fill in the accident report form off the road and tell the insurers.",
-     "es": "Ponerse de acuerdo, rellenar la declaración amistosa fuera de la vía y avisar a las aseguradoras."
+     "es": "Ponerse de acuerdo, rellenar la declaración amistosa fuera de la vía y avisar a las aseguradoras.",
+     "uk": "Домовитися, заповнити бланк повідомлення про ДТП поза дорогою й повідомити страховиків."
     },
     {
      "en": "Argue on the carriageway until the police come.",
-     "es": "Discutir en la calzada hasta que llegue la policía."
+     "es": "Discutir en la calzada hasta que llegue la policía.",
+     "uk": "Сперечатися на проїзній частині, доки не приїде поліція."
     },
     {
      "en": "Leave without saying anything.",
-     "es": "Marcharse sin decir nada."
+     "es": "Marcharse sin decir nada.",
+     "uk": "Поїхати, нічого не сказавши."
     }
    ],
    "why": {
     "en": "By law you have 7 days to report it to your insurer.",
-    "es": "Por ley tienes 7 días para comunicarlo a tu aseguradora."
+    "es": "Por ley tienes 7 días para comunicarlo a tu aseguradora.",
+    "uk": "За законом ви маєте 7 днів, щоб повідомити свого страховика."
    }
   },
   {
@@ -207,25 +244,30 @@ window.DGT_DATA = {
    "tag": "protect",
    "q": {
     "en": "What is the right order at an accident?",
-    "es": "¿Cuál es el orden correcto ante un accidente?"
+    "es": "¿Cuál es el orden correcto ante un accidente?",
+    "uk": "Який правильний порядок дій на ДТП?"
    },
    "o": [
     {
      "en": "Protect, alert, help.",
-     "es": "Proteger, avisar, socorrer."
+     "es": "Proteger, avisar, socorrer.",
+     "uk": "Захистити, повідомити, допомогти."
     },
     {
      "en": "Alert, protect, help.",
-     "es": "Avisar, proteger, socorrer."
+     "es": "Avisar, proteger, socorrer.",
+     "uk": "Повідомити, захистити, допомогти."
     },
     {
      "en": "Help, alert, protect.",
-     "es": "Socorrer, avisar, proteger."
+     "es": "Socorrer, avisar, proteger.",
+     "uk": "Допомогти, повідомити, захистити."
     }
    ],
    "why": {
     "en": "The PAS rule.",
-    "es": "La regla PAS."
+    "es": "La regla PAS.",
+    "uk": "Правило PAS."
    }
   },
   {
@@ -233,29 +275,35 @@ window.DGT_DATA = {
    "tag": "protect",
    "q": {
     "en": "You want to stop and help. Where do you stop your moped?",
-    "es": "Quieres detenerte a ayudar. ¿Dónde detienes tu ciclomotor?"
+    "es": "Quieres detenerte a ayudar. ¿Dónde detienes tu ciclomotor?",
+    "uk": "Ви хочете зупинитися й допомогти. Де ви зупиняєте мопед?"
    },
    "o": [
     {
      "en": "1.",
-     "es": "En el 1."
+     "es": "En el 1.",
+     "uk": "1."
     },
     {
      "en": "2.",
-     "es": "En el 2."
+     "es": "En el 2.",
+     "uk": "2."
     },
     {
      "en": "3.",
-     "es": "En el 3."
+     "es": "En el 3.",
+     "uk": "3."
     }
    ],
    "why": {
     "en": "Off the carriageway, without blocking traffic.",
-    "es": "Fuera de la calzada, sin obstaculizar la circulación."
+    "es": "Fuera de la calzada, sin obstaculizar la circulación.",
+    "uk": "Поза проїзною частиною, не перекриваючи рух."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A crashed car in the lane; three places to stop your moped\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"30\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"30\" width=\"360\" height=\"120\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"32\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"0\" y=\"182\" width=\"360\" height=\"38\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"32\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"147\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"4\" rx=\"0\" fill=\"#d1d5db\"/><rect x=\"0\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"40\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"80\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"120\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"160\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"200\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"240\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"320\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"12\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"60\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"108\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"156\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"204\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"252\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"300\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"348\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><g transform=\"translate(200 118) rotate(62) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#b45309\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(300 166) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"266\" cy=\"166\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"170.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(118 120) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"84\" cy=\"120\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"84\" y=\"124.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(240 60) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"206\" cy=\"60\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"206\" y=\"64.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un turismo accidentado en el carril; tres lugares donde detener tu ciclomotor\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"30\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"30\" width=\"360\" height=\"120\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"32\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"0\" y=\"182\" width=\"360\" height=\"38\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"32\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"147\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"4\" rx=\"0\" fill=\"#d1d5db\"/><rect x=\"0\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"40\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"80\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"120\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"160\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"200\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"240\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"320\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"12\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"60\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"108\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"156\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"204\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"252\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"300\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"348\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><g transform=\"translate(200 118) rotate(62) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#b45309\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(300 166) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"266\" cy=\"166\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"170.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(118 120) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"84\" cy=\"120\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"84\" y=\"124.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(240 60) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"206\" cy=\"60\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"206\" y=\"64.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un turismo accidentado en el carril; tres lugares donde detener tu ciclomotor\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"30\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"30\" width=\"360\" height=\"120\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"32\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"0\" y=\"182\" width=\"360\" height=\"38\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"32\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"147\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"4\" rx=\"0\" fill=\"#d1d5db\"/><rect x=\"0\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"40\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"80\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"120\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"160\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"200\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"240\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"320\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"12\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"60\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"108\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"156\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"204\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"252\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"300\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"348\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><g transform=\"translate(200 118) rotate(62) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#b45309\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(300 166) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"266\" cy=\"166\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"170.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(118 120) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"84\" cy=\"120\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"84\" y=\"124.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(240 60) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"206\" cy=\"60\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"206\" y=\"64.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Розбитий автомобіль на смузі; три місця, де можна зупинити мопед\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"30\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"30\" width=\"360\" height=\"120\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"32\" rx=\"0\" fill=\"#9ca3af\"/><rect x=\"0\" y=\"182\" width=\"360\" height=\"38\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"32\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"147\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"4\" rx=\"0\" fill=\"#d1d5db\"/><rect x=\"0\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"40\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"80\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"120\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"160\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"200\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"240\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"320\" y=\"88.5\" width=\"22\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"12\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"60\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"108\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"156\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"204\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"252\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"300\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><rect x=\"348\" y=\"184\" width=\"3\" height=\"10\" rx=\"0\" fill=\"#6b7280\"/><g transform=\"translate(200 118) rotate(62) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#b45309\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(300 166) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"266\" cy=\"166\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"170.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><g transform=\"translate(118 120) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"84\" cy=\"120\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"84\" y=\"124.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><g transform=\"translate(240 60) rotate(90) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><circle cx=\"206\" cy=\"60\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"206\" y=\"64.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
    }
   },
   {
@@ -263,25 +311,30 @@ window.DGT_DATA = {
    "tag": "protect",
    "q": {
     "en": "You stop your moped to help at an accident. What do you do with its engine?",
-    "es": "Detienes tu ciclomotor para ayudar en un accidente. ¿Qué haces con el motor?"
+    "es": "Detienes tu ciclomotor para ayudar en un accidente. ¿Qué haces con el motor?",
+    "uk": "Ви зупинили мопед, щоб допомогти на ДТП. Що робите з двигуном?"
    },
    "o": [
     {
      "en": "Switch it off.",
-     "es": "Lo paro."
+     "es": "Lo paro.",
+     "uk": "Вимикаю його."
     },
     {
      "en": "Leave it running.",
-     "es": "Lo dejo en marcha."
+     "es": "Lo dejo en marcha.",
+     "uk": "Залишаю працювати."
     },
     {
      "en": "Rev it to warn others.",
-     "es": "Lo acelero para avisar a los demás."
+     "es": "Lo acelero para avisar a los demás.",
+     "uk": "Даю газу, щоб попередити інших."
     }
    ],
    "why": {
     "en": "Engines off at the scene, and no smoking.",
-    "es": "Motores parados en el lugar, y no fumar."
+    "es": "Motores parados en el lugar, y no fumar.",
+    "uk": "На місці ДТП двигуни вимкнено, і не куріть."
    }
   },
   {
@@ -289,25 +342,30 @@ window.DGT_DATA = {
    "tag": "protect",
    "q": {
     "en": "Is the V-16 warning light compulsory on a moped?",
-    "es": "¿Es obligatoria la luz V-16 en un ciclomotor?"
+    "es": "¿Es obligatoria la luz V-16 en un ciclomotor?",
+    "uk": "Чи обов’язковий аварійний маяк V-16 на мопеді?"
    },
    "o": [
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Yes.",
-     "es": "Sí."
+     "es": "Sí.",
+     "uk": "Так."
     },
     {
      "en": "Only at night.",
-     "es": "Solo de noche."
+     "es": "Solo de noche.",
+     "uk": "Лише вночі."
     }
    ],
    "why": {
     "en": "It is compulsory for cars, vans, buses and lorries.",
-    "es": "Es obligatoria en turismos, furgonetas, autobuses y camiones."
+    "es": "Es obligatoria en turismos, furgonetas, autobuses y camiones.",
+    "uk": "Він обов’язковий для легковиків, фургонів, автобусів і вантажівок."
    }
   },
   {
@@ -315,25 +373,30 @@ window.DGT_DATA = {
    "tag": "protect",
    "q": {
     "en": "You get off your moped at an accident on an interurban road. Must you wear a reflective vest?",
-    "es": "Te bajas del ciclomotor en un accidente en una vía interurbana. ¿Debes llevar chaleco reflectante?"
+    "es": "Te bajas del ciclomotor en un accidente en una vía interurbana. ¿Debes llevar chaleco reflectante?",
+    "uk": "Ви сходите з мопеда на ДТП на заміській дорозі. Чи мусите ви вдягти світловідбивний жилет?"
    },
    "o": [
     {
      "en": "Only if you ride for work; otherwise it is advisable.",
-     "es": "Solo si circulas por trabajo; si no, es recomendable."
+     "es": "Solo si circulas por trabajo; si no, es recomendable.",
+     "uk": "Лише якщо їздите по роботі; інакше це бажано."
     },
     {
      "en": "Yes, always.",
-     "es": "Sí, siempre."
+     "es": "Sí, siempre.",
+     "uk": "Так, завжди."
     },
     {
      "en": "Only in town.",
-     "es": "Solo en poblado."
+     "es": "Solo en poblado.",
+     "uk": "Лише в місті."
     }
    ],
    "why": {
     "en": "The duty is for motorcycles, cars and other vehicles — not for mopeds, except riders at work.",
-    "es": "La obligación es para motocicletas, turismos y otros vehículos; no para ciclomotores, salvo quien trabaja con él."
+    "es": "La obligación es para motocicletas, turismos y otros vehículos; no para ciclomotores, salvo quien trabaja con él.",
+    "uk": "Обов’язок стосується мотоциклів, легковиків та інших ТЗ — не мопедів, крім водіїв на роботі."
    }
   },
   {
@@ -341,29 +404,35 @@ window.DGT_DATA = {
    "tag": "protect",
    "q": {
     "en": "This moped is burning. How do you put the fire out?",
-    "es": "Este ciclomotor arde. ¿Cómo apagas el fuego?"
+    "es": "Este ciclomotor arde. ¿Cómo apagas el fuego?",
+    "uk": "Цей мопед горить. Як загасити вогонь?"
    },
    "o": [
     {
      "en": "Extinguisher at the base of the flames, or sand or blankets.",
-     "es": "Con el extintor en la base de las llamas, o con arena o mantas."
+     "es": "Con el extintor en la base de las llamas, o con arena o mantas.",
+     "uk": "Вогнегасником в основу полум’я або піском чи ковдрами."
     },
     {
      "en": "With water.",
-     "es": "Con agua."
+     "es": "Con agua.",
+     "uk": "Водою."
     },
     {
      "en": "Extinguisher at the top of the flames.",
-     "es": "Con el extintor en la parte alta de las llamas."
+     "es": "Con el extintor en la parte alta de las llamas.",
+     "uk": "Вогнегасником у верх полум’я."
     }
    ],
    "why": {
     "en": "Never water on a vehicle fire.",
-    "es": "Nunca agua en el fuego de un vehículo."
+    "es": "Nunca agua en el fuego de un vehículo.",
+    "uk": "Ніколи не лийте воду на ТЗ, що горить."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A moped on fire at the back\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(180 122) scale(1.25 1.25)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><circle cx=\"134\" cy=\"48\" r=\"14\" fill=\"#9ca3af\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"30\" r=\"18\" fill=\"#9ca3af\" opacity=\"0.55\"/><circle cx=\"170\" cy=\"14\" r=\"20\" fill=\"#9ca3af\" opacity=\"0.55\"/><path d=\"M120 116 C112 92 132 86 126 64 C146 80 150 96 144 112 C152 102 160 98 158 84 C176 100 176 118 164 130 Z\" fill=\"#f97316\"/><path d=\"M130 120 C126 104 138 100 136 88 C148 100 150 110 146 122 Z\" fill=\"#fde047\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor ardiendo por la parte trasera\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(180 122) scale(1.25 1.25)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><circle cx=\"134\" cy=\"48\" r=\"14\" fill=\"#9ca3af\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"30\" r=\"18\" fill=\"#9ca3af\" opacity=\"0.55\"/><circle cx=\"170\" cy=\"14\" r=\"20\" fill=\"#9ca3af\" opacity=\"0.55\"/><path d=\"M120 116 C112 92 132 86 126 64 C146 80 150 96 144 112 C152 102 160 98 158 84 C176 100 176 118 164 130 Z\" fill=\"#f97316\"/><path d=\"M130 120 C126 104 138 100 136 88 C148 100 150 110 146 122 Z\" fill=\"#fde047\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor ardiendo por la parte trasera\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(180 122) scale(1.25 1.25)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><circle cx=\"134\" cy=\"48\" r=\"14\" fill=\"#9ca3af\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"30\" r=\"18\" fill=\"#9ca3af\" opacity=\"0.55\"/><circle cx=\"170\" cy=\"14\" r=\"20\" fill=\"#9ca3af\" opacity=\"0.55\"/><path d=\"M120 116 C112 92 132 86 126 64 C146 80 150 96 144 112 C152 102 160 98 158 84 C176 100 176 118 164 130 Z\" fill=\"#f97316\"/><path d=\"M130 120 C126 104 138 100 136 88 C148 100 150 110 146 122 Z\" fill=\"#fde047\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Мопед горить ззаду\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(180 122) scale(1.25 1.25)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><circle cx=\"134\" cy=\"48\" r=\"14\" fill=\"#9ca3af\" opacity=\"0.55\"/><circle cx=\"150\" cy=\"30\" r=\"18\" fill=\"#9ca3af\" opacity=\"0.55\"/><circle cx=\"170\" cy=\"14\" r=\"20\" fill=\"#9ca3af\" opacity=\"0.55\"/><path d=\"M120 116 C112 92 132 86 126 64 C146 80 150 96 144 112 C152 102 160 98 158 84 C176 100 176 118 164 130 Z\" fill=\"#f97316\"/><path d=\"M130 120 C126 104 138 100 136 88 C148 100 150 110 146 122 Z\" fill=\"#fde047\"/></svg>"
    }
   },
   {
@@ -371,25 +440,30 @@ window.DGT_DATA = {
    "tag": "protect",
    "q": {
     "en": "A crashed vehicle is on fire with people inside. What comes first?",
-    "es": "Un vehículo accidentado arde con personas dentro. ¿Qué es lo primero?"
+    "es": "Un vehículo accidentado arde con personas dentro. ¿Qué es lo primero?",
+    "uk": "Розбитий ТЗ горить, усередині люди. Що найперше?"
    },
    "o": [
     {
      "en": "Getting the injured out.",
-     "es": "Sacar a los heridos."
+     "es": "Sacar a los heridos.",
+     "uk": "Витягти травмованих."
     },
     {
      "en": "Putting out the fire.",
-     "es": "Apagar el fuego."
+     "es": "Apagar el fuego.",
+     "uk": "Загасити вогонь."
     },
     {
      "en": "Taking photos for the insurer.",
-     "es": "Hacer fotos para el seguro."
+     "es": "Hacer fotos para el seguro.",
+     "uk": "Сфотографувати для страховика."
     }
    ],
    "why": {
     "en": "Then the extinguisher at the base of the flames.",
-    "es": "Después, el extintor en la base de las llamas."
+    "es": "Después, el extintor en la base de las llamas.",
+    "uk": "Потім вогнегасник в основу полум’я."
    }
   },
   {
@@ -397,25 +471,30 @@ window.DGT_DATA = {
    "tag": "protect",
    "q": {
     "en": "May you move an injured person?",
-    "es": "¿Puedes mover a un herido?"
+    "es": "¿Puedes mover a un herido?",
+    "uk": "Чи можна переміщувати травмованого?"
    },
    "o": [
     {
      "en": "Only if essential because of a danger, keeping head, neck and trunk in line.",
-     "es": "Solo si es imprescindible por un peligro, manteniendo alineados cabeza, cuello y tronco."
+     "es": "Solo si es imprescindible por un peligro, manteniendo alineados cabeza, cuello y tronco.",
+     "uk": "Лише якщо це необхідно через небезпеку, тримаючи голову, шию й тулуб на одній лінії."
     },
     {
      "en": "Yes, always, to make them comfortable.",
-     "es": "Sí, siempre, para que esté cómodo."
+     "es": "Sí, siempre, para que esté cómodo.",
+     "uk": "Так, завжди, щоб йому було зручніше."
     },
     {
      "en": "Never, not even if there is a fire.",
-     "es": "Nunca, ni siquiera si hay fuego."
+     "es": "Nunca, ni siquiera si hay fuego.",
+     "uk": "Ніколи, навіть якщо пожежа."
     }
    ],
    "why": {
     "en": "A bad move can injure the spine.",
-    "es": "Un mal movimiento puede lesionar la columna."
+    "es": "Un mal movimiento puede lesionar la columna.",
+    "uk": "Невдале переміщення може пошкодити хребет."
    }
   },
   {
@@ -423,29 +502,35 @@ window.DGT_DATA = {
    "tag": "alert",
    "q": {
     "en": "Your phone has no credit. Can you call this number?",
-    "es": "Tu móvil no tiene saldo. ¿Puedes llamar a este número?"
+    "es": "Tu móvil no tiene saldo. ¿Puedes llamar a este número?",
+    "uk": "На вашому телефоні немає коштів. Чи можна подзвонити за цим номером?"
    },
    "o": [
     {
      "en": "Yes: it is free and works without credit.",
-     "es": "Sí: es gratuito y funciona sin saldo."
+     "es": "Sí: es gratuito y funciona sin saldo.",
+     "uk": "Так: дзвінок безкоштовний і працює без коштів на рахунку."
     },
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Only from a landline.",
-     "es": "Solo desde un teléfono fijo."
+     "es": "Solo desde un teléfono fijo.",
+     "uk": "Лише зі стаціонарного телефону."
     }
    ],
    "why": {
     "en": "112 is the emergency number in the whole EU.",
-    "es": "El 112 es el número de emergencias de toda la UE."
+    "es": "El 112 es el número de emergencias de toda la UE.",
+    "uk": "112 — екстрений номер у всьому ЄС."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A phone dialling 112\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"128\" y=\"10\" width=\"104\" height=\"200\" rx=\"20\" fill=\"#1f2937\"/><rect x=\"136\" y=\"30\" width=\"88\" height=\"160\" rx=\"6\" fill=\"#ecfdf5\"/><rect x=\"165\" y=\"17\" width=\"30\" height=\"5\" rx=\"2\" fill=\"#4b5563\"/><text x=\"180\" y=\"92\" font-size=\"34\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">112</text><circle cx=\"156\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"204\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"156\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"204\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"162\" r=\"16\" fill=\"#16a34a\"/><path d=\"M172 156 q-3 10 7 17 l5 -4 -6 -6 q-2 1 -3 -1 l3 -6 -6 -4 z\" fill=\"#ffffff\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un móvil marcando el 112\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"128\" y=\"10\" width=\"104\" height=\"200\" rx=\"20\" fill=\"#1f2937\"/><rect x=\"136\" y=\"30\" width=\"88\" height=\"160\" rx=\"6\" fill=\"#ecfdf5\"/><rect x=\"165\" y=\"17\" width=\"30\" height=\"5\" rx=\"2\" fill=\"#4b5563\"/><text x=\"180\" y=\"92\" font-size=\"34\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">112</text><circle cx=\"156\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"204\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"156\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"204\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"162\" r=\"16\" fill=\"#16a34a\"/><path d=\"M172 156 q-3 10 7 17 l5 -4 -6 -6 q-2 1 -3 -1 l3 -6 -6 -4 z\" fill=\"#ffffff\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un móvil marcando el 112\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"128\" y=\"10\" width=\"104\" height=\"200\" rx=\"20\" fill=\"#1f2937\"/><rect x=\"136\" y=\"30\" width=\"88\" height=\"160\" rx=\"6\" fill=\"#ecfdf5\"/><rect x=\"165\" y=\"17\" width=\"30\" height=\"5\" rx=\"2\" fill=\"#4b5563\"/><text x=\"180\" y=\"92\" font-size=\"34\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">112</text><circle cx=\"156\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"204\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"156\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"204\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"162\" r=\"16\" fill=\"#16a34a\"/><path d=\"M172 156 q-3 10 7 17 l5 -4 -6 -6 q-2 1 -3 -1 l3 -6 -6 -4 z\" fill=\"#ffffff\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Телефон набирає 112\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"128\" y=\"10\" width=\"104\" height=\"200\" rx=\"20\" fill=\"#1f2937\"/><rect x=\"136\" y=\"30\" width=\"88\" height=\"160\" rx=\"6\" fill=\"#ecfdf5\"/><rect x=\"165\" y=\"17\" width=\"30\" height=\"5\" rx=\"2\" fill=\"#4b5563\"/><text x=\"180\" y=\"92\" font-size=\"34\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">112</text><circle cx=\"156\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"204\" cy=\"108\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"156\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"204\" cy=\"122\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"180\" cy=\"162\" r=\"16\" fill=\"#16a34a\"/><path d=\"M172 156 q-3 10 7 17 l5 -4 -6 -6 q-2 1 -3 -1 l3 -6 -6 -4 z\" fill=\"#ffffff\"/></svg>"
    }
   },
   {
@@ -453,25 +538,30 @@ window.DGT_DATA = {
    "tag": "alert",
    "q": {
     "en": "Does 112 work in other EU countries?",
-    "es": "¿Funciona el 112 en otros países de la UE?"
+    "es": "¿Funciona el 112 en otros países de la UE?",
+    "uk": "Чи працює 112 в інших країнах ЄС?"
    },
    "o": [
     {
      "en": "Yes, in the whole EU.",
-     "es": "Sí, en toda la UE."
+     "es": "Sí, en toda la UE.",
+     "uk": "Так, у всьому ЄС."
     },
     {
      "en": "No, only in Spain.",
-     "es": "No, solo en España."
+     "es": "No, solo en España.",
+     "uk": "Ні, лише в Іспанії."
     },
     {
      "en": "Only in Spain and Portugal.",
-     "es": "Solo en España y Portugal."
+     "es": "Solo en España y Portugal.",
+     "uk": "Лише в Іспанії й Португалії."
     }
    ],
    "why": {
     "en": "Same number, and they answer in your language.",
-    "es": "El mismo número, y te atienden en tu idioma."
+    "es": "El mismo número, y te atienden en tu idioma.",
+    "uk": "Той самий номер, і відповідають вашою мовою."
    }
   },
   {
@@ -479,25 +569,30 @@ window.DGT_DATA = {
    "tag": "alert",
    "q": {
     "en": "What should you tell 112?",
-    "es": "¿Qué debes decir al 112?"
+    "es": "¿Qué debes decir al 112?",
+    "uk": "Що слід сказати 112?"
    },
    "o": [
     {
      "en": "Where, how many are injured and how, what happened, and who you are.",
-     "es": "Dónde, cuántos heridos hay y cómo están, qué ha pasado y quién eres."
+     "es": "Dónde, cuántos heridos hay y cómo están, qué ha pasado y quién eres.",
+     "uk": "Де, скільки травмованих і в якому стані, що сталося і хто ви."
     },
     {
      "en": "Only your name.",
-     "es": "Solo tu nombre."
+     "es": "Solo tu nombre.",
+     "uk": "Лише своє ім’я."
     },
     {
      "en": "Only the number plates.",
-     "es": "Solo las matrículas."
+     "es": "Solo las matrículas.",
+     "uk": "Лише номерні знаки."
     }
    ],
    "why": {
     "en": "Also fire risk or dangerous goods.",
-    "es": "También el riesgo de incendio o si hay mercancías peligrosas."
+    "es": "También el riesgo de incendio o si hay mercancías peligrosas.",
+    "uk": "А також ризик пожежі чи небезпечні вантажі."
    }
   },
   {
@@ -505,25 +600,30 @@ window.DGT_DATA = {
    "tag": "alert",
    "q": {
     "en": "On an interurban road, which detail of the place helps the emergency services most?",
-    "es": "En una vía interurbana, ¿qué dato del lugar ayuda más a los servicios de emergencia?"
+    "es": "En una vía interurbana, ¿qué dato del lugar ayuda más a los servicios de emergencia?",
+    "uk": "Яка деталь про місце на заміській дорозі найбільше допомагає екстреним службам?"
    },
    "o": [
     {
      "en": "The road, the kilometre and the direction.",
-     "es": "La vía, el kilómetro y el sentido."
+     "es": "La vía, el kilómetro y el sentido.",
+     "uk": "Дорога, кілометр і напрямок."
     },
     {
      "en": "The colour of the vehicles.",
-     "es": "El color de los vehículos."
+     "es": "El color de los vehículos.",
+     "uk": "Колір ТЗ."
     },
     {
      "en": "The weather.",
-     "es": "El tiempo que hace."
+     "es": "El tiempo que hace.",
+     "uk": "Погода."
     }
    ],
    "why": {
     "en": "The exact place saves minutes.",
-    "es": "El lugar exacto ahorra minutos."
+    "es": "El lugar exacto ahorra minutos.",
+    "uk": "Точне місце заощаджує хвилини."
    }
   },
   {
@@ -531,25 +631,30 @@ window.DGT_DATA = {
    "tag": "alert",
    "q": {
     "en": "When may you leave an accident without alerting anyone or staying?",
-    "es": "¿Cuándo puedes marcharte de un accidente sin avisar ni quedarte?"
+    "es": "¿Cuándo puedes marcharte de un accidente sin avisar ni quedarte?",
+    "uk": "Коли можна поїхати з місця ДТП, нікого не повідомивши й не залишившись?"
    },
    "o": [
     {
      "en": "Only if the injuries are clearly minor, safety is restored and nobody asks you to stay.",
-     "es": "Solo si las heridas son claramente leves, la seguridad está restablecida y nadie te pide que te quedes."
+     "es": "Solo si las heridas son claramente leves, la seguridad está restablecida y nadie te pide que te quedes.",
+     "uk": "Лише якщо травми явно легкі, безпеку відновлено й ніхто не просить вас залишитися."
     },
     {
      "en": "Whenever nobody looks badly hurt.",
-     "es": "Siempre que nadie parezca herido grave."
+     "es": "Siempre que nadie parezca herido grave.",
+     "uk": "Щоразу, коли ніхто не виглядає тяжко травмованим."
     },
     {
      "en": "Whenever you are in a hurry.",
-     "es": "Siempre que tengas prisa."
+     "es": "Siempre que tengas prisa.",
+     "uk": "Щоразу, коли поспішаєте."
     }
    ],
    "why": {
     "en": "All three conditions at once.",
-    "es": "Las tres condiciones a la vez."
+    "es": "Las tres condiciones a la vez.",
+    "uk": "Усі три умови одночасно."
    }
   },
   {
@@ -557,25 +662,30 @@ window.DGT_DATA = {
    "tag": "alert",
    "q": {
     "en": "In which language will 112 answer you?",
-    "es": "¿En qué idioma te atenderán en el 112?"
+    "es": "¿En qué idioma te atenderán en el 112?",
+    "uk": "Якою мовою вам відповідатимуть на 112?"
    },
    "o": [
     {
      "en": "In the caller’s language.",
-     "es": "En el idioma de quien llama."
+     "es": "En el idioma de quien llama.",
+     "uk": "Мовою того, хто дзвонить."
     },
     {
      "en": "Only in Spanish.",
-     "es": "Solo en español."
+     "es": "Solo en español.",
+     "uk": "Лише іспанською."
     },
     {
      "en": "Only in English.",
-     "es": "Solo en inglés."
+     "es": "Solo en inglés.",
+     "uk": "Лише англійською."
     }
    ],
    "why": {
     "en": "Free, no credit needed, whole EU, your language.",
-    "es": "Gratuito, sin saldo, toda la UE, tu idioma."
+    "es": "Gratuito, sin saldo, toda la UE, tu idioma.",
+    "uk": "Безкоштовно, без коштів на рахунку, у всьому ЄС, вашою мовою."
    }
   },
   {
@@ -583,25 +693,30 @@ window.DGT_DATA = {
    "tag": "help",
    "q": {
     "en": "You don’t know first aid. What should you do?",
-    "es": "No sabes primeros auxilios. ¿Qué debes hacer?"
+    "es": "No sabes primeros auxilios. ¿Qué debes hacer?",
+    "uk": "Ви не знаєте першої допомоги. Що слід робити?"
    },
    "o": [
     {
      "en": "Don’t do what you don’t know; protect, alert and wait for the medical team.",
-     "es": "No hacer lo que no sepas; proteger, avisar y esperar a los sanitarios."
+     "es": "No hacer lo que no sepas; proteger, avisar y esperar a los sanitarios.",
+     "uk": "Не робити того, чого не вмієте; захистити, повідомити й чекати медиків."
     },
     {
      "en": "Try anyway, as best you can.",
-     "es": "Intentarlo igualmente, como puedas."
+     "es": "Intentarlo igualmente, como puedas.",
+     "uk": "Однаково пробувати, як умієте."
     },
     {
      "en": "Move the injured onto the shoulder at once.",
-     "es": "Llevar enseguida a los heridos al arcén."
+     "es": "Llevar enseguida a los heridos al arcén.",
+     "uk": "Одразу перенести травмованих на узбіччя."
     }
    ],
    "why": {
     "en": "The wrong help can make things worse.",
-    "es": "Una ayuda mal hecha puede empeorar las cosas."
+    "es": "Una ayuda mal hecha puede empeorar las cosas.",
+    "uk": "Неправильна допомога може зашкодити."
    }
   },
   {
@@ -609,25 +724,30 @@ window.DGT_DATA = {
    "tag": "help",
    "q": {
     "en": "An injured person is thirsty and asks for water. What do you do?",
-    "es": "Un herido tiene sed y pide agua. ¿Qué haces?"
+    "es": "Un herido tiene sed y pide agua. ¿Qué haces?",
+    "uk": "Травмованого мучить спрага, і він просить води. Що ви робите?"
    },
    "o": [
     {
      "en": "Give nothing to eat or drink.",
-     "es": "No le doy nada de comer ni de beber."
+     "es": "No le doy nada de comer ni de beber.",
+     "uk": "Не даю ні їсти, ні пити."
     },
     {
      "en": "Give small sips.",
-     "es": "Le doy pequeños sorbos."
+     "es": "Le doy pequeños sorbos.",
+     "uk": "Даю маленькими ковтками."
     },
     {
      "en": "Give water if they are conscious.",
-     "es": "Le doy agua si está consciente."
+     "es": "Le doy agua si está consciente.",
+     "uk": "Даю воду, якщо він при тямі."
     }
    ],
    "why": {
     "en": "Never food, drink or medicines.",
-    "es": "Nunca comida, bebida ni medicamentos."
+    "es": "Nunca comida, bebida ni medicamentos.",
+    "uk": "Ніколи не давайте їжі, пиття чи ліків."
    }
   },
   {
@@ -635,25 +755,30 @@ window.DGT_DATA = {
    "tag": "help",
    "q": {
     "en": "Should you cover an injured person on a summer day?",
-    "es": "¿Debes tapar a un herido en un día de verano?"
+    "es": "¿Debes tapar a un herido en un día de verano?",
+    "uk": "Чи слід укривати травмованого влітку?"
    },
    "o": [
     {
      "en": "Yes, so they don’t lose body heat.",
-     "es": "Sí, para que no pierda calor corporal."
+     "es": "Sí, para que no pierda calor corporal.",
+     "uk": "Так, щоб він не втрачав тепло тіла."
     },
     {
      "en": "No, it’s summer.",
-     "es": "No, es verano."
+     "es": "No, es verano.",
+     "uk": "Ні, бо літо."
     },
     {
      "en": "Only if they ask.",
-     "es": "Solo si lo pide."
+     "es": "Solo si lo pide.",
+     "uk": "Лише якщо він просить."
     }
    ],
    "why": {
     "en": "Even in summer.",
-    "es": "Incluso en verano."
+    "es": "Incluso en verano.",
+    "uk": "Навіть улітку."
    }
   },
   {
@@ -661,25 +786,30 @@ window.DGT_DATA = {
    "tag": "help",
    "q": {
     "en": "What is the “golden hour”?",
-    "es": "¿Qué es la «hora de oro»?"
+    "es": "¿Qué es la «hora de oro»?",
+    "uk": "Що таке «золота година»?"
    },
    "o": [
     {
      "en": "The first hour after the accident, when most deaths happen.",
-     "es": "La primera hora tras el accidente, cuando se producen más muertes."
+     "es": "La primera hora tras el accidente, cuando se producen más muertes.",
+     "uk": "Перша година після ДТП, коли стається більшість смертей."
     },
     {
      "en": "The hour with most traffic.",
-     "es": "La hora con más tráfico."
+     "es": "La hora con más tráfico.",
+     "uk": "Година, коли найбільше транспорту."
     },
     {
      "en": "The time limit to call the insurer.",
-     "es": "El plazo para avisar a la aseguradora."
+     "es": "El plazo para avisar a la aseguradora.",
+     "uk": "Строк, щоб подзвонити страховику."
     }
    ],
    "why": {
     "en": "What is done in that hour is crucial.",
-    "es": "Lo que se haga en esa hora es crucial."
+    "es": "Lo que se haga en esa hora es crucial.",
+    "uk": "Те, що зроблено за цю годину, вирішальне."
    }
   },
   {
@@ -687,25 +817,30 @@ window.DGT_DATA = {
    "tag": "help",
    "q": {
     "en": "Which injured people do you help first?",
-    "es": "¿A qué heridos atiendes primero?"
+    "es": "¿A qué heridos atiendes primero?",
+    "uk": "Яким травмованим ви допомагаєте першими?"
    },
    "o": [
     {
      "en": "The unconscious and those with breathing problems.",
-     "es": "A los inconscientes y a quienes tienen problemas para respirar."
+     "es": "A los inconscientes y a quienes tienen problemas para respirar.",
+     "uk": "Тим, хто без тями, і тим, хто має проблеми з диханням."
     },
     {
      "en": "Whoever shouts loudest.",
-     "es": "A quien más grita."
+     "es": "A quien más grita.",
+     "uk": "Тому, хто кричить найгучніше."
     },
     {
      "en": "The nearest one.",
-     "es": "Al más cercano."
+     "es": "Al más cercano.",
+     "uk": "Найближчому."
     }
    ],
    "why": {
     "en": "Seriousness decides the order.",
-    "es": "El orden lo marca la gravedad."
+    "es": "El orden lo marca la gravedad.",
+    "uk": "Порядок визначає тяжкість."
    }
   },
   {
@@ -713,25 +848,30 @@ window.DGT_DATA = {
    "tag": "help",
    "q": {
     "en": "An injured person has clothing pressing on the neck. What do you do?",
-    "es": "Un herido lleva ropa que le oprime el cuello. ¿Qué haces?"
+    "es": "Un herido lleva ropa que le oprime el cuello. ¿Qué haces?",
+    "uk": "На травмованому одяг тисне на шию. Що ви робите?"
    },
    "o": [
     {
      "en": "Loosen it.",
-     "es": "La aflojo."
+     "es": "La aflojo.",
+     "uk": "Послаблюю його."
     },
     {
      "en": "Leave it as it is.",
-     "es": "La dejo como está."
+     "es": "La dejo como está.",
+     "uk": "Залишаю як є."
     },
     {
      "en": "Tighten it to support the neck.",
-     "es": "La aprieto para sujetar el cuello."
+     "es": "La aprieto para sujetar el cuello.",
+     "uk": "Затягую, щоб підтримати шию."
     }
    ],
    "why": {
     "en": "It helps the airway.",
-    "es": "Facilita la respiración."
+    "es": "Facilita la respiración.",
+    "uk": "Це допомагає дихальним шляхам."
    }
   },
   {
@@ -739,25 +879,30 @@ window.DGT_DATA = {
    "tag": "help",
    "q": {
     "en": "May you put cream on an injured person’s wound or burn?",
-    "es": "¿Puedes poner pomada en una herida o quemadura de un herido?"
+    "es": "¿Puedes poner pomada en una herida o quemadura de un herido?",
+    "uk": "Чи можна мазати рану чи опік травмованого кремом?"
    },
    "o": [
     {
      "en": "No.",
-     "es": "No."
+     "es": "No.",
+     "uk": "Ні."
     },
     {
      "en": "Yes, always.",
-     "es": "Sí, siempre."
+     "es": "Sí, siempre.",
+     "uk": "Так, завжди."
     },
     {
      "en": "Only on burns.",
-     "es": "Solo en quemaduras."
+     "es": "Solo en quemaduras.",
+     "uk": "Лише опіки."
     }
    ],
    "why": {
     "en": "Don’t touch wounds or burns or put creams on them.",
-    "es": "No tocar heridas ni quemaduras ni ponerles pomadas."
+    "es": "No tocar heridas ni quemaduras ni ponerles pomadas.",
+    "uk": "Не торкайтеся ран чи опіків і не наносьте на них кремів."
    }
   },
   {
@@ -765,25 +910,30 @@ window.DGT_DATA = {
    "tag": "assess",
    "q": {
     "en": "There are several injured people. What do you do first?",
-    "es": "Hay varios heridos. ¿Qué haces primero?"
+    "es": "Hay varios heridos. ¿Qué haces primero?",
+    "uk": "Є кілька травмованих. Що ви робите спершу?"
    },
    "o": [
     {
      "en": "Assess them all, 10–15 seconds each.",
-     "es": "Valorarlos a todos, 10–15 segundos cada uno."
+     "es": "Valorarlos a todos, 10–15 segundos cada uno.",
+     "uk": "Оцінюю всіх, по 10–15 секунд на кожного."
     },
     {
      "en": "Fully treat the first one you find.",
-     "es": "Atender por completo al primero que encuentres."
+     "es": "Atender por completo al primero que encuentres.",
+     "uk": "Повністю допомагаю першому, кого знайшов."
     },
     {
      "en": "Wait for the ambulance without looking at anyone.",
-     "es": "Esperar a la ambulancia sin mirar a nadie."
+     "es": "Esperar a la ambulancia sin mirar a nadie.",
+     "uk": "Чекаю швидку, ні на кого не дивлячись."
     }
    ],
    "why": {
     "en": "Then help in order of seriousness.",
-    "es": "Después, socorrer por orden de gravedad."
+    "es": "Después, socorrer por orden de gravedad.",
+    "uk": "Потім допомагайте в порядку тяжкості."
    }
   },
   {
@@ -791,25 +941,30 @@ window.DGT_DATA = {
    "tag": "assess",
    "q": {
     "en": "How do you know whether an injured person is conscious?",
-    "es": "¿Cómo sabes si un herido está consciente?"
+    "es": "¿Cómo sabes si un herido está consciente?",
+    "uk": "Як дізнатися, чи травмований при тямі?"
    },
    "o": [
     {
      "en": "They answer simple questions asked loudly, or react to pain.",
-     "es": "Contesta a preguntas sencillas en voz alta o reacciona al dolor."
+     "es": "Contesta a preguntas sencillas en voz alta o reacciona al dolor.",
+     "uk": "Він відповідає на прості гучні запитання чи реагує на біль."
     },
     {
      "en": "Their eyes are open.",
-     "es": "Tiene los ojos abiertos."
+     "es": "Tiene los ojos abiertos.",
+     "uk": "У нього розплющені очі."
     },
     {
      "en": "They are breathing.",
-     "es": "Respira."
+     "es": "Respira.",
+     "uk": "Він дихає."
     }
    ],
    "why": {
     "en": "A pinch on the back of the hand tests the reaction to pain.",
-    "es": "Un pellizco en el dorso de la mano comprueba la reacción al dolor."
+    "es": "Un pellizco en el dorso de la mano comprueba la reacción al dolor.",
+    "uk": "Щипок за тильний бік долоні перевіряє реакцію на біль."
    }
   },
   {
@@ -817,25 +972,30 @@ window.DGT_DATA = {
    "tag": "assess",
    "q": {
     "en": "In first aid, what does the ABC rule stand for?",
-    "es": "En primeros auxilios, ¿qué es la regla ABC?"
+    "es": "En primeros auxilios, ¿qué es la regla ABC?",
+    "uk": "Що означає правило ABC у першій допомозі?"
    },
    "o": [
     {
      "en": "Airway, breathing, circulation.",
-     "es": "Vía aérea, respiración (boca), circulación."
+     "es": "Vía aérea, respiración (boca), circulación.",
+     "uk": "Дихальні шляхи, дихання, кровообіг."
     },
     {
      "en": "Alert, bandage, call.",
-     "es": "Avisar, vendar, llamar."
+     "es": "Avisar, vendar, llamar.",
+     "uk": "Повідомити, перев’язати, подзвонити."
     },
     {
      "en": "Ambulance, blanket, coffee.",
-     "es": "Ambulancia, manta, café."
+     "es": "Ambulancia, manta, café.",
+     "uk": "Швидка, ковдра, кава."
     }
    ],
    "why": {
     "en": "Applied to an unconscious person.",
-    "es": "Se aplica a un herido inconsciente."
+    "es": "Se aplica a un herido inconsciente.",
+    "uk": "Його застосовують до людини без тями."
    }
   },
   {
@@ -843,29 +1003,35 @@ window.DGT_DATA = {
    "tag": "assess",
    "q": {
     "en": "What is this manoeuvre for?",
-    "es": "¿Para qué sirve esta maniobra?"
+    "es": "¿Para qué sirve esta maniobra?",
+    "uk": "Для чого цей прийом?"
    },
    "o": [
     {
      "en": "To open the airway.",
-     "es": "Para abrir la vía aérea."
+     "es": "Para abrir la vía aérea.",
+     "uk": "Щоб відкрити дихальні шляхи."
     },
     {
      "en": "To check the pulse.",
-     "es": "Para comprobar el pulso."
+     "es": "Para comprobar el pulso.",
+     "uk": "Щоб перевірити пульс."
     },
     {
      "en": "To stop a nosebleed.",
-     "es": "Para detener una hemorragia nasal."
+     "es": "Para detener una hemorragia nasal.",
+     "uk": "Щоб зупинити кровотечу з носа."
     }
    ],
    "why": {
     "en": "The head-tilt, chin-lift moves the tongue forward.",
-    "es": "La maniobra frente-mentón separa la lengua y abre la vía aérea."
+    "es": "La maniobra frente-mentón separa la lengua y abre la vía aérea.",
+    "uk": "Закинути голову й підняти підборіддя: язик зміщується вперед."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"One hand on the forehead, fingers under the chin of an unconscious person\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"0\" y1=\"204\" x2=\"360\" y2=\"204\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(-40 -10)\"><rect x=\"214\" y=\"164\" width=\"178\" height=\"50\" rx=\"16\" fill=\"#64748b\"/><rect x=\"186\" y=\"170\" width=\"40\" height=\"30\" rx=\"8\" fill=\"#d9b38c\"/><path d=\"M150 210 C 112 210 98 174 108 148 C 114 134 124 128 134 126 L 142 122 L 150 108 L 158 120 L 166 122 L 170 126 L 184 128 C 196 132 202 144 204 158 L 212 174 L 204 206 Z\" fill=\"#d9b38c\"/><path d=\"M150 210 C 112 210 98 174 108 148 C 112 140 116 136 120 134 C 112 164 124 192 150 202 Z\" fill=\"#6b4f3a\"/><ellipse cx=\"164\" cy=\"164\" rx=\"7\" ry=\"10\" fill=\"#c79a6e\"/><circle cx=\"144\" cy=\"134\" r=\"3\" fill=\"#0f172a\"/><g transform=\"rotate(-28 129 119)\"><rect x=\"104\" y=\"110\" width=\"50\" height=\"18\" rx=\"8\" fill=\"#c79a6e\"/></g><line x1=\"104\" y1=\"102\" x2=\"88.7\" y2=\"115.9\" stroke=\"#12355b\" stroke-width=\"2.5\"/><polygon points=\"82.0,122.0 85.3,112.3 92.0,119.6\" fill=\"#12355b\"/><line x1=\"192\" y1=\"144\" x2=\"214\" y2=\"118\" stroke=\"#c79a6e\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"226\" y1=\"140\" x2=\"217.0\" y2=\"114.5\" stroke=\"#12355b\" stroke-width=\"2.5\"/><polygon points=\"214.0,106.0 221.7,112.8 212.3,116.1\" fill=\"#12355b\"/></g></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una mano en la frente y los dedos bajo el mentón de una persona inconsciente\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"0\" y1=\"204\" x2=\"360\" y2=\"204\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(-40 -10)\"><rect x=\"214\" y=\"164\" width=\"178\" height=\"50\" rx=\"16\" fill=\"#64748b\"/><rect x=\"186\" y=\"170\" width=\"40\" height=\"30\" rx=\"8\" fill=\"#d9b38c\"/><path d=\"M150 210 C 112 210 98 174 108 148 C 114 134 124 128 134 126 L 142 122 L 150 108 L 158 120 L 166 122 L 170 126 L 184 128 C 196 132 202 144 204 158 L 212 174 L 204 206 Z\" fill=\"#d9b38c\"/><path d=\"M150 210 C 112 210 98 174 108 148 C 112 140 116 136 120 134 C 112 164 124 192 150 202 Z\" fill=\"#6b4f3a\"/><ellipse cx=\"164\" cy=\"164\" rx=\"7\" ry=\"10\" fill=\"#c79a6e\"/><circle cx=\"144\" cy=\"134\" r=\"3\" fill=\"#0f172a\"/><g transform=\"rotate(-28 129 119)\"><rect x=\"104\" y=\"110\" width=\"50\" height=\"18\" rx=\"8\" fill=\"#c79a6e\"/></g><line x1=\"104\" y1=\"102\" x2=\"88.7\" y2=\"115.9\" stroke=\"#12355b\" stroke-width=\"2.5\"/><polygon points=\"82.0,122.0 85.3,112.3 92.0,119.6\" fill=\"#12355b\"/><line x1=\"192\" y1=\"144\" x2=\"214\" y2=\"118\" stroke=\"#c79a6e\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"226\" y1=\"140\" x2=\"217.0\" y2=\"114.5\" stroke=\"#12355b\" stroke-width=\"2.5\"/><polygon points=\"214.0,106.0 221.7,112.8 212.3,116.1\" fill=\"#12355b\"/></g></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una mano en la frente y los dedos bajo el mentón de una persona inconsciente\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"0\" y1=\"204\" x2=\"360\" y2=\"204\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(-40 -10)\"><rect x=\"214\" y=\"164\" width=\"178\" height=\"50\" rx=\"16\" fill=\"#64748b\"/><rect x=\"186\" y=\"170\" width=\"40\" height=\"30\" rx=\"8\" fill=\"#d9b38c\"/><path d=\"M150 210 C 112 210 98 174 108 148 C 114 134 124 128 134 126 L 142 122 L 150 108 L 158 120 L 166 122 L 170 126 L 184 128 C 196 132 202 144 204 158 L 212 174 L 204 206 Z\" fill=\"#d9b38c\"/><path d=\"M150 210 C 112 210 98 174 108 148 C 112 140 116 136 120 134 C 112 164 124 192 150 202 Z\" fill=\"#6b4f3a\"/><ellipse cx=\"164\" cy=\"164\" rx=\"7\" ry=\"10\" fill=\"#c79a6e\"/><circle cx=\"144\" cy=\"134\" r=\"3\" fill=\"#0f172a\"/><g transform=\"rotate(-28 129 119)\"><rect x=\"104\" y=\"110\" width=\"50\" height=\"18\" rx=\"8\" fill=\"#c79a6e\"/></g><line x1=\"104\" y1=\"102\" x2=\"88.7\" y2=\"115.9\" stroke=\"#12355b\" stroke-width=\"2.5\"/><polygon points=\"82.0,122.0 85.3,112.3 92.0,119.6\" fill=\"#12355b\"/><line x1=\"192\" y1=\"144\" x2=\"214\" y2=\"118\" stroke=\"#c79a6e\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"226\" y1=\"140\" x2=\"217.0\" y2=\"114.5\" stroke=\"#12355b\" stroke-width=\"2.5\"/><polygon points=\"214.0,106.0 221.7,112.8 212.3,116.1\" fill=\"#12355b\"/></g></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Одна рука на лобі, пальці під підборіддям людини без тями\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"0\" y1=\"204\" x2=\"360\" y2=\"204\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><g transform=\"translate(-40 -10)\"><rect x=\"214\" y=\"164\" width=\"178\" height=\"50\" rx=\"16\" fill=\"#64748b\"/><rect x=\"186\" y=\"170\" width=\"40\" height=\"30\" rx=\"8\" fill=\"#d9b38c\"/><path d=\"M150 210 C 112 210 98 174 108 148 C 114 134 124 128 134 126 L 142 122 L 150 108 L 158 120 L 166 122 L 170 126 L 184 128 C 196 132 202 144 204 158 L 212 174 L 204 206 Z\" fill=\"#d9b38c\"/><path d=\"M150 210 C 112 210 98 174 108 148 C 112 140 116 136 120 134 C 112 164 124 192 150 202 Z\" fill=\"#6b4f3a\"/><ellipse cx=\"164\" cy=\"164\" rx=\"7\" ry=\"10\" fill=\"#c79a6e\"/><circle cx=\"144\" cy=\"134\" r=\"3\" fill=\"#0f172a\"/><g transform=\"rotate(-28 129 119)\"><rect x=\"104\" y=\"110\" width=\"50\" height=\"18\" rx=\"8\" fill=\"#c79a6e\"/></g><line x1=\"104\" y1=\"102\" x2=\"88.7\" y2=\"115.9\" stroke=\"#12355b\" stroke-width=\"2.5\"/><polygon points=\"82.0,122.0 85.3,112.3 92.0,119.6\" fill=\"#12355b\"/><line x1=\"192\" y1=\"144\" x2=\"214\" y2=\"118\" stroke=\"#c79a6e\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"226\" y1=\"140\" x2=\"217.0\" y2=\"114.5\" stroke=\"#12355b\" stroke-width=\"2.5\"/><polygon points=\"214.0,106.0 221.7,112.8 212.3,116.1\" fill=\"#12355b\"/></g></svg>"
    }
   },
   {
@@ -873,25 +1039,30 @@ window.DGT_DATA = {
    "tag": "assess",
    "q": {
     "en": "How do you check whether an unconscious person is breathing?",
-    "es": "¿Cómo compruebas si un herido inconsciente respira?"
+    "es": "¿Cómo compruebas si un herido inconsciente respira?",
+    "uk": "Як перевірити, чи дихає людина без тями?"
    },
    "o": [
     {
      "en": "See the chest move, feel the air, hear it.",
-     "es": "Ver si se mueve el pecho, sentir el aire, oírlo."
+     "es": "Ver si se mueve el pecho, sentir el aire, oírlo.",
+     "uk": "Побачити, як рухається грудна клітка, відчути повітря, почути його."
     },
     {
      "en": "Squeeze their hand.",
-     "es": "Apretarle la mano."
+     "es": "Apretarle la mano.",
+     "uk": "Стиснути їй руку."
     },
     {
      "en": "Shake them hard.",
-     "es": "Zarandearlo con fuerza."
+     "es": "Zarandearlo con fuerza.",
+     "uk": "Сильно її потрусити."
     }
    ],
    "why": {
     "en": "See, feel, hear.",
-    "es": "Ver, sentir, oír."
+    "es": "Ver, sentir, oír.",
+    "uk": "Бачити, відчути, почути."
    }
   },
   {
@@ -899,25 +1070,30 @@ window.DGT_DATA = {
    "tag": "assess",
    "q": {
     "en": "An unconscious person breathes noisily, as if snoring. What does it suggest?",
-    "es": "Un herido inconsciente respira con ruido, como roncando. ¿Qué indica?"
+    "es": "Un herido inconsciente respira con ruido, como roncando. ¿Qué indica?",
+    "uk": "Людина без тями дихає гучно, ніби хропе. Про що це свідчить?"
    },
    "o": [
     {
      "en": "The airway is partly blocked.",
-     "es": "La vía aérea está parcialmente obstruida."
+     "es": "La vía aérea está parcialmente obstruida.",
+     "uk": "Дихальні шляхи частково перекриті."
     },
     {
      "en": "Normal sleep.",
-     "es": "Un sueño normal."
+     "es": "Un sueño normal.",
+     "uk": "Звичайний сон."
     },
     {
      "en": "A broken leg.",
-     "es": "Una pierna rota."
+     "es": "Una pierna rota.",
+     "uk": "Зламана нога."
     }
    ],
    "why": {
     "en": "Irregular, gasping breathing suggests possible serious brain damage.",
-    "es": "La respiración irregular o entrecortada indica posible daño cerebral grave."
+    "es": "La respiración irregular o entrecortada indica posible daño cerebral grave.",
+    "uk": "Нерегулярне, уривчасте дихання свідчить про можливе тяжке ураження мозку."
    }
   },
   {
@@ -925,25 +1101,30 @@ window.DGT_DATA = {
    "tag": "assess",
    "q": {
     "en": "An injured person is not breathing and has no pulse. What is it?",
-    "es": "Un herido no respira y no tiene pulso. ¿Qué le ocurre?"
+    "es": "Un herido no respira y no tiene pulso. ¿Qué le ocurre?",
+    "uk": "Травмований не дихає й не має пульсу. Що це?"
    },
    "o": [
     {
      "en": "Cardio-respiratory arrest: start CPR.",
-     "es": "Una parada cardiorrespiratoria: iniciar la RCP."
+     "es": "Una parada cardiorrespiratoria: iniciar la RCP.",
+     "uk": "Зупинка серця й дихання: починайте СЛР."
     },
     {
      "en": "They are asleep.",
-     "es": "Está dormido."
+     "es": "Está dormido.",
+     "uk": "Він спить."
     },
     {
      "en": "Mild shock: raise the legs.",
-     "es": "Un shock leve: elevar las piernas."
+     "es": "Un shock leve: elevar las piernas.",
+     "uk": "Легкий шок: підніміть ноги."
     }
    ],
    "why": {
     "en": "C in the ABC rule: circulation.",
-    "es": "La C de la regla ABC: circulación."
+    "es": "La C de la regla ABC: circulación.",
+    "uk": "C у правилі ABC — кровообіг."
    }
   },
   {
@@ -951,29 +1132,35 @@ window.DGT_DATA = {
    "tag": "helmet",
    "q": {
     "en": "This rider is conscious. Do you take off the helmet?",
-    "es": "Este motorista está consciente. ¿Le quitas el casco?"
+    "es": "Este motorista está consciente. ¿Le quitas el casco?",
+    "uk": "Цей водій при тямі. Ви знімаєте з нього шолом?"
    },
    "o": [
     {
      "en": "No: I leave it on.",
-     "es": "No: se lo dejo puesto."
+     "es": "No: se lo dejo puesto.",
+     "uk": "Ні: залишаю його."
     },
     {
      "en": "Yes, so they breathe better.",
-     "es": "Sí, para que respire mejor."
+     "es": "Sí, para que respire mejor.",
+     "uk": "Так, щоб йому легше дихалося."
     },
     {
      "en": "Yes, to look for head wounds.",
-     "es": "Sí, para buscar heridas en la cabeza."
+     "es": "Sí, para buscar heridas en la cabeza.",
+     "uk": "Так, щоб пошукати рани на голові."
     }
    ],
    "why": {
     "en": "There may be a neck or spine injury.",
-    "es": "Puede haber una lesión en el cuello o la columna."
+    "es": "Puede haber una lesión en el cuello o la columna.",
+    "uk": "Можлива травма шиї чи хребта."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A rider lying on the road, helmet on; the moped further on\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"46\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"92\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"138\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"184\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"230\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"276\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"322\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M250 70 L320 46\" stroke=\"#9ca3af\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><g transform=\"translate(300 52) rotate(115) scale(0.5)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"160\" y1=\"132\" x2=\"196\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"156\" x2=\"196\" y2=\"182\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"128\" width=\"66\" height=\"32\" rx=\"12\" fill=\"#64748b\"/><line x1=\"214\" y1=\"136\" x2=\"280\" y2=\"126\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"152\" x2=\"280\" y2=\"166\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"276\" y=\"118\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><rect x=\"276\" y=\"160\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><circle cx=\"134\" cy=\"144\" r=\"16\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><ellipse cx=\"131\" cy=\"144\" rx=\"7.2\" ry=\"11.2\" fill=\"#1e3a5f\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un motorista tendido en la calzada, con el casco puesto; el ciclomotor más adelante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"46\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"92\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"138\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"184\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"230\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"276\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"322\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M250 70 L320 46\" stroke=\"#9ca3af\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><g transform=\"translate(300 52) rotate(115) scale(0.5)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"160\" y1=\"132\" x2=\"196\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"156\" x2=\"196\" y2=\"182\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"128\" width=\"66\" height=\"32\" rx=\"12\" fill=\"#64748b\"/><line x1=\"214\" y1=\"136\" x2=\"280\" y2=\"126\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"152\" x2=\"280\" y2=\"166\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"276\" y=\"118\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><rect x=\"276\" y=\"160\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><circle cx=\"134\" cy=\"144\" r=\"16\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><ellipse cx=\"131\" cy=\"144\" rx=\"7.2\" ry=\"11.2\" fill=\"#1e3a5f\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un motorista tendido en la calzada, con el casco puesto; el ciclomotor más adelante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"46\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"92\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"138\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"184\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"230\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"276\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"322\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M250 70 L320 46\" stroke=\"#9ca3af\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><g transform=\"translate(300 52) rotate(115) scale(0.5)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"160\" y1=\"132\" x2=\"196\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"156\" x2=\"196\" y2=\"182\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"128\" width=\"66\" height=\"32\" rx=\"12\" fill=\"#64748b\"/><line x1=\"214\" y1=\"136\" x2=\"280\" y2=\"126\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"152\" x2=\"280\" y2=\"166\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"276\" y=\"118\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><rect x=\"276\" y=\"160\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><circle cx=\"134\" cy=\"144\" r=\"16\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><ellipse cx=\"131\" cy=\"144\" rx=\"7.2\" ry=\"11.2\" fill=\"#1e3a5f\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Водій лежить на дорозі в шоломі; мопед далі\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"46\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"92\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"138\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"184\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"230\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"276\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"322\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M250 70 L320 46\" stroke=\"#9ca3af\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><g transform=\"translate(300 52) rotate(115) scale(0.5)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"160\" y1=\"132\" x2=\"196\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"156\" x2=\"196\" y2=\"182\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"128\" width=\"66\" height=\"32\" rx=\"12\" fill=\"#64748b\"/><line x1=\"214\" y1=\"136\" x2=\"280\" y2=\"126\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"152\" x2=\"280\" y2=\"166\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"276\" y=\"118\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><rect x=\"276\" y=\"160\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><circle cx=\"134\" cy=\"144\" r=\"16\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><ellipse cx=\"131\" cy=\"144\" rx=\"7.2\" ry=\"11.2\" fill=\"#1e3a5f\"/></svg>"
    }
   },
   {
@@ -981,29 +1168,35 @@ window.DGT_DATA = {
    "tag": "helmet",
    "q": {
     "en": "This rider is unconscious. How do you check breathing and pulse?",
-    "es": "Este motorista está inconsciente. ¿Cómo compruebas la respiración y el pulso?"
+    "es": "Este motorista está inconsciente. ¿Cómo compruebas la respiración y el pulso?",
+    "uk": "Цей водій без тями. Як перевірити дихання й пульс?"
    },
    "o": [
     {
      "en": "With the helmet on: open the visor, carotid pulse in the neck.",
-     "es": "Con el casco puesto: abriendo la pantalla, pulso carotídeo en el cuello."
+     "es": "Con el casco puesto: abriendo la pantalla, pulso carotídeo en el cuello.",
+     "uk": "Не знімаючи шолома: підняти візор, пульс на сонній артерії на шиї."
     },
     {
      "en": "Take the helmet off first.",
-     "es": "Quitándole antes el casco."
+     "es": "Quitándole antes el casco.",
+     "uk": "Спершу зняти шолом."
     },
     {
      "en": "Pulling the helmet by the chin strap.",
-     "es": "Tirando del casco por la correa."
+     "es": "Tirando del casco por la correa.",
+     "uk": "Потягнути шолом за підборідний ремінець."
     }
    ],
    "why": {
     "en": "Off only if essential, for example to do CPR.",
-    "es": "Solo se quita si es imprescindible, por ejemplo para la RCP."
+    "es": "Solo se quita si es imprescindible, por ejemplo para la RCP.",
+    "uk": "Знімати лише в разі потреби, наприклад для СЛР."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A rider lying on the road, helmet on; the moped further on\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"46\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"92\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"138\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"184\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"230\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"276\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"322\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M250 70 L320 46\" stroke=\"#9ca3af\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><g transform=\"translate(300 52) rotate(115) scale(0.5)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"160\" y1=\"132\" x2=\"196\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"156\" x2=\"196\" y2=\"182\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"128\" width=\"66\" height=\"32\" rx=\"12\" fill=\"#64748b\"/><line x1=\"214\" y1=\"136\" x2=\"280\" y2=\"126\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"152\" x2=\"280\" y2=\"166\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"276\" y=\"118\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><rect x=\"276\" y=\"160\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><circle cx=\"134\" cy=\"144\" r=\"16\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><ellipse cx=\"131\" cy=\"144\" rx=\"7.2\" ry=\"11.2\" fill=\"#1e3a5f\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un motorista tendido en la calzada, con el casco puesto; el ciclomotor más adelante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"46\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"92\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"138\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"184\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"230\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"276\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"322\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M250 70 L320 46\" stroke=\"#9ca3af\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><g transform=\"translate(300 52) rotate(115) scale(0.5)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"160\" y1=\"132\" x2=\"196\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"156\" x2=\"196\" y2=\"182\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"128\" width=\"66\" height=\"32\" rx=\"12\" fill=\"#64748b\"/><line x1=\"214\" y1=\"136\" x2=\"280\" y2=\"126\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"152\" x2=\"280\" y2=\"166\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"276\" y=\"118\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><rect x=\"276\" y=\"160\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><circle cx=\"134\" cy=\"144\" r=\"16\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><ellipse cx=\"131\" cy=\"144\" rx=\"7.2\" ry=\"11.2\" fill=\"#1e3a5f\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un motorista tendido en la calzada, con el casco puesto; el ciclomotor más adelante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"46\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"92\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"138\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"184\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"230\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"276\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"322\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M250 70 L320 46\" stroke=\"#9ca3af\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><g transform=\"translate(300 52) rotate(115) scale(0.5)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"160\" y1=\"132\" x2=\"196\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"156\" x2=\"196\" y2=\"182\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"128\" width=\"66\" height=\"32\" rx=\"12\" fill=\"#64748b\"/><line x1=\"214\" y1=\"136\" x2=\"280\" y2=\"126\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"152\" x2=\"280\" y2=\"166\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"276\" y=\"118\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><rect x=\"276\" y=\"160\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><circle cx=\"134\" cy=\"144\" r=\"16\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><ellipse cx=\"131\" cy=\"144\" rx=\"7.2\" ry=\"11.2\" fill=\"#1e3a5f\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Водій лежить на дорозі в шоломі; мопед далі\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"0\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"46\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"92\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"138\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"184\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"230\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"276\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"322\" y=\"98\" width=\"26\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><path d=\"M250 70 L320 46\" stroke=\"#9ca3af\" stroke-width=\"3\" stroke-dasharray=\"6 5\"/><g transform=\"translate(300 52) rotate(115) scale(0.5)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"160\" y1=\"132\" x2=\"196\" y2=\"104\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"156\" x2=\"196\" y2=\"182\" stroke=\"#64748b\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"128\" width=\"66\" height=\"32\" rx=\"12\" fill=\"#64748b\"/><line x1=\"214\" y1=\"136\" x2=\"280\" y2=\"126\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"152\" x2=\"280\" y2=\"166\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"276\" y=\"118\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><rect x=\"276\" y=\"160\" width=\"12\" height=\"14\" rx=\"3\" fill=\"#1f2937\"/><circle cx=\"134\" cy=\"144\" r=\"16\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><ellipse cx=\"131\" cy=\"144\" rx=\"7.2\" ry=\"11.2\" fill=\"#1e3a5f\"/></svg>"
    }
   },
   {
@@ -1011,25 +1204,30 @@ window.DGT_DATA = {
    "tag": "helmet",
    "q": {
     "en": "When may an injured rider’s helmet be taken off?",
-    "es": "¿Cuándo se puede quitar el casco a un motorista herido?"
+    "es": "¿Cuándo se puede quitar el casco a un motorista herido?",
+    "uk": "Коли можна зняти шолом із травмованого водія?"
    },
    "o": [
     {
      "en": "Only if it is essential, for example to do CPR.",
-     "es": "Solo si es imprescindible, por ejemplo para hacer la RCP."
+     "es": "Solo si es imprescindible, por ejemplo para hacer la RCP.",
+     "uk": "Лише в разі нагальної потреби, наприклад для СЛР."
     },
     {
      "en": "Always, as soon as you arrive.",
-     "es": "Siempre, nada más llegar."
+     "es": "Siempre, nada más llegar.",
+     "uk": "Завжди, щойно ви підійшли."
     },
     {
      "en": "When the ambulance is late.",
-     "es": "Cuando la ambulancia tarda."
+     "es": "Cuando la ambulancia tarda.",
+     "uk": "Коли швидка запізнюється."
     }
    ],
    "why": {
     "en": "And only by people who know the technique.",
-    "es": "Y solo quienes conozcan la técnica."
+    "es": "Y solo quienes conozcan la técnica.",
+    "uk": "І лише тим, хто знає техніку."
    }
   },
   {
@@ -1037,25 +1235,30 @@ window.DGT_DATA = {
    "tag": "helmet",
    "q": {
     "en": "How many people does it take to remove an injured rider’s helmet?",
-    "es": "¿Cuántas personas hacen falta para quitar el casco a un motorista herido?"
+    "es": "¿Cuántas personas hacen falta para quitar el casco a un motorista herido?",
+    "uk": "Скільки людей потрібно, щоб зняти шолом із травмованого водія?"
    },
    "o": [
     {
      "en": "At least two who know the technique.",
-     "es": "Como mínimo dos que conozcan la técnica."
+     "es": "Como mínimo dos que conozcan la técnica.",
+     "uk": "Щонайменше двоє, хто знає техніку."
     },
     {
      "en": "One, quickly.",
-     "es": "Una, rápidamente."
+     "es": "Una, rápidamente.",
+     "uk": "Один, швидко."
     },
     {
      "en": "None: it must never come off.",
-     "es": "Ninguna: nunca se quita."
+     "es": "Ninguna: nunca se quita.",
+     "uk": "Жодного: його ніколи не можна знімати."
     }
    ],
    "why": {
     "en": "One holds neck and jaw; the other slides the helmet off.",
-    "es": "Una sujeta cuello y mandíbula; la otra saca el casco."
+    "es": "Una sujeta cuello y mandíbula; la otra saca el casco.",
+    "uk": "Один тримає шию й щелепу; другий знімає шолом."
    }
   },
   {
@@ -1063,25 +1266,30 @@ window.DGT_DATA = {
    "tag": "helmet",
    "q": {
     "en": "Why is taking off an injured rider’s helmet dangerous?",
-    "es": "¿Por qué es peligroso quitar el casco a un motorista herido?"
+    "es": "¿Por qué es peligroso quitar el casco a un motorista herido?",
+    "uk": "Чому знімати шолом із травмованого водія небезпечно?"
    },
    "o": [
     {
      "en": "A neck or spine injury may become paralysis.",
-     "es": "Una lesión de cuello o columna puede convertirse en parálisis."
+     "es": "Una lesión de cuello o columna puede convertirse en parálisis.",
+     "uk": "Травма шиї чи хребта може перейти в параліч."
     },
     {
      "en": "Because it is illegal.",
-     "es": "Porque es ilegal."
+     "es": "Porque es ilegal.",
+     "uk": "Бо це незаконно."
     },
     {
      "en": "Because the helmet may break.",
-     "es": "Porque el casco se puede romper."
+     "es": "Porque el casco se puede romper.",
+     "uk": "Бо шолом може зламатися."
     }
    ],
    "why": {
     "en": "Keep the neck–head–trunk line still.",
-    "es": "Mantén inmóvil el eje cuello-cabeza-tronco."
+    "es": "Mantén inmóvil el eje cuello-cabeza-tronco.",
+    "uk": "Тримайте лінію шия–голова–тулуб нерухомою."
    }
   },
   {
@@ -1089,25 +1297,30 @@ window.DGT_DATA = {
    "tag": "helmet",
    "q": {
     "en": "Two people remove a helmet. What does one of them do?",
-    "es": "Dos personas retiran un casco. ¿Qué hace una de ellas?"
+    "es": "Dos personas retiran un casco. ¿Qué hace una de ellas?",
+    "uk": "Двоє знімають шолом. Що робить один із них?"
    },
    "o": [
     {
      "en": "Holds the neck and jaw still, keeping head, neck and trunk in line.",
-     "es": "Sujeta cuello y mandíbula, manteniendo alineados cabeza, cuello y tronco."
+     "es": "Sujeta cuello y mandíbula, manteniendo alineados cabeza, cuello y tronco.",
+     "uk": "Тримає шию й щелепу нерухомо, щоб голова, шия й тулуб були на одній лінії."
     },
     {
      "en": "Calls 112 meanwhile.",
-     "es": "Llama mientras al 112."
+     "es": "Llama mientras al 112.",
+     "uk": "Тим часом дзвонить на 112."
     },
     {
      "en": "Holds the legs.",
-     "es": "Sujeta las piernas."
+     "es": "Sujeta las piernas.",
+     "uk": "Тримає ноги."
     }
    ],
    "why": {
     "en": "The other opens the strap, spreads the sides and slides the helmet off.",
-    "es": "La otra abre el cierre, separa los laterales y saca el casco."
+    "es": "La otra abre el cierre, separa los laterales y saca el casco.",
+    "uk": "Другий розстібає ремінець, розводить боки й знімає шолом."
    }
   },
   {
@@ -1115,25 +1328,30 @@ window.DGT_DATA = {
    "tag": "recovery",
    "q": {
     "en": "An injured person is conscious and breathing. What do you do?",
-    "es": "Un herido está consciente y respira. ¿Qué haces?"
+    "es": "Un herido está consciente y respira. ¿Qué haces?",
+    "uk": "Травмований при тямі й дихає. Що ви робите?"
    },
    "o": [
     {
      "en": "Check for serious wounds, keep watching them and see to the others.",
-     "es": "Descarto heridas graves, sigo vigilándolo y atiendo a los demás."
+     "es": "Descarto heridas graves, sigo vigilándolo y atiendo a los demás.",
+     "uk": "Перевіряю, чи немає тяжких ран, стежу за ним і допомагаю іншим."
     },
     {
      "en": "Put them in the recovery position straight away.",
-     "es": "Lo pongo enseguida en posición lateral de seguridad."
+     "es": "Lo pongo enseguida en posición lateral de seguridad.",
+     "uk": "Одразу кладу в стабільне бокове положення."
     },
     {
      "en": "Start CPR.",
-     "es": "Inicio la RCP."
+     "es": "Inicio la RCP.",
+     "uk": "Починаю СЛР."
     }
    ],
    "why": {
     "en": "Keep them still and covered.",
-    "es": "Mantenlo quieto y tapado."
+    "es": "Mantenlo quieto y tapado.",
+    "uk": "Тримайте його нерухомо й укритим."
    }
   },
   {
@@ -1141,29 +1359,35 @@ window.DGT_DATA = {
    "tag": "recovery",
    "q": {
     "en": "In which case do you place an injured person like this?",
-    "es": "¿En qué caso colocas así a un herido?"
+    "es": "¿En qué caso colocas así a un herido?",
+    "uk": "У якому разі травмованого кладуть так?"
    },
    "o": [
     {
      "en": "Unconscious but breathing.",
-     "es": "Inconsciente, pero respira."
+     "es": "Inconsciente, pero respira.",
+     "uk": "Без тями, але дихає."
     },
     {
      "en": "Not breathing.",
-     "es": "No respira."
+     "es": "No respira.",
+     "uk": "Не дихає."
     },
     {
      "en": "Conscious with a broken leg.",
-     "es": "Consciente, con una pierna rota."
+     "es": "Consciente, con una pierna rota.",
+     "uk": "При тямі, зі зламаною ногою."
     }
    ],
    "why": {
     "en": "The recovery position (PLS) stops them choking.",
-    "es": "La posición lateral de seguridad (PLS) evita que se ahogue."
+    "es": "La posición lateral de seguridad (PLS) evita que se ahogue.",
+    "uk": "Стабільне бокове положення (PLS) не дає йому захлинутися."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"An injured person lying on their side\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"158\" width=\"360\" height=\"62\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(60 12) scale(1.1 1.1)\"><line x1=\"22\" y1=\"114\" x2=\"84\" y2=\"112\" stroke=\"#a5b4c8\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"98\" r=\"14\" fill=\"#d9b38c\"/><line x1=\"62\" y1=\"100\" x2=\"146\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"26\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"90\" x2=\"208\" y2=\"84\" stroke=\"#1f2937\" stroke-width=\"10\" stroke-linecap=\"round\"/><polyline points=\"146,104 172,132 204,124\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"74,90 94,72 66,74\" fill=\"none\" stroke=\"#a5b4c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un herido tumbado de lado\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"158\" width=\"360\" height=\"62\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(60 12) scale(1.1 1.1)\"><line x1=\"22\" y1=\"114\" x2=\"84\" y2=\"112\" stroke=\"#a5b4c8\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"98\" r=\"14\" fill=\"#d9b38c\"/><line x1=\"62\" y1=\"100\" x2=\"146\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"26\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"90\" x2=\"208\" y2=\"84\" stroke=\"#1f2937\" stroke-width=\"10\" stroke-linecap=\"round\"/><polyline points=\"146,104 172,132 204,124\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"74,90 94,72 66,74\" fill=\"none\" stroke=\"#a5b4c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un herido tumbado de lado\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"158\" width=\"360\" height=\"62\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(60 12) scale(1.1 1.1)\"><line x1=\"22\" y1=\"114\" x2=\"84\" y2=\"112\" stroke=\"#a5b4c8\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"98\" r=\"14\" fill=\"#d9b38c\"/><line x1=\"62\" y1=\"100\" x2=\"146\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"26\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"90\" x2=\"208\" y2=\"84\" stroke=\"#1f2937\" stroke-width=\"10\" stroke-linecap=\"round\"/><polyline points=\"146,104 172,132 204,124\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"74,90 94,72 66,74\" fill=\"none\" stroke=\"#a5b4c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Травмований лежить на боці\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"158\" width=\"360\" height=\"62\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(60 12) scale(1.1 1.1)\"><line x1=\"22\" y1=\"114\" x2=\"84\" y2=\"112\" stroke=\"#a5b4c8\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"98\" r=\"14\" fill=\"#d9b38c\"/><line x1=\"62\" y1=\"100\" x2=\"146\" y2=\"96\" stroke=\"#64748b\" stroke-width=\"26\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"90\" x2=\"208\" y2=\"84\" stroke=\"#1f2937\" stroke-width=\"10\" stroke-linecap=\"round\"/><polyline points=\"146,104 172,132 204,124\" fill=\"none\" stroke=\"#1f2937\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"74,90 94,72 66,74\" fill=\"none\" stroke=\"#a5b4c8\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>"
    }
   },
   {
@@ -1171,25 +1395,30 @@ window.DGT_DATA = {
    "tag": "recovery",
    "q": {
     "en": "How often do you check the breathing of someone in the recovery position?",
-    "es": "¿Cada cuánto compruebas la respiración de quien está en posición lateral de seguridad?"
+    "es": "¿Cada cuánto compruebas la respiración de quien está en posición lateral de seguridad?",
+    "uk": "Як часто перевіряти дихання людини в стабільному боковому положенні?"
    },
    "o": [
     {
      "en": "Every 2–3 minutes.",
-     "es": "Cada 2–3 minutos."
+     "es": "Cada 2–3 minutos.",
+     "uk": "Кожні 2–3 хвилини."
     },
     {
      "en": "Every 15 minutes.",
-     "es": "Cada 15 minutos."
+     "es": "Cada 15 minutos.",
+     "uk": "Кожні 15 хвилин."
     },
     {
      "en": "There’s no need.",
-     "es": "No hace falta."
+     "es": "No hace falta.",
+     "uk": "Не треба."
     }
    ],
    "why": {
     "en": "If they stop breathing they can go into cardiac arrest.",
-    "es": "Si deja de respirar puede sufrir una parada cardiaca."
+    "es": "Si deja de respirar puede sufrir una parada cardiaca.",
+    "uk": "Якщо дихання зупиниться, може статися зупинка серця."
    }
   },
   {
@@ -1197,29 +1426,35 @@ window.DGT_DATA = {
    "tag": "recovery",
    "q": {
     "en": "This injured person is unconscious but breathing, and bleeds from the ear. How do you lay them?",
-    "es": "Este herido está inconsciente pero respira, y sangra por el oído. ¿Cómo lo colocas?"
+    "es": "Este herido está inconsciente pero respira, y sangra por el oído. ¿Cómo lo colocas?",
+    "uk": "Цей травмований без тями, але дихає, і в нього кровотеча з вуха. Як його покласти?"
    },
    "o": [
     {
      "en": "On the side of the bleeding ear, without plugging it.",
-     "es": "Sobre el lado del oído que sangra, sin taponarlo."
+     "es": "Sobre el lado del oído que sangra, sin taponarlo.",
+     "uk": "На бік вуха, що кровоточить, не затикаючи його."
     },
     {
      "en": "On the other side.",
-     "es": "Sobre el otro lado."
+     "es": "Sobre el otro lado.",
+     "uk": "На інший бік."
     },
     {
      "en": "Face up, with the ear plugged.",
-     "es": "Boca arriba, con el oído taponado."
+     "es": "Boca arriba, con el oído taponado.",
+     "uk": "На спину, заткнувши вухо."
     }
    ],
    "why": {
     "en": "It may be a skull fracture: don’t stop the bleeding.",
-    "es": "Puede ser una fractura de cráneo: no detener la hemorragia."
+    "es": "Puede ser una fractura de cráneo: no detener la hemorragia.",
+    "uk": "Це може бути перелом черепа: не зупиняйте кровотечу."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Blood coming from an injured person’s ear\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e2e8f0\"/><circle cx=\"180\" cy=\"110\" r=\"70\" fill=\"#d9b38c\"/><path d=\"M112 96 A70 70 0 0 1 248 96 Q240 60 180 42 Q120 60 112 96 Z\" fill=\"#6b4f3a\"/><ellipse cx=\"196\" cy=\"118\" rx=\"12\" ry=\"18\" fill=\"#c79a6e\"/><ellipse cx=\"196\" cy=\"120\" rx=\"5\" ry=\"9\" fill=\"#a47148\"/><path d=\"M198 132 Q204 140 204 150\" stroke=\"#b91c1c\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M204 150 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><path d=\"M210 170 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><path d=\"M200 186 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><circle cx=\"134\" cy=\"106\" r=\"4\" fill=\"#0f172a\"/><path d=\"M114 100 L96 124 L116 130 Z\" fill=\"#d9b38c\"/><path d=\"M118 150 q8 4 16 0\" stroke=\"#a47148\" stroke-width=\"3\" fill=\"none\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Sale sangre del oído de un herido\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e2e8f0\"/><circle cx=\"180\" cy=\"110\" r=\"70\" fill=\"#d9b38c\"/><path d=\"M112 96 A70 70 0 0 1 248 96 Q240 60 180 42 Q120 60 112 96 Z\" fill=\"#6b4f3a\"/><ellipse cx=\"196\" cy=\"118\" rx=\"12\" ry=\"18\" fill=\"#c79a6e\"/><ellipse cx=\"196\" cy=\"120\" rx=\"5\" ry=\"9\" fill=\"#a47148\"/><path d=\"M198 132 Q204 140 204 150\" stroke=\"#b91c1c\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M204 150 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><path d=\"M210 170 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><path d=\"M200 186 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><circle cx=\"134\" cy=\"106\" r=\"4\" fill=\"#0f172a\"/><path d=\"M114 100 L96 124 L116 130 Z\" fill=\"#d9b38c\"/><path d=\"M118 150 q8 4 16 0\" stroke=\"#a47148\" stroke-width=\"3\" fill=\"none\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Sale sangre del oído de un herido\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e2e8f0\"/><circle cx=\"180\" cy=\"110\" r=\"70\" fill=\"#d9b38c\"/><path d=\"M112 96 A70 70 0 0 1 248 96 Q240 60 180 42 Q120 60 112 96 Z\" fill=\"#6b4f3a\"/><ellipse cx=\"196\" cy=\"118\" rx=\"12\" ry=\"18\" fill=\"#c79a6e\"/><ellipse cx=\"196\" cy=\"120\" rx=\"5\" ry=\"9\" fill=\"#a47148\"/><path d=\"M198 132 Q204 140 204 150\" stroke=\"#b91c1c\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M204 150 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><path d=\"M210 170 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><path d=\"M200 186 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><circle cx=\"134\" cy=\"106\" r=\"4\" fill=\"#0f172a\"/><path d=\"M114 100 L96 124 L116 130 Z\" fill=\"#d9b38c\"/><path d=\"M118 150 q8 4 16 0\" stroke=\"#a47148\" stroke-width=\"3\" fill=\"none\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Кров тече з вуха травмованого\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"196\" width=\"360\" height=\"24\" rx=\"0\" fill=\"#e2e8f0\"/><circle cx=\"180\" cy=\"110\" r=\"70\" fill=\"#d9b38c\"/><path d=\"M112 96 A70 70 0 0 1 248 96 Q240 60 180 42 Q120 60 112 96 Z\" fill=\"#6b4f3a\"/><ellipse cx=\"196\" cy=\"118\" rx=\"12\" ry=\"18\" fill=\"#c79a6e\"/><ellipse cx=\"196\" cy=\"120\" rx=\"5\" ry=\"9\" fill=\"#a47148\"/><path d=\"M198 132 Q204 140 204 150\" stroke=\"#b91c1c\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M204 150 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><path d=\"M210 170 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><path d=\"M200 186 q-5 8 0 12 q5 -4 0 -12 z\" fill=\"#b91c1c\"/><circle cx=\"134\" cy=\"106\" r=\"4\" fill=\"#0f172a\"/><path d=\"M114 100 L96 124 L116 130 Z\" fill=\"#d9b38c\"/><path d=\"M118 150 q8 4 16 0\" stroke=\"#a47148\" stroke-width=\"3\" fill=\"none\"/></svg>"
    }
   },
   {
@@ -1227,25 +1462,30 @@ window.DGT_DATA = {
    "tag": "recovery",
    "q": {
     "en": "When do you put an unconscious, breathing person in the recovery position?",
-    "es": "¿Cuándo pones en posición lateral de seguridad a un herido inconsciente que respira?"
+    "es": "¿Cuándo pones en posición lateral de seguridad a un herido inconsciente que respira?",
+    "uk": "Коли людину без тями, що дихає, кладуть у стабільне бокове положення?"
    },
    "o": [
     {
      "en": "If you must leave them alone, or they vomit or bleed from mouth or nose.",
-     "es": "Si tienes que dejarlo solo, o vomita o sangra por la boca o la nariz."
+     "es": "Si tienes que dejarlo solo, o vomita o sangra por la boca o la nariz.",
+     "uk": "Якщо ви мусите залишити її саму, чи вона блює, чи має кровотечу з рота чи носа."
     },
     {
      "en": "Only when they are conscious and talking.",
-     "es": "Solo cuando está consciente y habla."
+     "es": "Solo cuando está consciente y habla.",
+     "uk": "Лише коли вона при тямі й розмовляє."
     },
     {
      "en": "Never if there is a road nearby.",
-     "es": "Nunca si hay una carretera cerca."
+     "es": "Nunca si hay una carretera cerca.",
+     "uk": "Ніколи, якщо поруч дорога."
     }
    ],
    "why": {
     "en": "So they don’t choke.",
-    "es": "Para que no se ahogue."
+    "es": "Para que no se ahogue.",
+    "uk": "Щоб вона не захлинулася."
    }
   },
   {
@@ -1253,25 +1493,30 @@ window.DGT_DATA = {
    "tag": "recovery",
    "q": {
     "en": "How should an injured person be turned into the recovery position?",
-    "es": "¿Cómo se gira a un herido hasta la posición lateral de seguridad?"
+    "es": "¿Cómo se gira a un herido hasta la posición lateral de seguridad?",
+    "uk": "Як перевертати травмованого в стабільне бокове положення?"
    },
    "o": [
     {
      "en": "In one go, ideally two people, the head turning with the trunk.",
-     "es": "De una vez, mejor entre dos, girando la cabeza con el tronco."
+     "es": "De una vez, mejor entre dos, girando la cabeza con el tronco.",
+     "uk": "Одним рухом, краще удвох, голова повертається разом із тулубом."
     },
     {
      "en": "Head first, then the body.",
-     "es": "Primero la cabeza y luego el cuerpo."
+     "es": "Primero la cabeza y luego el cuerpo.",
+     "uk": "Спершу голову, потім тіло."
     },
     {
      "en": "Legs first, then the head.",
-     "es": "Primero las piernas y luego la cabeza."
+     "es": "Primero las piernas y luego la cabeza.",
+     "uk": "Спершу ноги, потім голову."
     }
    ],
    "why": {
     "en": "Keep the head–neck–trunk line.",
-    "es": "Mantén el eje cabeza-cuello-tronco."
+    "es": "Mantén el eje cabeza-cuello-tronco.",
+    "uk": "Тримайте лінію голова–шия–тулуб."
    }
   },
   {
@@ -1279,25 +1524,30 @@ window.DGT_DATA = {
    "tag": "cpr",
    "q": {
     "en": "An injured person is unconscious and not breathing. What do you do?",
-    "es": "Un herido está inconsciente y no respira. ¿Qué haces?"
+    "es": "Un herido está inconsciente y no respira. ¿Qué haces?",
+    "uk": "Травмований без тями й не дихає. Що ви робите?"
    },
    "o": [
     {
      "en": "Start CPR at once.",
-     "es": "Inicio la RCP inmediatamente."
+     "es": "Inicio la RCP inmediatamente.",
+     "uk": "Одразу починаю СЛР."
     },
     {
      "en": "Put them in the recovery position.",
-     "es": "Lo pongo en posición lateral de seguridad."
+     "es": "Lo pongo en posición lateral de seguridad.",
+     "uk": "Кладу в стабільне бокове положення."
     },
     {
      "en": "Wait for the ambulance.",
-     "es": "Espero a la ambulancia."
+     "es": "Espero a la ambulancia.",
+     "uk": "Чекаю швидку."
     }
    ],
    "why": {
     "en": "Every minute without CPR counts.",
-    "es": "Cada minuto sin RCP cuenta."
+    "es": "Cada minuto sin RCP cuenta.",
+    "uk": "Кожна хвилина без СЛР важлива."
    }
   },
   {
@@ -1305,25 +1555,30 @@ window.DGT_DATA = {
    "tag": "cpr",
    "q": {
     "en": "In adult CPR, what is the ratio of compressions to breaths?",
-    "es": "En la RCP de un adulto, ¿cuál es la proporción de compresiones y ventilaciones?"
+    "es": "En la RCP de un adulto, ¿cuál es la proporción de compresiones y ventilaciones?",
+    "uk": "Яке співвідношення натискань і вдихів у СЛР дорослого?"
    },
    "o": [
     {
      "en": "30 compressions, 2 breaths.",
-     "es": "30 compresiones y 2 ventilaciones."
+     "es": "30 compresiones y 2 ventilaciones.",
+     "uk": "30 натискань, 2 вдихи."
     },
     {
      "en": "15 compressions, 1 breath.",
-     "es": "15 compresiones y 1 ventilación."
+     "es": "15 compresiones y 1 ventilación.",
+     "uk": "15 натискань, 1 вдих."
     },
     {
      "en": "5 compressions, 5 breaths.",
-     "es": "5 compresiones y 5 ventilaciones."
+     "es": "5 compresiones y 5 ventilaciones.",
+     "uk": "5 натискань, 5 вдихів."
     }
    ],
    "why": {
     "en": "Until help arrives or the person reacts.",
-    "es": "Hasta que llegue la ayuda o el herido reaccione."
+    "es": "Hasta que llegue la ayuda o el herido reaccione.",
+    "uk": "Доки не прибуде допомога чи людина не відреагує."
    }
   },
   {
@@ -1331,29 +1586,35 @@ window.DGT_DATA = {
    "tag": "cpr",
    "q": {
     "en": "Where do you place your hands for chest compressions?",
-    "es": "¿Dónde colocas las manos para las compresiones torácicas?"
+    "es": "¿Dónde colocas las manos para las compresiones torácicas?",
+    "uk": "Куди класти руки для натискань на грудну клітку?"
    },
    "o": [
     {
      "en": "1.",
-     "es": "En el 1."
+     "es": "En el 1.",
+     "uk": "1."
     },
     {
      "en": "2.",
-     "es": "En el 2."
+     "es": "En el 2.",
+     "uk": "2."
     },
     {
      "en": "3.",
-     "es": "En el 3."
+     "es": "En el 3.",
+     "uk": "3."
     }
    ],
    "why": {
     "en": "Heel of the hand on the centre of the chest, the other hand on top.",
-    "es": "Talón de la mano en el centro del pecho, la otra mano encima."
+    "es": "Talón de la mano en el centro del pecho, la otra mano encima.",
+    "uk": "Основа долоні посередині грудної клітки, друга рука зверху."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A person lying face up, seen from above, with three numbered points\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"160\" y=\"54\" width=\"40\" height=\"14\" rx=\"4\" fill=\"#d9b38c\"/><circle cx=\"180\" cy=\"36\" r=\"20\" fill=\"#d9b38c\"/><line x1=\"146\" y1=\"76\" x2=\"112\" y2=\"176\" stroke=\"#64748b\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"76\" x2=\"248\" y2=\"176\" stroke=\"#64748b\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"186\" r=\"9\" fill=\"#d9b38c\"/><circle cx=\"250\" cy=\"186\" r=\"9\" fill=\"#d9b38c\"/><rect x=\"138\" y=\"62\" width=\"84\" height=\"140\" rx=\"22\" fill=\"#64748b\"/><line x1=\"162\" y1=\"198\" x2=\"158\" y2=\"226\" stroke=\"#1f2937\" stroke-width=\"22\" stroke-linecap=\"round\"/><line x1=\"198\" y1=\"198\" x2=\"202\" y2=\"226\" stroke=\"#1f2937\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"104\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"108.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"212\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"212\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><circle cx=\"180\" cy=\"160\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"164.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una persona boca arriba, vista desde arriba, con tres puntos numerados\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"160\" y=\"54\" width=\"40\" height=\"14\" rx=\"4\" fill=\"#d9b38c\"/><circle cx=\"180\" cy=\"36\" r=\"20\" fill=\"#d9b38c\"/><line x1=\"146\" y1=\"76\" x2=\"112\" y2=\"176\" stroke=\"#64748b\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"76\" x2=\"248\" y2=\"176\" stroke=\"#64748b\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"186\" r=\"9\" fill=\"#d9b38c\"/><circle cx=\"250\" cy=\"186\" r=\"9\" fill=\"#d9b38c\"/><rect x=\"138\" y=\"62\" width=\"84\" height=\"140\" rx=\"22\" fill=\"#64748b\"/><line x1=\"162\" y1=\"198\" x2=\"158\" y2=\"226\" stroke=\"#1f2937\" stroke-width=\"22\" stroke-linecap=\"round\"/><line x1=\"198\" y1=\"198\" x2=\"202\" y2=\"226\" stroke=\"#1f2937\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"104\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"108.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"212\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"212\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><circle cx=\"180\" cy=\"160\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"164.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una persona boca arriba, vista desde arriba, con tres puntos numerados\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"160\" y=\"54\" width=\"40\" height=\"14\" rx=\"4\" fill=\"#d9b38c\"/><circle cx=\"180\" cy=\"36\" r=\"20\" fill=\"#d9b38c\"/><line x1=\"146\" y1=\"76\" x2=\"112\" y2=\"176\" stroke=\"#64748b\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"76\" x2=\"248\" y2=\"176\" stroke=\"#64748b\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"186\" r=\"9\" fill=\"#d9b38c\"/><circle cx=\"250\" cy=\"186\" r=\"9\" fill=\"#d9b38c\"/><rect x=\"138\" y=\"62\" width=\"84\" height=\"140\" rx=\"22\" fill=\"#64748b\"/><line x1=\"162\" y1=\"198\" x2=\"158\" y2=\"226\" stroke=\"#1f2937\" stroke-width=\"22\" stroke-linecap=\"round\"/><line x1=\"198\" y1=\"198\" x2=\"202\" y2=\"226\" stroke=\"#1f2937\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"104\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"108.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"212\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"212\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><circle cx=\"180\" cy=\"160\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"164.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Людина лежить на спині, вигляд згори, з трьома пронумерованими точками\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"160\" y=\"54\" width=\"40\" height=\"14\" rx=\"4\" fill=\"#d9b38c\"/><circle cx=\"180\" cy=\"36\" r=\"20\" fill=\"#d9b38c\"/><line x1=\"146\" y1=\"76\" x2=\"112\" y2=\"176\" stroke=\"#64748b\" stroke-width=\"16\" stroke-linecap=\"round\"/><line x1=\"214\" y1=\"76\" x2=\"248\" y2=\"176\" stroke=\"#64748b\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"110\" cy=\"186\" r=\"9\" fill=\"#d9b38c\"/><circle cx=\"250\" cy=\"186\" r=\"9\" fill=\"#d9b38c\"/><rect x=\"138\" y=\"62\" width=\"84\" height=\"140\" rx=\"22\" fill=\"#64748b\"/><line x1=\"162\" y1=\"198\" x2=\"158\" y2=\"226\" stroke=\"#1f2937\" stroke-width=\"22\" stroke-linecap=\"round\"/><line x1=\"198\" y1=\"198\" x2=\"202\" y2=\"226\" stroke=\"#1f2937\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"104\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"108.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"212\" cy=\"86\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"212\" y=\"90.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text><circle cx=\"180\" cy=\"160\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"180\" y=\"164.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
    }
   },
   {
@@ -1361,25 +1622,30 @@ window.DGT_DATA = {
    "tag": "cpr",
    "q": {
     "en": "How should your arms be during chest compressions?",
-    "es": "¿Cómo deben estar los brazos durante las compresiones?"
+    "es": "¿Cómo deben estar los brazos durante las compresiones?",
+    "uk": "Якими мають бути руки під час натискань на грудну клітку?"
    },
    "o": [
     {
      "en": "Straight, pressing with your body weight.",
-     "es": "Rectos, empujando con el peso del cuerpo."
+     "es": "Rectos, empujando con el peso del cuerpo.",
+     "uk": "Прямими, натискати вагою тіла."
     },
     {
      "en": "Bent at the elbows.",
-     "es": "Doblados por los codos."
+     "es": "Doblados por los codos.",
+     "uk": "Зігнутими в ліктях."
     },
     {
      "en": "Only one arm, the other free.",
-     "es": "Un solo brazo, el otro libre."
+     "es": "Un solo brazo, el otro libre.",
+     "uk": "Лише одна рука, друга вільна."
     }
    ],
    "why": {
     "en": "Release without losing contact.",
-    "es": "Suelta sin perder el contacto."
+    "es": "Suelta sin perder el contacto.",
+    "uk": "Відпускайте, не втрачаючи контакту."
    }
   },
   {
@@ -1387,25 +1653,30 @@ window.DGT_DATA = {
    "tag": "cpr",
    "q": {
     "en": "According to the course, how deep and how fast are the compressions?",
-    "es": "Según el curso, ¿qué profundidad y ritmo tienen las compresiones?"
+    "es": "Según el curso, ¿qué profundidad y ritmo tienen las compresiones?",
+    "uk": "Яка, за курсом, глибина й частота натискань?"
    },
    "o": [
     {
      "en": "About 4–5 cm, about 100 a minute.",
-     "es": "Unos 4–5 cm, unas 100 por minuto."
+     "es": "Unos 4–5 cm, unas 100 por minuto.",
+     "uk": "Близько 4–5 см, близько 100 на хвилину."
     },
     {
      "en": "About 1 cm, 20 a minute.",
-     "es": "Cerca de 1 cm, 20 por minuto."
+     "es": "Cerca de 1 cm, 20 por minuto.",
+     "uk": "Близько 1 см, 20 на хвилину."
     },
     {
      "en": "About 10 cm, 200 a minute.",
-     "es": "Unos 10 cm, 200 por minuto."
+     "es": "Unos 10 cm, 200 por minuto.",
+     "uk": "Близько 10 см, 200 на хвилину."
     }
    ],
    "why": {
     "en": "Current European guidelines: 5–6 cm, 100–120 a minute.",
-    "es": "Guías europeas actuales: 5–6 cm, 100–120 por minuto."
+    "es": "Guías europeas actuales: 5–6 cm, 100–120 por minuto.",
+    "uk": "Чинні європейські настанови: 5–6 см, 100–120 на хвилину."
    }
   },
   {
@@ -1413,29 +1684,35 @@ window.DGT_DATA = {
    "tag": "cpr",
    "q": {
     "en": "This child is unconscious and not breathing. How do you start CPR?",
-    "es": "Este niño está inconsciente y no respira. ¿Cómo inicias la RCP?"
+    "es": "Este niño está inconsciente y no respira. ¿Cómo inicias la RCP?",
+    "uk": "Ця дитина без тями й не дихає. Як почати СЛР?"
    },
    "o": [
     {
      "en": "With 5 breaths, then cycles of 30 : 2.",
-     "es": "Con 5 ventilaciones y después ciclos de 30 : 2."
+     "es": "Con 5 ventilaciones y después ciclos de 30 : 2.",
+     "uk": "З 5 вдихів, потім цикли 30 : 2."
     },
     {
      "en": "With 30 compressions at full adult strength.",
-     "es": "Con 30 compresiones con toda la fuerza de un adulto."
+     "es": "Con 30 compresiones con toda la fuerza de un adulto.",
+     "uk": "З 30 натискань з повною силою, як дорослому."
     },
     {
      "en": "CPR is not done on children.",
-     "es": "La RCP no se hace a los niños."
+     "es": "La RCP no se hace a los niños.",
+     "uk": "Дітям СЛР не роблять."
     }
    ],
    "why": {
     "en": "Press with less force: one hand.",
-    "es": "Presiona con menos fuerza: con una mano."
+    "es": "Presiona con menos fuerza: con una mano.",
+    "uk": "Натискайте з меншою силою: однією рукою."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A small child lying unconscious\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"152\" width=\"360\" height=\"68\" rx=\"0\" fill=\"#e2e8f0\"/><circle cx=\"108\" cy=\"128\" r=\"22\" fill=\"#d9b38c\"/><rect x=\"128\" y=\"118\" width=\"74\" height=\"32\" rx=\"12\" fill=\"#f472b6\"/><line x1=\"196\" y1=\"128\" x2=\"248\" y2=\"126\" stroke=\"#1e40af\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"142\" x2=\"248\" y2=\"146\" stroke=\"#1e40af\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"120\" x2=\"164\" y2=\"104\" stroke=\"#f472b6\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"148\" x2=\"164\" y2=\"162\" stroke=\"#f472b6\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"288\" cy=\"132\" r=\"18\" fill=\"#fbbf24\"/><path d=\"M270 132 H306 M288 114 V150\" stroke=\"#ef4444\" stroke-width=\"3\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un niño pequeño tendido inconsciente\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"152\" width=\"360\" height=\"68\" rx=\"0\" fill=\"#e2e8f0\"/><circle cx=\"108\" cy=\"128\" r=\"22\" fill=\"#d9b38c\"/><rect x=\"128\" y=\"118\" width=\"74\" height=\"32\" rx=\"12\" fill=\"#f472b6\"/><line x1=\"196\" y1=\"128\" x2=\"248\" y2=\"126\" stroke=\"#1e40af\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"142\" x2=\"248\" y2=\"146\" stroke=\"#1e40af\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"120\" x2=\"164\" y2=\"104\" stroke=\"#f472b6\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"148\" x2=\"164\" y2=\"162\" stroke=\"#f472b6\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"288\" cy=\"132\" r=\"18\" fill=\"#fbbf24\"/><path d=\"M270 132 H306 M288 114 V150\" stroke=\"#ef4444\" stroke-width=\"3\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un niño pequeño tendido inconsciente\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"152\" width=\"360\" height=\"68\" rx=\"0\" fill=\"#e2e8f0\"/><circle cx=\"108\" cy=\"128\" r=\"22\" fill=\"#d9b38c\"/><rect x=\"128\" y=\"118\" width=\"74\" height=\"32\" rx=\"12\" fill=\"#f472b6\"/><line x1=\"196\" y1=\"128\" x2=\"248\" y2=\"126\" stroke=\"#1e40af\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"142\" x2=\"248\" y2=\"146\" stroke=\"#1e40af\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"120\" x2=\"164\" y2=\"104\" stroke=\"#f472b6\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"148\" x2=\"164\" y2=\"162\" stroke=\"#f472b6\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"288\" cy=\"132\" r=\"18\" fill=\"#fbbf24\"/><path d=\"M270 132 H306 M288 114 V150\" stroke=\"#ef4444\" stroke-width=\"3\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Маленька дитина лежить без тями\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"152\" width=\"360\" height=\"68\" rx=\"0\" fill=\"#e2e8f0\"/><circle cx=\"108\" cy=\"128\" r=\"22\" fill=\"#d9b38c\"/><rect x=\"128\" y=\"118\" width=\"74\" height=\"32\" rx=\"12\" fill=\"#f472b6\"/><line x1=\"196\" y1=\"128\" x2=\"248\" y2=\"126\" stroke=\"#1e40af\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"142\" x2=\"248\" y2=\"146\" stroke=\"#1e40af\" stroke-width=\"11\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"120\" x2=\"164\" y2=\"104\" stroke=\"#f472b6\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"148\" x2=\"164\" y2=\"162\" stroke=\"#f472b6\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"288\" cy=\"132\" r=\"18\" fill=\"#fbbf24\"/><path d=\"M270 132 H306 M288 114 V150\" stroke=\"#ef4444\" stroke-width=\"3\"/></svg>"
    }
   },
   {
@@ -1443,25 +1720,30 @@ window.DGT_DATA = {
    "tag": "cpr",
    "q": {
     "en": "How do you do chest compressions on a baby?",
-    "es": "¿Cómo se hacen las compresiones a un bebé?"
+    "es": "¿Cómo se hacen las compresiones a un bebé?",
+    "uk": "Як робити натискання на грудну клітку немовляті?"
    },
    "o": [
     {
      "en": "With two fingers.",
-     "es": "Con dos dedos."
+     "es": "Con dos dedos.",
+     "uk": "Двома пальцями."
     },
     {
      "en": "With both hands.",
-     "es": "Con las dos manos."
+     "es": "Con las dos manos.",
+     "uk": "Обома руками."
     },
     {
      "en": "With the fist.",
-     "es": "Con el puño."
+     "es": "Con el puño.",
+     "uk": "Кулаком."
     }
    ],
    "why": {
     "en": "Children: one hand; babies: two fingers.",
-    "es": "Niños: una mano; bebés: dos dedos."
+    "es": "Niños: una mano; bebés: dos dedos.",
+    "uk": "Діти: однією рукою; немовлята: двома пальцями."
    }
   },
   {
@@ -1469,25 +1751,30 @@ window.DGT_DATA = {
    "tag": "cpr",
    "q": {
     "en": "Two rescuers are doing CPR. How often should they swap?",
-    "es": "Dos socorristas hacen la RCP. ¿Cada cuánto se turnan?"
+    "es": "Dos socorristas hacen la RCP. ¿Cada cuánto se turnan?",
+    "uk": "СЛР роблять двоє рятувальників. Як часто їм мінятися?"
    },
    "o": [
     {
      "en": "Every 1–2 minutes.",
-     "es": "Cada 1–2 minutos."
+     "es": "Cada 1–2 minutos.",
+     "uk": "Кожні 1–2 хвилини."
     },
     {
      "en": "Every 10 minutes.",
-     "es": "Cada 10 minutos."
+     "es": "Cada 10 minutos.",
+     "uk": "Кожні 10 хвилин."
     },
     {
      "en": "Never.",
-     "es": "Nunca."
+     "es": "Nunca.",
+     "uk": "Ніколи."
     }
    ],
    "why": {
     "en": "Compressions lose quality as you tire.",
-    "es": "Las compresiones pierden calidad con el cansancio."
+    "es": "Las compresiones pierden calidad con el cansancio.",
+    "uk": "Від утоми натискання стають гіршими."
    }
   },
   {
@@ -1495,25 +1782,30 @@ window.DGT_DATA = {
    "tag": "cpr",
    "q": {
     "en": "On what surface should the person be for CPR?",
-    "es": "¿Sobre qué superficie debe estar el herido para la RCP?"
+    "es": "¿Sobre qué superficie debe estar el herido para la RCP?",
+    "uk": "На якій поверхні має лежати людина для СЛР?"
    },
    "o": [
     {
      "en": "Face up, on a flat, hard surface.",
-     "es": "Boca arriba, sobre una superficie plana y dura."
+     "es": "Boca arriba, sobre una superficie plana y dura.",
+     "uk": "На спині, на рівній твердій поверхні."
     },
     {
      "en": "On a soft mattress.",
-     "es": "Sobre un colchón blando."
+     "es": "Sobre un colchón blando.",
+     "uk": "На м’якому матраці."
     },
     {
      "en": "On a slope, head down.",
-     "es": "En pendiente, con la cabeza hacia abajo."
+     "es": "En pendiente, con la cabeza hacia abajo.",
+     "uk": "На схилі, головою вниз."
     }
    ],
    "why": {
     "en": "A soft surface absorbs the compressions.",
-    "es": "Una superficie blanda absorbe las compresiones."
+    "es": "Una superficie blanda absorbe las compresiones.",
+    "uk": "М’яка поверхня поглинає натискання."
    }
   },
   {
@@ -1521,25 +1813,30 @@ window.DGT_DATA = {
    "tag": "cpr",
    "q": {
     "en": "A defibrillator (AED) is at hand during CPR. What do you do?",
-    "es": "Durante la RCP hay un desfibrilador (DEA) a mano. ¿Qué haces?"
+    "es": "Durante la RCP hay un desfibrilador (DEA) a mano. ¿Qué haces?",
+    "uk": "Під час СЛР поруч є дефібрилятор (АЗД). Що ви робите?"
    },
    "o": [
     {
      "en": "Switch it on and follow its voice instructions.",
-     "es": "Lo enciendo y sigo sus instrucciones de voz."
+     "es": "Lo enciendo y sigo sus instrucciones de voz.",
+     "uk": "Вмикаю його й виконую голосові вказівки."
     },
     {
      "en": "Leave it: only doctors may use it.",
-     "es": "Lo dejo: solo pueden usarlo los médicos."
+     "es": "Lo dejo: solo pueden usarlo los médicos.",
+     "uk": "Не чіпаю: ним можуть користуватися лише лікарі."
     },
     {
      "en": "Use it only after an hour.",
-     "es": "Lo uso solo pasada una hora."
+     "es": "Lo uso solo pasada una hora.",
+     "uk": "Використовую лише через годину."
     }
    ],
    "why": {
     "en": "The 112 operator can also guide you.",
-    "es": "El operador del 112 también puede guiarte."
+    "es": "El operador del 112 también puede guiarte.",
+    "uk": "Оператор 112 теж може вас скерувати."
    }
   },
   {
@@ -1547,25 +1844,30 @@ window.DGT_DATA = {
    "tag": "bleed",
    "q": {
     "en": "A wound is bleeding. What is the first thing to do?",
-    "es": "Una herida sangra. ¿Qué es lo primero?"
+    "es": "Una herida sangra. ¿Qué es lo primero?",
+    "uk": "Рана кровоточить. Що зробити насамперед?"
    },
    "o": [
     {
      "en": "Press directly on it with gauze or a clean cloth.",
-     "es": "Presionar directamente sobre ella con una gasa o un paño limpio."
+     "es": "Presionar directamente sobre ella con una gasa o un paño limpio.",
+     "uk": "Притиснути її марлею чи чистою тканиною."
     },
     {
      "en": "Put on a tourniquet.",
-     "es": "Poner un torniquete."
+     "es": "Poner un torniquete.",
+     "uk": "Накласти джгут."
     },
     {
      "en": "Wash it with water.",
-     "es": "Lavarla con agua."
+     "es": "Lavarla con agua.",
+     "uk": "Промити її водою."
     }
    ],
    "why": {
     "en": "Direct pressure first.",
-    "es": "Primero, presión directa."
+    "es": "Primero, presión directa.",
+    "uk": "Спершу прямий тиск."
    }
   },
   {
@@ -1573,29 +1875,35 @@ window.DGT_DATA = {
    "tag": "bleed",
    "q": {
     "en": "The gauze is soaked with blood. What do you do?",
-    "es": "La gasa está empapada de sangre. ¿Qué haces?"
+    "es": "La gasa está empapada de sangre. ¿Qué haces?",
+    "uk": "Марля просочилася кров’ю. Що ви робите?"
    },
    "o": [
     {
      "en": "Put another on top without removing it.",
-     "es": "Pongo otra encima sin quitarla."
+     "es": "Pongo otra encima sin quitarla.",
+     "uk": "Кладу зверху іншу, не знімаючи першої."
     },
     {
      "en": "Remove it and put a clean one.",
-     "es": "La quito y pongo una limpia."
+     "es": "La quito y pongo una limpia.",
+     "uk": "Знімаю її й кладу чисту."
     },
     {
      "en": "Stop pressing.",
-     "es": "Dejo de presionar."
+     "es": "Dejo de presionar.",
+     "uk": "Перестаю притискати."
     }
    ],
    "why": {
     "en": "Removing it would tear the clot.",
-    "es": "Quitarla arrancaría el coágulo."
+    "es": "Quitarla arrancaría el coágulo.",
+    "uk": "Якщо її зняти, зірвете згусток."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A gloved hand presses on a blood-soaked gauze on an arm\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"120\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"140\" y=\"100\" width=\"70\" height=\"40\" rx=\"3\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"1\"/><ellipse cx=\"174\" cy=\"120\" rx=\"26\" ry=\"15\" fill=\"#b91c1c\" opacity=\"0.85\"/><ellipse cx=\"166\" cy=\"116\" rx=\"12\" ry=\"7\" fill=\"#7f1d1d\" opacity=\"0.6\"/><rect x=\"144\" y=\"56\" width=\"64\" height=\"40\" rx=\"14\" fill=\"#60a5fa\"/><rect x=\"140\" y=\"86\" width=\"72\" height=\"18\" rx=\"8\" fill=\"#60a5fa\"/><line x1=\"176\" y1=\"30\" x2=\"176.0\" y2=\"42.0\" stroke=\"#12355b\" stroke-width=\"3\"/><polygon points=\"176.0,52.0 170.5,42.0 181.5,42.0\" fill=\"#12355b\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una mano con guante presiona una gasa empapada de sangre sobre un brazo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"120\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"140\" y=\"100\" width=\"70\" height=\"40\" rx=\"3\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"1\"/><ellipse cx=\"174\" cy=\"120\" rx=\"26\" ry=\"15\" fill=\"#b91c1c\" opacity=\"0.85\"/><ellipse cx=\"166\" cy=\"116\" rx=\"12\" ry=\"7\" fill=\"#7f1d1d\" opacity=\"0.6\"/><rect x=\"144\" y=\"56\" width=\"64\" height=\"40\" rx=\"14\" fill=\"#60a5fa\"/><rect x=\"140\" y=\"86\" width=\"72\" height=\"18\" rx=\"8\" fill=\"#60a5fa\"/><line x1=\"176\" y1=\"30\" x2=\"176.0\" y2=\"42.0\" stroke=\"#12355b\" stroke-width=\"3\"/><polygon points=\"176.0,52.0 170.5,42.0 181.5,42.0\" fill=\"#12355b\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una mano con guante presiona una gasa empapada de sangre sobre un brazo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"120\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"140\" y=\"100\" width=\"70\" height=\"40\" rx=\"3\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"1\"/><ellipse cx=\"174\" cy=\"120\" rx=\"26\" ry=\"15\" fill=\"#b91c1c\" opacity=\"0.85\"/><ellipse cx=\"166\" cy=\"116\" rx=\"12\" ry=\"7\" fill=\"#7f1d1d\" opacity=\"0.6\"/><rect x=\"144\" y=\"56\" width=\"64\" height=\"40\" rx=\"14\" fill=\"#60a5fa\"/><rect x=\"140\" y=\"86\" width=\"72\" height=\"18\" rx=\"8\" fill=\"#60a5fa\"/><line x1=\"176\" y1=\"30\" x2=\"176.0\" y2=\"42.0\" stroke=\"#12355b\" stroke-width=\"3\"/><polygon points=\"176.0,52.0 170.5,42.0 181.5,42.0\" fill=\"#12355b\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Рука в рукавичці притискає просочену кров’ю марлю на руці\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"120\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"140\" y=\"100\" width=\"70\" height=\"40\" rx=\"3\" fill=\"#ffffff\" stroke=\"#e5e7eb\" stroke-width=\"1\"/><ellipse cx=\"174\" cy=\"120\" rx=\"26\" ry=\"15\" fill=\"#b91c1c\" opacity=\"0.85\"/><ellipse cx=\"166\" cy=\"116\" rx=\"12\" ry=\"7\" fill=\"#7f1d1d\" opacity=\"0.6\"/><rect x=\"144\" y=\"56\" width=\"64\" height=\"40\" rx=\"14\" fill=\"#60a5fa\"/><rect x=\"140\" y=\"86\" width=\"72\" height=\"18\" rx=\"8\" fill=\"#60a5fa\"/><line x1=\"176\" y1=\"30\" x2=\"176.0\" y2=\"42.0\" stroke=\"#12355b\" stroke-width=\"3\"/><polygon points=\"176.0,52.0 170.5,42.0 181.5,42.0\" fill=\"#12355b\"/></svg>"
    }
   },
   {
@@ -1603,25 +1911,30 @@ window.DGT_DATA = {
    "tag": "bleed",
    "q": {
     "en": "Pressure doesn’t stop an arm from bleeding. According to the course, what next?",
-    "es": "La presión no detiene la hemorragia de un brazo. Según el curso, ¿qué más haces?"
+    "es": "La presión no detiene la hemorragia de un brazo. Según el curso, ¿qué más haces?",
+    "uk": "Тиск не зупиняє кровотечу з руки. Що далі, за курсом?"
    },
    "o": [
     {
      "en": "Raise the arm and press in the armpit.",
-     "es": "Elevar el brazo y presionar en la axila."
+     "es": "Elevar el brazo y presionar en la axila.",
+     "uk": "Підняти руку й притиснути пахву."
     },
     {
      "en": "Press on the neck.",
-     "es": "Presionar en el cuello."
+     "es": "Presionar en el cuello.",
+     "uk": "Притиснути шию."
     },
     {
      "en": "Lower the arm.",
-     "es": "Bajar el brazo."
+     "es": "Bajar el brazo.",
+     "uk": "Опустити руку."
     }
    ],
    "why": {
     "en": "Leg: press in the groin. Current European guidance relies on direct pressure and, if needed, a tourniquet.",
-    "es": "Pierna: presionar en la ingle. Las guías europeas actuales se basan en la presión directa y, si hace falta, el torniquete."
+    "es": "Pierna: presionar en la ingle. Las guías europeas actuales se basan en la presión directa y, si hace falta, el torniquete.",
+    "uk": "Нога: притисніть пах. Чинні європейські настанови покладаються на прямий тиск і, за потреби, джгут."
    }
   },
   {
@@ -1629,29 +1942,35 @@ window.DGT_DATA = {
    "tag": "bleed",
    "q": {
     "en": "What must you do with this tourniquet?",
-    "es": "¿Qué debes hacer con este torniquete?"
+    "es": "¿Qué debes hacer con este torniquete?",
+    "uk": "Що треба робити з цим джгутом?"
    },
    "o": [
     {
      "en": "Leave it tight and visible, with the time noted.",
-     "es": "Dejarlo apretado y visible, con la hora anotada."
+     "es": "Dejarlo apretado y visible, con la hora anotada.",
+     "uk": "Залишити затягнутим і на видноті, із записаним часом."
     },
     {
      "en": "Loosen it every 10 minutes.",
-     "es": "Aflojarlo cada 10 minutos."
+     "es": "Aflojarlo cada 10 minutos.",
+     "uk": "Послаблювати кожні 10 хвилин."
     },
     {
      "en": "Cover it with a blanket.",
-     "es": "Taparlo con una manta."
+     "es": "Taparlo con una manta.",
+     "uk": "Накрити ковдрою."
     }
    ],
    "why": {
     "en": "Don’t remove or loosen it.",
-    "es": "No retirarlo ni aflojarlo."
+    "es": "No retirarlo ni aflojarlo.",
+    "uk": "Не знімайте й не послаблюйте його."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A tourniquet on an arm, with a note showing a time\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"110\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"96\" y=\"86\" width=\"22\" height=\"48\" rx=\"4\" fill=\"#b45309\"/><rect x=\"104\" y=\"74\" width=\"8\" height=\"16\" rx=\"2\" fill=\"#92400e\"/><ellipse cx=\"236\" cy=\"112\" rx=\"20\" ry=\"11\" fill=\"#b91c1c\" opacity=\"0.9\"/><line x1=\"108\" y1=\"134\" x2=\"124\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"160\" width=\"72\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><text x=\"136\" y=\"183\" font-size=\"16\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">14:35</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un torniquete en un brazo, con una nota que indica una hora\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"110\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"96\" y=\"86\" width=\"22\" height=\"48\" rx=\"4\" fill=\"#b45309\"/><rect x=\"104\" y=\"74\" width=\"8\" height=\"16\" rx=\"2\" fill=\"#92400e\"/><ellipse cx=\"236\" cy=\"112\" rx=\"20\" ry=\"11\" fill=\"#b91c1c\" opacity=\"0.9\"/><line x1=\"108\" y1=\"134\" x2=\"124\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"160\" width=\"72\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><text x=\"136\" y=\"183\" font-size=\"16\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">14:35</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un torniquete en un brazo, con una nota que indica una hora\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"110\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"96\" y=\"86\" width=\"22\" height=\"48\" rx=\"4\" fill=\"#b45309\"/><rect x=\"104\" y=\"74\" width=\"8\" height=\"16\" rx=\"2\" fill=\"#92400e\"/><ellipse cx=\"236\" cy=\"112\" rx=\"20\" ry=\"11\" fill=\"#b91c1c\" opacity=\"0.9\"/><line x1=\"108\" y1=\"134\" x2=\"124\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"160\" width=\"72\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><text x=\"136\" y=\"183\" font-size=\"16\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">14:35</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Джгут на руці й записка з часом\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"110\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"96\" y=\"86\" width=\"22\" height=\"48\" rx=\"4\" fill=\"#b45309\"/><rect x=\"104\" y=\"74\" width=\"8\" height=\"16\" rx=\"2\" fill=\"#92400e\"/><ellipse cx=\"236\" cy=\"112\" rx=\"20\" ry=\"11\" fill=\"#b91c1c\" opacity=\"0.9\"/><line x1=\"108\" y1=\"134\" x2=\"124\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"160\" width=\"72\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><text x=\"136\" y=\"183\" font-size=\"16\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">14:35</text></svg>"
    }
   },
   {
@@ -1659,29 +1978,35 @@ window.DGT_DATA = {
    "tag": "bleed",
    "q": {
     "en": "What is the note with the time for?",
-    "es": "¿Para qué sirve la nota con la hora?"
+    "es": "¿Para qué sirve la nota con la hora?",
+    "uk": "Для чого записка з часом?"
    },
    "o": [
     {
      "en": "To tell the medical team when the tourniquet was put on.",
-     "es": "Para que los sanitarios sepan cuándo se puso el torniquete."
+     "es": "Para que los sanitarios sepan cuándo se puso el torniquete.",
+     "uk": "Щоб медики знали, коли наклали джгут."
     },
     {
      "en": "For the insurer.",
-     "es": "Para la aseguradora."
+     "es": "Para la aseguradora.",
+     "uk": "Для страховика."
     },
     {
      "en": "For the police report.",
-     "es": "Para el atestado policial."
+     "es": "Para el atestado policial.",
+     "uk": "Для поліцейського протоколу."
     }
    ],
    "why": {
     "en": "Write it somewhere visible, next to the tourniquet.",
-    "es": "Anótala en un lugar visible, junto al torniquete."
+    "es": "Anótala en un lugar visible, junto al torniquete.",
+    "uk": "Напишіть час на видноті, поруч із джгутом."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A tourniquet on an arm, with a note showing a time\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"110\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"96\" y=\"86\" width=\"22\" height=\"48\" rx=\"4\" fill=\"#b45309\"/><rect x=\"104\" y=\"74\" width=\"8\" height=\"16\" rx=\"2\" fill=\"#92400e\"/><ellipse cx=\"236\" cy=\"112\" rx=\"20\" ry=\"11\" fill=\"#b91c1c\" opacity=\"0.9\"/><line x1=\"108\" y1=\"134\" x2=\"124\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"160\" width=\"72\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><text x=\"136\" y=\"183\" font-size=\"16\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">14:35</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un torniquete en un brazo, con una nota que indica una hora\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"110\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"96\" y=\"86\" width=\"22\" height=\"48\" rx=\"4\" fill=\"#b45309\"/><rect x=\"104\" y=\"74\" width=\"8\" height=\"16\" rx=\"2\" fill=\"#92400e\"/><ellipse cx=\"236\" cy=\"112\" rx=\"20\" ry=\"11\" fill=\"#b91c1c\" opacity=\"0.9\"/><line x1=\"108\" y1=\"134\" x2=\"124\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"160\" width=\"72\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><text x=\"136\" y=\"183\" font-size=\"16\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">14:35</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un torniquete en un brazo, con una nota que indica una hora\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"110\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"96\" y=\"86\" width=\"22\" height=\"48\" rx=\"4\" fill=\"#b45309\"/><rect x=\"104\" y=\"74\" width=\"8\" height=\"16\" rx=\"2\" fill=\"#92400e\"/><ellipse cx=\"236\" cy=\"112\" rx=\"20\" ry=\"11\" fill=\"#b91c1c\" opacity=\"0.9\"/><line x1=\"108\" y1=\"134\" x2=\"124\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"160\" width=\"72\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><text x=\"136\" y=\"183\" font-size=\"16\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">14:35</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Джгут на руці й записка з часом\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"110\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><rect x=\"96\" y=\"86\" width=\"22\" height=\"48\" rx=\"4\" fill=\"#b45309\"/><rect x=\"104\" y=\"74\" width=\"8\" height=\"16\" rx=\"2\" fill=\"#92400e\"/><ellipse cx=\"236\" cy=\"112\" rx=\"20\" ry=\"11\" fill=\"#b91c1c\" opacity=\"0.9\"/><line x1=\"108\" y1=\"134\" x2=\"124\" y2=\"160\" stroke=\"#64748b\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"160\" width=\"72\" height=\"34\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><text x=\"136\" y=\"183\" font-size=\"16\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">14:35</text></svg>"
    }
   },
   {
@@ -1689,25 +2014,30 @@ window.DGT_DATA = {
    "tag": "bleed",
    "q": {
     "en": "According to the course, when is a tourniquet used?",
-    "es": "Según el curso, ¿cuándo se usa un torniquete?"
+    "es": "Según el curso, ¿cuándo se usa un torniquete?",
+    "uk": "Коли, за курсом, накладають джгут?"
    },
    "o": [
     {
      "en": "As a last resort: amputation or very serious bleeding.",
-     "es": "Como último recurso: amputación o hemorragia muy grave."
+     "es": "Como último recurso: amputación o hemorragia muy grave.",
+     "uk": "В останню чергу: ампутація чи дуже сильна кровотеча."
     },
     {
      "en": "For any cut.",
-     "es": "En cualquier corte."
+     "es": "En cualquier corte.",
+     "uk": "При будь-якому порізі."
     },
     {
      "en": "For burns.",
-     "es": "En las quemaduras."
+     "es": "En las quemaduras.",
+     "uk": "При опіках."
     }
    ],
    "why": {
     "en": "Current guidance makes it the next step when pressure can’t stop life-threatening limb bleeding.",
-    "es": "Las guías actuales lo ponen como siguiente paso cuando la presión no detiene una hemorragia grave de un miembro."
+    "es": "Las guías actuales lo ponen como siguiente paso cuando la presión no detiene una hemorragia grave de un miembro.",
+    "uk": "За чинними настановами це наступний крок, коли тиск не зупиняє небезпечну для життя кровотечу з кінцівки."
    }
   },
   {
@@ -1715,25 +2045,30 @@ window.DGT_DATA = {
    "tag": "bleed",
    "q": {
     "en": "After a crash, a conscious injured person bleeds from the nose. What do you do?",
-    "es": "Tras un accidente, un herido consciente sangra por la nariz. ¿Qué haces?"
+    "es": "Tras un accidente, un herido consciente sangra por la nariz. ¿Qué haces?",
+    "uk": "Після аварії в травмованого при тямі кровотеча з носа. Що ви робите?"
    },
    "o": [
     {
      "en": "Don’t plug it; head straight or tilted forward.",
-     "es": "No taponarla; cabeza recta o inclinada hacia delante."
+     "es": "No taponarla; cabeza recta o inclinada hacia delante.",
+     "uk": "Не затикаю; голова пряма чи нахилена вперед."
     },
     {
      "en": "Plug the nose with cotton.",
-     "es": "Taponar la nariz con algodón."
+     "es": "Taponar la nariz con algodón.",
+     "uk": "Затикаю ніс ватою."
     },
     {
      "en": "Lay them face up with the head back.",
-     "es": "Tumbarlo boca arriba con la cabeza hacia atrás."
+     "es": "Tumbarlo boca arriba con la cabeza hacia atrás.",
+     "uk": "Кладу на спину з закинутою головою."
     }
    ],
    "why": {
     "en": "It may be a skull fracture.",
-    "es": "Puede ser una fractura de cráneo."
+    "es": "Puede ser una fractura de cráneo.",
+    "uk": "Це може бути перелом черепа."
    }
   },
   {
@@ -1741,29 +2076,35 @@ window.DGT_DATA = {
    "tag": "bleed",
    "q": {
     "en": "This injured person is pale, with cold sweat. What is this position for?",
-    "es": "Este herido está pálido, con sudor frío. ¿Para qué es esta posición?"
+    "es": "Este herido está pálido, con sudor frío. ¿Para qué es esta posición?",
+    "uk": "Цей травмований блідий, у холодному поті. Для чого це положення?"
    },
    "o": [
     {
      "en": "For shock: the anti-shock position.",
-     "es": "Para el shock: es la posición antishock."
+     "es": "Para el shock: es la posición antishock.",
+     "uk": "Для шоку: протишокове положення."
     },
     {
      "en": "For a broken leg.",
-     "es": "Para una pierna rota."
+     "es": "Para una pierna rota.",
+     "uk": "Для зламаної ноги."
     },
     {
      "en": "For breathing problems.",
-     "es": "Para los problemas respiratorios."
+     "es": "Para los problemas respiratorios.",
+     "uk": "Для проблем з диханням."
     }
    ],
    "why": {
     "en": "Head lower than the body, lightly covered, nothing to drink.",
-    "es": "Cabeza más baja que el cuerpo, abrigo ligero, nada de beber."
+    "es": "Cabeza más baja que el cuerpo, abrigo ligero, nada de beber.",
+    "uk": "Голова нижче за тіло, легко вкритий, нічого пити."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A pale, sweating injured person lying with the legs raised\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"10\" y1=\"176\" x2=\"350\" y2=\"176\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"258\" y=\"130\" width=\"70\" height=\"46\" rx=\"6\" fill=\"#cbd5e1\"/><circle cx=\"54\" cy=\"160\" r=\"16\" fill=\"#efe2d0\"/><line x1=\"72\" y1=\"160\" x2=\"186\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"26\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"156\" x2=\"300\" y2=\"120\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"164\" x2=\"300\" y2=\"128\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"136\" width=\"90\" height=\"14\" rx=\"6\" fill=\"#93c5fd\" opacity=\"0.9\"/><path d=\"M40 132 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/><path d=\"M70 130 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/><path d=\"M56 122 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un herido pálido y sudoroso, tumbado con las piernas elevadas\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"10\" y1=\"176\" x2=\"350\" y2=\"176\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"258\" y=\"130\" width=\"70\" height=\"46\" rx=\"6\" fill=\"#cbd5e1\"/><circle cx=\"54\" cy=\"160\" r=\"16\" fill=\"#efe2d0\"/><line x1=\"72\" y1=\"160\" x2=\"186\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"26\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"156\" x2=\"300\" y2=\"120\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"164\" x2=\"300\" y2=\"128\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"136\" width=\"90\" height=\"14\" rx=\"6\" fill=\"#93c5fd\" opacity=\"0.9\"/><path d=\"M40 132 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/><path d=\"M70 130 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/><path d=\"M56 122 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un herido pálido y sudoroso, tumbado con las piernas elevadas\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"10\" y1=\"176\" x2=\"350\" y2=\"176\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"258\" y=\"130\" width=\"70\" height=\"46\" rx=\"6\" fill=\"#cbd5e1\"/><circle cx=\"54\" cy=\"160\" r=\"16\" fill=\"#efe2d0\"/><line x1=\"72\" y1=\"160\" x2=\"186\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"26\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"156\" x2=\"300\" y2=\"120\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"164\" x2=\"300\" y2=\"128\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"136\" width=\"90\" height=\"14\" rx=\"6\" fill=\"#93c5fd\" opacity=\"0.9\"/><path d=\"M40 132 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/><path d=\"M70 130 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/><path d=\"M56 122 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Блідий спітнілий травмований лежить із піднятими ногами\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><line x1=\"10\" y1=\"176\" x2=\"350\" y2=\"176\" stroke=\"#475569\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"258\" y=\"130\" width=\"70\" height=\"46\" rx=\"6\" fill=\"#cbd5e1\"/><circle cx=\"54\" cy=\"160\" r=\"16\" fill=\"#efe2d0\"/><line x1=\"72\" y1=\"160\" x2=\"186\" y2=\"158\" stroke=\"#64748b\" stroke-width=\"26\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"156\" x2=\"300\" y2=\"120\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"186\" y1=\"164\" x2=\"300\" y2=\"128\" stroke=\"#1f2937\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"90\" y=\"136\" width=\"90\" height=\"14\" rx=\"6\" fill=\"#93c5fd\" opacity=\"0.9\"/><path d=\"M40 132 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/><path d=\"M70 130 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/><path d=\"M56 122 q-3 5 0 8 q3 -3 0 -8 z\" fill=\"#38bdf8\"/></svg>"
    }
   },
   {
@@ -1771,25 +2112,30 @@ window.DGT_DATA = {
    "tag": "bleed",
    "q": {
     "en": "Which are signs of shock?",
-    "es": "¿Cuáles son síntomas de shock?"
+    "es": "¿Cuáles son síntomas de shock?",
+    "uk": "Які ознаки шоку?"
    },
    "o": [
     {
      "en": "Cold sweat, pale skin, a fast, weak pulse.",
-     "es": "Sudor frío, piel pálida, pulso rápido y débil."
+     "es": "Sudor frío, piel pálida, pulso rápido y débil.",
+     "uk": "Холодний піт, бліда шкіра, частий слабкий пульс."
     },
     {
      "en": "A red face and a slow pulse.",
-     "es": "Cara roja y pulso lento."
+     "es": "Cara roja y pulso lento.",
+     "uk": "Червоне обличчя й повільний пульс."
     },
     {
      "en": "Fever and hunger.",
-     "es": "Fiebre y hambre."
+     "es": "Fiebre y hambre.",
+     "uk": "Гарячка й голод."
     }
    ],
    "why": {
     "en": "It can follow a major loss of blood.",
-    "es": "Puede seguir a una pérdida importante de sangre."
+    "es": "Puede seguir a una pérdida importante de sangre.",
+    "uk": "Він може настати після великої втрати крові."
    }
   },
   {
@@ -1797,25 +2143,30 @@ window.DGT_DATA = {
    "tag": "injury",
    "q": {
     "en": "An injured person has a deformed, painful arm. What do you do?",
-    "es": "Un herido tiene un brazo deformado y doloroso. ¿Qué haces?"
+    "es": "Un herido tiene un brazo deformado y doloroso. ¿Qué haces?",
+    "uk": "У травмованого деформована болюча рука. Що ви робите?"
    },
    "o": [
     {
      "en": "Don’t set it; immobilise it holding both ends.",
-     "es": "No reducirlo; inmovilizarlo sujetando los dos extremos."
+     "es": "No reducirlo; inmovilizarlo sujetando los dos extremos.",
+     "uk": "Не вправляю; знерухомлюю, фіксуючи обидва кінці."
     },
     {
      "en": "Put the bone back in place.",
-     "es": "Colocar el hueso en su sitio."
+     "es": "Colocar el hueso en su sitio.",
+     "uk": "Вправляю кістку на місце."
     },
     {
      "en": "Ask them to move it.",
-     "es": "Pedirle que lo mueva."
+     "es": "Pedirle que lo mueva.",
+     "uk": "Прошу його поворушити рукою."
     }
    ],
    "why": {
     "en": "Never try to put the bone back.",
-    "es": "Nunca intentes recolocar el hueso."
+    "es": "Nunca intentes recolocar el hueso.",
+    "uk": "Ніколи не пробуйте вправити кістку."
    }
   },
   {
@@ -1823,25 +2174,30 @@ window.DGT_DATA = {
    "tag": "injury",
    "q": {
     "en": "In an open fracture, what do you do first?",
-    "es": "En una fractura abierta, ¿qué haces primero?"
+    "es": "En una fractura abierta, ¿qué haces primero?",
+    "uk": "Що робити насамперед при відкритому переломі?"
    },
    "o": [
     {
      "en": "Cover the wound and control the bleeding.",
-     "es": "Cubrir la herida y controlar la hemorragia."
+     "es": "Cubrir la herida y controlar la hemorragia.",
+     "uk": "Накрити рану й зупинити кровотечу."
     },
     {
      "en": "Push the bone back in.",
-     "es": "Meter el hueso hacia dentro."
+     "es": "Meter el hueso hacia dentro.",
+     "uk": "Вправити кістку всередину."
     },
     {
      "en": "Wash it with soap.",
-     "es": "Lavarla con jabón."
+     "es": "Lavarla con jabón.",
+     "uk": "Промити з милом."
     }
    ],
    "why": {
     "en": "Then immobilise it.",
-    "es": "Después, inmovilizarla."
+    "es": "Después, inmovilizarla.",
+    "uk": "Потім знерухомити."
    }
   },
   {
@@ -1849,29 +2205,35 @@ window.DGT_DATA = {
    "tag": "injury",
    "q": {
     "en": "There is an object stuck in this injured person’s leg. What do you do?",
-    "es": "Este herido tiene un objeto clavado en la pierna. ¿Qué haces?"
+    "es": "Este herido tiene un objeto clavado en la pierna. ¿Qué haces?",
+    "uk": "У нозі цього травмованого застряг предмет. Що ви робите?"
    },
    "o": [
     {
      "en": "Don’t pull it out: dress around it and immobilise it all.",
-     "es": "No sacarlo: vendar alrededor e inmovilizarlo todo."
+     "es": "No sacarlo: vendar alrededor e inmovilizarlo todo.",
+     "uk": "Не виймаю: накладаю пов’язку довкола й усе знерухомлюю."
     },
     {
      "en": "Pull it out quickly.",
-     "es": "Sacarlo rápidamente."
+     "es": "Sacarlo rápidamente.",
+     "uk": "Швидко виймаю."
     },
     {
      "en": "Push it further in.",
-     "es": "Empujarlo más hacia dentro."
+     "es": "Empujarlo más hacia dentro.",
+     "uk": "Заштовхую глибше."
     }
    ],
    "why": {
     "en": "Pulling it out can worsen the injury and the bleeding.",
-    "es": "Sacarlo puede empeorar la lesión y la hemorragia."
+    "es": "Sacarlo puede empeorar la lesión y la hemorragia.",
+    "uk": "Якщо вийняти, травма й кровотеча можуть посилитися."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A metal rod stuck in an injured person’s leg\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"170\" width=\"360\" height=\"50\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"30\" y1=\"140\" x2=\"270\" y2=\"140\" stroke=\"#d9b38c\" stroke-width=\"44\" stroke-linecap=\"round\"/><rect x=\"258\" y=\"112\" width=\"70\" height=\"58\" rx=\"12\" fill=\"#1f2937\"/><ellipse cx=\"164\" cy=\"128\" rx=\"20\" ry=\"10\" fill=\"#b91c1c\" opacity=\"0.85\"/><line x1=\"164\" y1=\"128\" x2=\"204\" y2=\"50\" stroke=\"#6b7280\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"128\" x2=\"204\" y2=\"50\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una barra metálica clavada en la pierna de un herido\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"170\" width=\"360\" height=\"50\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"30\" y1=\"140\" x2=\"270\" y2=\"140\" stroke=\"#d9b38c\" stroke-width=\"44\" stroke-linecap=\"round\"/><rect x=\"258\" y=\"112\" width=\"70\" height=\"58\" rx=\"12\" fill=\"#1f2937\"/><ellipse cx=\"164\" cy=\"128\" rx=\"20\" ry=\"10\" fill=\"#b91c1c\" opacity=\"0.85\"/><line x1=\"164\" y1=\"128\" x2=\"204\" y2=\"50\" stroke=\"#6b7280\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"128\" x2=\"204\" y2=\"50\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una barra metálica clavada en la pierna de un herido\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"170\" width=\"360\" height=\"50\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"30\" y1=\"140\" x2=\"270\" y2=\"140\" stroke=\"#d9b38c\" stroke-width=\"44\" stroke-linecap=\"round\"/><rect x=\"258\" y=\"112\" width=\"70\" height=\"58\" rx=\"12\" fill=\"#1f2937\"/><ellipse cx=\"164\" cy=\"128\" rx=\"20\" ry=\"10\" fill=\"#b91c1c\" opacity=\"0.85\"/><line x1=\"164\" y1=\"128\" x2=\"204\" y2=\"50\" stroke=\"#6b7280\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"128\" x2=\"204\" y2=\"50\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Металевий стрижень застряг у нозі травмованого\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"170\" width=\"360\" height=\"50\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"30\" y1=\"140\" x2=\"270\" y2=\"140\" stroke=\"#d9b38c\" stroke-width=\"44\" stroke-linecap=\"round\"/><rect x=\"258\" y=\"112\" width=\"70\" height=\"58\" rx=\"12\" fill=\"#1f2937\"/><ellipse cx=\"164\" cy=\"128\" rx=\"20\" ry=\"10\" fill=\"#b91c1c\" opacity=\"0.85\"/><line x1=\"164\" y1=\"128\" x2=\"204\" y2=\"50\" stroke=\"#6b7280\" stroke-width=\"7\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"128\" x2=\"204\" y2=\"50\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-linecap=\"round\"/></svg>"
    }
   },
   {
@@ -1879,29 +2241,35 @@ window.DGT_DATA = {
    "tag": "injury",
    "q": {
     "en": "What do you put on this burn?",
-    "es": "¿Qué pones sobre esta quemadura?"
+    "es": "¿Qué pones sobre esta quemadura?",
+    "uk": "Що накласти на цей опік?"
    },
    "o": [
     {
      "en": "Cold water, then damp sterile dressings; no creams.",
-     "es": "Agua fría y después apósitos estériles húmedos; sin pomadas."
+     "es": "Agua fría y después apósitos estériles húmedos; sin pomadas.",
+     "uk": "Холодна вода, потім вологі стерильні пов’язки; без кремів."
     },
     {
      "en": "Butter or oil.",
-     "es": "Mantequilla o aceite."
+     "es": "Mantequilla o aceite.",
+     "uk": "Масло чи олію."
     },
     {
      "en": "A tight dry bandage.",
-     "es": "Un vendaje seco y apretado."
+     "es": "Un vendaje seco y apretado.",
+     "uk": "Тугу суху пов’язку."
     }
    ],
    "why": {
     "en": "Raise the burnt part and watch for shock.",
-    "es": "Eleva la zona quemada y vigila el shock."
+    "es": "Eleva la zona quemada y vigila el shock.",
+    "uk": "Підніміть обпечену частину й стежте за ознаками шоку."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A burn on an arm under running water\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"140\" y=\"14\" width=\"80\" height=\"20\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"30\" width=\"16\" height=\"18\" rx=\"3\" fill=\"#64748b\"/><line x1=\"168\" y1=\"46\" x2=\"170\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"46\" x2=\"178\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"184\" y1=\"46\" x2=\"186\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"192\" y1=\"46\" x2=\"194\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"126\" x2=\"300\" y2=\"126\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"126\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><ellipse cx=\"182\" cy=\"126\" rx=\"34\" ry=\"14\" fill=\"#f87171\" opacity=\"0.8\"/><ellipse cx=\"176\" cy=\"124\" rx=\"12\" ry=\"6\" fill=\"#fecaca\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una quemadura en un brazo bajo un chorro de agua\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"140\" y=\"14\" width=\"80\" height=\"20\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"30\" width=\"16\" height=\"18\" rx=\"3\" fill=\"#64748b\"/><line x1=\"168\" y1=\"46\" x2=\"170\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"46\" x2=\"178\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"184\" y1=\"46\" x2=\"186\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"192\" y1=\"46\" x2=\"194\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"126\" x2=\"300\" y2=\"126\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"126\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><ellipse cx=\"182\" cy=\"126\" rx=\"34\" ry=\"14\" fill=\"#f87171\" opacity=\"0.8\"/><ellipse cx=\"176\" cy=\"124\" rx=\"12\" ry=\"6\" fill=\"#fecaca\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una quemadura en un brazo bajo un chorro de agua\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"140\" y=\"14\" width=\"80\" height=\"20\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"30\" width=\"16\" height=\"18\" rx=\"3\" fill=\"#64748b\"/><line x1=\"168\" y1=\"46\" x2=\"170\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"46\" x2=\"178\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"184\" y1=\"46\" x2=\"186\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"192\" y1=\"46\" x2=\"194\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"126\" x2=\"300\" y2=\"126\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"126\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><ellipse cx=\"182\" cy=\"126\" rx=\"34\" ry=\"14\" fill=\"#f87171\" opacity=\"0.8\"/><ellipse cx=\"176\" cy=\"124\" rx=\"12\" ry=\"6\" fill=\"#fecaca\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Опік на руці під проточною водою\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"140\" y=\"14\" width=\"80\" height=\"20\" rx=\"6\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"30\" width=\"16\" height=\"18\" rx=\"3\" fill=\"#64748b\"/><line x1=\"168\" y1=\"46\" x2=\"170\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"46\" x2=\"178\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"184\" y1=\"46\" x2=\"186\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"192\" y1=\"46\" x2=\"194\" y2=\"104\" stroke=\"#38bdf8\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"126\" x2=\"300\" y2=\"126\" stroke=\"#d9b38c\" stroke-width=\"40\" stroke-linecap=\"round\"/><ellipse cx=\"314\" cy=\"126\" rx=\"24\" ry=\"20\" fill=\"#d9b38c\"/><ellipse cx=\"182\" cy=\"126\" rx=\"34\" ry=\"14\" fill=\"#f87171\" opacity=\"0.8\"/><ellipse cx=\"176\" cy=\"124\" rx=\"12\" ry=\"6\" fill=\"#fecaca\"/></svg>"
    }
   },
   {
@@ -1909,25 +2277,30 @@ window.DGT_DATA = {
    "tag": "injury",
    "q": {
     "en": "A burn has blisters. What do you do with them?",
-    "es": "Una quemadura tiene ampollas. ¿Qué haces con ellas?"
+    "es": "Una quemadura tiene ampollas. ¿Qué haces con ellas?",
+    "uk": "На опіку пухирі. Що з ними робити?"
    },
    "o": [
     {
      "en": "Leave them: don’t burst or cut them.",
-     "es": "Dejarlas: no pincharlas ni cortarlas."
+     "es": "Dejarlas: no pincharlas ni cortarlas.",
+     "uk": "Залишити: не проколювати й не розрізати."
     },
     {
      "en": "Burst them.",
-     "es": "Pincharlas."
+     "es": "Pincharlas.",
+     "uk": "Проколоти."
     },
     {
      "en": "Cut them off.",
-     "es": "Cortarlas."
+     "es": "Cortarlas.",
+     "uk": "Зрізати."
     }
    ],
    "why": {
     "en": "They protect the skin underneath.",
-    "es": "Protegen la piel de debajo."
+    "es": "Protegen la piel de debajo.",
+    "uk": "Вони захищають шкіру під ними."
    }
   },
   {
@@ -1935,25 +2308,30 @@ window.DGT_DATA = {
    "tag": "injury",
    "q": {
     "en": "Clothing is stuck to a burn. What do you do?",
-    "es": "La ropa está pegada a una quemadura. ¿Qué haces?"
+    "es": "La ropa está pegada a una quemadura. ¿Qué haces?",
+    "uk": "До опіку прилип одяг. Що ви робите?"
    },
    "o": [
     {
      "en": "Leave it: don’t remove it.",
-     "es": "Dejarla: no quitarla."
+     "es": "Dejarla: no quitarla.",
+     "uk": "Залишаю: не знімаю."
     },
     {
      "en": "Pull it off.",
-     "es": "Arrancarla."
+     "es": "Arrancarla.",
+     "uk": "Зриваю."
     },
     {
      "en": "Soak it in oil and pull.",
-     "es": "Empaparla en aceite y tirar."
+     "es": "Empaparla en aceite y tirar.",
+     "uk": "Змочую олією й тягну."
     }
    ],
    "why": {
     "en": "Cold water over it, no creams.",
-    "es": "Agua fría encima, sin pomadas."
+    "es": "Agua fría encima, sin pomadas.",
+    "uk": "Холодна вода поверх, без кремів."
    }
   },
   {
@@ -1961,25 +2339,30 @@ window.DGT_DATA = {
    "tag": "injury",
    "q": {
     "en": "A person’s clothes are on fire. What do you do?",
-    "es": "La ropa de una persona está ardiendo. ¿Qué haces?"
+    "es": "La ropa de una persona está ardiendo. ¿Qué haces?",
+    "uk": "На людині горить одяг. Що ви робите?"
    },
    "o": [
     {
      "en": "Cover them with a blanket or roll them on the ground.",
-     "es": "Cubrirla con una manta o hacerla rodar por el suelo."
+     "es": "Cubrirla con una manta o hacerla rodar por el suelo.",
+     "uk": "Накриваю ковдрою чи качаю по землі."
     },
     {
      "en": "Tell them to run.",
-     "es": "Decirle que corra."
+     "es": "Decirle que corra.",
+     "uk": "Кажу їй бігти."
     },
     {
      "en": "Aim the extinguisher at their face.",
-     "es": "Apuntar el extintor a su cara."
+     "es": "Apuntar el extintor a su cara.",
+     "uk": "Спрямовую вогнегасник їй в обличчя."
     }
    ],
    "why": {
     "en": "With an extinguisher, never at the face.",
-    "es": "Con extintor, nunca a la cara."
+    "es": "Con extintor, nunca a la cara.",
+    "uk": "Вогнегасник — ніколи в обличчя."
    }
   },
   {
@@ -1987,25 +2370,30 @@ window.DGT_DATA = {
    "tag": "transport",
    "q": {
     "en": "How should the injured be taken to hospital?",
-    "es": "¿Cómo se debe trasladar a los heridos al hospital?"
+    "es": "¿Cómo se debe trasladar a los heridos al hospital?",
+    "uk": "Як доставляти травмованих до лікарні?"
    },
    "o": [
     {
      "en": "By ambulance: wait for it.",
-     "es": "En ambulancia: hay que esperarla."
+     "es": "En ambulancia: hay que esperarla.",
+     "uk": "Швидкою: чекайте її."
     },
     {
      "en": "On your moped, as passenger.",
-     "es": "En tu ciclomotor, de pasajero."
+     "es": "En tu ciclomotor, de pasajero.",
+     "uk": "На вашому мопеді, пасажиром."
     },
     {
      "en": "In any car that is passing.",
-     "es": "En cualquier coche que pase."
+     "es": "En cualquier coche que pase.",
+     "uk": "Будь-яким автомобілем, що проїжджає."
     }
    ],
    "why": {
     "en": "A private vehicle only exceptionally.",
-    "es": "Un vehículo particular, solo excepcionalmente."
+    "es": "Un vehículo particular, solo excepcionalmente.",
+    "uk": "Приватним ТЗ — лише у виняткових випадках."
    }
   },
   {
@@ -2013,25 +2401,30 @@ window.DGT_DATA = {
    "tag": "transport",
    "q": {
     "en": "When may an injured person be taken in a private vehicle?",
-    "es": "¿Cuándo se puede trasladar a un herido en un vehículo particular?"
+    "es": "¿Cuándo se puede trasladar a un herido en un vehículo particular?",
+    "uk": "Коли травмованого можна везти приватним ТЗ?"
    },
    "o": [
     {
      "en": "Only exceptionally: no way to call for help, or help over 30 minutes late while they get worse.",
-     "es": "Solo excepcionalmente: sin forma de pedir ayuda, o si tarda más de 30 minutos y el herido empeora."
+     "es": "Solo excepcionalmente: sin forma de pedir ayuda, o si tarda más de 30 minutos y el herido empeora.",
+     "uk": "Лише у виняткових випадках: неможливо викликати допомогу або вона запізнюється понад 30 хвилин, а стан погіршується."
     },
     {
      "en": "Whenever it is faster.",
-     "es": "Siempre que sea más rápido."
+     "es": "Siempre que sea más rápido.",
+     "uk": "Щоразу, коли так швидше."
     },
     {
      "en": "Never.",
-     "es": "Nunca."
+     "es": "Nunca.",
+     "uk": "Ніколи."
     }
    ],
    "why": {
     "en": "For example with uncontrollable bleeding, worsening shock or a tourniquet.",
-    "es": "Por ejemplo, con hemorragia incontrolable, shock que empeora o un torniquete."
+    "es": "Por ejemplo, con hemorragia incontrolable, shock que empeora o un torniquete.",
+    "uk": "Наприклад, кровотеча, яку не вдається зупинити, шок, що посилюється, чи джгут."
    }
   },
   {
@@ -2039,25 +2432,30 @@ window.DGT_DATA = {
    "tag": "transport",
    "q": {
     "en": "A private car is taking an injured person urgently to hospital. What may it do?",
-    "es": "Un turismo particular lleva urgentemente a un herido al hospital. ¿Qué puede hacer?"
+    "es": "Un turismo particular lleva urgentemente a un herido al hospital. ¿Qué puede hacer?",
+    "uk": "Приватний автомобіль терміново везе травмованого до лікарні. Що йому можна?"
    },
    "o": [
     {
      "en": "Warn others with horn and hazard lights or a handkerchief, still keeping the rules.",
-     "es": "Avisar con el claxon y la luz de emergencia o un pañuelo, respetando las normas."
+     "es": "Avisar con el claxon y la luz de emergencia o un pañuelo, respetando las normas.",
+     "uk": "Попереджати інших звуковим сигналом і аварійною сигналізацією чи хусткою, далі дотримуючись правил."
     },
     {
      "en": "Jump red lights.",
-     "es": "Saltarse los semáforos en rojo."
+     "es": "Saltarse los semáforos en rojo.",
+     "uk": "Їхати на червоне."
     },
     {
      "en": "Ride on the left.",
-     "es": "Circular por la izquierda."
+     "es": "Circular por la izquierda.",
+     "uk": "Їхати лівим боком."
     }
    ],
    "why": {
     "en": "It is not a priority vehicle.",
-    "es": "No es un vehículo prioritario."
+    "es": "No es un vehículo prioritario.",
+    "uk": "Це не ТЗ із пріоритетом."
    }
   },
   {
@@ -2065,29 +2463,35 @@ window.DGT_DATA = {
    "tag": "transport",
    "q": {
     "en": "Is it compulsory to carry a first-aid kit on a moped?",
-    "es": "¿Es obligatorio llevar botiquín en un ciclomotor?"
+    "es": "¿Es obligatorio llevar botiquín en un ciclomotor?",
+    "uk": "Чи обов’язково возити аптечку на мопеді?"
    },
    "o": [
     {
      "en": "No, but it is recommended.",
-     "es": "No, pero es recomendable."
+     "es": "No, pero es recomendable.",
+     "uk": "Ні, але її рекомендовано."
     },
     {
      "en": "Yes.",
-     "es": "Sí."
+     "es": "Sí.",
+     "uk": "Так."
     },
     {
      "en": "Only on interurban roads.",
-     "es": "Solo en vías interurbanas."
+     "es": "Solo en vías interurbanas.",
+     "uk": "Лише на заміських дорогах."
     }
    ],
    "why": {
     "en": "Gloves, gauze, dressings, tape, scissors, disinfectant…",
-    "es": "Guantes, gasas, apósitos, esparadrapo, tijeras, desinfectante…"
+    "es": "Guantes, gasas, apósitos, esparadrapo, tijeras, desinfectante…",
+    "uk": "Рукавички, марля, пов’язки, пластир, ножиці, антисептик…"
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A moped and a first-aid kit\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"160\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#d1d5db\"/><g transform=\"translate(100 128) scale(1.05 1.05)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"206\" y=\"86\" width=\"120\" height=\"76\" rx=\"10\" fill=\"#16a34a\"/><rect x=\"248\" y=\"74\" width=\"36\" height=\"14\" rx=\"6\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"5\"/><rect x=\"256\" y=\"100\" width=\"20\" height=\"48\" rx=\"2\" fill=\"#ffffff\"/><rect x=\"242\" y=\"114\" width=\"48\" height=\"20\" rx=\"2\" fill=\"#ffffff\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor y un botiquín\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"160\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#d1d5db\"/><g transform=\"translate(100 128) scale(1.05 1.05)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"206\" y=\"86\" width=\"120\" height=\"76\" rx=\"10\" fill=\"#16a34a\"/><rect x=\"248\" y=\"74\" width=\"36\" height=\"14\" rx=\"6\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"5\"/><rect x=\"256\" y=\"100\" width=\"20\" height=\"48\" rx=\"2\" fill=\"#ffffff\"/><rect x=\"242\" y=\"114\" width=\"48\" height=\"20\" rx=\"2\" fill=\"#ffffff\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor y un botiquín\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"160\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#d1d5db\"/><g transform=\"translate(100 128) scale(1.05 1.05)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"206\" y=\"86\" width=\"120\" height=\"76\" rx=\"10\" fill=\"#16a34a\"/><rect x=\"248\" y=\"74\" width=\"36\" height=\"14\" rx=\"6\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"5\"/><rect x=\"256\" y=\"100\" width=\"20\" height=\"48\" rx=\"2\" fill=\"#ffffff\"/><rect x=\"242\" y=\"114\" width=\"48\" height=\"20\" rx=\"2\" fill=\"#ffffff\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Мопед і аптечка\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"160\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"160\" width=\"360\" height=\"60\" rx=\"0\" fill=\"#d1d5db\"/><g transform=\"translate(100 128) scale(1.05 1.05)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#0f172a\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#0f172a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#0f172a\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#0f172a\" stroke-width=\"1.5\"/></g><rect x=\"206\" y=\"86\" width=\"120\" height=\"76\" rx=\"10\" fill=\"#16a34a\"/><rect x=\"248\" y=\"74\" width=\"36\" height=\"14\" rx=\"6\" fill=\"none\" stroke=\"#15803d\" stroke-width=\"5\"/><rect x=\"256\" y=\"100\" width=\"20\" height=\"48\" rx=\"2\" fill=\"#ffffff\"/><rect x=\"242\" y=\"114\" width=\"48\" height=\"20\" rx=\"2\" fill=\"#ffffff\"/></svg>"
    }
   },
   {
@@ -2095,25 +2499,30 @@ window.DGT_DATA = {
    "tag": "transport",
    "q": {
     "en": "If an injured person must travel in a private car, what must be kept straight?",
-    "es": "Si un herido debe viajar en un turismo particular, ¿qué hay que mantener recto?"
+    "es": "Si un herido debe viajar en un turismo particular, ¿qué hay que mantener recto?",
+    "uk": "Якщо травмований мусить їхати приватним автомобілем, що треба тримати прямим?"
    },
    "o": [
     {
      "en": "The head–neck–trunk line.",
-     "es": "El eje cabeza-cuello-tronco."
+     "es": "El eje cabeza-cuello-tronco.",
+     "uk": "Лінію голова–шия–тулуб."
     },
     {
      "en": "Only the legs.",
-     "es": "Solo las piernas."
+     "es": "Solo las piernas.",
+     "uk": "Лише ноги."
     },
     {
      "en": "Only the arms.",
-     "es": "Solo los brazos."
+     "es": "Solo los brazos.",
+     "uk": "Лише руки."
     }
    ],
    "why": {
     "en": "Go with them to watch their state.",
-    "es": "Acompáñale para vigilar su estado."
+    "es": "Acompáñale para vigilar su estado.",
+    "uk": "Їдьте з ним, щоб стежити за його станом."
    }
   }
  ],
@@ -2122,297 +2531,363 @@ window.DGT_DATA = {
    "sec": 1,
    "en": "The duty to help",
    "es": "Deber de ayudar",
+   "uk": "Обов’язок допомогти",
    "recap": [
     [
      "Involved users, and those who know of the accident, must help or call for help.",
-     "Los implicados, y quienes tengan conocimiento del accidente, deben auxiliar o pedir auxilio."
+     "Los implicados, y quienes tengan conocimiento del accidente, deben auxiliar o pedir auxilio.",
+     "Причетні учасники руху й ті, хто знає про ДТП, мусять допомогти чи викликати допомогу."
     ],
     [
      "Not helping is a crime: failure to help (omisión del deber de socorro).",
-     "No prestar auxilio es delito: omisión del deber de socorro."
+     "No prestar auxilio es delito: omisión del deber de socorro.",
+     "Не допомогти — злочин: ненадання допомоги (omisión del deber de socorro)."
     ],
     [
      "Non-involved users may go on if agents are there or help is clearly not needed.",
-     "Los no implicados pueden seguir si ya están los agentes o su ayuda claramente no hace falta."
+     "Los no implicados pueden seguir si ya están los agentes o su ayuda claramente no hace falta.",
+     "Непричетні можуть їхати далі, якщо там регулювальники чи допомога явно не потрібна."
     ],
     [
      "Deaths or serious injuries: don’t change the evidence, call the agents and stay.",
-     "Muertos o heridos graves: no alterar las pruebas, avisar a los agentes y permanecer."
+     "Muertos o heridos graves: no alterar las pruebas, avisar a los agentes y permanecer.",
+     "Загиблі чи тяжко травмовані: не змінюйте слідів, викличте регулювальників і залишайтеся."
     ]
    ],
    "trap": [
     "Riding on because you were not involved, when nobody has helped yet.",
-    "Seguir la marcha porque no estabas implicado, cuando nadie ha ayudado todavía."
+    "Seguir la marcha porque no estabas implicado, cuando nadie ha ayudado todavía.",
+    "Поїхати далі, бо ви не причетні, коли ще ніхто не допоміг."
    ]
   },
   "protect": {
    "sec": 2,
    "en": "PAS: protect",
    "es": "PAS: proteger",
+   "uk": "PAS: захистити",
    "recap": [
     [
      "Order: protect yourself, the scene, the victims.",
-     "Orden: autoprotegerse, proteger el lugar, proteger a las víctimas."
+     "Orden: autoprotegerse, proteger el lugar, proteger a las víctimas.",
+     "Порядок: захистіть себе, місце, потерпілих."
     ],
     [
      "Moped off the carriageway, engine off; hazard lights if fitted; V-16 not compulsory.",
-     "Ciclomotor fuera de la calzada, motor parado; luces de emergencia si las tiene; V-16 no obligatoria."
+     "Ciclomotor fuera de la calzada, motor parado; luces de emergencia si las tiene; V-16 no obligatoria.",
+     "Мопед поза проїзною частиною, двигун вимкнено; аварійна сигналізація, якщо є; V-16 не обов’язковий."
     ],
     [
      "Vest: compulsory on a moped only if you ride for work, but it helps.",
-     "Chaleco: en ciclomotor solo obligatorio si circulas por trabajo, pero ayuda."
+     "Chaleco: en ciclomotor solo obligatorio si circulas por trabajo, pero ayuda.",
+     "Жилет: на мопеді обов’язковий, лише якщо їздите по роботі, але він допомагає."
     ],
     [
      "Fire: injured out first; extinguisher at the base, or sand or blankets, never water.",
-     "Fuego: primero sacar a los heridos; extintor en la base, o arena o mantas, nunca agua."
+     "Fuego: primero sacar a los heridos; extintor en la base, o arena o mantas, nunca agua.",
+     "Пожежа: спершу витягніть травмованих; вогнегасник в основу полум’я або пісок чи ковдри, ніколи вода."
     ]
    ],
    "trap": [
     "Stopping in the lane right next to the crashed vehicle.",
-    "Detenerse en el carril junto al vehículo accidentado."
+    "Detenerse en el carril junto al vehículo accidentado.",
+    "Зупинитися на смузі просто біля розбитого ТЗ."
    ]
   },
   "alert": {
    "sec": 2,
    "en": "PAS: alert",
    "es": "PAS: avisar",
+   "uk": "PAS: повідомити",
    "recap": [
     [
      "112: free, works without credit, the same in the whole EU, in your language.",
-     "112: gratuito, funciona sin saldo, común en toda la UE, en tu idioma."
+     "112: gratuito, funciona sin saldo, común en toda la UE, en tu idioma.",
+     "112: безкоштовно, без коштів на рахунку, однаковий у всьому ЄС, вашою мовою."
     ],
     [
      "Say where (road, kilometre, direction), how many injured and how, what happened, who you are.",
-     "Decir dónde (vía, kilómetro, sentido), cuántos heridos y cómo están, qué ha pasado y quién eres."
+     "Decir dónde (vía, kilómetro, sentido), cuántos heridos y cómo están, qué ha pasado y quién eres.",
+     "Скажіть, де (дорога, кілометр, напрямок), скільки потерпілих і в якому стані, що сталося і хто ви."
     ],
     [
      "No need to alert or stay only if injuries are clearly minor, safety is restored and nobody asks.",
-     "No hace falta avisar ni quedarse solo si las heridas son leves, la seguridad está restablecida y nadie lo pide."
+     "No hace falta avisar ni quedarse solo si las heridas son leves, la seguridad está restablecida y nadie lo pide.",
+     "Не повідомляти й не залишатися можна, лише якщо травми явно легкі, безпеку відновлено й ніхто не просить."
     ],
     [
      "Give your name and vehicle details to those involved who ask.",
-     "Dar tus datos y los del vehículo a los implicados que los pidan."
+     "Dar tus datos y los del vehículo a los implicados que los pidan.",
+     "Дайте своє ім’я й дані ТЗ причетним, які просять."
     ]
    ],
    "trap": [
     "Leaving because the injuries look minor though someone asks you to stay.",
-    "Marcharse porque las heridas parecen leves aunque alguien pide que te quedes."
+    "Marcharse porque las heridas parecen leves aunque alguien pide que te quedes.",
+    "Поїхати, бо травми здаються легкими, хоч вас просять залишитися."
    ]
   },
   "help": {
    "sec": 2,
    "en": "PAS: help",
    "es": "PAS: socorrer",
+   "uk": "PAS: допомогти",
    "recap": [
     [
      "Only as far as you know how; if unsure, wait for the medical team.",
-     "Solo en la medida en que sepas; si dudas, espera a la ayuda sanitaria."
+     "Solo en la medida en que sepas; si dudas, espera a la ayuda sanitaria.",
+     "Лише наскільки вмієте; якщо не певні, чекайте медиків."
     ],
     [
      "Keep calm; unconscious and breathing problems first.",
-     "Calma; primero los inconscientes y quienes tienen problemas para respirar."
+     "Calma; primero los inconscientes y quienes tienen problemas para respirar.",
+     "Зберігайте спокій; спершу ті, хто без тями чи має проблеми з диханням."
     ],
     [
      "Loosen tight clothing, cover them even in summer.",
-     "Aflojar la ropa que oprima, taparlos incluso en verano."
+     "Aflojar la ropa que oprima, taparlos incluso en verano.",
+     "Послабте тісний одяг, укрийте навіть улітку."
     ],
     [
      "Never food, drink or medicines; don’t touch wounds or burns.",
-     "Nunca comida, bebida ni medicamentos; no tocar heridas ni quemaduras."
+     "Nunca comida, bebida ni medicamentos; no tocar heridas ni quemaduras.",
+     "Ніколи не давайте їжі, пиття чи ліків; не торкайтеся ран чи опіків."
     ]
    ],
    "trap": [
     "Giving water to a thirsty injured person.",
-    "Dar agua a un herido que tiene sed."
+    "Dar agua a un herido que tiene sed.",
+    "Дати води потерпілому, якого мучить спрага."
    ]
   },
   "assess": {
    "sec": 3,
    "en": "Initial assessment and ABC",
    "es": "Valoración inicial y ABC",
+   "uk": "Первинна оцінка і ABC",
    "recap": [
     [
      "Assess all the injured first, 10–15 seconds each.",
-     "Valorar a todos los heridos primero, 10–15 segundos cada uno."
+     "Valorar a todos los heridos primero, 10–15 segundos cada uno.",
+     "Спершу оцініть усіх потерпілих, по 10–15 секунд."
     ],
     [
      "Conscious: answers or reacts to pain. Unconscious: apply ABC.",
-     "Consciente: contesta o reacciona al dolor. Inconsciente: regla ABC."
+     "Consciente: contesta o reacciona al dolor. Inconsciente: regla ABC.",
+     "При тямі: відповідає чи реагує на біль. Без тями: застосуйте ABC."
     ],
     [
      "A: head-tilt, chin-lift; B: see, feel, hear; C: no breathing or pulse → CPR.",
-     "A: frente-mentón; B: ver, sentir, oír; C: sin respiración o pulso → RCP."
+     "A: frente-mentón; B: ver, sentir, oír; C: sin respiración o pulso → RCP.",
+     "A: закинути голову, підняти підборіддя; B: бачити, відчути, почути; C: немає дихання чи пульсу → СЛР."
     ],
     [
      "Noisy breathing: airway partly blocked; irregular: possible brain damage.",
-     "Respiración ruidosa: vía parcialmente obstruida; irregular: posible daño cerebral."
+     "Respiración ruidosa: vía parcialmente obstruida; irregular: posible daño cerebral.",
+     "Гучне дихання: дихальні шляхи частково перекриті; нерегулярне: можливе ураження мозку."
     ]
    ],
    "trap": [
     "Starting to treat the first injured person before looking at the others.",
-    "Empezar a atender al primer herido antes de valorar a los demás."
+    "Empezar a atender al primer herido antes de valorar a los demás.",
+    "Почати допомагати першому потерпілому, не оглянувши інших."
    ]
   },
   "helmet": {
    "sec": 3,
    "en": "The injured rider’s helmet",
    "es": "El casco del motorista herido",
+   "uk": "Шолом травмованого водія",
    "recap": [
     [
      "Leave the helmet on: possible neck or spine injury.",
-     "No quitar el casco: posible lesión en cuello o columna."
+     "No quitar el casco: posible lesión en cuello o columna.",
+     "Не знімайте шолом: можлива травма шиї чи хребта."
     ],
     [
      "Check breathing and the carotid pulse with the helmet on.",
-     "Comprobar respiración y pulso carotídeo con el casco puesto."
+     "Comprobar respiración y pulso carotídeo con el casco puesto.",
+     "Перевірте дихання й пульс на сонній артерії, не знімаючи шолома."
     ],
     [
      "Off only if essential, for example for CPR.",
-     "Quitarlo solo si es imprescindible, por ejemplo para la RCP."
+     "Quitarlo solo si es imprescindible, por ejemplo para la RCP.",
+     "Знімайте лише в разі потреби, наприклад для СЛР."
     ],
     [
      "At least two people who know how; neck–head–trunk kept in line.",
-     "Mínimo dos personas que sepan; eje cuello-cabeza-tronco alineado."
+     "Mínimo dos personas que sepan; eje cuello-cabeza-tronco alineado.",
+     "Щонайменше двоє, хто вміє; шия, голова й тулуб на одній лінії."
     ]
    ],
    "trap": [
     "Taking the helmet off a conscious rider “so they can breathe better”.",
-    "Quitar el casco a un motorista consciente «para que respire mejor»."
+    "Quitar el casco a un motorista consciente «para que respire mejor».",
+    "Зняти шолом із водія при тямі, «щоб йому легше дихалося»."
    ]
   },
   "recovery": {
    "sec": 4,
    "en": "Breathing casualties and the recovery position",
    "es": "Heridos que respiran y PLS",
+   "uk": "Потерпілі, що дихають, і стабільне бокове положення",
    "recap": [
     [
      "Conscious and breathing: check for serious injuries and keep watching.",
-     "Consciente que respira: descartar lesiones graves y seguir vigilándolo."
+     "Consciente que respira: descartar lesiones graves y seguir vigilándolo.",
+     "При тямі й дихає: перевірте, чи немає тяжких травм, і стежте далі."
     ],
     [
      "Unconscious and breathing: recovery position if left alone or vomiting or bleeding from mouth or nose.",
-     "Inconsciente que respira: PLS si se le deja solo o vomita o sangra por boca o nariz."
+     "Inconsciente que respira: PLS si se le deja solo o vomita o sangra por boca o nariz.",
+     "Без тями, але дихає: стабільне бокове положення, якщо лишаєте самого чи блює або кровотеча з рота чи носа."
     ],
     [
      "Bleeding from an ear: lie them on that ear, without plugging it.",
-     "Sangra por un oído: sobre ese lado, sin taponarlo."
+     "Sangra por un oído: sobre ese lado, sin taponarlo.",
+     "Кровотеча з вуха: покладіть на це вухо, не затикаючи його."
     ],
     [
      "Check breathing every 2–3 minutes.",
-     "Comprobar la respiración cada 2–3 minutos."
+     "Comprobar la respiración cada 2–3 minutos.",
+     "Перевіряйте дихання кожні 2–3 хвилини."
     ]
    ],
    "trap": [
     "Putting someone with a bleeding ear on the other side.",
-    "Colocar sobre el otro lado a quien sangra por un oído."
+    "Colocar sobre el otro lado a quien sangra por un oído.",
+    "Покласти людину з кровотечею з вуха на інший бік."
    ]
   },
   "cpr": {
    "sec": 4,
    "en": "CPR",
    "es": "RCP",
+   "uk": "СЛР",
    "recap": [
     [
      "Unconscious and not breathing: CPR at once, on a hard, flat surface.",
-     "Inconsciente que no respira: RCP inmediata, sobre superficie dura y plana."
+     "Inconsciente que no respira: RCP inmediata, sobre superficie dura y plana.",
+     "Без тями й не дихає: одразу СЛР, на твердій рівній поверхні."
     ],
     [
      "Heels of the hands in the centre of the chest, arms straight; 30 compressions, 2 breaths.",
-     "Talones de las manos en el centro del pecho, brazos rectos; 30 compresiones y 2 ventilaciones."
+     "Talones de las manos en el centro del pecho, brazos rectos; 30 compresiones y 2 ventilaciones.",
+     "Основи долонь посередині грудної клітки, руки прямі; 30 натискань, 2 вдихи."
     ],
     [
      "Course: 4–5 cm, about 100 a minute; ERC 2025: 5–6 cm, 100–120.",
-     "Curso: 4–5 cm, unas 100 por minuto; ERC 2025: 5–6 cm, 100–120."
+     "Curso: 4–5 cm, unas 100 por minuto; ERC 2025: 5–6 cm, 100–120.",
+     "Курс: 4–5 см, близько 100 на хвилину; ERC 2025: 5–6 см, 100–120."
     ],
     [
      "Children: 5 breaths first; babies: two fingers.",
-     "Niños: 5 ventilaciones iniciales; bebés: dos dedos."
+     "Niños: 5 ventilaciones iniciales; bebés: dos dedos.",
+     "Діти: спершу 5 вдихів; немовлята: двома пальцями."
     ]
    ],
    "trap": [
     "Bending the arms during the compressions.",
-    "Doblar los brazos durante las compresiones."
+    "Doblar los brazos durante las compresiones.",
+    "Згинати руки під час натискань."
    ]
   },
   "bleed": {
    "sec": 4,
    "en": "Bleeding and shock",
    "es": "Hemorragias y shock",
+   "uk": "Кровотеча й шок",
    "recap": [
     [
      "Press on the wound; a soaked gauze stays, another goes on top.",
-     "Presionar sobre la herida; la gasa empapada se queda y se pone otra encima."
+     "Presionar sobre la herida; la gasa empapada se queda y se pone otra encima.",
+     "Притисніть рану; просочену марлю не знімайте, кладіть зверху іншу."
     ],
     [
      "Course: raise the limb and press the armpit or groin; tourniquet last.",
-     "Curso: elevar el miembro y presionar en axila o ingle; torniquete al final."
+     "Curso: elevar el miembro y presionar en axila o ingle; torniquete al final.",
+     "Курс: підніміть кінцівку й притисніть пахву чи пах; джгут — в останню чергу."
     ],
     [
      "Tourniquet: don’t loosen, visible, note the time.",
-     "Torniquete: no aflojar, visible y anotar la hora."
+     "Torniquete: no aflojar, visible y anotar la hora.",
+     "Джгут: не послаблювати, на видноті, записати час."
     ],
     [
      "Shock: cold sweat, pale, fast weak pulse; anti-shock position, covered, nothing to drink.",
-     "Shock: sudor frío, palidez, pulso rápido y débil; posición antishock, tapado, sin bebidas."
+     "Shock: sudor frío, palidez, pulso rápido y débil; posición antishock, tapado, sin bebidas.",
+     "Шок: холодний піт, блідість, частий слабкий пульс; протишокове положення, укрити, не давати пити."
     ]
    ],
    "trap": [
     "Removing the soaked gauze to put a clean one.",
-    "Quitar la gasa empapada para poner una limpia."
+    "Quitar la gasa empapada para poner una limpia.",
+    "Зняти просочену марлю, щоб покласти чисту."
    ]
   },
   "injury": {
    "sec": 5,
    "en": "Fractures, wounds, burns, fire",
    "es": "Fracturas, heridas, quemaduras, fuego",
+   "uk": "Переломи, рани, опіки, вогонь",
    "recap": [
     [
      "Fractures: don’t set them; immobilise both ends.",
-     "Fracturas: no reducirlas; inmovilizar los dos extremos."
+     "Fracturas: no reducirlas; inmovilizar los dos extremos.",
+     "Переломи: не вправляйте; знерухомте обидва кінці."
     ],
     [
      "Wounds: sterile dressing; embedded objects stay in.",
-     "Heridas: apósito estéril; los objetos clavados no se retiran."
+     "Heridas: apósito estéril; los objetos clavados no se retiran.",
+     "Рани: стерильна пов’язка; предмети, що застрягли, не виймайте."
     ],
     [
      "Burns: cold water, damp sterile dressings, no creams, don’t burst blisters.",
-     "Quemaduras: agua fría, apósitos estériles húmedos, sin pomadas, sin pinchar ampollas."
+     "Quemaduras: agua fría, apósitos estériles húmedos, sin pomadas, sin pinchar ampollas.",
+     "Опіки: холодна вода, вологі стерильні пов’язки, без кремів, не проколюйте пухирі."
     ],
     [
      "Person on fire: blanket or roll; extinguisher never at the face.",
-     "Persona en llamas: manta o rodar; extintor nunca a la cara."
+     "Persona en llamas: manta o rodar; extintor nunca a la cara.",
+     "Людина горить: ковдра чи катання по землі; вогнегасник ніколи в обличчя."
     ]
    ],
    "trap": [
     "Pulling out an object embedded in a wound.",
-    "Sacar un objeto clavado en una herida."
+    "Sacar un objeto clavado en una herida.",
+    "Виймати предмет, що застряг у рані."
    ]
   },
   "transport": {
    "sec": 6,
    "en": "Moving the injured and the first-aid kit",
    "es": "Traslado y botiquín",
+   "uk": "Перевезення потерпілих і аптечка",
    "recap": [
     [
      "Wait for the ambulance.",
-     "Esperar a la ambulancia."
+     "Esperar a la ambulancia.",
+     "Чекайте швидку."
     ],
     [
      "Private vehicle only exceptionally: no way to call, or help over 30 minutes late and getting worse.",
-     "Vehículo particular solo excepcionalmente: sin forma de avisar, o la ayuda tarda más de 30 minutos y empeora."
+     "Vehículo particular solo excepcionalmente: sin forma de avisar, o la ayuda tarda más de 30 minutos y empeora.",
+     "Приватний ТЗ лише у виняткових випадках: неможливо викликати чи допомога запізнюється понад 30 хвилин, а стан погіршується."
     ],
     [
      "Keep the head–neck–trunk line; go with the injured; warn others, keep the rules.",
-     "Eje cabeza-cuello-tronco; acompañar al herido; advertir a los demás y respetar las normas."
+     "Eje cabeza-cuello-tronco; acompañar al herido; advertir a los demás y respetar las normas.",
+     "Тримайте лінію голова–шия–тулуб; їдьте з потерпілим; попереджайте інших, дотримуйтеся правил."
     ],
     [
      "A first-aid kit is recommended, not compulsory.",
-     "El botiquín es recomendable, no obligatorio."
+     "El botiquín es recomendable, no obligatorio.",
+     "Аптечку рекомендовано, але вона не обов’язкова."
     ]
    ],
    "trap": [
     "Thinking a non-priority vehicle carrying an injured person may ignore the rules.",
-    "Pensar que un vehículo no prioritario con un herido puede saltarse las normas."
+    "Pensar que un vehículo no prioritario con un herido puede saltarse las normas.",
+    "Думати, що ТЗ без пріоритету з потерпілим може ігнорувати правила."
    ]
   }
  }

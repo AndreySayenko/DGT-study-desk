@@ -628,13 +628,15 @@ window.DGT_CATALOG = {
      "n": 11,
      "title": {
       "en": "First aid",
-      "es": "Primeros auxilios"
+      "es": "Primeros auxilios",
+      "uk": "Перша допомога"
      },
      "page": "topics/am-11.html",
      "questions": 78,
      "langs": [
       "en",
-      "es"
+      "es",
+      "uk"
      ]
     },
     {
