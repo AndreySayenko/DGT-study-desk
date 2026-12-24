@@ -56,7 +56,7 @@ CATEGORIES = [
                  4: T("Priority", "La prioridad", "Перевага в русі"),
                  5: T("Manoeuvres", "Las maniobras", "Маневри"),
                  6: T("Carrying people and goods", "Transporte de personas y mercancías", "Перевезення людей і вантажів"),
-                 7: T("Lights", "Las luces"),
+                 7: T("Lights", "Las luces", "Світлові прилади"),
                  8: T("Signs and signals", "Las señales"),
                  9: T("Documentation", "Documentación"),
                  10: T("Accidents and their factors", "Los accidentes y sus factores"),

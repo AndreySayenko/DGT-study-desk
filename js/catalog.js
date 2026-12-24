@@ -564,13 +564,15 @@ window.DGT_CATALOG = {
      "n": 7,
      "title": {
       "en": "Lights",
-      "es": "Las luces"
+      "es": "Las luces",
+      "uk": "Світлові прилади"
      },
      "page": "topics/am-07.html",
      "questions": 71,
      "langs": [
       "en",
-      "es"
+      "es",
+      "uk"
      ]
     },
     {
