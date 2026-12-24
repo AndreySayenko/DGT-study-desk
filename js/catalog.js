@@ -532,13 +532,15 @@ window.DGT_CATALOG = {
      "n": 5,
      "title": {
       "en": "Manoeuvres",
-      "es": "Las maniobras"
+      "es": "Las maniobras",
+      "uk": "Маневри"
      },
      "page": "topics/am-05.html",
      "questions": 84,
      "langs": [
       "en",
-      "es"
+      "es",
+      "uk"
      ]
     },
     {

@@ -54,7 +54,7 @@ CATEGORIES = [
                  2: T("Use of the road", "Uso de las vías", "Користування дорогами"),
                  3: T("Speed", "La velocidad", "Швидкість"),
                  4: T("Priority", "La prioridad", "Перевага в русі"),
-                 5: T("Manoeuvres", "Las maniobras"),
+                 5: T("Manoeuvres", "Las maniobras", "Маневри"),
                  6: T("Carrying people and goods", "Transporte de personas y mercancías"),
                  7: T("Lights", "Las luces"),
                  8: T("Signs and signals", "Las señales"),
