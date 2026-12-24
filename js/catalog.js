@@ -552,9 +552,12 @@ window.DGT_CATALOG = {
       "en": "Lights",
       "es": "Las luces"
      },
-     "page": null,
-     "questions": 0,
-     "langs": []
+     "page": "topics/am-07.html",
+     "questions": 71,
+     "langs": [
+      "en",
+      "es"
+     ]
     },
     {
      "id": "am-08",
