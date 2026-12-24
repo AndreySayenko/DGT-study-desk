@@ -51,7 +51,7 @@ CATEGORIES = [
     dict(id="am", tag="AM", name=T("Category AM", "Permiso AM", "Категорія AM"), sub=T("Mopeds", "Ciclomotores", "Мопеди"),
          exam=dict(n=20, max_err=2),
          titles={1: T("Definitions and general concepts", "Definiciones y conceptos generales", "Визначення та загальні поняття"),
-                 2: T("Use of the road", "Uso de las vías"),
+                 2: T("Use of the road", "Uso de las vías", "Користування дорогами"),
                  3: T("Speed", "La velocidad"),
                  4: T("Priority", "La prioridad"),
                  5: T("Manoeuvres", "Las maniobras"),

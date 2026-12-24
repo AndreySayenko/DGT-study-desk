@@ -484,13 +484,15 @@ window.DGT_CATALOG = {
      "n": 2,
      "title": {
       "en": "Use of the road",
-      "es": "Uso de las vías"
+      "es": "Uso de las vías",
+      "uk": "Користування дорогами"
      },
      "page": "topics/am-02.html",
      "questions": 65,
      "langs": [
       "en",
-      "es"
+      "es",
+      "uk"
      ]
     },
     {
