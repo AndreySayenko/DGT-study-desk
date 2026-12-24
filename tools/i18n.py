@@ -277,8 +277,9 @@ class View:
             self.TAGS[k] = nv
         self.GLOSSARY = [(es, tr.text(en, None, "glossary")) for es, en in mod.GLOSSARY]
         self._blocks = lambda: [_block(tr, x, i) for i, x in enumerate(mod.blocks())]
-        # A self-test question may carry a picture as a fifth element: its labels are translated like a figure's.
-        self._quiz = lambda: [x[:4] + tuple(tr.figure(f, "figure " + getattr(f, "__name__", "figure")) for f in x[4:5])
+        # A self-test question may carry a picture as a fifth element (None when it has none): its labels are
+        # translated like a figure's.
+        self._quiz = lambda: [x[:4] + tuple(tr.figure(f, "figure " + getattr(f, "__name__", "figure")) if f else None for f in x[4:5])
                               for x in tr.walk(mod.quiz(), "self-test")]
         self.missing = tr.missing
 
