@@ -2,7 +2,7 @@
   "name": "dgt-study-desk",
   "version": "1.0.0",
   "private": true,
-  "description": "Study notes and tests for the Spanish DGT category B theory exam",
+  "description": "Study notes and tests for the Spanish DGT theory exam: categories B, A1/A2 and AM",
   "engines": {
     "node": ">=24.7"
   },
