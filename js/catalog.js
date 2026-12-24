@@ -454,11 +454,13 @@ window.DGT_CATALOG = {
    "tag": "AM",
    "name": {
     "en": "Category AM",
-    "es": "Permiso AM"
+    "es": "Permiso AM",
+    "uk": "Категорія AM"
    },
    "sub": {
     "en": "Mopeds",
-    "es": "Ciclomotores"
+    "es": "Ciclomotores",
+    "uk": "Мопеди"
    },
    "topics": [
     {
@@ -466,13 +468,15 @@ window.DGT_CATALOG = {
      "n": 1,
      "title": {
       "en": "Definitions and general concepts",
-      "es": "Definiciones y conceptos generales"
+      "es": "Definiciones y conceptos generales",
+      "uk": "Визначення та загальні поняття"
      },
      "page": "topics/am-01.html",
      "questions": 64,
      "langs": [
       "en",
-      "es"
+      "es",
+      "uk"
      ]
     },
     {

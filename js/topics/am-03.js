@@ -4,7 +4,8 @@ window.DGT_DATA = {
  "category": "am",
  "categoryName": {
   "en": "Category AM",
-  "es": "Permiso AM"
+  "es": "Permiso AM",
+  "uk": "Категорія AM"
  },
  "exam": {
   "n": 20,
