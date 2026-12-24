@@ -566,9 +566,12 @@ window.DGT_CATALOG = {
       "en": "Signs and signals",
       "es": "Las señales"
      },
-     "page": null,
-     "questions": 0,
-     "langs": []
+     "page": "topics/am-08.html",
+     "questions": 77,
+     "langs": [
+      "en",
+      "es"
+     ]
     },
     {
      "id": "am-09",
