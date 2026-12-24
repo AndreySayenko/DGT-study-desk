@@ -13,11 +13,13 @@ window.DGT_DATA = {
  },
  "langs": [
   "en",
-  "es"
+  "es",
+  "uk"
  ],
  "title": {
   "en": "Topic 13 · Maintenance and accessories",
-  "es": "Tema 13 · Mantenimiento y accesorios"
+  "es": "Tema 13 · Mantenimiento y accesorios",
+  "uk": "Тема 13 · Технічне обслуговування та приладдя"
  },
  "bank": [
   {
@@ -25,25 +27,30 @@ window.DGT_DATA = {
    "tag": "structure",
    "q": {
     "en": "What is the frame of a moped?",
-    "es": "¿Qué es el bastidor de un ciclomotor?"
+    "es": "¿Qué es el bastidor de un ciclomotor?",
+    "uk": "Що таке рама мопеда?"
    },
    "o": [
     {
      "en": "The structure that carries all the other parts.",
-     "es": "La estructura que sostiene todos los demás elementos."
+     "es": "La estructura que sostiene todos los demás elementos.",
+     "uk": "Конструкція, що несе всі інші частини."
     },
     {
      "en": "The plastic body panels.",
-     "es": "El carenado de plástico."
+     "es": "El carenado de plástico.",
+     "uk": "Пластикові панелі облицювання."
     },
     {
      "en": "The engine casing.",
-     "es": "La carcasa del motor."
+     "es": "La carcasa del motor.",
+     "uk": "Корпус двигуна."
     }
    ],
    "why": {
     "en": "Engine, wheels, suspension and steering are all fixed to it.",
-    "es": "El motor, las ruedas, la suspensión y la dirección van fijados a él."
+    "es": "El motor, las ruedas, la suspensión y la dirección van fijados a él.",
+    "uk": "До неї кріпляться двигун, колеса, підвіска й рульове керування."
    }
   },
   {
@@ -51,25 +58,30 @@ window.DGT_DATA = {
    "tag": "structure",
    "q": {
     "en": "On a typical scooter, the engine and the transmission…",
-    "es": "En un scooter típico, el motor y la transmisión…"
+    "es": "En un scooter típico, el motor y la transmisión…",
+    "uk": "У типовому скутері двигун і трансмісія…"
    },
    "o": [
     {
      "en": "Form one unit that swings with the rear wheel.",
-     "es": "Forman un conjunto que oscila con la rueda trasera."
+     "es": "Forman un conjunto que oscila con la rueda trasera.",
+     "uk": "Утворюють один блок, що хитається разом із заднім колесом."
     },
     {
      "en": "Are fixed to the handlebar.",
-     "es": "Van fijados al manillar."
+     "es": "Van fijados al manillar.",
+     "uk": "Закріплені на кермі."
     },
     {
      "en": "Are in the front wheel.",
-     "es": "Van en la rueda delantera."
+     "es": "Van en la rueda delantera.",
+     "uk": "Розташовані в передньому колесі."
     }
    ],
    "why": {
     "en": "On an electric moped the motor is usually in the rear wheel hub.",
-    "es": "En un ciclomotor eléctrico el motor suele ir en el buje de la rueda trasera."
+    "es": "En un ciclomotor eléctrico el motor suele ir en el buje de la rueda trasera.",
+    "uk": "В електромопеді двигун зазвичай у маточині заднього колеса."
    }
   },
   {
@@ -77,25 +89,30 @@ window.DGT_DATA = {
    "tag": "structure",
    "q": {
     "en": "Does an automatic scooter have a clutch lever?",
-    "es": "¿Tiene un scooter automático maneta de embrague?"
+    "es": "¿Tiene un scooter automático maneta de embrague?",
+    "uk": "Чи має скутер-автомат важіль зчеплення?"
    },
    "o": [
     {
      "en": "No: its left lever is the rear brake.",
-     "es": "No: su maneta izquierda es el freno trasero."
+     "es": "No: su maneta izquierda es el freno trasero.",
+     "uk": "Ні: його лівий важіль — заднє гальмо."
     },
     {
      "en": "Yes, on the left.",
-     "es": "Sí, a la izquierda."
+     "es": "Sí, a la izquierda.",
+     "uk": "Так, ліворуч."
     },
     {
      "en": "Yes, on the right.",
-     "es": "Sí, a la derecha."
+     "es": "Sí, a la derecha.",
+     "uk": "Так, праворуч."
     }
    ],
    "why": {
     "en": "Its clutch is centrifugal and works by itself.",
-    "es": "Su embrague es centrífugo y funciona solo."
+    "es": "Su embrague es centrífugo y funciona solo.",
+    "uk": "Його зчеплення відцентрове й працює саме."
    }
   },
   {
@@ -103,25 +120,30 @@ window.DGT_DATA = {
    "tag": "structure",
    "q": {
     "en": "Which part joins the front wheel to the handlebar?",
-    "es": "¿Qué elemento une la rueda delantera con el manillar?"
+    "es": "¿Qué elemento une la rueda delantera con el manillar?",
+    "uk": "Яка частина з’єднує переднє колесо з кермом?"
    },
    "o": [
     {
      "en": "The fork.",
-     "es": "La horquilla."
+     "es": "La horquilla.",
+     "uk": "Вилка."
     },
     {
      "en": "The swingarm.",
-     "es": "El basculante."
+     "es": "El basculante.",
+     "uk": "Маятник."
     },
     {
      "en": "The rear shock absorber.",
-     "es": "El amortiguador trasero."
+     "es": "El amortiguador trasero.",
+     "uk": "Задній амортизатор."
     }
    ],
    "why": {
     "en": "The fork also holds the front suspension.",
-    "es": "La horquilla lleva además la suspensión delantera."
+    "es": "La horquilla lleva además la suspensión delantera.",
+    "uk": "Вилка також містить передню підвіску."
    }
   },
   {
@@ -129,25 +151,30 @@ window.DGT_DATA = {
    "tag": "structure",
    "q": {
     "en": "What does the suspension do?",
-    "es": "¿Qué hace la suspensión?"
+    "es": "¿Qué hace la suspensión?",
+    "uk": "Що робить підвіска?"
    },
    "o": [
     {
      "en": "Keeps the wheels on the ground and absorbs the bumps.",
-     "es": "Mantiene las ruedas en el suelo y absorbe los baches."
+     "es": "Mantiene las ruedas en el suelo y absorbe los baches.",
+     "uk": "Тримає колеса на дорозі й поглинає поштовхи."
     },
     {
      "en": "Makes the moped faster.",
-     "es": "Hace el ciclomotor más rápido."
+     "es": "Hace el ciclomotor más rápido.",
+     "uk": "Робить мопед швидшим."
     },
     {
      "en": "Only makes the ride comfortable; it does not affect safety.",
-     "es": "Solo da comodidad; no influye en la seguridad."
+     "es": "Solo da comodidad; no influye en la seguridad.",
+     "uk": "Лише додає комфорту; на безпеку не впливає."
     }
    ],
    "why": {
     "en": "A wheel that bounces off the road cannot brake or steer.",
-    "es": "Una rueda que rebota y pierde el suelo no puede frenar ni girar."
+    "es": "Una rueda que rebota y pierde el suelo no puede frenar ni girar.",
+    "uk": "Колесо, що відскакує від дороги, не може ні гальмувати, ні кермувати."
    }
   },
   {
@@ -155,25 +182,30 @@ window.DGT_DATA = {
    "tag": "structure",
    "q": {
     "en": "A light quadricycle with a design speed of 45 km/h is…",
-    "es": "Un cuatriciclo ligero con velocidad máxima por construcción de 45 km/h es…"
+    "es": "Un cuatriciclo ligero con velocidad máxima por construcción de 45 km/h es…",
+    "uk": "Легкий квадрицикл із конструктивною швидкістю 45 км/год — це…"
    },
    "o": [
     {
      "en": "A moped.",
-     "es": "Un ciclomotor."
+     "es": "Un ciclomotor.",
+     "uk": "Мопед."
     },
     {
      "en": "A motorcycle.",
-     "es": "Una motocicleta."
+     "es": "Una motocicleta.",
+     "uk": "Мотоцикл."
     },
     {
      "en": "A car.",
-     "es": "Un turismo."
+     "es": "Un turismo.",
+     "uk": "Легковий автомобіль."
     }
    ],
    "why": {
     "en": "So it is driven with an AM licence (Topic 1).",
-    "es": "Por eso se conduce con el permiso AM (Tema 1)."
+    "es": "Por eso se conduce con el permiso AM (Tema 1).",
+    "uk": "Тож ним керують із посвідченням AM (тема 1)."
    }
   },
   {
@@ -181,25 +213,30 @@ window.DGT_DATA = {
    "tag": "structure",
    "q": {
     "en": "What does a light quadricycle usually have that a two-wheeled moped does not?",
-    "es": "¿Qué suele tener un cuatriciclo ligero que no tiene un ciclomotor de dos ruedas?"
+    "es": "¿Qué suele tener un cuatriciclo ligero que no tiene un ciclomotor de dos ruedas?",
+    "uk": "Що зазвичай має легкий квадрицикл, чого немає у двоколісного мопеда?"
    },
    "o": [
     {
      "en": "A steering wheel, pedals and seat belts.",
-     "es": "Volante, pedales y cinturones de seguridad."
+     "es": "Volante, pedales y cinturones de seguridad.",
+     "uk": "Кермо-колесо, педалі й паски безпеки."
     },
     {
      "en": "A clutch lever.",
-     "es": "Una maneta de embrague."
+     "es": "Una maneta de embrague.",
+     "uk": "Важіль зчеплення."
     },
     {
      "en": "A kick-start.",
-     "es": "Un pedal de arranque."
+     "es": "Un pedal de arranque.",
+     "uk": "Кікстартер."
     }
    ],
    "why": {
     "en": "Its controls are like those of an automatic car.",
-    "es": "Sus mandos son como los de un coche automático."
+    "es": "Sus mandos son como los de un coche automático.",
+    "uk": "Його органи керування — як в автомобіля з автоматом."
    }
   },
   {
@@ -207,25 +244,30 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "On a scooter, which lever works the front brake?",
-    "es": "En un scooter, ¿qué maneta acciona el freno delantero?"
+    "es": "En un scooter, ¿qué maneta acciona el freno delantero?",
+    "uk": "Який важіль скутера керує переднім гальмом?"
    },
    "o": [
     {
      "en": "The right one.",
-     "es": "La derecha."
+     "es": "La derecha.",
+     "uk": "Правий."
     },
     {
      "en": "The left one.",
-     "es": "La izquierda."
+     "es": "La izquierda.",
+     "uk": "Лівий."
     },
     {
      "en": "Neither: the front brake is a pedal.",
-     "es": "Ninguna: el freno delantero es un pedal."
+     "es": "Ninguna: el freno delantero es un pedal.",
+     "uk": "Жоден: переднє гальмо — педаль."
     }
    ],
    "why": {
     "en": "The left lever works the rear brake (or both, if they are linked).",
-    "es": "La izquierda acciona el trasero (o los dos, si están combinados)."
+    "es": "La izquierda acciona el trasero (o los dos, si están combinados).",
+    "uk": "Лівий важіль керує заднім гальмом (чи обома, якщо вони зв’язані)."
    }
   },
   {
@@ -233,29 +275,35 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "Which control do you use to tell others you are going to turn?",
-    "es": "¿Qué mando usas para avisar a los demás de que vas a girar?"
+    "es": "¿Qué mando usas para avisar a los demás de que vas a girar?",
+    "uk": "Яким органом керування ви показуєте іншим, що збираєтеся повернути?"
    },
    "o": [
     {
      "en": "3.",
-     "es": "El 3."
+     "es": "El 3.",
+     "uk": "3."
     },
     {
      "en": "1.",
-     "es": "El 1."
+     "es": "El 1.",
+     "uk": "1."
     },
     {
      "en": "2.",
-     "es": "El 2."
+     "es": "El 2.",
+     "uk": "2."
     }
    ],
    "why": {
     "en": "The arrows are the indicators; cancel them after the turn.",
-    "es": "Las flechas son los intermitentes; anúlalos después del giro."
+    "es": "Las flechas son los intermitentes; anúlalos después del giro.",
+    "uk": "Стрілки — це покажчики повороту; вимкніть їх після повороту."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The left-hand switches of a scooter: 1 the light symbol, 2 the horn symbol, 3 the indicator arrows\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"120\" width=\"120\" height=\"48\" rx=\"20\" fill=\"#334155\"/><path d=\"M120 140 L360 130\" stroke=\"#0f172a\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"70\" width=\"150\" height=\"120\" rx=\"14\" fill=\"#1e293b\"/><g transform=\"translate(150 102) scale(1.3)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#fff\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#fff\" stroke-width=\"1.8\"/></g><g transform=\"translate(150 156) scale(1.3)\"><path d=\"M-8 -3 L-3 -3 L5 -9 L5 9 L-3 3 L-8 3 Z\" fill=\"#fff\"/></g><g transform=\"translate(222 130) scale(1.1)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#fff\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#fff\"/></g><circle cx=\"124\" cy=\"102\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"124\" y=\"106.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"124\" cy=\"156\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"124\" y=\"160.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"222\" cy=\"102\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"222\" y=\"106.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Los mandos de la izquierda de un scooter: 1 el símbolo de luces, 2 el del claxon, 3 las flechas de los intermitentes\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"120\" width=\"120\" height=\"48\" rx=\"20\" fill=\"#334155\"/><path d=\"M120 140 L360 130\" stroke=\"#0f172a\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"70\" width=\"150\" height=\"120\" rx=\"14\" fill=\"#1e293b\"/><g transform=\"translate(150 102) scale(1.3)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#fff\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#fff\" stroke-width=\"1.8\"/></g><g transform=\"translate(150 156) scale(1.3)\"><path d=\"M-8 -3 L-3 -3 L5 -9 L5 9 L-3 3 L-8 3 Z\" fill=\"#fff\"/></g><g transform=\"translate(222 130) scale(1.1)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#fff\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#fff\"/></g><circle cx=\"124\" cy=\"102\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"124\" y=\"106.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"124\" cy=\"156\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"124\" y=\"160.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"222\" cy=\"102\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"222\" y=\"106.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Los mandos de la izquierda de un scooter: 1 el símbolo de luces, 2 el del claxon, 3 las flechas de los intermitentes\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"120\" width=\"120\" height=\"48\" rx=\"20\" fill=\"#334155\"/><path d=\"M120 140 L360 130\" stroke=\"#0f172a\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"70\" width=\"150\" height=\"120\" rx=\"14\" fill=\"#1e293b\"/><g transform=\"translate(150 102) scale(1.3)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#fff\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#fff\" stroke-width=\"1.8\"/></g><g transform=\"translate(150 156) scale(1.3)\"><path d=\"M-8 -3 L-3 -3 L5 -9 L5 9 L-3 3 L-8 3 Z\" fill=\"#fff\"/></g><g transform=\"translate(222 130) scale(1.1)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#fff\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#fff\"/></g><circle cx=\"124\" cy=\"102\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"124\" y=\"106.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"124\" cy=\"156\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"124\" y=\"160.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"222\" cy=\"102\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"222\" y=\"106.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ліві перемикачі скутера: 1 символ світла, 2 символ звукового сигналу, 3 стрілки покажчиків повороту\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"0\" y=\"120\" width=\"120\" height=\"48\" rx=\"20\" fill=\"#334155\"/><path d=\"M120 140 L360 130\" stroke=\"#0f172a\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"70\" width=\"150\" height=\"120\" rx=\"14\" fill=\"#1e293b\"/><g transform=\"translate(150 102) scale(1.3)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#fff\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#fff\" stroke-width=\"1.8\"/></g><g transform=\"translate(150 156) scale(1.3)\"><path d=\"M-8 -3 L-3 -3 L5 -9 L5 9 L-3 3 L-8 3 Z\" fill=\"#fff\"/></g><g transform=\"translate(222 130) scale(1.1)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#fff\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#fff\"/></g><circle cx=\"124\" cy=\"102\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"124\" y=\"106.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"124\" cy=\"156\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"124\" y=\"160.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><circle cx=\"222\" cy=\"102\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"222\" y=\"106.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
    }
   },
   {
@@ -263,25 +311,30 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "On a geared moped, what do you work with your left foot?",
-    "es": "En un ciclomotor con marchas, ¿qué accionas con el pie izquierdo?"
+    "es": "En un ciclomotor con marchas, ¿qué accionas con el pie izquierdo?",
+    "uk": "Чим ви керуєте лівою ногою на мопеді з передачами?"
    },
    "o": [
     {
      "en": "The gears.",
-     "es": "Las marchas."
+     "es": "Las marchas.",
+     "uk": "Передачами."
     },
     {
      "en": "The rear brake.",
-     "es": "El freno trasero."
+     "es": "El freno trasero.",
+     "uk": "Заднім гальмом."
     },
     {
      "en": "The clutch.",
-     "es": "El embrague."
+     "es": "El embrague.",
+     "uk": "Зчепленням."
     }
    ],
    "why": {
     "en": "The right foot works the rear brake; the clutch is the left lever.",
-    "es": "El pie derecho acciona el freno trasero; el embrague es la maneta izquierda."
+    "es": "El pie derecho acciona el freno trasero; el embrague es la maneta izquierda.",
+    "uk": "Права нога — заднє гальмо; зчеплення — лівий важіль."
    }
   },
   {
@@ -289,25 +342,30 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "On a geared moped, the left lever is…",
-    "es": "En un ciclomotor con marchas, la maneta izquierda es…"
+    "es": "En un ciclomotor con marchas, la maneta izquierda es…",
+    "uk": "На мопеді з передачами лівий важіль — це…"
    },
    "o": [
     {
      "en": "The clutch.",
-     "es": "El embrague."
+     "es": "El embrague.",
+     "uk": "Зчеплення."
     },
     {
      "en": "The rear brake.",
-     "es": "El freno trasero."
+     "es": "El freno trasero.",
+     "uk": "Заднє гальмо."
     },
     {
      "en": "The front brake.",
-     "es": "El freno delantero."
+     "es": "El freno delantero.",
+     "uk": "Переднє гальмо."
     }
    ],
    "why": {
     "en": "Unlike on a scooter, where it is the rear brake.",
-    "es": "A diferencia del scooter, donde es el freno trasero."
+    "es": "A diferencia del scooter, donde es el freno trasero.",
+    "uk": "На відміну від скутера, де це заднє гальмо."
    }
   },
   {
@@ -315,29 +373,35 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "What is control 1 for?",
-    "es": "¿Para qué sirve el mando 1?"
+    "es": "¿Para qué sirve el mando 1?",
+    "uk": "Для чого орган керування 1?"
    },
    "o": [
     {
      "en": "To stop the engine quickly, for example after a fall.",
-     "es": "Para parar el motor rápidamente, por ejemplo tras una caída."
+     "es": "Para parar el motor rápidamente, por ejemplo tras una caída.",
+     "uk": "Щоб швидко зупинити двигун, наприклад після падіння."
     },
     {
      "en": "To start the engine.",
-     "es": "Para arrancar el motor."
+     "es": "Para arrancar el motor.",
+     "uk": "Щоб завести двигун."
     },
     {
      "en": "To switch on the main beam.",
-     "es": "Para encender la luz de carretera."
+     "es": "Para encender la luz de carretera.",
+     "uk": "Щоб увімкнути дальнє світло."
     }
    ],
    "why": {
     "en": "It is the engine stop switch; the round button is the starter.",
-    "es": "Es el interruptor de paro del motor; el botón redondo es el de arranque."
+    "es": "Es el interruptor de paro del motor; el botón redondo es el de arranque.",
+    "uk": "Це вимикач двигуна; кругла кнопка — стартер."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The right-hand switches of a moped: a red switch (1) and a round button\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"240\" y=\"120\" width=\"120\" height=\"48\" rx=\"20\" fill=\"#334155\"/><path d=\"M0 130 L240 140\" stroke=\"#0f172a\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"70\" width=\"150\" height=\"120\" rx=\"14\" fill=\"#1e293b\"/><rect x=\"130\" y=\"88\" width=\"44\" height=\"30\" rx=\"6\" fill=\"#b42318\"/><circle cx=\"152\" cy=\"156\" r=\"18\" fill=\"#475569\"/><g transform=\"translate(152 157) scale(1.1)\"><path d=\"M-5 -4 A7 7 0 1 0 5 -4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\"/><path d=\"M0 -9 L0 1\" stroke=\"#fff\" stroke-width=\"2.2\"/></g><circle cx=\"196\" cy=\"103\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"196\" y=\"107.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Los mandos de la derecha de un ciclomotor: un interruptor rojo (1) y un botón redondo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"240\" y=\"120\" width=\"120\" height=\"48\" rx=\"20\" fill=\"#334155\"/><path d=\"M0 130 L240 140\" stroke=\"#0f172a\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"70\" width=\"150\" height=\"120\" rx=\"14\" fill=\"#1e293b\"/><rect x=\"130\" y=\"88\" width=\"44\" height=\"30\" rx=\"6\" fill=\"#b42318\"/><circle cx=\"152\" cy=\"156\" r=\"18\" fill=\"#475569\"/><g transform=\"translate(152 157) scale(1.1)\"><path d=\"M-5 -4 A7 7 0 1 0 5 -4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\"/><path d=\"M0 -9 L0 1\" stroke=\"#fff\" stroke-width=\"2.2\"/></g><circle cx=\"196\" cy=\"103\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"196\" y=\"107.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Los mandos de la derecha de un ciclomotor: un interruptor rojo (1) y un botón redondo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"240\" y=\"120\" width=\"120\" height=\"48\" rx=\"20\" fill=\"#334155\"/><path d=\"M0 130 L240 140\" stroke=\"#0f172a\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"70\" width=\"150\" height=\"120\" rx=\"14\" fill=\"#1e293b\"/><rect x=\"130\" y=\"88\" width=\"44\" height=\"30\" rx=\"6\" fill=\"#b42318\"/><circle cx=\"152\" cy=\"156\" r=\"18\" fill=\"#475569\"/><g transform=\"translate(152 157) scale(1.1)\"><path d=\"M-5 -4 A7 7 0 1 0 5 -4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\"/><path d=\"M0 -9 L0 1\" stroke=\"#fff\" stroke-width=\"2.2\"/></g><circle cx=\"196\" cy=\"103\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"196\" y=\"107.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Праві перемикачі мопеда: червоний вимикач (1) і кругла кнопка\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"240\" y=\"120\" width=\"120\" height=\"48\" rx=\"20\" fill=\"#334155\"/><path d=\"M0 130 L240 140\" stroke=\"#0f172a\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"70\" width=\"150\" height=\"120\" rx=\"14\" fill=\"#1e293b\"/><rect x=\"130\" y=\"88\" width=\"44\" height=\"30\" rx=\"6\" fill=\"#b42318\"/><circle cx=\"152\" cy=\"156\" r=\"18\" fill=\"#475569\"/><g transform=\"translate(152 157) scale(1.1)\"><path d=\"M-5 -4 A7 7 0 1 0 5 -4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.2\"/><path d=\"M0 -9 L0 1\" stroke=\"#fff\" stroke-width=\"2.2\"/></g><circle cx=\"196\" cy=\"103\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"196\" y=\"107.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text></svg>"
    }
   },
   {
@@ -345,29 +409,35 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "In this light quadricycle, which pedal is the brake?",
-    "es": "En este cuatriciclo ligero, ¿qué pedal es el freno?"
+    "es": "En este cuatriciclo ligero, ¿qué pedal es el freno?",
+    "uk": "Яка педаль цього легкого квадрицикла — гальмо?"
    },
    "o": [
     {
      "en": "1.",
-     "es": "El 1."
+     "es": "El 1.",
+     "uk": "1."
     },
     {
      "en": "2.",
-     "es": "El 2."
+     "es": "El 2.",
+     "uk": "2."
     },
     {
      "en": "Neither: it brakes with a lever.",
-     "es": "Ninguno: frena con una palanca."
+     "es": "Ninguno: frena con una palanca.",
+     "uk": "Жодна: він гальмує важелем."
     }
    ],
    "why": {
     "en": "The wide pedal on the left is the brake; the narrow one on the right, the accelerator.",
-    "es": "El pedal ancho de la izquierda es el freno; el estrecho de la derecha, el acelerador."
+    "es": "El pedal ancho de la izquierda es el freno; el estrecho de la derecha, el acelerador.",
+    "uk": "Широка педаль ліворуч — гальмо; вузька праворуч — газ."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The two pedals of a light quadricycle with automatic transmission: 1 wide, on the left; 2 narrow, on the right\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#1f2937\"/><rect x=\"0\" y=\"180\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#111827\"/><rect x=\"110\" y=\"60\" width=\"70\" height=\"100\" rx=\"10\" fill=\"#4b5563\" stroke=\"#9ca3af\" stroke-width=\"2\"/><rect x=\"220\" y=\"70\" width=\"36\" height=\"100\" rx=\"8\" fill=\"#4b5563\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"122\" y1=\"74\" x2=\"168\" y2=\"74\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"88\" x2=\"168\" y2=\"88\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"102\" x2=\"168\" y2=\"102\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"116\" x2=\"168\" y2=\"116\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"130\" x2=\"168\" y2=\"130\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"144\" x2=\"168\" y2=\"144\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"84\" x2=\"248\" y2=\"84\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"98\" x2=\"248\" y2=\"98\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"112\" x2=\"248\" y2=\"112\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"126\" x2=\"248\" y2=\"126\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"140\" x2=\"248\" y2=\"140\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"154\" x2=\"248\" y2=\"154\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"145\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"145\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"238\" cy=\"50\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"238\" y=\"54.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Los dos pedales de un cuatriciclo ligero automático: 1 ancho, a la izquierda; 2 estrecho, a la derecha\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#1f2937\"/><rect x=\"0\" y=\"180\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#111827\"/><rect x=\"110\" y=\"60\" width=\"70\" height=\"100\" rx=\"10\" fill=\"#4b5563\" stroke=\"#9ca3af\" stroke-width=\"2\"/><rect x=\"220\" y=\"70\" width=\"36\" height=\"100\" rx=\"8\" fill=\"#4b5563\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"122\" y1=\"74\" x2=\"168\" y2=\"74\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"88\" x2=\"168\" y2=\"88\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"102\" x2=\"168\" y2=\"102\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"116\" x2=\"168\" y2=\"116\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"130\" x2=\"168\" y2=\"130\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"144\" x2=\"168\" y2=\"144\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"84\" x2=\"248\" y2=\"84\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"98\" x2=\"248\" y2=\"98\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"112\" x2=\"248\" y2=\"112\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"126\" x2=\"248\" y2=\"126\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"140\" x2=\"248\" y2=\"140\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"154\" x2=\"248\" y2=\"154\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"145\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"145\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"238\" cy=\"50\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"238\" y=\"54.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Los dos pedales de un cuatriciclo ligero automático: 1 ancho, a la izquierda; 2 estrecho, a la derecha\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#1f2937\"/><rect x=\"0\" y=\"180\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#111827\"/><rect x=\"110\" y=\"60\" width=\"70\" height=\"100\" rx=\"10\" fill=\"#4b5563\" stroke=\"#9ca3af\" stroke-width=\"2\"/><rect x=\"220\" y=\"70\" width=\"36\" height=\"100\" rx=\"8\" fill=\"#4b5563\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"122\" y1=\"74\" x2=\"168\" y2=\"74\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"88\" x2=\"168\" y2=\"88\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"102\" x2=\"168\" y2=\"102\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"116\" x2=\"168\" y2=\"116\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"130\" x2=\"168\" y2=\"130\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"144\" x2=\"168\" y2=\"144\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"84\" x2=\"248\" y2=\"84\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"98\" x2=\"248\" y2=\"98\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"112\" x2=\"248\" y2=\"112\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"126\" x2=\"248\" y2=\"126\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"140\" x2=\"248\" y2=\"140\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"154\" x2=\"248\" y2=\"154\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"145\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"145\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"238\" cy=\"50\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"238\" y=\"54.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Дві педалі легкого квадрицикла з автоматичною трансмісією: 1 широка, ліворуч; 2 вузька, праворуч\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#1f2937\"/><rect x=\"0\" y=\"180\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#111827\"/><rect x=\"110\" y=\"60\" width=\"70\" height=\"100\" rx=\"10\" fill=\"#4b5563\" stroke=\"#9ca3af\" stroke-width=\"2\"/><rect x=\"220\" y=\"70\" width=\"36\" height=\"100\" rx=\"8\" fill=\"#4b5563\" stroke=\"#9ca3af\" stroke-width=\"2\"/><line x1=\"122\" y1=\"74\" x2=\"168\" y2=\"74\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"88\" x2=\"168\" y2=\"88\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"102\" x2=\"168\" y2=\"102\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"116\" x2=\"168\" y2=\"116\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"130\" x2=\"168\" y2=\"130\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"144\" x2=\"168\" y2=\"144\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"84\" x2=\"248\" y2=\"84\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"98\" x2=\"248\" y2=\"98\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"112\" x2=\"248\" y2=\"112\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"126\" x2=\"248\" y2=\"126\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"140\" x2=\"248\" y2=\"140\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"154\" x2=\"248\" y2=\"154\" stroke=\"#6b7280\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"145\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"145\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><circle cx=\"238\" cy=\"50\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"238\" y=\"54.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
    }
   },
   {
@@ -375,25 +445,30 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "In an automatic light quadricycle, which foot works the brake?",
-    "es": "En un cuatriciclo ligero automático, ¿con qué pie se acciona el freno?"
+    "es": "En un cuatriciclo ligero automático, ¿con qué pie se acciona el freno?",
+    "uk": "Якою ногою в легкому квадрициклі з автоматом натискають гальмо?"
    },
    "o": [
     {
      "en": "The right foot, which also works the accelerator.",
-     "es": "Con el derecho, que también acciona el acelerador."
+     "es": "Con el derecho, que también acciona el acelerador.",
+     "uk": "Правою, якою натискають і газ."
     },
     {
      "en": "The left foot.",
-     "es": "Con el izquierdo."
+     "es": "Con el izquierdo.",
+     "uk": "Лівою."
     },
     {
      "en": "Either, as you like.",
-     "es": "Con cualquiera, a tu gusto."
+     "es": "Con cualquiera, a tu gusto.",
+     "uk": "Будь-якою, як зручно."
     }
    ],
    "why": {
     "en": "One foot for both pedals, so you don’t press both at once.",
-    "es": "Un solo pie para los dos pedales, para no pisar los dos a la vez."
+    "es": "Un solo pie para los dos pedales, para no pisar los dos a la vez.",
+    "uk": "Одна нога для обох педалей, щоб не натиснути обидві разом."
    }
   },
   {
@@ -401,29 +476,35 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "This blue lamp is lit on your dashboard. What does it tell you?",
-    "es": "En tu cuadro está encendido este testigo azul. ¿Qué te indica?"
+    "es": "En tu cuadro está encendido este testigo azul. ¿Qué te indica?",
+    "uk": "На приладовій панелі світиться ця синя лампа. Що вона показує?"
    },
    "o": [
     {
      "en": "The main beam is on.",
-     "es": "Que la luz de carretera está encendida."
+     "es": "Que la luz de carretera está encendida.",
+     "uk": "Увімкнене дальнє світло."
     },
     {
      "en": "An indicator is on.",
-     "es": "Que un intermitente está activado."
+     "es": "Que un intermitente está activado.",
+     "uk": "Увімкнений покажчик повороту."
     },
     {
      "en": "The battery is not charging.",
-     "es": "Que la batería no carga."
+     "es": "Que la batería no carga.",
+     "uk": "Акумулятор не заряджається."
     }
    ],
    "why": {
     "en": "Dip it when you meet or follow other road users.",
-    "es": "Cámbiala a cruce al cruzarte con otros o al seguirlos."
+    "es": "Cámbiala a cruce al cruzarte con otros o al seguirlos.",
+    "uk": "Перемикайте на ближнє, коли зустрічаєте інших чи їдете за ними."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A blue lamp with this symbol is lit on your dashboard\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#334155\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#334155\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#334155\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#3b82f6\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"En tu cuadro está encendido un testigo azul con este símbolo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#334155\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#334155\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#334155\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#3b82f6\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"En tu cuadro está encendido un testigo azul con este símbolo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#334155\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#334155\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#334155\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#3b82f6\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"На приладовій панелі світиться синя лампа з цим символом\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#334155\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#334155\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#334155\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#3b82f6\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#3b82f6\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>"
    }
   },
   {
@@ -431,25 +512,30 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "A green lamp keeps flashing on your dashboard after you have turned. What do you do?",
-    "es": "Después de girar, un testigo verde sigue parpadeando en tu cuadro. ¿Qué haces?"
+    "es": "Después de girar, un testigo verde sigue parpadeando en tu cuadro. ¿Qué haces?",
+    "uk": "Після повороту на приладовій панелі далі блимає зелена лампа. Що ви робите?"
    },
    "o": [
     {
      "en": "Cancel the indicator.",
-     "es": "Anular el intermitente."
+     "es": "Anular el intermitente.",
+     "uk": "Вимикаю покажчик повороту."
     },
     {
      "en": "Stop and check the oil.",
-     "es": "Parar y comprobar el aceite."
+     "es": "Parar y comprobar el aceite.",
+     "uk": "Зупиняюся й перевіряю оливу."
     },
     {
      "en": "Nothing: it shows the lights are on.",
-     "es": "Nada: indica que las luces están encendidas."
+     "es": "Nada: indica que las luces están encendidas.",
+     "uk": "Нічого: вона показує, що світло ввімкнене."
     }
    ],
    "why": {
     "en": "A forgotten indicator misleads the others.",
-    "es": "Un intermitente olvidado confunde a los demás."
+    "es": "Un intermitente olvidado confunde a los demás.",
+    "uk": "Забутий покажчик вводить інших в оману."
    }
   },
   {
@@ -457,29 +543,35 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "Which mirror must a two-wheeled moped have at least?",
-    "es": "¿Qué espejo debe llevar como mínimo un ciclomotor de dos ruedas?"
+    "es": "¿Qué espejo debe llevar como mínimo un ciclomotor de dos ruedas?",
+    "uk": "Яке дзеркало щонайменше мусить мати двоколісний мопед?"
    },
    "o": [
     {
      "en": "1, the left one.",
-     "es": "El 1, el izquierdo."
+     "es": "El 1, el izquierdo.",
+     "uk": "1, ліве."
     },
     {
      "en": "2, the right one.",
-     "es": "El 2, el derecho."
+     "es": "El 2, el derecho.",
+     "uk": "2, праве."
     },
     {
      "en": "Neither: mirrors are optional.",
-     "es": "Ninguno: los espejos son opcionales."
+     "es": "Ninguno: los espejos son opcionales.",
+     "uk": "Жодного: дзеркала необов’язкові."
     }
    ],
    "why": {
     "en": "The right one is optional, but very useful.",
-    "es": "El derecho es opcional, pero muy útil."
+    "es": "El derecho es opcional, pero muy útil.",
+    "uk": "Праве необов’язкове, але дуже корисне."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A two-wheeled moped seen from above; 1 its left mirror, 2 its right mirror\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><g transform=\"translate(180 120) rotate(0) scale(1.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#64748b\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#64748b\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"150\" y1=\"74\" x2=\"140\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"140\" cy=\"46\" rx=\"14\" ry=\"8\" fill=\"#334155\"/><circle cx=\"110\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"110\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"210\" y1=\"74\" x2=\"220\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"220\" cy=\"46\" rx=\"14\" ry=\"8\" fill=\"#334155\"/><circle cx=\"250\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"250\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor de dos ruedas visto desde arriba; 1 su espejo izquierdo, 2 su espejo derecho\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><g transform=\"translate(180 120) rotate(0) scale(1.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#64748b\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#64748b\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"150\" y1=\"74\" x2=\"140\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"140\" cy=\"46\" rx=\"14\" ry=\"8\" fill=\"#334155\"/><circle cx=\"110\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"110\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"210\" y1=\"74\" x2=\"220\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"220\" cy=\"46\" rx=\"14\" ry=\"8\" fill=\"#334155\"/><circle cx=\"250\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"250\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor de dos ruedas visto desde arriba; 1 su espejo izquierdo, 2 su espejo derecho\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><g transform=\"translate(180 120) rotate(0) scale(1.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#64748b\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#64748b\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"150\" y1=\"74\" x2=\"140\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"140\" cy=\"46\" rx=\"14\" ry=\"8\" fill=\"#334155\"/><circle cx=\"110\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"110\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"210\" y1=\"74\" x2=\"220\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"220\" cy=\"46\" rx=\"14\" ry=\"8\" fill=\"#334155\"/><circle cx=\"250\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"250\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Двоколісний мопед згори; 1 його ліве дзеркало, 2 праве\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><g transform=\"translate(180 120) rotate(0) scale(1.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#64748b\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#64748b\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g><line x1=\"150\" y1=\"74\" x2=\"140\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"140\" cy=\"46\" rx=\"14\" ry=\"8\" fill=\"#334155\"/><circle cx=\"110\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"110\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"210\" y1=\"74\" x2=\"220\" y2=\"50\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"220\" cy=\"46\" rx=\"14\" ry=\"8\" fill=\"#334155\"/><circle cx=\"250\" cy=\"40\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"250\" y=\"44.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text></svg>"
    }
   },
   {
@@ -487,25 +579,30 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "Which mirrors must a light quadricycle with a closed body have?",
-    "es": "¿Qué espejos debe llevar un cuatriciclo ligero con carrocería cerrada?"
+    "es": "¿Qué espejos debe llevar un cuatriciclo ligero con carrocería cerrada?",
+    "uk": "Які дзеркала мусить мати легкий квадрицикл із закритим кузовом?"
    },
    "o": [
     {
      "en": "An interior one and a left one.",
-     "es": "Uno interior y otro izquierdo."
+     "es": "Uno interior y otro izquierdo.",
+     "uk": "Внутрішнє й ліве."
     },
     {
      "en": "Only a right one.",
-     "es": "Solo uno derecho."
+     "es": "Solo uno derecho.",
+     "uk": "Лише праве."
     },
     {
      "en": "None.",
-     "es": "Ninguno."
+     "es": "Ninguno.",
+     "uk": "Жодних."
     }
    ],
    "why": {
     "en": "Like a small car.",
-    "es": "Como un coche pequeño."
+    "es": "Como un coche pequeño.",
+    "uk": "Як маленький автомобіль."
    }
   },
   {
@@ -513,25 +610,30 @@ window.DGT_DATA = {
    "tag": "controls",
    "q": {
     "en": "When do you adjust the mirrors?",
-    "es": "¿Cuándo regulas los espejos?"
+    "es": "¿Cuándo regulas los espejos?",
+    "uk": "Коли регулювати дзеркала?"
    },
    "o": [
     {
      "en": "Sitting on the moped, stopped, before setting off.",
-     "es": "Sentado en el ciclomotor, parado, antes de salir."
+     "es": "Sentado en el ciclomotor, parado, antes de salir.",
+     "uk": "Сидячи на мопеді, коли він стоїть, перш ніж рушити."
     },
     {
      "en": "While riding, on a straight.",
-     "es": "En marcha, en una recta."
+     "es": "En marcha, en una recta.",
+     "uk": "Під час їзди, на прямій."
     },
     {
      "en": "Standing beside the moped.",
-     "es": "De pie junto al ciclomotor."
+     "es": "De pie junto al ciclomotor.",
+     "uk": "Стоячи поруч із мопедом."
     }
    ],
    "why": {
     "en": "Only in your riding position do they show what you need to see.",
-    "es": "Solo en tu postura de conducción muestran lo que necesitas ver."
+    "es": "Solo en tu postura de conducción muestran lo que necesitas ver.",
+    "uk": "Лише у вашому положенні для їзди вони показують те, що треба бачити."
    }
   },
   {
@@ -539,25 +641,30 @@ window.DGT_DATA = {
    "tag": "engine",
    "q": {
     "en": "In a two-stroke engine, the four phases take…",
-    "es": "En un motor de dos tiempos, las cuatro fases se hacen en…"
+    "es": "En un motor de dos tiempos, las cuatro fases se hacen en…",
+    "uk": "У двотактному двигуні чотири фази відбуваються за…"
    },
    "o": [
     {
      "en": "Two movements of the piston.",
-     "es": "Dos movimientos del pistón."
+     "es": "Dos movimientos del pistón.",
+     "uk": "Два рухи поршня."
     },
     {
      "en": "Four movements of the piston.",
-     "es": "Cuatro movimientos del pistón."
+     "es": "Cuatro movimientos del pistón.",
+     "uk": "Чотири рухи поршня."
     },
     {
      "en": "One movement of the piston.",
-     "es": "Un movimiento del pistón."
+     "es": "Un movimiento del pistón.",
+     "uk": "Один рух поршня."
     }
    ],
    "why": {
     "en": "A four-stroke needs four.",
-    "es": "Un cuatro tiempos necesita cuatro."
+    "es": "Un cuatro tiempos necesita cuatro.",
+    "uk": "Чотиритактному потрібно чотири."
    }
   },
   {
@@ -565,25 +672,30 @@ window.DGT_DATA = {
    "tag": "engine",
    "q": {
     "en": "What is the right order of the engine’s phases?",
-    "es": "¿Cuál es el orden correcto de las fases del motor?"
+    "es": "¿Cuál es el orden correcto de las fases del motor?",
+    "uk": "Який правильний порядок фаз двигуна?"
    },
    "o": [
     {
      "en": "Intake, compression, explosion, exhaust.",
-     "es": "Admisión, compresión, explosión y escape."
+     "es": "Admisión, compresión, explosión y escape.",
+     "uk": "Впуск, стиснення, згоряння, випуск."
     },
     {
      "en": "Compression, intake, exhaust, explosion.",
-     "es": "Compresión, admisión, escape y explosión."
+     "es": "Compresión, admisión, escape y explosión.",
+     "uk": "Стиснення, впуск, випуск, згоряння."
     },
     {
      "en": "Explosion, intake, compression, exhaust.",
-     "es": "Explosión, admisión, compresión y escape."
+     "es": "Explosión, admisión, compresión y escape.",
+     "uk": "Згоряння, впуск, стиснення, випуск."
     }
    ],
    "why": {
     "en": "The mixture comes in, is squeezed, burns and goes out.",
-    "es": "La mezcla entra, se comprime, se quema y sale."
+    "es": "La mezcla entra, se comprime, se quema y sale.",
+    "uk": "Суміш входить, стискається, згоряє й виходить."
    }
   },
   {
@@ -591,29 +703,35 @@ window.DGT_DATA = {
    "tag": "engine",
    "q": {
     "en": "Your moped has a two-stroke engine without a separate oil tank. What goes into the fuel tank?",
-    "es": "Tu ciclomotor tiene un motor de dos tiempos sin depósito de aceite aparte. ¿Qué va en el depósito de combustible?"
+    "es": "Tu ciclomotor tiene un motor de dos tiempos sin depósito de aceite aparte. ¿Qué va en el depósito de combustible?",
+    "uk": "Ваш мопед має двотактний двигун без окремого оливного бака. Що заливають у паливний бак?"
    },
    "o": [
     {
      "en": "Petrol mixed with two-stroke oil, in the proportion the maker gives.",
-     "es": "Gasolina mezclada con aceite de dos tiempos, en la proporción que indica el fabricante."
+     "es": "Gasolina mezclada con aceite de dos tiempos, en la proporción que indica el fabricante.",
+     "uk": "Бензин, змішаний з оливою для двотактних, у пропорції, яку дає виробник."
     },
     {
      "en": "Only petrol: the oil goes in the crankcase.",
-     "es": "Solo gasolina: el aceite va en el cárter."
+     "es": "Solo gasolina: el aceite va en el cárter.",
+     "uk": "Лише бензин: олива йде в картер."
     },
     {
      "en": "Petrol with as much oil as possible, to protect the engine.",
-     "es": "Gasolina con todo el aceite posible, para proteger el motor."
+     "es": "Gasolina con todo el aceite posible, para proteger el motor.",
+     "uk": "Бензин із якомога більшою кількістю оливи, щоб захистити двигун."
     }
    ],
    "why": {
     "en": "Too little oil seizes the engine; too much makes smoke and dirt.",
-    "es": "Poco aceite gripa el motor; demasiado hace humo y suciedad."
+    "es": "Poco aceite gripa el motor; demasiado hace humo y suciedad.",
+    "uk": "Замало оливи — двигун заклинює; забагато — дим і нагар."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A can of petrol, a bottle of two-stroke oil and your moped’s fuel tank\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><path d=\"M40 70 L120 70 L130 84 L130 190 L40 190 Z\" fill=\"#dc2626\"/><rect x=\"56\" y=\"54\" width=\"22\" height=\"18\" rx=\"3\" fill=\"#991b1b\"/><rect x=\"52\" y=\"100\" width=\"66\" height=\"60\" rx=\"6\" fill=\"#ef4444\"/><path d=\"M58 112 L104 112 M58 128 L104 128 M58 144 L104 144\" stroke=\"#fecaca\" stroke-width=\"3\"/><path d=\"M160 100 L200 100 L208 116 L208 190 L152 190 L152 116 Z\" fill=\"#1d4ed8\"/><rect x=\"170\" y=\"82\" width=\"20\" height=\"18\" rx=\"3\" fill=\"#1e3a8a\"/><rect x=\"160\" y=\"134\" width=\"40\" height=\"30\" rx=\"4\" fill=\"#fff\"/><text x=\"180\" y=\"155\" font-size=\"16\" font-weight=\"800\" fill=\"#1d4ed8\" text-anchor=\"middle\">2T</text><text x=\"141\" y=\"134\" font-size=\"28\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">+</text><rect x=\"240\" y=\"120\" width=\"100\" height=\"70\" rx=\"14\" fill=\"#64748b\"/><circle cx=\"290\" cy=\"128\" r=\"18\" fill=\"#334155\"/><circle cx=\"290\" cy=\"128\" r=\"11\" fill=\"#0f172a\"/><path d=\"M216 140 L236 140\" stroke=\"#0f172a\" stroke-width=\"3\"/><path d=\"M236 134 L246 140 L236 146 Z\" fill=\"#0f172a\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una lata de gasolina, una botella de aceite de dos tiempos y el depósito de tu ciclomotor\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><path d=\"M40 70 L120 70 L130 84 L130 190 L40 190 Z\" fill=\"#dc2626\"/><rect x=\"56\" y=\"54\" width=\"22\" height=\"18\" rx=\"3\" fill=\"#991b1b\"/><rect x=\"52\" y=\"100\" width=\"66\" height=\"60\" rx=\"6\" fill=\"#ef4444\"/><path d=\"M58 112 L104 112 M58 128 L104 128 M58 144 L104 144\" stroke=\"#fecaca\" stroke-width=\"3\"/><path d=\"M160 100 L200 100 L208 116 L208 190 L152 190 L152 116 Z\" fill=\"#1d4ed8\"/><rect x=\"170\" y=\"82\" width=\"20\" height=\"18\" rx=\"3\" fill=\"#1e3a8a\"/><rect x=\"160\" y=\"134\" width=\"40\" height=\"30\" rx=\"4\" fill=\"#fff\"/><text x=\"180\" y=\"155\" font-size=\"16\" font-weight=\"800\" fill=\"#1d4ed8\" text-anchor=\"middle\">2T</text><text x=\"141\" y=\"134\" font-size=\"28\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">+</text><rect x=\"240\" y=\"120\" width=\"100\" height=\"70\" rx=\"14\" fill=\"#64748b\"/><circle cx=\"290\" cy=\"128\" r=\"18\" fill=\"#334155\"/><circle cx=\"290\" cy=\"128\" r=\"11\" fill=\"#0f172a\"/><path d=\"M216 140 L236 140\" stroke=\"#0f172a\" stroke-width=\"3\"/><path d=\"M236 134 L246 140 L236 146 Z\" fill=\"#0f172a\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una lata de gasolina, una botella de aceite de dos tiempos y el depósito de tu ciclomotor\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><path d=\"M40 70 L120 70 L130 84 L130 190 L40 190 Z\" fill=\"#dc2626\"/><rect x=\"56\" y=\"54\" width=\"22\" height=\"18\" rx=\"3\" fill=\"#991b1b\"/><rect x=\"52\" y=\"100\" width=\"66\" height=\"60\" rx=\"6\" fill=\"#ef4444\"/><path d=\"M58 112 L104 112 M58 128 L104 128 M58 144 L104 144\" stroke=\"#fecaca\" stroke-width=\"3\"/><path d=\"M160 100 L200 100 L208 116 L208 190 L152 190 L152 116 Z\" fill=\"#1d4ed8\"/><rect x=\"170\" y=\"82\" width=\"20\" height=\"18\" rx=\"3\" fill=\"#1e3a8a\"/><rect x=\"160\" y=\"134\" width=\"40\" height=\"30\" rx=\"4\" fill=\"#fff\"/><text x=\"180\" y=\"155\" font-size=\"16\" font-weight=\"800\" fill=\"#1d4ed8\" text-anchor=\"middle\">2T</text><text x=\"141\" y=\"134\" font-size=\"28\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">+</text><rect x=\"240\" y=\"120\" width=\"100\" height=\"70\" rx=\"14\" fill=\"#64748b\"/><circle cx=\"290\" cy=\"128\" r=\"18\" fill=\"#334155\"/><circle cx=\"290\" cy=\"128\" r=\"11\" fill=\"#0f172a\"/><path d=\"M216 140 L236 140\" stroke=\"#0f172a\" stroke-width=\"3\"/><path d=\"M236 134 L246 140 L236 146 Z\" fill=\"#0f172a\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Каністра бензину, пляшка оливи для двотактних двигунів і паливний бак вашого мопеда\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><path d=\"M40 70 L120 70 L130 84 L130 190 L40 190 Z\" fill=\"#dc2626\"/><rect x=\"56\" y=\"54\" width=\"22\" height=\"18\" rx=\"3\" fill=\"#991b1b\"/><rect x=\"52\" y=\"100\" width=\"66\" height=\"60\" rx=\"6\" fill=\"#ef4444\"/><path d=\"M58 112 L104 112 M58 128 L104 128 M58 144 L104 144\" stroke=\"#fecaca\" stroke-width=\"3\"/><path d=\"M160 100 L200 100 L208 116 L208 190 L152 190 L152 116 Z\" fill=\"#1d4ed8\"/><rect x=\"170\" y=\"82\" width=\"20\" height=\"18\" rx=\"3\" fill=\"#1e3a8a\"/><rect x=\"160\" y=\"134\" width=\"40\" height=\"30\" rx=\"4\" fill=\"#fff\"/><text x=\"180\" y=\"155\" font-size=\"16\" font-weight=\"800\" fill=\"#1d4ed8\" text-anchor=\"middle\">2T</text><text x=\"141\" y=\"134\" font-size=\"28\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"middle\">+</text><rect x=\"240\" y=\"120\" width=\"100\" height=\"70\" rx=\"14\" fill=\"#64748b\"/><circle cx=\"290\" cy=\"128\" r=\"18\" fill=\"#334155\"/><circle cx=\"290\" cy=\"128\" r=\"11\" fill=\"#0f172a\"/><path d=\"M216 140 L236 140\" stroke=\"#0f172a\" stroke-width=\"3\"/><path d=\"M236 134 L246 140 L236 146 Z\" fill=\"#0f172a\"/></svg>"
    }
   },
   {
@@ -621,25 +739,30 @@ window.DGT_DATA = {
    "tag": "engine",
    "q": {
     "en": "In a four-stroke engine, where is the oil?",
-    "es": "En un motor de cuatro tiempos, ¿dónde está el aceite?"
+    "es": "En un motor de cuatro tiempos, ¿dónde está el aceite?",
+    "uk": "Де олива в чотиритактному двигуні?"
    },
    "o": [
     {
      "en": "In the crankcase.",
-     "es": "En el cárter."
+     "es": "En el cárter.",
+     "uk": "У картері."
     },
     {
      "en": "Mixed with the petrol.",
-     "es": "Mezclado con la gasolina."
+     "es": "Mezclado con la gasolina.",
+     "uk": "Змішана з бензином."
     },
     {
      "en": "In the radiator.",
-     "es": "En el radiador."
+     "es": "En el radiador.",
+     "uk": "У радіаторі."
     }
    ],
    "why": {
     "en": "A pump sends it round the engine; the tank holds only petrol.",
-    "es": "Una bomba lo reparte por el motor; el depósito lleva solo gasolina."
+    "es": "Una bomba lo reparte por el motor; el depósito lleva solo gasolina.",
+    "uk": "Насос подає її по двигуну; у баку лише бензин."
    }
   },
   {
@@ -647,25 +770,30 @@ window.DGT_DATA = {
    "tag": "engine",
    "q": {
     "en": "What lights the mixture of air and petrol in a moped engine?",
-    "es": "¿Qué enciende la mezcla de aire y gasolina en el motor de un ciclomotor?"
+    "es": "¿Qué enciende la mezcla de aire y gasolina en el motor de un ciclomotor?",
+    "uk": "Що запалює суміш повітря й бензину в двигуні мопеда?"
    },
    "o": [
     {
      "en": "The spark plug.",
-     "es": "La bujía."
+     "es": "La bujía.",
+     "uk": "Свічка запалювання."
     },
     {
      "en": "The battery.",
-     "es": "La batería."
+     "es": "La batería.",
+     "uk": "Акумулятор."
     },
     {
      "en": "The exhaust.",
-     "es": "El escape."
+     "es": "El escape.",
+     "uk": "Вихлоп."
     }
    ],
    "why": {
     "en": "A worn plug makes starting hard and raises consumption.",
-    "es": "Una bujía gastada dificulta el arranque y aumenta el consumo."
+    "es": "Una bujía gastada dificulta el arranque y aumenta el consumo.",
+    "uk": "Зношена свічка ускладнює пуск і збільшує витрату пального."
    }
   },
   {
@@ -673,25 +801,30 @@ window.DGT_DATA = {
    "tag": "engine",
    "q": {
     "en": "What is the largest engine a petrol moped can have?",
-    "es": "¿Cuál es la cilindrada máxima de un ciclomotor de gasolina?"
+    "es": "¿Cuál es la cilindrada máxima de un ciclomotor de gasolina?",
+    "uk": "Який найбільший об’єм двигуна може мати бензиновий мопед?"
    },
    "o": [
     {
      "en": "50 cm³.",
-     "es": "50 cm³."
+     "es": "50 cm³.",
+     "uk": "50 см³."
     },
     {
      "en": "125 cm³.",
-     "es": "125 cm³."
+     "es": "125 cm³.",
+     "uk": "125 см³."
     },
     {
      "en": "75 cm³.",
-     "es": "75 cm³."
+     "es": "75 cm³.",
+     "uk": "75 см³."
     }
    ],
    "why": {
     "en": "And 45 km/h at most by design.",
-    "es": "Y 45 km/h como máximo por construcción."
+    "es": "Y 45 km/h como máximo por construcción.",
+    "uk": "І щонайбільше 45 км/год за конструкцією."
    }
   },
   {
@@ -699,25 +832,30 @@ window.DGT_DATA = {
    "tag": "engine",
    "q": {
     "en": "What can happen if a two-stroke engine runs without oil?",
-    "es": "¿Qué puede ocurrir si un motor de dos tiempos funciona sin aceite?"
+    "es": "¿Qué puede ocurrir si un motor de dos tiempos funciona sin aceite?",
+    "uk": "Що може статися, якщо двотактний двигун працює без оливи?"
    },
    "o": [
     {
      "en": "It can seize.",
-     "es": "Puede griparse."
+     "es": "Puede griparse.",
+     "uk": "Його може заклинити."
     },
     {
      "en": "It runs better.",
-     "es": "Funciona mejor."
+     "es": "Funciona mejor.",
+     "uk": "Він працюватиме краще."
     },
     {
      "en": "Nothing: two-strokes need no oil.",
-     "es": "Nada: los dos tiempos no necesitan aceite."
+     "es": "Nada: los dos tiempos no necesitan aceite.",
+     "uk": "Нічого: двотактним олива не потрібна."
     }
    ],
    "why": {
     "en": "The piston sticks in the cylinder: the rear wheel can lock.",
-    "es": "El pistón se agarra al cilindro y la rueda trasera puede bloquearse."
+    "es": "El pistón se agarra al cilindro y la rueda trasera puede bloquearse.",
+    "uk": "Поршень застрягає в циліндрі: заднє колесо може заблокуватися."
    }
   },
   {
@@ -725,25 +863,30 @@ window.DGT_DATA = {
    "tag": "engine",
    "q": {
     "en": "A dirty air filter makes the engine…",
-    "es": "Un filtro de aire sucio hace que el motor…"
+    "es": "Un filtro de aire sucio hace que el motor…",
+    "uk": "Через брудний повітряний фільтр двигун…"
    },
    "o": [
     {
      "en": "Use more fuel and pollute more.",
-     "es": "Consuma más y contamine más."
+     "es": "Consuma más y contamine más.",
+     "uk": "Витрачає більше пального й більше забруднює."
     },
     {
      "en": "Use less fuel.",
-     "es": "Consuma menos."
+     "es": "Consuma menos.",
+     "uk": "Витрачає менше пального."
     },
     {
      "en": "Run cooler.",
-     "es": "Funcione más frío."
+     "es": "Funcione más frío.",
+     "uk": "Працює холоднішим."
     }
    ],
    "why": {
     "en": "Clean or change it as the maker says — more often with dust.",
-    "es": "Límpialo o cámbialo según el fabricante, más a menudo con polvo."
+    "es": "Límpialo o cámbialo según el fabricante, más a menudo con polvo.",
+    "uk": "Чистіть чи міняйте його, як каже виробник, — частіше, коли багато пилу."
    }
   },
   {
@@ -751,25 +894,30 @@ window.DGT_DATA = {
    "tag": "engine",
    "q": {
     "en": "May you ride with the silencer taken off the exhaust?",
-    "es": "¿Puedes circular con el silenciador quitado del escape?"
+    "es": "¿Puedes circular con el silenciador quitado del escape?",
+    "uk": "Чи можна їздити зі знятим глушником?"
    },
    "o": [
     {
      "en": "No: riding with an open exhaust is prohibited.",
-     "es": "No: está prohibido circular con escape libre."
+     "es": "No: está prohibido circular con escape libre.",
+     "uk": "Ні: їзда з прямотоком заборонена."
     },
     {
      "en": "Yes, out of town.",
-     "es": "Sí, fuera de poblado."
+     "es": "Sí, fuera de poblado.",
+     "uk": "Так, за містом."
     },
     {
      "en": "Yes, if the moped is old.",
-     "es": "Sí, si el ciclomotor es antiguo."
+     "es": "Sí, si el ciclomotor es antiguo.",
+     "uk": "Так, якщо мопед старий."
     }
    ],
    "why": {
     "en": "The silencer is compulsory.",
-    "es": "El silenciador es obligatorio."
+    "es": "El silenciador es obligatorio.",
+    "uk": "Глушник обов’язковий."
    }
   },
   {
@@ -777,25 +925,30 @@ window.DGT_DATA = {
    "tag": "engine",
    "q": {
     "en": "What does the catalytic converter do?",
-    "es": "¿Qué hace el catalizador?"
+    "es": "¿Qué hace el catalizador?",
+    "uk": "Що робить каталізатор?"
    },
    "o": [
     {
      "en": "It cleans the exhaust gases.",
-     "es": "Depura los gases de escape."
+     "es": "Depura los gases de escape.",
+     "uk": "Очищає вихлопні гази."
     },
     {
      "en": "It raises the power.",
-     "es": "Aumenta la potencia."
+     "es": "Aumenta la potencia.",
+     "uk": "Підвищує потужність."
     },
     {
      "en": "It cools the engine.",
-     "es": "Refrigera el motor."
+     "es": "Refrigera el motor.",
+     "uk": "Охолоджує двигун."
     }
    ],
    "why": {
     "en": "It is part of the exhaust.",
-    "es": "Forma parte del escape."
+    "es": "Forma parte del escape.",
+    "uk": "Він — частина вихлопу."
    }
   },
   {
@@ -803,29 +956,35 @@ window.DGT_DATA = {
    "tag": "lube",
    "q": {
     "en": "You check the oil of your four-stroke moped and see this. What do you do?",
-    "es": "Compruebas el aceite de tu ciclomotor de cuatro tiempos y ves esto. ¿Qué haces?"
+    "es": "Compruebas el aceite de tu ciclomotor de cuatro tiempos y ves esto. ¿Qué haces?",
+    "uk": "Ви перевіряєте оливу свого чотиритактного мопеда й бачите таке. Що ви робите?"
    },
    "o": [
     {
      "en": "Top up with the oil the maker says, to between MIN and MAX.",
-     "es": "Añadir el aceite que indica el fabricante, hasta quedar entre MIN y MAX."
+     "es": "Añadir el aceite que indica el fabricante, hasta quedar entre MIN y MAX.",
+     "uk": "Доливаю оливу, яку радить виробник, до рівня між MIN і MAX."
     },
     {
      "en": "Nothing: the level is fine.",
-     "es": "Nada: el nivel es correcto."
+     "es": "Nada: el nivel es correcto.",
+     "uk": "Нічого: рівень нормальний."
     },
     {
      "en": "Fill it above MAX, to be safe.",
-     "es": "Llenarlo por encima del MAX, por si acaso."
+     "es": "Llenarlo por encima del MAX, por si acaso.",
+     "uk": "Заливаю вище MAX, про всяк випадок."
     }
    ],
    "why": {
     "en": "Below MIN the engine is short of oil; above MAX is also wrong.",
-    "es": "Por debajo del MIN falta aceite; por encima del MAX tampoco es correcto."
+    "es": "Por debajo del MIN falta aceite; por encima del MAX tampoco es correcto.",
+    "uk": "Нижче MIN двигунові бракує оливи; вище MAX — теж неправильно."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The oil dipstick of a four-stroke engine, checked cold: the oil mark is below MIN\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"150\" y=\"20\" width=\"60\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><rect x=\"172\" y=\"50\" width=\"16\" height=\"150\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"160\" width=\"16\" height=\"40\" rx=\"4\" fill=\"#b45309\"/><line x1=\"160\" y1=\"100\" x2=\"200\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"208\" y=\"105\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MAX</text><line x1=\"160\" y1=\"140\" x2=\"200\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"208\" y=\"145\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MIN</text><rect x=\"172\" y=\"100\" width=\"16\" height=\"40\" rx=\"0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"La varilla del aceite de un motor de cuatro tiempos, en frío: la marca de aceite queda por debajo del MIN\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"150\" y=\"20\" width=\"60\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><rect x=\"172\" y=\"50\" width=\"16\" height=\"150\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"160\" width=\"16\" height=\"40\" rx=\"4\" fill=\"#b45309\"/><line x1=\"160\" y1=\"100\" x2=\"200\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"208\" y=\"105\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MAX</text><line x1=\"160\" y1=\"140\" x2=\"200\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"208\" y=\"145\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MIN</text><rect x=\"172\" y=\"100\" width=\"16\" height=\"40\" rx=\"0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"La varilla del aceite de un motor de cuatro tiempos, en frío: la marca de aceite queda por debajo del MIN\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"150\" y=\"20\" width=\"60\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><rect x=\"172\" y=\"50\" width=\"16\" height=\"150\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"160\" width=\"16\" height=\"40\" rx=\"4\" fill=\"#b45309\"/><line x1=\"160\" y1=\"100\" x2=\"200\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"208\" y=\"105\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MAX</text><line x1=\"160\" y1=\"140\" x2=\"200\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"208\" y=\"145\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MIN</text><rect x=\"172\" y=\"100\" width=\"16\" height=\"40\" rx=\"0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Щуп оливи чотиритактного двигуна, перевірка на холодному: позначка оливи нижче MIN\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"150\" y=\"20\" width=\"60\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><rect x=\"172\" y=\"50\" width=\"16\" height=\"150\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"160\" width=\"16\" height=\"40\" rx=\"4\" fill=\"#b45309\"/><line x1=\"160\" y1=\"100\" x2=\"200\" y2=\"100\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"208\" y=\"105\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MAX</text><line x1=\"160\" y1=\"140\" x2=\"200\" y2=\"140\" stroke=\"#0f172a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><text x=\"208\" y=\"145\" font-size=\"14\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MIN</text><rect x=\"172\" y=\"100\" width=\"16\" height=\"40\" rx=\"0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\" stroke-dasharray=\"3 3\"/></svg>"
    }
   },
   {
@@ -833,25 +992,30 @@ window.DGT_DATA = {
    "tag": "lube",
    "q": {
     "en": "How do you check the oil level of a four-stroke moped?",
-    "es": "¿Cómo compruebas el nivel de aceite de un ciclomotor de cuatro tiempos?"
+    "es": "¿Cómo compruebas el nivel de aceite de un ciclomotor de cuatro tiempos?",
+    "uk": "Як перевіряти рівень оливи чотиритактного мопеда?"
    },
    "o": [
     {
      "en": "Engine stopped and cold, moped upright and level.",
-     "es": "Con el motor parado y frío y el ciclomotor derecho y en llano."
+     "es": "Con el motor parado y frío y el ciclomotor derecho y en llano.",
+     "uk": "Двигун вимкнений і холодний, мопед стоїть рівно."
     },
     {
      "en": "With the engine running, on the side stand.",
-     "es": "Con el motor en marcha, sobre la pata de cabra."
+     "es": "Con el motor en marcha, sobre la pata de cabra.",
+     "uk": "З працюючим двигуном, на бічній підніжці."
     },
     {
      "en": "Right after a long ride, leaning on the side stand.",
-     "es": "Nada más terminar un viaje largo, apoyado en la pata de cabra."
+     "es": "Nada más terminar un viaje largo, apoyado en la pata de cabra.",
+     "uk": "Одразу після довгої поїздки, нахиливши на бічну підніжку."
     }
    ],
    "why": {
     "en": "On the centre stand, so the reading is right.",
-    "es": "Sobre el caballete, para que la lectura sea correcta."
+    "es": "Sobre el caballete, para que la lectura sea correcta.",
+    "uk": "На центральній підніжці, щоб показання були правильними."
    }
   },
   {
@@ -859,25 +1023,30 @@ window.DGT_DATA = {
    "tag": "lube",
    "q": {
     "en": "When is the oil best changed?",
-    "es": "¿Cuándo es mejor cambiar el aceite?"
+    "es": "¿Cuándo es mejor cambiar el aceite?",
+    "uk": "Коли найкраще міняти оливу?"
    },
    "o": [
     {
      "en": "With the engine warm, as the oil flows out better.",
-     "es": "Con el motor caliente, porque el aceite sale mejor."
+     "es": "Con el motor caliente, porque el aceite sale mejor.",
+     "uk": "На теплому двигуні, бо олива краще стікає."
     },
     {
      "en": "With the engine running.",
-     "es": "Con el motor en marcha."
+     "es": "Con el motor en marcha.",
+     "uk": "З працюючим двигуном."
     },
     {
      "en": "Only when the oil lamp comes on.",
-     "es": "Solo cuando se enciende el testigo del aceite."
+     "es": "Solo cuando se enciende el testigo del aceite.",
+     "uk": "Лише коли засвітиться лампа оливи."
     }
    ],
    "why": {
     "en": "And as often as the maker’s schedule says.",
-    "es": "Y con la frecuencia que indique el plan del fabricante."
+    "es": "Y con la frecuencia que indique el plan del fabricante.",
+    "uk": "І так часто, як каже графік виробника."
    }
   },
   {
@@ -885,29 +1054,35 @@ window.DGT_DATA = {
    "tag": "lube",
    "q": {
     "en": "Your scooter has a two-stroke engine with a separate oil tank, and this red lamp comes on. What does it tell you?",
-    "es": "Tu scooter tiene un motor de dos tiempos con depósito de aceite aparte y se enciende este testigo rojo. ¿Qué te indica?"
+    "es": "Tu scooter tiene un motor de dos tiempos con depósito de aceite aparte y se enciende este testigo rojo. ¿Qué te indica?",
+    "uk": "Ваш скутер має двотактний двигун з окремим оливним баком, і засвічується ця червона лампа. Що вона показує?"
    },
    "o": [
     {
      "en": "Little oil is left in the tank: top it up.",
-     "es": "Que queda poco aceite en el depósito: rellénalo."
+     "es": "Que queda poco aceite en el depósito: rellénalo.",
+     "uk": "У баку залишилося мало оливи: долийте."
     },
     {
      "en": "It is time to change the gearbox oil.",
-     "es": "Que toca cambiar el aceite de la caja de cambios."
+     "es": "Que toca cambiar el aceite de la caja de cambios.",
+     "uk": "Час міняти оливу в коробці передач."
     },
     {
      "en": "The main beam is on.",
-     "es": "Que la luz de carretera está encendida."
+     "es": "Que la luz de carretera está encendida.",
+     "uk": "Увімкнене дальнє світло."
     }
    ],
    "why": {
     "en": "Use two-stroke (2T) oil; without it the engine seizes.",
-    "es": "Usa aceite de dos tiempos (2T); sin él el motor se gripa."
+    "es": "Usa aceite de dos tiempos (2T); sin él el motor se gripa.",
+    "uk": "Використовуйте оливу для двотактних (2T); без неї двигун заклинює."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Your scooter’s dashboard: the oil-can warning lamp is lit\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#ef4444\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#ef4444\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#334155\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#334155\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#334155\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El cuadro de tu scooter: está encendido el testigo de la aceitera\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#ef4444\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#ef4444\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#334155\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#334155\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#334155\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El cuadro de tu scooter: está encendido el testigo de la aceitera\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#ef4444\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#ef4444\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#334155\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#334155\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#334155\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Приладова панель вашого скутера: світиться лампа з маслянкою\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#ef4444\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#ef4444\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#334155\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#334155\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#334155\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#334155\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>"
    }
   },
   {
@@ -915,25 +1090,30 @@ window.DGT_DATA = {
    "tag": "lube",
    "q": {
     "en": "What do you do with used engine oil?",
-    "es": "¿Qué haces con el aceite usado del motor?"
+    "es": "¿Qué haces con el aceite usado del motor?",
+    "uk": "Що робити з відпрацьованою моторною оливою?"
    },
    "o": [
     {
      "en": "Take it to a collection point.",
-     "es": "Llevarlo a un punto de recogida."
+     "es": "Llevarlo a un punto de recogida.",
+     "uk": "Здати в пункт збору."
     },
     {
      "en": "Pour it down the drain with plenty of water.",
-     "es": "Tirarlo al desagüe con mucha agua."
+     "es": "Tirarlo al desagüe con mucha agua.",
+     "uk": "Вилити в каналізацію з великою кількістю води."
     },
     {
      "en": "Put it in the rubbish.",
-     "es": "Tirarlo a la basura."
+     "es": "Tirarlo a la basura.",
+     "uk": "Викинути у сміття."
     }
    ],
    "why": {
     "en": "It is highly polluting.",
-    "es": "Es muy contaminante."
+    "es": "Es muy contaminante.",
+    "uk": "Вона дуже забруднює."
    }
   },
   {
@@ -941,29 +1121,35 @@ window.DGT_DATA = {
    "tag": "lube",
    "q": {
     "en": "The fins of your air-cooled engine are covered in mud. What can happen if you ride like this?",
-    "es": "Las aletas de tu motor refrigerado por aire están cubiertas de barro. ¿Qué puede ocurrir si circulas así?"
+    "es": "Las aletas de tu motor refrigerado por aire están cubiertas de barro. ¿Qué puede ocurrir si circulas así?",
+    "uk": "Ребра вашого двигуна з повітряним охолодженням забиті брудом. Що може статися, якщо так їздити?"
    },
    "o": [
     {
      "en": "The engine overheats.",
-     "es": "Que el motor se caliente en exceso."
+     "es": "Que el motor se caliente en exceso.",
+     "uk": "Двигун перегріється."
     },
     {
      "en": "The engine uses less fuel.",
-     "es": "Que el motor consuma menos."
+     "es": "Que el motor consuma menos.",
+     "uk": "Двигун витрачатиме менше пального."
     },
     {
      "en": "Nothing: the fins are only decoration.",
-     "es": "Nada: las aletas son decorativas."
+     "es": "Nada: las aletas son decorativas.",
+     "uk": "Нічого: ребра лише для краси."
     }
    ],
    "why": {
     "en": "The air must flow past the fins to cool the cylinder.",
-    "es": "El aire tiene que pasar por las aletas para refrigerar el cilindro."
+    "es": "El aire tiene que pasar por las aletas para refrigerar el cilindro.",
+    "uk": "Повітря має обтікати ребра, щоб охолоджувати циліндр."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The cylinder of an air-cooled engine, with its fins clogged with mud\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"110\" y=\"40\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"60\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"80\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"100\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"120\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"140\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"160\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"150\" y=\"30\" width=\"60\" height=\"160\" rx=\"8\" fill=\"#64748b\"/><ellipse cx=\"128\" cy=\"62\" rx=\"18\" ry=\"12\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"226\" cy=\"84\" rx=\"20\" ry=\"14\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"120\" cy=\"126\" rx=\"21\" ry=\"15\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"232\" cy=\"150\" rx=\"18\" ry=\"12\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"136\" cy=\"168\" rx=\"16\" ry=\"10\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"206\" cy=\"46\" rx=\"15\" ry=\"9\" fill=\"#78350f\" opacity=\"0.85\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El cilindro de un motor refrigerado por aire, con las aletas tapadas de barro\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"110\" y=\"40\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"60\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"80\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"100\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"120\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"140\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"160\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"150\" y=\"30\" width=\"60\" height=\"160\" rx=\"8\" fill=\"#64748b\"/><ellipse cx=\"128\" cy=\"62\" rx=\"18\" ry=\"12\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"226\" cy=\"84\" rx=\"20\" ry=\"14\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"120\" cy=\"126\" rx=\"21\" ry=\"15\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"232\" cy=\"150\" rx=\"18\" ry=\"12\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"136\" cy=\"168\" rx=\"16\" ry=\"10\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"206\" cy=\"46\" rx=\"15\" ry=\"9\" fill=\"#78350f\" opacity=\"0.85\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El cilindro de un motor refrigerado por aire, con las aletas tapadas de barro\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"110\" y=\"40\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"60\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"80\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"100\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"120\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"140\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"160\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"150\" y=\"30\" width=\"60\" height=\"160\" rx=\"8\" fill=\"#64748b\"/><ellipse cx=\"128\" cy=\"62\" rx=\"18\" ry=\"12\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"226\" cy=\"84\" rx=\"20\" ry=\"14\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"120\" cy=\"126\" rx=\"21\" ry=\"15\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"232\" cy=\"150\" rx=\"18\" ry=\"12\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"136\" cy=\"168\" rx=\"16\" ry=\"10\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"206\" cy=\"46\" rx=\"15\" ry=\"9\" fill=\"#78350f\" opacity=\"0.85\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Циліндр двигуна з повітряним охолодженням, ребра забиті брудом\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"110\" y=\"40\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"60\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"80\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"100\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"120\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"140\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"110\" y=\"160\" width=\"140\" height=\"10\" rx=\"4\" fill=\"#94a3b8\"/><rect x=\"150\" y=\"30\" width=\"60\" height=\"160\" rx=\"8\" fill=\"#64748b\"/><ellipse cx=\"128\" cy=\"62\" rx=\"18\" ry=\"12\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"226\" cy=\"84\" rx=\"20\" ry=\"14\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"120\" cy=\"126\" rx=\"21\" ry=\"15\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"232\" cy=\"150\" rx=\"18\" ry=\"12\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"136\" cy=\"168\" rx=\"16\" ry=\"10\" fill=\"#78350f\" opacity=\"0.85\"/><ellipse cx=\"206\" cy=\"46\" rx=\"15\" ry=\"9\" fill=\"#78350f\" opacity=\"0.85\"/></svg>"
    }
   },
   {
@@ -971,29 +1157,35 @@ window.DGT_DATA = {
    "tag": "lube",
    "q": {
     "en": "The engine is hot and the coolant tank is steaming. What must you never do now?",
-    "es": "El motor está caliente y el depósito de refrigerante echa vapor. ¿Qué no debes hacer nunca ahora?"
+    "es": "El motor está caliente y el depósito de refrigerante echa vapor. ¿Qué no debes hacer nunca ahora?",
+    "uk": "Двигун гарячий, бачок охолоджувальної рідини парує. Чого зараз ніколи не можна робити?"
    },
    "o": [
     {
      "en": "Open the cap of the tank.",
-     "es": "Abrir el tapón del depósito."
+     "es": "Abrir el tapón del depósito.",
+     "uk": "Відкривати кришку бачка."
     },
     {
      "en": "Wait for the engine to cool.",
-     "es": "Esperar a que el motor se enfríe."
+     "es": "Esperar a que el motor se enfríe.",
+     "uk": "Чекати, доки двигун охолоне."
     },
     {
      "en": "Switch the engine off.",
-     "es": "Apagar el motor."
+     "es": "Apagar el motor.",
+     "uk": "Вимикати двигун."
     }
    ],
    "why": {
     "en": "The hot liquid is under pressure and can scald you.",
-    "es": "El líquido caliente está a presión y puede quemarte."
+    "es": "El líquido caliente está a presión y puede quemarte.",
+    "uk": "Гаряча рідина під тиском і може вас ошпарити."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The coolant tank of a hot engine, steaming; the temperature is high\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"120\" y=\"70\" width=\"110\" height=\"120\" rx=\"10\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"150\" y=\"48\" width=\"50\" height=\"24\" rx=\"6\" fill=\"#1e293b\"/><rect x=\"122\" y=\"120\" width=\"106\" height=\"68\" rx=\"8\" fill=\"#22c55e\" opacity=\"0.45\"/><path d=\"M150 40 Q140 28 150 16 Q160 4 150 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M175 40 Q165 28 175 16 Q185 4 175 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M200 40 Q190 28 200 16 Q210 4 200 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"280\" y=\"50\" width=\"20\" height=\"110\" rx=\"10\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"170\" r=\"17\" fill=\"#ef4444\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"285\" y=\"70\" width=\"10\" height=\"92\" rx=\"4\" fill=\"#ef4444\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El depósito de refrigerante de un motor caliente, echando vapor; la temperatura es alta\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"120\" y=\"70\" width=\"110\" height=\"120\" rx=\"10\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"150\" y=\"48\" width=\"50\" height=\"24\" rx=\"6\" fill=\"#1e293b\"/><rect x=\"122\" y=\"120\" width=\"106\" height=\"68\" rx=\"8\" fill=\"#22c55e\" opacity=\"0.45\"/><path d=\"M150 40 Q140 28 150 16 Q160 4 150 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M175 40 Q165 28 175 16 Q185 4 175 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M200 40 Q190 28 200 16 Q210 4 200 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"280\" y=\"50\" width=\"20\" height=\"110\" rx=\"10\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"170\" r=\"17\" fill=\"#ef4444\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"285\" y=\"70\" width=\"10\" height=\"92\" rx=\"4\" fill=\"#ef4444\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El depósito de refrigerante de un motor caliente, echando vapor; la temperatura es alta\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"120\" y=\"70\" width=\"110\" height=\"120\" rx=\"10\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"150\" y=\"48\" width=\"50\" height=\"24\" rx=\"6\" fill=\"#1e293b\"/><rect x=\"122\" y=\"120\" width=\"106\" height=\"68\" rx=\"8\" fill=\"#22c55e\" opacity=\"0.45\"/><path d=\"M150 40 Q140 28 150 16 Q160 4 150 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M175 40 Q165 28 175 16 Q185 4 175 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M200 40 Q190 28 200 16 Q210 4 200 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"280\" y=\"50\" width=\"20\" height=\"110\" rx=\"10\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"170\" r=\"17\" fill=\"#ef4444\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"285\" y=\"70\" width=\"10\" height=\"92\" rx=\"4\" fill=\"#ef4444\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Бачок охолоджувальної рідини гарячого двигуна парує; температура висока\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"120\" y=\"70\" width=\"110\" height=\"120\" rx=\"10\" fill=\"#e2e8f0\" stroke=\"#64748b\" stroke-width=\"2\"/><rect x=\"150\" y=\"48\" width=\"50\" height=\"24\" rx=\"6\" fill=\"#1e293b\"/><rect x=\"122\" y=\"120\" width=\"106\" height=\"68\" rx=\"8\" fill=\"#22c55e\" opacity=\"0.45\"/><path d=\"M150 40 Q140 28 150 16 Q160 4 150 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M175 40 Q165 28 175 16 Q185 4 175 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M200 40 Q190 28 200 16 Q210 4 200 -8\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"4\" stroke-linecap=\"round\"/><rect x=\"280\" y=\"50\" width=\"20\" height=\"110\" rx=\"10\" fill=\"#fff\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"170\" r=\"17\" fill=\"#ef4444\" stroke=\"#1e293b\" stroke-width=\"2\"/><rect x=\"285\" y=\"70\" width=\"10\" height=\"92\" rx=\"4\" fill=\"#ef4444\"/></svg>"
    }
   },
   {
@@ -1001,25 +1193,30 @@ window.DGT_DATA = {
    "tag": "lube",
    "q": {
     "en": "When do you check the coolant level?",
-    "es": "¿Cuándo compruebas el nivel del líquido refrigerante?"
+    "es": "¿Cuándo compruebas el nivel del líquido refrigerante?",
+    "uk": "Коли перевіряти рівень охолоджувальної рідини?"
    },
    "o": [
     {
      "en": "With the engine cold.",
-     "es": "Con el motor frío."
+     "es": "Con el motor frío.",
+     "uk": "На холодному двигуні."
     },
     {
      "en": "With the engine hot, at high revs.",
-     "es": "Con el motor caliente y muy revolucionado."
+     "es": "Con el motor caliente y muy revolucionado.",
+     "uk": "На гарячому двигуні, на високих обертах."
     },
     {
      "en": "Never: it cannot run low.",
-     "es": "Nunca: no puede bajar."
+     "es": "Nunca: no puede bajar.",
+     "uk": "Ніколи: її не може стати менше."
     }
    ],
    "why": {
     "en": "Between MIN and MAX in the expansion tank.",
-    "es": "Entre MIN y MAX en el vaso de expansión."
+    "es": "Entre MIN y MAX en el vaso de expansión.",
+    "uk": "Між MIN і MAX у розширювальному бачку."
    }
   },
   {
@@ -1027,25 +1224,30 @@ window.DGT_DATA = {
    "tag": "lube",
    "q": {
     "en": "How is an air-cooled moped engine cooled?",
-    "es": "¿Cómo se refrigera el motor de un ciclomotor refrigerado por aire?"
+    "es": "¿Cómo se refrigera el motor de un ciclomotor refrigerado por aire?",
+    "uk": "Як охолоджується двигун мопеда з повітряним охолодженням?"
    },
    "o": [
     {
      "en": "By the air passing its fins, on scooters helped by a fan.",
-     "es": "Con el aire que pasa por sus aletas, ayudado en los scooters por un ventilador."
+     "es": "Con el aire que pasa por sus aletas, ayudado en los scooters por un ventilador.",
+     "uk": "Повітрям, що обтікає його ребра, у скутерах із допомогою вентилятора."
     },
     {
      "en": "By coolant in a radiator.",
-     "es": "Con líquido en un radiador."
+     "es": "Con líquido en un radiador.",
+     "uk": "Охолоджувальною рідиною в радіаторі."
     },
     {
      "en": "Only by the fuel.",
-     "es": "Solo con el combustible."
+     "es": "Solo con el combustible.",
+     "uk": "Лише пальним."
     }
    ],
    "why": {
     "en": "Keep the fins and the fan’s grille clean.",
-    "es": "Mantén limpias las aletas y la rejilla del ventilador."
+    "es": "Mantén limpias las aletas y la rejilla del ventilador.",
+    "uk": "Тримайте ребра й решітку вентилятора чистими."
    }
   },
   {
@@ -1053,25 +1255,30 @@ window.DGT_DATA = {
    "tag": "lube",
    "q": {
     "en": "On a four-stroke moped, the red oil-can lamp comes on while you ride. What do you do?",
-    "es": "En un ciclomotor de cuatro tiempos se enciende en marcha el testigo rojo de la aceitera. ¿Qué haces?"
+    "es": "En un ciclomotor de cuatro tiempos se enciende en marcha el testigo rojo de la aceitera. ¿Qué haces?",
+    "uk": "На чотиритактному мопеді під час їзди засвічується червона лампа з маслянкою. Що ви робите?"
    },
    "o": [
     {
      "en": "Stop safely, switch off and check the oil.",
-     "es": "Parar con seguridad, apagar el motor y comprobar el aceite."
+     "es": "Parar con seguridad, apagar el motor y comprobar el aceite.",
+     "uk": "Безпечно зупиняюся, вимикаю двигун і перевіряю оливу."
     },
     {
      "en": "Keep riding to the next town.",
-     "es": "Seguir hasta el próximo pueblo."
+     "es": "Seguir hasta el próximo pueblo.",
+     "uk": "Їду далі до наступного міста."
     },
     {
      "en": "Rev the engine to raise the pressure.",
-     "es": "Acelerar para subir la presión."
+     "es": "Acelerar para subir la presión.",
+     "uk": "Газую, щоб підняти тиск."
     }
    ],
    "why": {
     "en": "Low oil pressure can wreck the engine.",
-    "es": "La falta de presión de aceite puede destrozar el motor."
+    "es": "La falta de presión de aceite puede destrozar el motor.",
+    "uk": "Низький тиск оливи може зруйнувати двигун."
    }
   },
   {
@@ -1079,25 +1286,30 @@ window.DGT_DATA = {
    "tag": "elec",
    "q": {
     "en": "What gives the moped electricity when the engine is stopped?",
-    "es": "¿Qué da electricidad al ciclomotor con el motor parado?"
+    "es": "¿Qué da electricidad al ciclomotor con el motor parado?",
+    "uk": "Що дає мопеду струм, коли двигун вимкнений?"
    },
    "o": [
     {
      "en": "The battery.",
-     "es": "La batería."
+     "es": "La batería.",
+     "uk": "Акумулятор."
     },
     {
      "en": "The generator.",
-     "es": "El generador."
+     "es": "El generador.",
+     "uk": "Генератор."
     },
     {
      "en": "The spark plug.",
-     "es": "La bujía."
+     "es": "La bujía.",
+     "uk": "Свічка запалювання."
     }
    ],
    "why": {
     "en": "With the engine running, the generator recharges it.",
-    "es": "Con el motor en marcha, el generador la recarga."
+    "es": "Con el motor en marcha, el generador la recarga.",
+    "uk": "Коли двигун працює, генератор його заряджає."
    }
   },
   {
@@ -1105,29 +1317,35 @@ window.DGT_DATA = {
    "tag": "elec",
    "q": {
     "en": "This red lamp comes on while you ride. What does it mean?",
-    "es": "Mientras circulas se enciende este testigo rojo. ¿Qué significa?"
+    "es": "Mientras circulas se enciende este testigo rojo. ¿Qué significa?",
+    "uk": "Під час їзди засвічується ця червона лампа. Що вона означає?"
    },
    "o": [
     {
      "en": "The battery is not being charged: have it checked.",
-     "es": "Que la batería no se está cargando: hazlo revisar."
+     "es": "Que la batería no se está cargando: hazlo revisar.",
+     "uk": "Акумулятор не заряджається: віддайте на перевірку."
     },
     {
      "en": "The battery is fully charged.",
-     "es": "Que la batería está cargada del todo."
+     "es": "Que la batería está cargada del todo.",
+     "uk": "Акумулятор повністю заряджений."
     },
     {
      "en": "The headlight bulb has blown.",
-     "es": "Que se ha fundido la lámpara del faro."
+     "es": "Que se ha fundido la lámpara del faro.",
+     "uk": "Перегоріла лампа фари."
     }
    ],
    "why": {
     "en": "If you carry on, the battery will run flat.",
-    "es": "Si sigues, la batería se agotará."
+    "es": "Si sigues, la batería se agotará.",
+    "uk": "Якщо їхати далі, акумулятор розрядиться."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"While you ride, the battery warning lamp comes on\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#334155\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#334155\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#ef4444\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#ef4444\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#ef4444\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#334155\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#334155\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Mientras circulas se enciende el testigo de la batería\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#334155\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#334155\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#ef4444\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#ef4444\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#ef4444\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#334155\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#334155\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Mientras circulas se enciende el testigo de la batería\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#334155\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#334155\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#ef4444\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#ef4444\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#ef4444\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#334155\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#334155\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Під час їзди засвічується лампа акумулятора\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"40\" y=\"30\" width=\"280\" height=\"160\" rx=\"26\" fill=\"#1e293b\"/><circle cx=\"120\" cy=\"110\" r=\"56\" fill=\"#f8fafc\"/><line x1=\"120\" y1=\"110\" x2=\"90\" y2=\"82\" stroke=\"#b42318\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"120\" cy=\"110\" r=\"5\" fill=\"#1e293b\"/><line x1=\"86.3\" y1=\"138.3\" x2=\"80.2\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"76.4\" y1=\"115.7\" x2=\"68.4\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"80.1\" y1=\"91.4\" x2=\"72.9\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"96.4\" y1=\"72.9\" x2=\"92.1\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"66.0\" x2=\"120.0\" y2=\"58.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"143.6\" y1=\"72.9\" x2=\"147.9\" y2=\"66.1\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"159.9\" y1=\"91.4\" x2=\"167.1\" y2=\"88.0\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"163.6\" y1=\"115.7\" x2=\"171.6\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"153.7\" y1=\"138.3\" x2=\"159.8\" y2=\"143.4\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"206\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 72)\"><path d=\"M-14 4 L-14 -4 L-4 -4 L-2 -8 L6 -8 L8 -4 L12 -4 L18 -10 L18 -7 L12 4 Z\" fill=\"#334155\"/><circle cx=\"19\" cy=\"2\" r=\"1.8\" fill=\"#334155\"/></g><rect x=\"260\" y=\"54\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 72)\"><rect x=\"-13\" y=\"-8\" width=\"26\" height=\"16\" rx=\"2\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"2.2\"/><rect x=\"-9\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#ef4444\"/><rect x=\"4\" y=\"-11\" width=\"5\" height=\"3\" rx=\"0\" fill=\"#ef4444\"/><path d=\"M-8 0 L-3 0 M4 0 L9 0 M6.5 -2.5 L6.5 2.5\" stroke=\"#ef4444\" stroke-width=\"2\"/></g><rect x=\"206\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(228 122) scale(1.1)\"><path d=\"M-2 -7 Q-9 0 -2 7 Z\" fill=\"#334155\"/><path d=\"M2 -6 L10 -6 M2 -2 L10 -2 M2 2 L10 2 M2 6 L10 6\" stroke=\"#334155\" stroke-width=\"1.8\"/></g><rect x=\"260\" y=\"104\" width=\"44\" height=\"36\" rx=\"8\" fill=\"#0f172a\"/><g transform=\"translate(282 122) scale(0.9)\"><path d=\"M-11 0 L-4 -6 L-4 6 Z\" fill=\"#334155\"/><path d=\"M11 0 L4 -6 L4 6 Z\" fill=\"#334155\"/></g></svg>"
    }
   },
   {
@@ -1135,25 +1353,30 @@ window.DGT_DATA = {
    "tag": "elec",
    "q": {
     "en": "A battery that is not maintenance-free is topped up with…",
-    "es": "Una batería que no es sin mantenimiento se rellena con…"
+    "es": "Una batería que no es sin mantenimiento se rellena con…",
+    "uk": "В акумулятор, що не є необслуговуваним, доливають…"
    },
    "o": [
     {
      "en": "Distilled water.",
-     "es": "Agua destilada."
+     "es": "Agua destilada.",
+     "uk": "Дистильовану воду."
     },
     {
      "en": "Tap water.",
-     "es": "Agua del grifo."
+     "es": "Agua del grifo.",
+     "uk": "Воду з-під крана."
     },
     {
      "en": "Brake fluid.",
-     "es": "Líquido de frenos."
+     "es": "Líquido de frenos.",
+     "uk": "Гальмівну рідину."
     }
    ],
    "why": {
     "en": "Keep its terminals clean and tight too.",
-    "es": "Mantén también sus bornes limpios y apretados."
+    "es": "Mantén también sus bornes limpios y apretados.",
+    "uk": "І тримайте його клеми чистими й затягнутими."
    }
   },
   {
@@ -1161,25 +1384,30 @@ window.DGT_DATA = {
    "tag": "elec",
    "q": {
     "en": "Several lights stop working at the same time. What is the likely cause?",
-    "es": "Dejan de funcionar varias luces a la vez. ¿Cuál es la causa probable?"
+    "es": "Dejan de funcionar varias luces a la vez. ¿Cuál es la causa probable?",
+    "uk": "Кілька світлових приладів одночасно перестали працювати. Яка ймовірна причина?"
    },
    "o": [
     {
      "en": "A blown fuse.",
-     "es": "Un fusible fundido."
+     "es": "Un fusible fundido.",
+     "uk": "Перегорів запобіжник."
     },
     {
      "en": "A worn tyre.",
-     "es": "Un neumático gastado."
+     "es": "Un neumático gastado.",
+     "uk": "Зношена шина."
     },
     {
      "en": "Low oil.",
-     "es": "Poco aceite."
+     "es": "Poco aceite.",
+     "uk": "Мало оливи."
     }
    ],
    "why": {
     "en": "One bulb fails on its own; several together point to a fuse.",
-    "es": "Una lámpara falla sola; varias a la vez apuntan a un fusible."
+    "es": "Una lámpara falla sola; varias a la vez apuntan a un fusible.",
+    "uk": "Одна лампа перегорає окремо; кілька разом указують на запобіжник."
    }
   },
   {
@@ -1187,25 +1415,30 @@ window.DGT_DATA = {
    "tag": "elec",
    "q": {
     "en": "You replace a blown fuse. With which one?",
-    "es": "Cambias un fusible fundido. ¿Por cuál?"
+    "es": "Cambias un fusible fundido. ¿Por cuál?",
+    "uk": "Ви міняєте перегорілий запобіжник. На який?"
    },
    "o": [
     {
      "en": "One of the same rating.",
-     "es": "Por otro del mismo amperaje."
+     "es": "Por otro del mismo amperaje.",
+     "uk": "На запобіжник того самого номіналу."
     },
     {
      "en": "A stronger one, so it doesn’t blow again.",
-     "es": "Por uno más fuerte, para que no vuelva a fundirse."
+     "es": "Por uno más fuerte, para que no vuelva a fundirse.",
+     "uk": "На сильніший, щоб більше не перегорав."
     },
     {
      "en": "A piece of wire.",
-     "es": "Por un trozo de cable."
+     "es": "Por un trozo de cable.",
+     "uk": "На шматок дроту."
     }
    ],
    "why": {
     "en": "A stronger fuse no longer protects the circuit. If it blows again, have it checked.",
-    "es": "Uno más fuerte ya no protege el circuito. Si vuelve a fundirse, hazlo revisar."
+    "es": "Uno más fuerte ya no protege el circuito. Si vuelve a fundirse, hazlo revisar.",
+    "uk": "Сильніший запобіжник уже не захищає коло. Якщо перегорить знову, віддайте на перевірку."
    }
   },
   {
@@ -1213,29 +1446,35 @@ window.DGT_DATA = {
    "tag": "elec",
    "q": {
     "en": "How should you charge your electric moped?",
-    "es": "¿Cómo debes cargar tu ciclomotor eléctrico?"
+    "es": "¿Cómo debes cargar tu ciclomotor eléctrico?",
+    "uk": "Як слід заряджати електромопед?"
    },
    "o": [
     {
      "en": "With the maker’s charger, in a dry, ventilated place.",
-     "es": "Con el cargador del fabricante, en un lugar seco y ventilado."
+     "es": "Con el cargador del fabricante, en un lugar seco y ventilado.",
+     "uk": "Зарядним пристроєм виробника, у сухому провітрюваному місці."
     },
     {
      "en": "With any charger whose plug fits.",
-     "es": "Con cualquier cargador cuyo conector encaje."
+     "es": "Con cualquier cargador cuyo conector encaje.",
+     "uk": "Будь-яким зарядним пристроєм, чия вилка підходить."
     },
     {
      "en": "Covered with a blanket, so the battery stays warm.",
-     "es": "Tapado con una manta, para que la batería no se enfríe."
+     "es": "Tapado con una manta, para que la batería no se enfríe.",
+     "uk": "Накривши ковдрою, щоб акумулятор був у теплі."
     }
    ],
    "why": {
     "en": "Away from heat and from anything that burns.",
-    "es": "Lejos del calor y de materiales que ardan."
+    "es": "Lejos del calor y de materiales que ardan.",
+    "uk": "Подалі від тепла й усього, що горить."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"An electric moped charging from a wall socket through a charger\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"190\" width=\"360\" height=\"30\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"300\" y=\"20\" width=\"60\" height=\"170\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(120 151.0) scale(1.3 1.3)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/></g><rect x=\"220\" y=\"150\" width=\"46\" height=\"30\" rx=\"6\" fill=\"#334155\"/><circle cx=\"232\" cy=\"165\" r=\"3\" fill=\"#22c55e\"/><rect x=\"316\" y=\"100\" width=\"22\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><circle cx=\"323\" cy=\"112\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"331\" cy=\"112\" r=\"2.5\" fill=\"#1e293b\"/><path d=\"M266 165 Q300 170 320 124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><path d=\"M220 165 Q170 186 120 150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><path d=\"M232 128 L224 142 L232 142 L226 156\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor eléctrico cargándose en un enchufe a través de un cargador\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"190\" width=\"360\" height=\"30\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"300\" y=\"20\" width=\"60\" height=\"170\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(120 151.0) scale(1.3 1.3)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/></g><rect x=\"220\" y=\"150\" width=\"46\" height=\"30\" rx=\"6\" fill=\"#334155\"/><circle cx=\"232\" cy=\"165\" r=\"3\" fill=\"#22c55e\"/><rect x=\"316\" y=\"100\" width=\"22\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><circle cx=\"323\" cy=\"112\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"331\" cy=\"112\" r=\"2.5\" fill=\"#1e293b\"/><path d=\"M266 165 Q300 170 320 124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><path d=\"M220 165 Q170 186 120 150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><path d=\"M232 128 L224 142 L232 142 L226 156\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor eléctrico cargándose en un enchufe a través de un cargador\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"190\" width=\"360\" height=\"30\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"300\" y=\"20\" width=\"60\" height=\"170\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(120 151.0) scale(1.3 1.3)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/></g><rect x=\"220\" y=\"150\" width=\"46\" height=\"30\" rx=\"6\" fill=\"#334155\"/><circle cx=\"232\" cy=\"165\" r=\"3\" fill=\"#22c55e\"/><rect x=\"316\" y=\"100\" width=\"22\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><circle cx=\"323\" cy=\"112\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"331\" cy=\"112\" r=\"2.5\" fill=\"#1e293b\"/><path d=\"M266 165 Q300 170 320 124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><path d=\"M220 165 Q170 186 120 150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><path d=\"M232 128 L224 142 L232 142 L226 156\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Електромопед заряджається від розетки через зарядний пристрій\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"190\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"0\" y=\"190\" width=\"360\" height=\"30\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"300\" y=\"20\" width=\"60\" height=\"170\" rx=\"0\" fill=\"#e2e8f0\"/><g transform=\"translate(120 151.0) scale(1.3 1.3)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/></g><rect x=\"220\" y=\"150\" width=\"46\" height=\"30\" rx=\"6\" fill=\"#334155\"/><circle cx=\"232\" cy=\"165\" r=\"3\" fill=\"#22c55e\"/><rect x=\"316\" y=\"100\" width=\"22\" height=\"30\" rx=\"4\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"1.5\"/><circle cx=\"323\" cy=\"112\" r=\"2.5\" fill=\"#1e293b\"/><circle cx=\"331\" cy=\"112\" r=\"2.5\" fill=\"#1e293b\"/><path d=\"M266 165 Q300 170 320 124\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><path d=\"M220 165 Q170 186 120 150\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"3\"/><path d=\"M232 128 L224 142 L232 142 L226 156\" fill=\"none\" stroke=\"#b45309\" stroke-width=\"3\"/></svg>"
    }
   },
   {
@@ -1243,25 +1482,30 @@ window.DGT_DATA = {
    "tag": "elec",
    "q": {
     "en": "On a cold day, the range of your electric moped…",
-    "es": "En un día frío, la autonomía de tu ciclomotor eléctrico…"
+    "es": "En un día frío, la autonomía de tu ciclomotor eléctrico…",
+    "uk": "Холодного дня запас ходу вашого електромопеда…"
    },
    "o": [
     {
      "en": "Falls.",
-     "es": "Baja."
+     "es": "Baja.",
+     "uk": "Падає."
     },
     {
      "en": "Rises.",
-     "es": "Sube."
+     "es": "Sube.",
+     "uk": "Зростає."
     },
     {
      "en": "Stays the same.",
-     "es": "No cambia."
+     "es": "No cambia.",
+     "uk": "Не змінюється."
     }
    ],
    "why": {
     "en": "Speed, weight and hills also reduce it.",
-    "es": "La velocidad, el peso y las cuestas también la reducen."
+    "es": "La velocidad, el peso y las cuestas también la reducen.",
+    "uk": "Швидкість, вага й підйоми теж його зменшують."
    }
   },
   {
@@ -1269,25 +1513,30 @@ window.DGT_DATA = {
    "tag": "elec",
    "q": {
     "en": "What is the maximum power of an electric moped?",
-    "es": "¿Cuál es la potencia máxima de un ciclomotor eléctrico?"
+    "es": "¿Cuál es la potencia máxima de un ciclomotor eléctrico?",
+    "uk": "Яка максимальна потужність електромопеда?"
    },
    "o": [
     {
      "en": "4 kW.",
-     "es": "4 kW."
+     "es": "4 kW.",
+     "uk": "4 кВт."
     },
     {
      "en": "11 kW.",
-     "es": "11 kW."
+     "es": "11 kW.",
+     "uk": "11 кВт."
     },
     {
      "en": "15 kW.",
-     "es": "15 kW."
+     "es": "15 kW.",
+     "uk": "15 кВт."
     }
    ],
    "why": {
     "en": "Above that it is no longer a moped (Topic 1).",
-    "es": "Por encima ya no es un ciclomotor (Tema 1)."
+    "es": "Por encima ya no es un ciclomotor (Tema 1).",
+    "uk": "Понад це він уже не мопед (тема 1)."
    }
   },
   {
@@ -1295,25 +1544,30 @@ window.DGT_DATA = {
    "tag": "elec",
    "q": {
     "en": "After a fall, your electric moped’s battery is swollen. What do you do?",
-    "es": "Tras una caída, la batería de tu ciclomotor eléctrico está hinchada. ¿Qué haces?"
+    "es": "Tras una caída, la batería de tu ciclomotor eléctrico está hinchada. ¿Qué haces?",
+    "uk": "Після падіння акумулятор вашого електромопеда роздувся. Що ви робите?"
    },
    "o": [
     {
      "en": "Don’t use or charge it; have it checked.",
-     "es": "No usarla ni cargarla; hacerla revisar."
+     "es": "No usarla ni cargarla; hacerla revisar.",
+     "uk": "Не користуюся ним і не заряджаю; віддаю на перевірку."
     },
     {
      "en": "Charge it fully to test it.",
-     "es": "Cargarla del todo para probarla."
+     "es": "Cargarla del todo para probarla.",
+     "uk": "Повністю заряджаю, щоб перевірити."
     },
     {
      "en": "Use it as long as it works.",
-     "es": "Usarla mientras funcione."
+     "es": "Usarla mientras funcione.",
+     "uk": "Користуюся, доки працює."
     }
    ],
    "why": {
     "en": "A damaged battery can catch fire.",
-    "es": "Una batería dañada puede incendiarse."
+    "es": "Una batería dañada puede incendiarse.",
+    "uk": "Пошкоджений акумулятор може загорітися."
    }
   },
   {
@@ -1321,25 +1575,30 @@ window.DGT_DATA = {
    "tag": "elec",
    "q": {
     "en": "Why must you take extra care near pedestrians on an electric moped?",
-    "es": "¿Por qué debes extremar la precaución cerca de peatones en un ciclomotor eléctrico?"
+    "es": "¿Por qué debes extremar la precaución cerca de peatones en un ciclomotor eléctrico?",
+    "uk": "Чому на електромопеді треба бути особливо уважним біля пішоходів?"
    },
    "o": [
     {
      "en": "They may not hear you coming.",
-     "es": "Porque pueden no oírte llegar."
+     "es": "Porque pueden no oírte llegar.",
+     "uk": "Вони можуть не почути, як ви наближаєтеся."
     },
     {
      "en": "Electric mopeds brake worse.",
-     "es": "Porque los eléctricos frenan peor."
+     "es": "Porque los eléctricos frenan peor.",
+     "uk": "Електромопеди гірше гальмують."
     },
     {
      "en": "Electric mopeds have no horn.",
-     "es": "Porque los eléctricos no tienen claxon."
+     "es": "Porque los eléctricos no tienen claxon.",
+     "uk": "Електромопеди не мають звукового сигналу."
     }
    ],
    "why": {
     "en": "It makes almost no noise.",
-    "es": "Apenas hace ruido."
+    "es": "Apenas hace ruido.",
+    "uk": "Він майже не шумить."
    }
   },
   {
@@ -1347,25 +1606,30 @@ window.DGT_DATA = {
    "tag": "trans",
    "q": {
     "en": "How does a scooter’s automatic transmission change the ratio?",
-    "es": "¿Cómo cambia la relación la transmisión automática de un scooter?"
+    "es": "¿Cómo cambia la relación la transmisión automática de un scooter?",
+    "uk": "Як автоматична трансмісія скутера змінює передавальне число?"
    },
    "o": [
     {
      "en": "By itself, with a belt between two pulleys.",
-     "es": "Sola, con una correa entre dos poleas."
+     "es": "Sola, con una correa entre dos poleas.",
+     "uk": "Сама, пасом між двома шківами."
     },
     {
      "en": "With a gear pedal.",
-     "es": "Con un pedal de cambio."
+     "es": "Con un pedal de cambio.",
+     "uk": "Педаллю передач."
     },
     {
      "en": "With a clutch lever.",
-     "es": "Con una maneta de embrague."
+     "es": "Con una maneta de embrague.",
+     "uk": "Важелем зчеплення."
     }
    ],
    "why": {
     "en": "It is called the variator (variador).",
-    "es": "Se llama variador."
+    "es": "Se llama variador.",
+    "uk": "Це називають варіатором (variador)."
    }
   },
   {
@@ -1373,25 +1637,30 @@ window.DGT_DATA = {
    "tag": "trans",
    "q": {
     "en": "What engages a scooter’s centrifugal clutch?",
-    "es": "¿Qué hace que conecte el embrague centrífugo de un scooter?"
+    "es": "¿Qué hace que conecte el embrague centrífugo de un scooter?",
+    "uk": "Що вмикає відцентрове зчеплення скутера?"
    },
    "o": [
     {
      "en": "The engine revs as they rise.",
-     "es": "Las vueltas del motor al subir."
+     "es": "Las vueltas del motor al subir.",
+     "uk": "Оберти двигуна, коли вони зростають."
     },
     {
      "en": "The left lever.",
-     "es": "La maneta izquierda."
+     "es": "La maneta izquierda.",
+     "uk": "Лівий важіль."
     },
     {
      "en": "The side stand.",
-     "es": "La pata de cabra."
+     "es": "La pata de cabra.",
+     "uk": "Бічна підніжка."
     }
    ],
    "why": {
     "en": "At idle it is disengaged and the scooter stays still.",
-    "es": "Al ralentí está desconectado y el scooter no avanza."
+    "es": "Al ralentí está desconectado y el scooter no avanza.",
+    "uk": "На холостих воно вимкнене, і скутер стоїть."
    }
   },
   {
@@ -1399,29 +1668,35 @@ window.DGT_DATA = {
    "tag": "trans",
    "q": {
     "en": "You have ridden your geared moped in the rain and its chain looks like this. What should you do?",
-    "es": "Has circulado con lluvia en tu ciclomotor con marchas y la cadena está así. ¿Qué debes hacer?"
+    "es": "Has circulado con lluvia en tu ciclomotor con marchas y la cadena está así. ¿Qué debes hacer?",
+    "uk": "Ви їздили на мопеді з передачами в дощ, і його ланцюг має такий вигляд. Що слід зробити?"
    },
    "o": [
     {
      "en": "Clean and grease the chain and check its tension.",
-     "es": "Limpiar y engrasar la cadena y comprobar su tensión."
+     "es": "Limpiar y engrasar la cadena y comprobar su tensión.",
+     "uk": "Почистити й змастити ланцюг і перевірити його натяг."
     },
     {
      "en": "Nothing: the rain has cleaned it.",
-     "es": "Nada: la lluvia la ha limpiado."
+     "es": "Nada: la lluvia la ha limpiado.",
+     "uk": "Нічого: дощ його почистив."
     },
     {
      "en": "Tighten it as hard as possible.",
-     "es": "Tensarla al máximo."
+     "es": "Tensarla al máximo.",
+     "uk": "Натягнути якомога сильніше."
     }
    ],
    "why": {
     "en": "Always after riding in the rain.",
-    "es": "Siempre después de circular con lluvia."
+    "es": "Siempre después de circular con lluvia.",
+    "uk": "Завжди після їзди в дощ."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The chain of a geared moped after riding in the rain: dry and rusty\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"20\" y1=\"14\" x2=\"14\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"40\" x2=\"14\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"14\" x2=\"48\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"40\" x2=\"48\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"14\" x2=\"82\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"40\" x2=\"82\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"14\" x2=\"116\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"40\" x2=\"116\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"14\" x2=\"150\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"40\" x2=\"150\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"14\" x2=\"184\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"40\" x2=\"184\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"14\" x2=\"218\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"40\" x2=\"218\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"258\" y1=\"14\" x2=\"252\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"258\" y1=\"40\" x2=\"252\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"14\" x2=\"286\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"40\" x2=\"286\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"326\" y1=\"14\" x2=\"320\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"326\" y1=\"40\" x2=\"320\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"140\" r=\"34\" fill=\"#64748b\"/><circle cx=\"290\" cy=\"140\" r=\"56\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"140\" r=\"10\" fill=\"#334155\"/><circle cx=\"290\" cy=\"140\" r=\"14\" fill=\"#334155\"/><rect x=\"64\" y=\"101.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"80\" y=\"99.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"97.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"112\" y=\"96.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"94.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"144\" y=\"93.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"91.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"176\" y=\"89.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"192\" y=\"88.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"86.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"224\" y=\"85.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"240\" y=\"83.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"256\" y=\"81.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"272\" y=\"80.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"64\" y=\"169.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"80\" y=\"170.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"172.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"112\" y=\"173.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"175.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"144\" y=\"177.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"178.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"176\" y=\"180.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"192\" y=\"181.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"183.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"224\" y=\"185.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"240\" y=\"186.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"256\" y=\"188.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"272\" y=\"189.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"La cadena de un ciclomotor con marchas tras circular con lluvia: seca y oxidada\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"20\" y1=\"14\" x2=\"14\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"40\" x2=\"14\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"14\" x2=\"48\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"40\" x2=\"48\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"14\" x2=\"82\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"40\" x2=\"82\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"14\" x2=\"116\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"40\" x2=\"116\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"14\" x2=\"150\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"40\" x2=\"150\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"14\" x2=\"184\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"40\" x2=\"184\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"14\" x2=\"218\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"40\" x2=\"218\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"258\" y1=\"14\" x2=\"252\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"258\" y1=\"40\" x2=\"252\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"14\" x2=\"286\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"40\" x2=\"286\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"326\" y1=\"14\" x2=\"320\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"326\" y1=\"40\" x2=\"320\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"140\" r=\"34\" fill=\"#64748b\"/><circle cx=\"290\" cy=\"140\" r=\"56\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"140\" r=\"10\" fill=\"#334155\"/><circle cx=\"290\" cy=\"140\" r=\"14\" fill=\"#334155\"/><rect x=\"64\" y=\"101.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"80\" y=\"99.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"97.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"112\" y=\"96.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"94.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"144\" y=\"93.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"91.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"176\" y=\"89.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"192\" y=\"88.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"86.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"224\" y=\"85.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"240\" y=\"83.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"256\" y=\"81.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"272\" y=\"80.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"64\" y=\"169.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"80\" y=\"170.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"172.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"112\" y=\"173.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"175.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"144\" y=\"177.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"178.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"176\" y=\"180.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"192\" y=\"181.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"183.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"224\" y=\"185.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"240\" y=\"186.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"256\" y=\"188.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"272\" y=\"189.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"La cadena de un ciclomotor con marchas tras circular con lluvia: seca y oxidada\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"20\" y1=\"14\" x2=\"14\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"40\" x2=\"14\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"14\" x2=\"48\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"40\" x2=\"48\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"14\" x2=\"82\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"40\" x2=\"82\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"14\" x2=\"116\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"40\" x2=\"116\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"14\" x2=\"150\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"40\" x2=\"150\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"14\" x2=\"184\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"40\" x2=\"184\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"14\" x2=\"218\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"40\" x2=\"218\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"258\" y1=\"14\" x2=\"252\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"258\" y1=\"40\" x2=\"252\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"14\" x2=\"286\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"40\" x2=\"286\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"326\" y1=\"14\" x2=\"320\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"326\" y1=\"40\" x2=\"320\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"140\" r=\"34\" fill=\"#64748b\"/><circle cx=\"290\" cy=\"140\" r=\"56\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"140\" r=\"10\" fill=\"#334155\"/><circle cx=\"290\" cy=\"140\" r=\"14\" fill=\"#334155\"/><rect x=\"64\" y=\"101.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"80\" y=\"99.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"97.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"112\" y=\"96.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"94.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"144\" y=\"93.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"91.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"176\" y=\"89.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"192\" y=\"88.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"86.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"224\" y=\"85.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"240\" y=\"83.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"256\" y=\"81.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"272\" y=\"80.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"64\" y=\"169.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"80\" y=\"170.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"172.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"112\" y=\"173.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"175.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"144\" y=\"177.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"178.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"176\" y=\"180.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"192\" y=\"181.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"183.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"224\" y=\"185.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"240\" y=\"186.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"256\" y=\"188.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"272\" y=\"189.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ланцюг мопеда з передачами після їзди в дощ: сухий та іржавий\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#e2e8f0\"/><line x1=\"20\" y1=\"14\" x2=\"14\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"40\" x2=\"14\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"14\" x2=\"48\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"54\" y1=\"40\" x2=\"48\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"14\" x2=\"82\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"40\" x2=\"82\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"14\" x2=\"116\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"122\" y1=\"40\" x2=\"116\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"14\" x2=\"150\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"40\" x2=\"150\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"14\" x2=\"184\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"190\" y1=\"40\" x2=\"184\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"14\" x2=\"218\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"224\" y1=\"40\" x2=\"218\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"258\" y1=\"14\" x2=\"252\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"258\" y1=\"40\" x2=\"252\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"14\" x2=\"286\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"292\" y1=\"40\" x2=\"286\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"326\" y1=\"14\" x2=\"320\" y2=\"28\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><line x1=\"326\" y1=\"40\" x2=\"320\" y2=\"54\" stroke=\"#60a5fa\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"70\" cy=\"140\" r=\"34\" fill=\"#64748b\"/><circle cx=\"290\" cy=\"140\" r=\"56\" fill=\"#64748b\"/><circle cx=\"70\" cy=\"140\" r=\"10\" fill=\"#334155\"/><circle cx=\"290\" cy=\"140\" r=\"14\" fill=\"#334155\"/><rect x=\"64\" y=\"101.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"80\" y=\"99.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"97.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"112\" y=\"96.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"94.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"144\" y=\"93.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"91.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"176\" y=\"89.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"192\" y=\"88.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"86.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"224\" y=\"85.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"240\" y=\"83.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"256\" y=\"81.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"272\" y=\"80.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"64\" y=\"169.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"80\" y=\"170.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"96\" y=\"172.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"112\" y=\"173.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"175.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"144\" y=\"177.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"160\" y=\"178.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"176\" y=\"180.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"192\" y=\"181.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"208\" y=\"183.4\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"224\" y=\"185.0\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"240\" y=\"186.6\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"256\" y=\"188.2\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/><rect x=\"272\" y=\"189.8\" width=\"14\" height=\"10\" rx=\"4\" fill=\"#b45309\" stroke=\"#78350f\" stroke-width=\"1.2\"/></svg>"
    }
   },
   {
@@ -1429,25 +1704,30 @@ window.DGT_DATA = {
    "tag": "trans",
    "q": {
     "en": "A chain that is too slack…",
-    "es": "Una cadena demasiado floja…"
+    "es": "Una cadena demasiado floja…",
+    "uk": "Надто провислий ланцюг…"
    },
    "o": [
     {
      "en": "Can jump off the sprockets.",
-     "es": "Puede salirse de los piñones."
+     "es": "Puede salirse de los piñones.",
+     "uk": "Може злетіти із зірочок."
     },
     {
      "en": "Lasts longer.",
-     "es": "Dura más."
+     "es": "Dura más.",
+     "uk": "Довше служить."
     },
     {
      "en": "Makes the moped faster.",
-     "es": "Hace el ciclomotor más rápido."
+     "es": "Hace el ciclomotor más rápido.",
+     "uk": "Робить мопед швидшим."
     }
    ],
    "why": {
     "en": "Keep the slack the owner’s manual gives.",
-    "es": "Mantén la holgura que indica el manual."
+    "es": "Mantén la holgura que indica el manual.",
+    "uk": "Тримайте провисання, яке дає інструкція власника."
    }
   },
   {
@@ -1455,25 +1735,30 @@ window.DGT_DATA = {
    "tag": "trans",
    "q": {
     "en": "A chain that is too tight…",
-    "es": "Una cadena demasiado tensa…"
+    "es": "Una cadena demasiado tensa…",
+    "uk": "Надто натягнутий ланцюг…"
    },
    "o": [
     {
      "en": "Wears the chain, the sprockets and the bearings faster.",
-     "es": "Desgasta antes la cadena, los piñones y los rodamientos."
+     "es": "Desgasta antes la cadena, los piñones y los rodamientos.",
+     "uk": "Швидше зношує ланцюг, зірочки й підшипники."
     },
     {
      "en": "Can never come off, so it is best.",
-     "es": "No se sale nunca, así que es lo mejor."
+     "es": "No se sale nunca, así que es lo mejor.",
+     "uk": "Ніколи не злетить, тож так найкраще."
     },
     {
      "en": "Saves fuel.",
-     "es": "Ahorra combustible."
+     "es": "Ahorra combustible.",
+     "uk": "Заощаджує пальне."
     }
    ],
    "why": {
     "en": "Neither too slack nor too tight.",
-    "es": "Ni muy floja ni muy tensa."
+    "es": "Ni muy floja ni muy tensa.",
+    "uk": "Ні надто провислий, ні надто натягнутий."
    }
   },
   {
@@ -1481,25 +1766,30 @@ window.DGT_DATA = {
    "tag": "trans",
    "q": {
     "en": "How much slack should your moped’s chain have?",
-    "es": "¿Cuánta holgura debe tener la cadena de tu ciclomotor?"
+    "es": "¿Cuánta holgura debe tener la cadena de tu ciclomotor?",
+    "uk": "Яким має бути провисання ланцюга вашого мопеда?"
    },
    "o": [
     {
      "en": "What the owner’s manual says.",
-     "es": "La que indica el manual."
+     "es": "La que indica el manual.",
+     "uk": "Таким, як каже інструкція власника."
     },
     {
      "en": "None at all.",
-     "es": "Ninguna."
+     "es": "Ninguna.",
+     "uk": "Жодного."
     },
     {
      "en": "As much as possible.",
-     "es": "Toda la posible."
+     "es": "Toda la posible.",
+     "uk": "Якомога більшим."
     }
    ],
    "why": {
     "en": "Each moped has its own figure.",
-    "es": "Cada ciclomotor tiene su propia cifra."
+    "es": "Cada ciclomotor tiene su propia cifra.",
+    "uk": "Для кожного мопеда своє значення."
    }
   },
   {
@@ -1507,25 +1797,30 @@ window.DGT_DATA = {
    "tag": "trans",
    "q": {
     "en": "The engine revs up but your scooter barely moves. What is the likely cause?",
-    "es": "El motor sube de vueltas pero tu scooter apenas avanza. ¿Cuál es la causa probable?"
+    "es": "El motor sube de vueltas pero tu scooter apenas avanza. ¿Cuál es la causa probable?",
+    "uk": "Двигун набирає оберти, а скутер ледве їде. Яка ймовірна причина?"
    },
    "o": [
     {
      "en": "The belt or the clutch slips.",
-     "es": "Patina la correa o el embrague."
+     "es": "Patina la correa o el embrague.",
+     "uk": "Прослизає пас чи зчеплення."
     },
     {
      "en": "The tyres have too much pressure.",
-     "es": "Los neumáticos tienen demasiada presión."
+     "es": "Los neumáticos tienen demasiada presión.",
+     "uk": "Завеликий тиск у шинах."
     },
     {
      "en": "The battery is flat.",
-     "es": "La batería está descargada."
+     "es": "La batería está descargada.",
+     "uk": "Розряджений акумулятор."
     }
    ],
    "why": {
     "en": "Have the transmission checked.",
-    "es": "Haz revisar la transmisión."
+    "es": "Haz revisar la transmisión.",
+    "uk": "Віддайте трансмісію на перевірку."
    }
   },
   {
@@ -1533,25 +1828,30 @@ window.DGT_DATA = {
    "tag": "trans",
    "q": {
     "en": "When is a scooter’s transmission belt replaced?",
-    "es": "¿Cuándo se cambia la correa de transmisión de un scooter?"
+    "es": "¿Cuándo se cambia la correa de transmisión de un scooter?",
+    "uk": "Коли міняють пас трансмісії скутера?"
    },
    "o": [
     {
      "en": "When the maker’s schedule says.",
-     "es": "Cuando lo indica el plan del fabricante."
+     "es": "Cuando lo indica el plan del fabricante.",
+     "uk": "Коли каже графік виробника."
     },
     {
      "en": "Only when it breaks.",
-     "es": "Solo cuando se rompe."
+     "es": "Solo cuando se rompe.",
+     "uk": "Лише коли порветься."
     },
     {
      "en": "Never: it lasts as long as the scooter.",
-     "es": "Nunca: dura lo que el scooter."
+     "es": "Nunca: dura lo que el scooter.",
+     "uk": "Ніколи: він служить увесь вік скутера."
     }
    ],
    "why": {
     "en": "A worn belt slips or breaks.",
-    "es": "Una correa gastada patina o se rompe."
+    "es": "Una correa gastada patina o se rompe.",
+    "uk": "Зношений пас прослизає чи рветься."
    }
   },
   {
@@ -1559,29 +1859,35 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "Your tyre has this bulge on its sidewall. May you ride with it?",
-    "es": "Tu neumático tiene este bulto en el flanco. ¿Puedes circular con él?"
+    "es": "Tu neumático tiene este bulto en el flanco. ¿Puedes circular con él?",
+    "uk": "На боковині вашої шини таке здуття. Чи можна на ній їхати?"
    },
    "o": [
     {
      "en": "No: change it before riding.",
-     "es": "No: cámbialo antes de circular."
+     "es": "No: cámbialo antes de circular.",
+     "uk": "Ні: замініть її перед поїздкою."
     },
     {
      "en": "Yes, slowly.",
-     "es": "Sí, despacio."
+     "es": "Sí, despacio.",
+     "uk": "Так, повільно."
     },
     {
      "en": "Yes, if its pressure is right.",
-     "es": "Sí, si tiene la presión correcta."
+     "es": "Sí, si tiene la presión correcta.",
+     "uk": "Так, якщо тиск правильний."
     }
    ],
    "why": {
     "en": "A bulge or a crack can make the tyre burst.",
-    "es": "Un bulto o una grieta pueden hacer reventar el neumático."
+    "es": "Un bulto o una grieta pueden hacer reventar el neumático.",
+    "uk": "Через здуття чи тріщину шина може лопнути."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Your moped’s tyre has a bulge and a crack on its sidewall\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><circle cx=\"180\" cy=\"110\" r=\"92\" fill=\"#1f2937\"/><circle cx=\"180\" cy=\"110\" r=\"57.0\" fill=\"#cbd5e1\" stroke=\"#64748b\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"110\" r=\"16.6\" fill=\"#64748b\"/><ellipse cx=\"253.6\" cy=\"96.2\" rx=\"18.4\" ry=\"25.8\" fill=\"#374151\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M246.2 80.6 L259.1 93.4 L248.1 108.2\" fill=\"none\" stroke=\"#9ca3af\" stroke-width=\"2\"/><circle cx=\"253.6\" cy=\"96.2\" r=\"30\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El neumático de tu ciclomotor tiene un bulto y una grieta en el flanco\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><circle cx=\"180\" cy=\"110\" r=\"92\" fill=\"#1f2937\"/><circle cx=\"180\" cy=\"110\" r=\"57.0\" fill=\"#cbd5e1\" stroke=\"#64748b\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"110\" r=\"16.6\" fill=\"#64748b\"/><ellipse cx=\"253.6\" cy=\"96.2\" rx=\"18.4\" ry=\"25.8\" fill=\"#374151\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M246.2 80.6 L259.1 93.4 L248.1 108.2\" fill=\"none\" stroke=\"#9ca3af\" stroke-width=\"2\"/><circle cx=\"253.6\" cy=\"96.2\" r=\"30\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El neumático de tu ciclomotor tiene un bulto y una grieta en el flanco\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><circle cx=\"180\" cy=\"110\" r=\"92\" fill=\"#1f2937\"/><circle cx=\"180\" cy=\"110\" r=\"57.0\" fill=\"#cbd5e1\" stroke=\"#64748b\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"110\" r=\"16.6\" fill=\"#64748b\"/><ellipse cx=\"253.6\" cy=\"96.2\" rx=\"18.4\" ry=\"25.8\" fill=\"#374151\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M246.2 80.6 L259.1 93.4 L248.1 108.2\" fill=\"none\" stroke=\"#9ca3af\" stroke-width=\"2\"/><circle cx=\"253.6\" cy=\"96.2\" r=\"30\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"На боковині шини вашого мопеда здуття й тріщина\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><circle cx=\"180\" cy=\"110\" r=\"92\" fill=\"#1f2937\"/><circle cx=\"180\" cy=\"110\" r=\"57.0\" fill=\"#cbd5e1\" stroke=\"#64748b\" stroke-width=\"3\"/><circle cx=\"180\" cy=\"110\" r=\"16.6\" fill=\"#64748b\"/><ellipse cx=\"253.6\" cy=\"96.2\" rx=\"18.4\" ry=\"25.8\" fill=\"#374151\" stroke=\"#111827\" stroke-width=\"2\"/><path d=\"M246.2 80.6 L259.1 93.4 L248.1 108.2\" fill=\"none\" stroke=\"#9ca3af\" stroke-width=\"2\"/><circle cx=\"253.6\" cy=\"96.2\" r=\"30\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3\"/></svg>"
    }
   },
   {
@@ -1589,29 +1895,35 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "The tread of your tyre has worn down to the wear indicator. What should you do?",
-    "es": "La banda de rodadura de tu neumático se ha gastado hasta el indicador de desgaste. ¿Qué debes hacer?"
+    "es": "La banda de rodadura de tu neumático se ha gastado hasta el indicador de desgaste. ¿Qué debes hacer?",
+    "uk": "Протектор вашої шини зносився до індикатора зносу. Що слід зробити?"
    },
    "o": [
     {
      "en": "Change the tyre.",
-     "es": "Cambiar el neumático."
+     "es": "Cambiar el neumático.",
+     "uk": "Замінити шину."
     },
     {
      "en": "Raise its pressure.",
-     "es": "Subir su presión."
+     "es": "Subir su presión.",
+     "uk": "Підняти в ній тиск."
     },
     {
      "en": "Nothing until the next ITV.",
-     "es": "Nada hasta la próxima ITV."
+     "es": "Nada hasta la próxima ITV.",
+     "uk": "Нічого до наступного ITV."
     }
    ],
    "why": {
     "en": "At the wear indicator the tread has no depth left to clear water.",
-    "es": "En el indicador de desgaste ya no queda dibujo para evacuar el agua."
+    "es": "En el indicador de desgaste ya no queda dibujo para evacuar el agua.",
+    "uk": "На індикаторі зносу протектор уже не має глибини, щоб відводити воду."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The tread of your moped’s tyre: the grooves are worn down to the wear indicator\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"70\" y=\"20\" width=\"220\" height=\"180\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"96\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"132\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"168\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"204\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"240\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"276\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><path d=\"M180 120 L196 104 L212 120 Z\" fill=\"#9ca3af\"/><rect x=\"170\" y=\"126\" width=\"52\" height=\"6\" rx=\"2\" fill=\"#9ca3af\"/><circle cx=\"196\" cy=\"116\" r=\"28\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"La banda de rodadura de tu ciclomotor: las ranuras se han gastado hasta el indicador de desgaste\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"70\" y=\"20\" width=\"220\" height=\"180\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"96\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"132\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"168\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"204\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"240\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"276\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><path d=\"M180 120 L196 104 L212 120 Z\" fill=\"#9ca3af\"/><rect x=\"170\" y=\"126\" width=\"52\" height=\"6\" rx=\"2\" fill=\"#9ca3af\"/><circle cx=\"196\" cy=\"116\" r=\"28\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"La banda de rodadura de tu ciclomotor: las ranuras se han gastado hasta el indicador de desgaste\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"70\" y=\"20\" width=\"220\" height=\"180\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"96\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"132\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"168\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"204\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"240\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"276\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><path d=\"M180 120 L196 104 L212 120 Z\" fill=\"#9ca3af\"/><rect x=\"170\" y=\"126\" width=\"52\" height=\"6\" rx=\"2\" fill=\"#9ca3af\"/><circle cx=\"196\" cy=\"116\" r=\"28\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Протектор шини вашого мопеда: канавки зношені до індикатора зносу\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><rect x=\"70\" y=\"20\" width=\"220\" height=\"180\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"96\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"132\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"168\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"204\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"240\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><rect x=\"276\" y=\"30\" width=\"6\" height=\"160\" rx=\"3\" fill=\"#374151\"/><path d=\"M180 120 L196 104 L212 120 Z\" fill=\"#9ca3af\"/><rect x=\"170\" y=\"126\" width=\"52\" height=\"6\" rx=\"2\" fill=\"#9ca3af\"/><circle cx=\"196\" cy=\"116\" r=\"28\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3\"/></svg>"
    }
   },
   {
@@ -1619,25 +1931,30 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "When do you check the tyre pressure?",
-    "es": "¿Cuándo compruebas la presión de los neumáticos?"
+    "es": "¿Cuándo compruebas la presión de los neumáticos?",
+    "uk": "Коли перевіряти тиск у шинах?"
    },
    "o": [
     {
      "en": "With the tyres cold.",
-     "es": "Con los neumáticos fríos."
+     "es": "Con los neumáticos fríos.",
+     "uk": "На холодних шинах."
     },
     {
      "en": "After a long ride, when they are hot.",
-     "es": "Tras un viaje largo, cuando están calientes."
+     "es": "Tras un viaje largo, cuando están calientes.",
+     "uk": "Після довгої поїздки, коли вони гарячі."
     },
     {
      "en": "Only at the ITV.",
-     "es": "Solo en la ITV."
+     "es": "Solo en la ITV.",
+     "uk": "Лише на ITV."
     }
    ],
    "why": {
     "en": "Hot tyres show more pressure than they really have.",
-    "es": "En caliente marcan más presión de la real."
+    "es": "En caliente marcan más presión de la real.",
+    "uk": "Гарячі шини показують більший тиск, ніж мають насправді."
    }
   },
   {
@@ -1645,25 +1962,30 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "What pressure should your moped’s tyres have?",
-    "es": "¿Qué presión deben tener los neumáticos de tu ciclomotor?"
+    "es": "¿Qué presión deben tener los neumáticos de tu ciclomotor?",
+    "uk": "Який тиск мають мати шини вашого мопеда?"
    },
    "o": [
     {
      "en": "What the maker says.",
-     "es": "La que indica el fabricante."
+     "es": "La que indica el fabricante.",
+     "uk": "Той, що каже виробник."
     },
     {
      "en": "As low as possible, for more grip.",
-     "es": "Lo más baja posible, para agarrar más."
+     "es": "Lo más baja posible, para agarrar más.",
+     "uk": "Якомога нижчий, для кращого зчеплення."
     },
     {
      "en": "The highest the tyre can take.",
-     "es": "La máxima que admita el neumático."
+     "es": "La máxima que admita el neumático.",
+     "uk": "Найвищий, який витримує шина."
     }
    ],
    "why": {
     "en": "With a passenger, the maker may give a higher rear pressure.",
-    "es": "Con pasajero, el fabricante puede indicar más presión detrás."
+    "es": "Con pasajero, el fabricante puede indicar más presión detrás.",
+    "uk": "З пасажиром виробник може давати вищий тиск ззаду."
    }
   },
   {
@@ -1671,25 +1993,30 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "Which of these is part of active safety?",
-    "es": "¿Cuál de estos elementos es de seguridad activa?"
+    "es": "¿Cuál de estos elementos es de seguridad activa?",
+    "uk": "Що з цього належить до активної безпеки?"
    },
    "o": [
     {
      "en": "The brakes.",
-     "es": "Los frenos."
+     "es": "Los frenos.",
+     "uk": "Гальма."
     },
     {
      "en": "The helmet.",
-     "es": "El casco."
+     "es": "El casco.",
+     "uk": "Шолом."
     },
     {
      "en": "The back protector.",
-     "es": "El protector de espalda."
+     "es": "El protector de espalda.",
+     "uk": "Захист спини."
     }
    ],
    "why": {
     "en": "Active safety helps avoid the accident; passive safety reduces the harm.",
-    "es": "La activa ayuda a evitar el accidente; la pasiva reduce los daños."
+    "es": "La activa ayuda a evitar el accidente; la pasiva reduce los daños.",
+    "uk": "Активна безпека допомагає уникнути аварії; пасивна зменшує шкоду."
    }
   },
   {
@@ -1697,25 +2024,30 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "Which of these is part of passive safety?",
-    "es": "¿Cuál de estos elementos es de seguridad pasiva?"
+    "es": "¿Cuál de estos elementos es de seguridad pasiva?",
+    "uk": "Що з цього належить до пасивної безпеки?"
    },
    "o": [
     {
      "en": "The helmet.",
-     "es": "El casco."
+     "es": "El casco.",
+     "uk": "Шолом."
     },
     {
      "en": "The tyres.",
-     "es": "Los neumáticos."
+     "es": "Los neumáticos.",
+     "uk": "Шини."
     },
     {
      "en": "The lights.",
-     "es": "El alumbrado."
+     "es": "El alumbrado.",
+     "uk": "Світло."
     }
    ],
    "why": {
     "en": "On a moped, your gear is your bodywork.",
-    "es": "En ciclomotor, tu equipo es tu carrocería."
+    "es": "En ciclomotor, tu equipo es tu carrocería.",
+    "uk": "На мопеді ваше спорядження — це ваш кузов."
    }
   },
   {
@@ -1723,29 +2055,35 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "The brake fluid is below MIN. What can it mean?",
-    "es": "El líquido de frenos está por debajo del MIN. ¿Qué puede significar?"
+    "es": "El líquido de frenos está por debajo del MIN. ¿Qué puede significar?",
+    "uk": "Гальмівна рідина нижче MIN. Що це може означати?"
    },
    "o": [
     {
      "en": "Worn pads or a leak: have the brakes checked.",
-     "es": "Pastillas gastadas o una fuga: haz revisar los frenos."
+     "es": "Pastillas gastadas o una fuga: haz revisar los frenos.",
+     "uk": "Зношені колодки чи витік: віддайте гальма на перевірку."
     },
     {
      "en": "The brakes are new.",
-     "es": "Que los frenos son nuevos."
+     "es": "Que los frenos son nuevos.",
+     "uk": "Гальма нові."
     },
     {
      "en": "Nothing: the level always falls in winter.",
-     "es": "Nada: el nivel siempre baja en invierno."
+     "es": "Nada: el nivel siempre baja en invierno.",
+     "uk": "Нічого: узимку рівень завжди падає."
     }
    ],
    "why": {
     "en": "The fluid must be between MIN and MAX.",
-    "es": "El líquido debe estar entre MIN y MAX."
+    "es": "El líquido debe estar entre MIN y MAX.",
+    "uk": "Рідина має бути між MIN і MAX."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"The front brake fluid reservoir on the handlebar: the level is below MIN\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><path d=\"M20 170 Q180 140 340 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"40\" width=\"140\" height=\"100\" rx=\"12\" fill=\"#475569\"/><rect x=\"140\" y=\"60\" width=\"80\" height=\"60\" rx=\"6\" fill=\"#f8fafc\"/><rect x=\"140\" y=\"106\" width=\"80\" height=\"14\" rx=\"0\" fill=\"#fbbf24\"/><line x1=\"134\" y1=\"70\" x2=\"262\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"268\" y=\"75\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MAX</text><line x1=\"134\" y1=\"96\" x2=\"262\" y2=\"96\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"268\" y=\"101\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MIN</text><rect x=\"126\" y=\"24\" width=\"108\" height=\"20\" rx=\"6\" fill=\"#1e293b\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El depósito del líquido de frenos en el manillar: el nivel está por debajo del MIN\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><path d=\"M20 170 Q180 140 340 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"40\" width=\"140\" height=\"100\" rx=\"12\" fill=\"#475569\"/><rect x=\"140\" y=\"60\" width=\"80\" height=\"60\" rx=\"6\" fill=\"#f8fafc\"/><rect x=\"140\" y=\"106\" width=\"80\" height=\"14\" rx=\"0\" fill=\"#fbbf24\"/><line x1=\"134\" y1=\"70\" x2=\"262\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"268\" y=\"75\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MAX</text><line x1=\"134\" y1=\"96\" x2=\"262\" y2=\"96\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"268\" y=\"101\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MIN</text><rect x=\"126\" y=\"24\" width=\"108\" height=\"20\" rx=\"6\" fill=\"#1e293b\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"El depósito del líquido de frenos en el manillar: el nivel está por debajo del MIN\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><path d=\"M20 170 Q180 140 340 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"40\" width=\"140\" height=\"100\" rx=\"12\" fill=\"#475569\"/><rect x=\"140\" y=\"60\" width=\"80\" height=\"60\" rx=\"6\" fill=\"#f8fafc\"/><rect x=\"140\" y=\"106\" width=\"80\" height=\"14\" rx=\"0\" fill=\"#fbbf24\"/><line x1=\"134\" y1=\"70\" x2=\"262\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"268\" y=\"75\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MAX</text><line x1=\"134\" y1=\"96\" x2=\"262\" y2=\"96\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"268\" y=\"101\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MIN</text><rect x=\"126\" y=\"24\" width=\"108\" height=\"20\" rx=\"6\" fill=\"#1e293b\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Бачок рідини переднього гальма на кермі: рівень нижче MIN\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><path d=\"M20 170 Q180 140 340 170\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"40\" width=\"140\" height=\"100\" rx=\"12\" fill=\"#475569\"/><rect x=\"140\" y=\"60\" width=\"80\" height=\"60\" rx=\"6\" fill=\"#f8fafc\"/><rect x=\"140\" y=\"106\" width=\"80\" height=\"14\" rx=\"0\" fill=\"#fbbf24\"/><line x1=\"134\" y1=\"70\" x2=\"262\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"268\" y=\"75\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MAX</text><line x1=\"134\" y1=\"96\" x2=\"262\" y2=\"96\" stroke=\"#0f172a\" stroke-width=\"2\" stroke-linecap=\"round\"/><text x=\"268\" y=\"101\" font-size=\"13\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"start\">MIN</text><rect x=\"126\" y=\"24\" width=\"108\" height=\"20\" rx=\"6\" fill=\"#1e293b\"/></svg>"
    }
   },
   {
@@ -1753,25 +2091,30 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "What does ABS do?",
-    "es": "¿Qué hace el ABS?"
+    "es": "¿Qué hace el ABS?",
+    "uk": "Що робить ABS?"
    },
    "o": [
     {
      "en": "It stops the wheels locking when you brake hard.",
-     "es": "Impide que las ruedas se bloqueen al frenar fuerte."
+     "es": "Impide que las ruedas se bloqueen al frenar fuerte.",
+     "uk": "Не дає колесам заблокуватися під час різкого гальмування."
     },
     {
      "en": "It brakes for you when it sees an obstacle.",
-     "es": "Frena por ti cuando ve un obstáculo."
+     "es": "Frena por ti cuando ve un obstáculo.",
+     "uk": "Гальмує за вас, коли бачить перешкоду."
     },
     {
      "en": "It lets you brake hard in the middle of a bend without risk.",
-     "es": "Permite frenar fuerte en mitad de una curva sin riesgo."
+     "es": "Permite frenar fuerte en mitad de una curva sin riesgo.",
+     "uk": "Дає без ризику різко гальмувати посеред повороту."
     }
    ],
    "why": {
     "en": "You keep control of the moped, but physics still applies.",
-    "es": "Mantienes el control del ciclomotor, pero la física sigue mandando."
+    "es": "Mantienes el control del ciclomotor, pero la física sigue mandando.",
+    "uk": "Ви зберігаєте контроль над мопедом, але фізика діє далі."
    }
   },
   {
@@ -1779,25 +2122,30 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "On a scooter with linked brakes (CBS), the left lever…",
-    "es": "En un scooter con frenos combinados (CBS), la maneta izquierda…"
+    "es": "En un scooter con frenos combinados (CBS), la maneta izquierda…",
+    "uk": "На скутері зі зв’язаними гальмами (CBS) лівий важіль…"
    },
    "o": [
     {
      "en": "Also brakes the front wheel in part.",
-     "es": "Frena también en parte la rueda delantera."
+     "es": "Frena también en parte la rueda delantera.",
+     "uk": "Частково гальмує й переднє колесо."
     },
     {
      "en": "Works only the horn.",
-     "es": "Solo acciona el claxon."
+     "es": "Solo acciona el claxon.",
+     "uk": "Керує лише звуковим сигналом."
     },
     {
      "en": "Does nothing while moving.",
-     "es": "No hace nada en marcha."
+     "es": "No hace nada en marcha.",
+     "uk": "Під час руху нічого не робить."
     }
    ],
    "why": {
     "en": "The brakes are shared out between both wheels.",
-    "es": "El frenado se reparte entre las dos ruedas."
+    "es": "El frenado se reparte entre las dos ruedas.",
+    "uk": "Гальмування розподіляється між обома колесами."
    }
   },
   {
@@ -1805,25 +2153,30 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "Your headlight is aimed too high. What happens?",
-    "es": "Tu faro apunta demasiado alto. ¿Qué ocurre?"
+    "es": "Tu faro apunta demasiado alto. ¿Qué ocurre?",
+    "uk": "Ваша фара світить надто високо. Що відбувається?"
    },
    "o": [
     {
      "en": "It dazzles others.",
-     "es": "Deslumbra a los demás."
+     "es": "Deslumbra a los demás.",
+     "uk": "Вона засліплює інших."
     },
     {
      "en": "You see better without disturbing anyone.",
-     "es": "Ves mejor sin molestar a nadie."
+     "es": "Ves mejor sin molestar a nadie.",
+     "uk": "Ви краще бачите, нікому не заважаючи."
     },
     {
      "en": "The battery charges faster.",
-     "es": "La batería carga más rápido."
+     "es": "La batería carga más rápido.",
+     "uk": "Акумулятор швидше заряджається."
     }
    ],
    "why": {
     "en": "A passenger at the back lifts the beam more.",
-    "es": "Un pasajero detrás lo levanta aún más."
+    "es": "Un pasajero detrás lo levanta aún más.",
+    "uk": "Пасажир ззаду ще більше піднімає промінь."
    }
   },
   {
@@ -1831,25 +2184,30 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "Badly maintained brakes or tyres…",
-    "es": "Unos frenos o neumáticos mal mantenidos…"
+    "es": "Unos frenos o neumáticos mal mantenidos…",
+    "uk": "Погано обслуговувані гальма чи шини…"
    },
    "o": [
     {
      "en": "Can cause an accident.",
-     "es": "Pueden causar un accidente."
+     "es": "Pueden causar un accidente.",
+     "uk": "Можуть спричинити аварію."
     },
     {
      "en": "Only affect comfort.",
-     "es": "Solo afectan a la comodidad."
+     "es": "Solo afectan a la comodidad.",
+     "uk": "Впливають лише на комфорт."
     },
     {
      "en": "Only matter at the ITV.",
-     "es": "Solo importan en la ITV."
+     "es": "Solo importan en la ITV.",
+     "uk": "Мають значення лише на ITV."
     }
    ],
    "why": {
     "en": "Active safety only works if it is maintained.",
-    "es": "La seguridad activa solo funciona si se mantiene."
+    "es": "La seguridad activa solo funciona si se mantiene.",
+    "uk": "Активна безпека працює, лише якщо її обслуговують."
    }
   },
   {
@@ -1857,25 +2215,30 @@ window.DGT_DATA = {
    "tag": "safety",
    "q": {
     "en": "In a light quadricycle with a closed body, what is part of its passive safety?",
-    "es": "En un cuatriciclo ligero con carrocería cerrada, ¿qué forma parte de su seguridad pasiva?"
+    "es": "En un cuatriciclo ligero con carrocería cerrada, ¿qué forma parte de su seguridad pasiva?",
+    "uk": "Що належить до пасивної безпеки легкого квадрицикла із закритим кузовом?"
    },
    "o": [
     {
      "en": "Its structure and its seat belts.",
-     "es": "Su estructura y sus cinturones."
+     "es": "Su estructura y sus cinturones.",
+     "uk": "Його конструкція й паски безпеки."
     },
     {
      "en": "Its horn.",
-     "es": "Su claxon."
+     "es": "Su claxon.",
+     "uk": "Його звуковий сигнал."
     },
     {
      "en": "Its indicators.",
-     "es": "Sus intermitentes."
+     "es": "Sus intermitentes.",
+     "uk": "Його покажчики повороту."
     }
    ],
    "why": {
     "en": "The belts must be fastened.",
-    "es": "Hay que abrocharse los cinturones."
+    "es": "Hay que abrocharse los cinturones.",
+    "uk": "Паски мають бути застебнуті."
    }
   },
   {
@@ -1883,25 +2246,30 @@ window.DGT_DATA = {
    "tag": "check",
    "q": {
     "en": "What should you check before riding?",
-    "es": "¿Qué debes comprobar antes de circular?"
+    "es": "¿Qué debes comprobar antes de circular?",
+    "uk": "Що слід перевірити перед поїздкою?"
    },
    "o": [
     {
      "en": "Tyres, brakes, lights and mirrors.",
-     "es": "Neumáticos, frenos, luces y espejos."
+     "es": "Neumáticos, frenos, luces y espejos.",
+     "uk": "Шини, гальма, світло й дзеркала."
     },
     {
      "en": "Only the fuel.",
-     "es": "Solo el combustible."
+     "es": "Solo el combustible.",
+     "uk": "Лише пальне."
     },
     {
      "en": "Nothing, if you rode yesterday.",
-     "es": "Nada, si circulaste ayer."
+     "es": "Nada, si circulaste ayer.",
+     "uk": "Нічого, якщо ви їздили вчора."
     }
    ],
    "why": {
     "en": "A quick look takes a minute.",
-    "es": "Un vistazo rápido lleva un minuto."
+    "es": "Un vistazo rápido lleva un minuto.",
+    "uk": "Швидкий огляд забирає хвилину."
    }
   },
   {
@@ -1909,29 +2277,35 @@ window.DGT_DATA = {
    "tag": "check",
    "q": {
     "en": "Once the engine is warm, your moped leaves bluish-white smoke. What is the likely cause?",
-    "es": "Con el motor ya caliente, tu ciclomotor echa humo blanco azulado. ¿Cuál es la causa probable?"
+    "es": "Con el motor ya caliente, tu ciclomotor echa humo blanco azulado. ¿Cuál es la causa probable?",
+    "uk": "Коли двигун прогрівся, ваш мопед випускає синювато-білий дим. Яка ймовірна причина?"
    },
    "o": [
     {
      "en": "The engine burns oil.",
-     "es": "Que el motor quema aceite."
+     "es": "Que el motor quema aceite.",
+     "uk": "Двигун палить оливу."
     },
     {
      "en": "Too much fuel.",
-     "es": "Exceso de combustible."
+     "es": "Exceso de combustible.",
+     "uk": "Забагато пального."
     },
     {
      "en": "Water vapour, normal with a warm engine.",
-     "es": "Vapor de agua, normal con el motor caliente."
+     "es": "Vapor de agua, normal con el motor caliente.",
+     "uk": "Водяна пара, нормальна на теплому двигуні."
     }
    ],
    "why": {
     "en": "In a two-stroke, it can also be too much oil in the mixture.",
-    "es": "En un dos tiempos también puede ser demasiado aceite en la mezcla."
+    "es": "En un dos tiempos también puede ser demasiado aceite en la mezcla.",
+    "uk": "У двотактному це може бути й забагато оливи в суміші."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A moped leaves a bluish-white smoke from the exhaust once the engine is warm\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(220 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"128\" cy=\"158\" r=\"14\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"104\" cy=\"150\" r=\"20\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"76\" cy=\"138\" r=\"26\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"44\" cy=\"122\" r=\"30\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"24\" cy=\"100\" r=\"24\" fill=\"#93a8d6\" opacity=\"0.75\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor echa humo blanco azulado por el escape con el motor ya caliente\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(220 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"128\" cy=\"158\" r=\"14\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"104\" cy=\"150\" r=\"20\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"76\" cy=\"138\" r=\"26\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"44\" cy=\"122\" r=\"30\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"24\" cy=\"100\" r=\"24\" fill=\"#93a8d6\" opacity=\"0.75\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor echa humo blanco azulado por el escape con el motor ya caliente\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(220 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"128\" cy=\"158\" r=\"14\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"104\" cy=\"150\" r=\"20\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"76\" cy=\"138\" r=\"26\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"44\" cy=\"122\" r=\"30\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"24\" cy=\"100\" r=\"24\" fill=\"#93a8d6\" opacity=\"0.75\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Мопед на теплому двигуні випускає синювато-білий дим\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(220 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"128\" cy=\"158\" r=\"14\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"104\" cy=\"150\" r=\"20\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"76\" cy=\"138\" r=\"26\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"44\" cy=\"122\" r=\"30\" fill=\"#93a8d6\" opacity=\"0.75\"/><circle cx=\"24\" cy=\"100\" r=\"24\" fill=\"#93a8d6\" opacity=\"0.75\"/></svg>"
    }
   },
   {
@@ -1939,29 +2313,35 @@ window.DGT_DATA = {
    "tag": "check",
    "q": {
     "en": "Your moped leaves black smoke when it accelerates. What is the likely cause?",
-    "es": "Tu ciclomotor echa humo negro al acelerar. ¿Cuál es la causa probable?"
+    "es": "Tu ciclomotor echa humo negro al acelerar. ¿Cuál es la causa probable?",
+    "uk": "Ваш мопед випускає чорний дим, коли розганяється. Яка ймовірна причина?"
    },
    "o": [
     {
      "en": "Too much fuel or too little air, for example a dirty air filter.",
-     "es": "Exceso de combustible o falta de aire, por ejemplo un filtro de aire sucio."
+     "es": "Exceso de combustible o falta de aire, por ejemplo un filtro de aire sucio.",
+     "uk": "Забагато пального чи замало повітря, наприклад брудний повітряний фільтр."
     },
     {
      "en": "The engine burns oil.",
-     "es": "Que el motor quema aceite."
+     "es": "Que el motor quema aceite.",
+     "uk": "Двигун палить оливу."
     },
     {
      "en": "Water vapour.",
-     "es": "Vapor de agua."
+     "es": "Vapor de agua.",
+     "uk": "Водяна пара."
     }
    ],
    "why": {
     "en": "Or a badly tuned carburettor.",
-    "es": "O un carburador mal reglado."
+    "es": "O un carburador mal reglado.",
+    "uk": "Або погано налаштований карбюратор."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A moped leaves black smoke from the exhaust when it accelerates\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(220 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"128\" cy=\"158\" r=\"14\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"104\" cy=\"150\" r=\"20\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"76\" cy=\"138\" r=\"26\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"44\" cy=\"122\" r=\"30\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"24\" cy=\"100\" r=\"24\" fill=\"#111827\" opacity=\"0.8\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor echa humo negro por el escape al acelerar\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(220 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"128\" cy=\"158\" r=\"14\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"104\" cy=\"150\" r=\"20\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"76\" cy=\"138\" r=\"26\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"44\" cy=\"122\" r=\"30\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"24\" cy=\"100\" r=\"24\" fill=\"#111827\" opacity=\"0.8\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un ciclomotor echa humo negro por el escape al acelerar\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(220 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"128\" cy=\"158\" r=\"14\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"104\" cy=\"150\" r=\"20\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"76\" cy=\"138\" r=\"26\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"44\" cy=\"122\" r=\"30\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"24\" cy=\"100\" r=\"24\" fill=\"#111827\" opacity=\"0.8\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Мопед випускає чорний дим, коли розганяється\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"186\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"34\" rx=\"0\" fill=\"#9ca3af\"/><g transform=\"translate(220 142.5) scale(1.45 1.45)\"><circle cx=\"-36\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><circle cx=\"38\" cy=\"18\" r=\"12\" fill=\"#fff\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M-52 10 Q-52 -6 -34 -8 L-4 -8 L6 12 L-30 14 Q-44 16 -52 10 Z\" fill=\"#64748b\"/><path d=\"M-46 -12 L-6 -12 Q-2 -12 -2 -8 L-46 -8 Z\" fill=\"#12355b\"/><path d=\"M-4 12 L22 12 L30 -26 L24 -28 L16 4 L0 4 Z\" fill=\"#64748b\"/><path d=\"M30 -26 L38 18\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M20 -32 L36 -32\" stroke=\"#12355b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M26 -30 L30 -26\" stroke=\"#12355b\" stroke-width=\"5\"/><path d=\"M36 -26 L44 -26 L44 -20 L37 -20 Z\" fill=\"#fde68a\" stroke=\"#12355b\" stroke-width=\"1.5\"/><path d=\"M-16 -12 L-12 -40\" stroke=\"#12355b\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"-10\" cy=\"-52\" r=\"9\" fill=\"#12355b\"/><path d=\"M-10 -61 A9 9 0 0 1 -1 -52\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\"/><path d=\"M-16 -12 L-2 -8 L0 8\" fill=\"none\" stroke=\"#12355b\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-11 -36 L22 -30\" stroke=\"#12355b\" stroke-width=\"5.5\" stroke-linecap=\"round\"/></g><circle cx=\"128\" cy=\"158\" r=\"14\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"104\" cy=\"150\" r=\"20\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"76\" cy=\"138\" r=\"26\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"44\" cy=\"122\" r=\"30\" fill=\"#111827\" opacity=\"0.8\"/><circle cx=\"24\" cy=\"100\" r=\"24\" fill=\"#111827\" opacity=\"0.8\"/></svg>"
    }
   },
   {
@@ -1969,25 +2349,30 @@ window.DGT_DATA = {
    "tag": "check",
    "q": {
     "en": "On a cold morning white smoke comes out of the exhaust and goes away as the engine warms up. It is…",
-    "es": "Una mañana fría sale humo blanco del escape que desaparece al calentarse el motor. Es…"
+    "es": "Una mañana fría sale humo blanco del escape que desaparece al calentarse el motor. Es…",
+    "uk": "Холодного ранку з вихлопу йде білий дим і зникає, коли двигун прогрівається. Це…"
    },
    "o": [
     {
      "en": "Water vapour: normal.",
-     "es": "Vapor de agua: normal."
+     "es": "Vapor de agua: normal.",
+     "uk": "Водяна пара: нормально."
     },
     {
      "en": "Burnt oil.",
-     "es": "Aceite quemado."
+     "es": "Aceite quemado.",
+     "uk": "Згоріла олива."
     },
     {
      "en": "Too much fuel.",
-     "es": "Exceso de combustible."
+     "es": "Exceso de combustible.",
+     "uk": "Забагато пального."
     }
    ],
    "why": {
     "en": "If it doesn’t go away with the engine warm, have it checked.",
-    "es": "Si no desaparece con el motor caliente, hazlo revisar."
+    "es": "Si no desaparece con el motor caliente, hazlo revisar.",
+    "uk": "Якщо на теплому двигуні він не зникає, віддайте на перевірку."
    }
   },
   {
@@ -1995,25 +2380,30 @@ window.DGT_DATA = {
    "tag": "check",
    "q": {
     "en": "Your moped won’t start. Which is a likely cause?",
-    "es": "Tu ciclomotor no arranca. ¿Cuál es una causa probable?"
+    "es": "Tu ciclomotor no arranca. ¿Cuál es una causa probable?",
+    "uk": "Ваш мопед не заводиться. Яка з причин імовірна?"
    },
    "o": [
     {
      "en": "A flat battery.",
-     "es": "La batería descargada."
+     "es": "La batería descargada.",
+     "uk": "Розряджений акумулятор."
     },
     {
      "en": "Tyres with too much pressure.",
-     "es": "Neumáticos con demasiada presión."
+     "es": "Neumáticos con demasiada presión.",
+     "uk": "Завеликий тиск у шинах."
     },
     {
      "en": "A dirty mirror.",
-     "es": "Un espejo sucio."
+     "es": "Un espejo sucio.",
+     "uk": "Брудне дзеркало."
     }
    ],
    "why": {
     "en": "Also a worn spark plug or no fuel.",
-    "es": "También una bujía gastada o falta de combustible."
+    "es": "También una bujía gastada o falta de combustible.",
+    "uk": "А також зношена свічка чи немає пального."
    }
   },
   {
@@ -2021,25 +2411,30 @@ window.DGT_DATA = {
    "tag": "check",
    "q": {
     "en": "On many scooters the starter does nothing unless…",
-    "es": "En muchos scooters el botón de arranque no hace nada si no…"
+    "es": "En muchos scooters el botón de arranque no hace nada si no…",
+    "uk": "На багатьох скутерах стартер нічого не робить, якщо…"
    },
    "o": [
     {
      "en": "You pull a brake lever, with the side stand up.",
-     "es": "Aprietas una maneta de freno, con la pata de cabra recogida."
+     "es": "Aprietas una maneta de freno, con la pata de cabra recogida.",
+     "uk": "Ви не натиснули важіль гальма, при піднятій бічній підніжці."
     },
     {
      "en": "You sound the horn.",
-     "es": "Tocas el claxon."
+     "es": "Tocas el claxon.",
+     "uk": "Ви не подали звуковий сигнал."
     },
     {
      "en": "You switch on the main beam.",
-     "es": "Enciendes la luz de carretera."
+     "es": "Enciendes la luz de carretera.",
+     "uk": "Ви не ввімкнули дальнє світло."
     }
    ],
    "why": {
     "en": "It stops the scooter setting off by surprise.",
-    "es": "Así el scooter no sale de golpe."
+    "es": "Así el scooter no sale de golpe.",
+    "uk": "Це не дає скутеру несподівано рушити."
    }
   },
   {
@@ -2047,25 +2442,30 @@ window.DGT_DATA = {
    "tag": "check",
    "q": {
     "en": "Your moped feels unstable. What do you check first?",
-    "es": "Notas el ciclomotor inestable. ¿Qué compruebas primero?"
+    "es": "Notas el ciclomotor inestable. ¿Qué compruebas primero?",
+    "uk": "Ваш мопед поводиться нестійко. Що ви перевіряєте насамперед?"
    },
    "o": [
     {
      "en": "The pressure and wear of the tyres.",
-     "es": "La presión y el desgaste de los neumáticos."
+     "es": "La presión y el desgaste de los neumáticos.",
+     "uk": "Тиск і знос шин."
     },
     {
      "en": "The horn.",
-     "es": "El claxon."
+     "es": "El claxon.",
+     "uk": "Звуковий сигнал."
     },
     {
      "en": "The fuel level.",
-     "es": "El nivel de combustible."
+     "es": "El nivel de combustible.",
+     "uk": "Рівень пального."
     }
    ],
    "why": {
     "en": "Then the rims, the steering and the shock absorbers.",
-    "es": "Después las llantas, la dirección y los amortiguadores."
+    "es": "Después las llantas, la dirección y los amortiguadores.",
+    "uk": "Потім ободи, рульове керування й амортизатори."
    }
   },
   {
@@ -2073,25 +2473,30 @@ window.DGT_DATA = {
    "tag": "check",
    "q": {
     "en": "Who says how often the oil, the spark plug or the belt must be changed?",
-    "es": "¿Quién indica cada cuánto se cambian el aceite, la bujía o la correa?"
+    "es": "¿Quién indica cada cuánto se cambian el aceite, la bujía o la correa?",
+    "uk": "Хто визначає, як часто міняти оливу, свічку чи пас?"
    },
    "o": [
     {
      "en": "The maker, in the owner’s manual.",
-     "es": "El fabricante, en el manual."
+     "es": "El fabricante, en el manual.",
+     "uk": "Виробник, в інструкції власника."
     },
     {
      "en": "The ITV station.",
-     "es": "La estación de ITV."
+     "es": "La estación de ITV.",
+     "uk": "Станція ITV."
     },
     {
      "en": "The DGT.",
-     "es": "La DGT."
+     "es": "La DGT.",
+     "uk": "DGT."
     }
    ],
    "why": {
     "en": "By kilometres or by time; keep the receipts.",
-    "es": "Por kilómetros o por tiempo; guarda las facturas."
+    "es": "Por kilómetros o por tiempo; guarda las facturas.",
+    "uk": "За кілометрами чи часом; зберігайте квитанції."
    }
   },
   {
@@ -2099,25 +2504,30 @@ window.DGT_DATA = {
    "tag": "check",
    "q": {
     "en": "Your moped falls over in a car park. What do you do?",
-    "es": "Tu ciclomotor se cae en un aparcamiento. ¿Qué haces?"
+    "es": "Tu ciclomotor se cae en un aparcamiento. ¿Qué haces?",
+    "uk": "Ваш мопед упав на стоянці. Що ви робите?"
    },
    "o": [
     {
      "en": "Check it, and have any damage repaired before riding.",
-     "es": "Revisarlo y hacer reparar cualquier daño antes de circular."
+     "es": "Revisarlo y hacer reparar cualquier daño antes de circular.",
+     "uk": "Оглядаю його й ремонтую пошкодження, перш ніж їхати."
     },
     {
      "en": "Ride on as if nothing happened.",
-     "es": "Seguir como si nada."
+     "es": "Seguir como si nada.",
+     "uk": "Їду далі, ніби нічого не сталося."
     },
     {
      "en": "Wait for the next ITV.",
-     "es": "Esperar a la próxima ITV."
+     "es": "Esperar a la próxima ITV.",
+     "uk": "Чекаю наступного ITV."
     }
    ],
    "why": {
     "en": "Levers, mirrors, lights and the fork are the first to suffer.",
-    "es": "Las manetas, los espejos, las luces y la horquilla son lo primero que sufre."
+    "es": "Las manetas, los espejos, las luces y la horquilla son lo primero que sufre.",
+    "uk": "Першими страждають важелі, дзеркала, світло й вилка."
    }
   },
   {
@@ -2125,25 +2535,30 @@ window.DGT_DATA = {
    "tag": "check",
    "q": {
     "en": "Your moped’s engine overheats. Which is a likely cause?",
-    "es": "El motor de tu ciclomotor se calienta en exceso. ¿Cuál es una causa probable?"
+    "es": "El motor de tu ciclomotor se calienta en exceso. ¿Cuál es una causa probable?",
+    "uk": "Двигун вашого мопеда перегрівається. Яка з причин імовірна?"
    },
    "o": [
     {
      "en": "Lack of oil or coolant.",
-     "es": "Falta de aceite o de refrigerante."
+     "es": "Falta de aceite o de refrigerante.",
+     "uk": "Брак оливи чи охолоджувальної рідини."
     },
     {
      "en": "A new tyre.",
-     "es": "Un neumático nuevo."
+     "es": "Un neumático nuevo.",
+     "uk": "Нова шина."
     },
     {
      "en": "The main beam on.",
-     "es": "La luz de carretera encendida."
+     "es": "La luz de carretera encendida.",
+     "uk": "Увімкнене дальнє світло."
     }
    ],
    "why": {
     "en": "Or dirty fins or fan.",
-    "es": "O aletas o ventilador sucios."
+    "es": "O aletas o ventilador sucios.",
+    "uk": "Або брудні ребра чи вентилятор."
    }
   },
   {
@@ -2151,25 +2566,30 @@ window.DGT_DATA = {
    "tag": "equip",
    "q": {
     "en": "You want to fit a top case. What must it be?",
-    "es": "Quieres montar un baúl. ¿Cómo debe ser?"
+    "es": "Quieres montar un baúl. ¿Cómo debe ser?",
+    "uk": "Ви хочете поставити кофр. Яким він має бути?"
    },
    "o": [
     {
      "en": "Approved, and fitted as the maker says.",
-     "es": "Homologado y montado según el fabricante."
+     "es": "Homologado y montado según el fabricante.",
+     "uk": "Затвердженим і встановленим, як каже виробник."
     },
     {
      "en": "Of the same brand as the moped.",
-     "es": "De la misma marca que el ciclomotor."
+     "es": "De la misma marca que el ciclomotor.",
+     "uk": "Тієї самої марки, що й мопед."
     },
     {
      "en": "Anything: no rule applies to top cases.",
-     "es": "Cualquiera: no hay normas para los baúles."
+     "es": "Cualquiera: no hay normas para los baúles.",
+     "uk": "Будь-яким: на кофри правила не діють."
     }
    ],
    "why": {
     "en": "Every accessory must be approved.",
-    "es": "Todo accesorio debe estar homologado."
+    "es": "Todo accesorio debe estar homologado.",
+    "uk": "Будь-яке приладдя має бути затвердженим."
    }
   },
   {
@@ -2177,25 +2597,30 @@ window.DGT_DATA = {
    "tag": "equip",
    "q": {
     "en": "Which spare parts or equipment must a moped carry?",
-    "es": "¿Qué repuestos o equipamiento debe llevar un ciclomotor?"
+    "es": "¿Qué repuestos o equipamiento debe llevar un ciclomotor?",
+    "uk": "Які запчастини чи обладнання мусить возити мопед?"
    },
    "o": [
     {
      "en": "None are compulsory.",
-     "es": "Ninguno es obligatorio."
+     "es": "Ninguno es obligatorio.",
+     "uk": "Жодні не обов’язкові."
     },
     {
      "en": "A V-16 beacon and a vest.",
-     "es": "Una baliza V-16 y un chaleco."
+     "es": "Una baliza V-16 y un chaleco.",
+     "uk": "Маяк V-16 і жилет."
     },
     {
      "en": "A spare wheel.",
-     "es": "Una rueda de repuesto."
+     "es": "Una rueda de repuesto.",
+     "uk": "Запасне колесо."
     }
    ],
    "why": {
     "en": "Tools, fuses, bulbs and a first-aid kit are recommended.",
-    "es": "Se recomiendan herramientas, fusibles, lámparas y un botiquín."
+    "es": "Se recomiendan herramientas, fusibles, lámparas y un botiquín.",
+    "uk": "Інструменти, запобіжники, лампи й аптечку рекомендовано."
    }
   },
   {
@@ -2203,29 +2628,35 @@ window.DGT_DATA = {
    "tag": "equip",
    "q": {
     "en": "What is the red cable for?",
-    "es": "¿Para qué sirve el cable rojo?"
+    "es": "¿Para qué sirve el cable rojo?",
+    "uk": "Для чого червоний тросик?"
    },
    "o": [
     {
      "en": "To remind you to remove the lock before setting off.",
-     "es": "Para recordarte que quites el antirrobo antes de salir."
+     "es": "Para recordarte que quites el antirrobo antes de salir.",
+     "uk": "Щоб нагадати зняти замок перед поїздкою."
     },
     {
      "en": "To charge the battery.",
-     "es": "Para cargar la batería."
+     "es": "Para cargar la batería.",
+     "uk": "Щоб заряджати акумулятор."
     },
     {
      "en": "To connect the brake.",
-     "es": "Para conectar el freno."
+     "es": "Para conectar el freno.",
+     "uk": "Щоб під’єднати гальмо."
     }
    ],
    "why": {
     "en": "A forgotten disc lock throws you off as you set off.",
-    "es": "Un antirrobo olvidado te tira al arrancar."
+    "es": "Un antirrobo olvidado te tira al arrancar.",
+    "uk": "Забутий замок на диску скидає вас, щойно ви рушаєте."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A disc lock on the front brake disc, with a red cable running up to the handlebar\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><circle cx=\"150\" cy=\"120\" r=\"84\" fill=\"#1f2937\"/><circle cx=\"150\" cy=\"120\" r=\"56\" fill=\"#e2e8f0\"/><circle cx=\"150\" cy=\"120\" r=\"40\" fill=\"#cbd5e1\" stroke=\"#94a3b8\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"120\" r=\"10\" fill=\"#64748b\"/><circle cx=\"178.0\" cy=\"120.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"169.8\" cy=\"139.8\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"150.0\" cy=\"148.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"130.2\" cy=\"139.8\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"122.0\" cy=\"120.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"130.2\" cy=\"100.2\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"150.0\" cy=\"92.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"169.8\" cy=\"100.2\" r=\"3.5\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"108\" width=\"40\" height=\"24\" rx=\"6\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><path d=\"M212 120 C260 120 250 70 280 60 C320 48 300 20 330 14\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"4\"/><path d=\"M300 0 L360 0 L360 24 L310 24 Z\" fill=\"#0f172a\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un antirrobo de disco en el freno delantero, con un cable rojo que sube hasta el manillar\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><circle cx=\"150\" cy=\"120\" r=\"84\" fill=\"#1f2937\"/><circle cx=\"150\" cy=\"120\" r=\"56\" fill=\"#e2e8f0\"/><circle cx=\"150\" cy=\"120\" r=\"40\" fill=\"#cbd5e1\" stroke=\"#94a3b8\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"120\" r=\"10\" fill=\"#64748b\"/><circle cx=\"178.0\" cy=\"120.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"169.8\" cy=\"139.8\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"150.0\" cy=\"148.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"130.2\" cy=\"139.8\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"122.0\" cy=\"120.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"130.2\" cy=\"100.2\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"150.0\" cy=\"92.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"169.8\" cy=\"100.2\" r=\"3.5\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"108\" width=\"40\" height=\"24\" rx=\"6\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><path d=\"M212 120 C260 120 250 70 280 60 C320 48 300 20 330 14\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"4\"/><path d=\"M300 0 L360 0 L360 24 L310 24 Z\" fill=\"#0f172a\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un antirrobo de disco en el freno delantero, con un cable rojo que sube hasta el manillar\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><circle cx=\"150\" cy=\"120\" r=\"84\" fill=\"#1f2937\"/><circle cx=\"150\" cy=\"120\" r=\"56\" fill=\"#e2e8f0\"/><circle cx=\"150\" cy=\"120\" r=\"40\" fill=\"#cbd5e1\" stroke=\"#94a3b8\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"120\" r=\"10\" fill=\"#64748b\"/><circle cx=\"178.0\" cy=\"120.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"169.8\" cy=\"139.8\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"150.0\" cy=\"148.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"130.2\" cy=\"139.8\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"122.0\" cy=\"120.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"130.2\" cy=\"100.2\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"150.0\" cy=\"92.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"169.8\" cy=\"100.2\" r=\"3.5\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"108\" width=\"40\" height=\"24\" rx=\"6\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><path d=\"M212 120 C260 120 250 70 280 60 C320 48 300 20 330 14\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"4\"/><path d=\"M300 0 L360 0 L360 24 L310 24 Z\" fill=\"#0f172a\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Замок на передньому гальмівному диску, від нього до керма йде червоний тросик\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f8fafc\"/><circle cx=\"150\" cy=\"120\" r=\"84\" fill=\"#1f2937\"/><circle cx=\"150\" cy=\"120\" r=\"56\" fill=\"#e2e8f0\"/><circle cx=\"150\" cy=\"120\" r=\"40\" fill=\"#cbd5e1\" stroke=\"#94a3b8\" stroke-width=\"3\"/><circle cx=\"150\" cy=\"120\" r=\"10\" fill=\"#64748b\"/><circle cx=\"178.0\" cy=\"120.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"169.8\" cy=\"139.8\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"150.0\" cy=\"148.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"130.2\" cy=\"139.8\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"122.0\" cy=\"120.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"130.2\" cy=\"100.2\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"150.0\" cy=\"92.0\" r=\"3.5\" fill=\"#94a3b8\"/><circle cx=\"169.8\" cy=\"100.2\" r=\"3.5\" fill=\"#94a3b8\"/><rect x=\"172\" y=\"108\" width=\"40\" height=\"24\" rx=\"6\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"2\"/><path d=\"M212 120 C260 120 250 70 280 60 C320 48 300 20 330 14\" fill=\"none\" stroke=\"#ef4444\" stroke-width=\"4\"/><path d=\"M300 0 L360 0 L360 24 L310 24 Z\" fill=\"#0f172a\"/></svg>"
    }
   },
   {
@@ -2233,25 +2664,30 @@ window.DGT_DATA = {
    "tag": "equip",
    "q": {
     "en": "You change your moped so it goes faster than 45 km/h. That is…",
-    "es": "Modificas tu ciclomotor para que supere los 45 km/h. Eso es…"
+    "es": "Modificas tu ciclomotor para que supere los 45 km/h. Eso es…",
+    "uk": "Ви змінюєте мопед, щоб він їхав швидше за 45 км/год. Це…"
    },
    "o": [
     {
      "en": "An illegal modification.",
-     "es": "Una reforma ilegal."
+     "es": "Una reforma ilegal.",
+     "uk": "Незаконне переобладнання."
     },
     {
      "en": "Allowed, as long as you ride at 45 km/h.",
-     "es": "Legal, si circulas a 45 km/h."
+     "es": "Legal, si circulas a 45 km/h.",
+     "uk": "Дозволено, якщо їздите 45 км/год."
     },
     {
      "en": "Allowed with an approved exhaust.",
-     "es": "Legal con un escape homologado."
+     "es": "Legal con un escape homologado.",
+     "uk": "Дозволено із затвердженим вихлопом."
     }
    ],
    "why": {
     "en": "It no longer matches its certificate and will not pass the ITV.",
-    "es": "Deja de coincidir con su certificado y no pasará la ITV."
+    "es": "Deja de coincidir con su certificado y no pasará la ITV.",
+    "uk": "Він більше не відповідає своєму свідоцтву й не пройде ITV."
    }
   },
   {
@@ -2259,25 +2695,30 @@ window.DGT_DATA = {
    "tag": "equip",
    "q": {
     "en": "Must a moped carry a V-16 beacon?",
-    "es": "¿Debe llevar un ciclomotor una baliza V-16?"
+    "es": "¿Debe llevar un ciclomotor una baliza V-16?",
+    "uk": "Чи мусить мопед возити маяк V-16?"
    },
    "o": [
     {
      "en": "No, it is not compulsory on a moped.",
-     "es": "No, no es obligatoria en un ciclomotor."
+     "es": "No, no es obligatoria en un ciclomotor.",
+     "uk": "Ні, на мопеді він не обов’язковий."
     },
     {
      "en": "Yes, since 1 January 2026.",
-     "es": "Sí, desde el 1 de enero de 2026."
+     "es": "Sí, desde el 1 de enero de 2026.",
+     "uk": "Так, з 1 січня 2026 року."
     },
     {
      "en": "Only out of town.",
-     "es": "Solo en vías interurbanas."
+     "es": "Solo en vías interurbanas.",
+     "uk": "Лише за містом."
     }
    ],
    "why": {
     "en": "The RGV’s list is for cars, vans and lorries.",
-    "es": "La lista del RGV es para turismos, furgonetas y camiones."
+    "es": "La lista del RGV es para turismos, furgonetas y camiones.",
+    "uk": "Перелік RGV стосується легковиків, фургонів і вантажівок."
    }
   },
   {
@@ -2285,25 +2726,30 @@ window.DGT_DATA = {
    "tag": "equip",
    "q": {
     "en": "You ride a moped for work. What must you wear on every road?",
-    "es": "Circulas en ciclomotor por trabajo. ¿Qué debes llevar puesto en todas las vías?"
+    "es": "Circulas en ciclomotor por trabajo. ¿Qué debes llevar puesto en todas las vías?",
+    "uk": "Ви їздите на мопеді по роботі. Що ви мусите вдягати на всіх дорогах?"
    },
    "o": [
     {
      "en": "A high-visibility vest, besides the helmet.",
-     "es": "Un chaleco de alta visibilidad, además del casco."
+     "es": "Un chaleco de alta visibilidad, además del casco.",
+     "uk": "Жилет підвищеної видимості, крім шолома."
     },
     {
      "en": "Nothing more than other riders.",
-     "es": "Nada más que los demás."
+     "es": "Nada más que los demás.",
+     "uk": "Нічого більше, ніж інші водії."
     },
     {
      "en": "A V-16 beacon on the helmet.",
-     "es": "Una baliza V-16 en el casco."
+     "es": "Una baliza V-16 en el casco.",
+     "uk": "Маяк V-16 на шоломі."
     }
    ],
    "why": {
     "en": "Topic 6 covers the rest of the protective gear.",
-    "es": "El Tema 6 trata el resto del equipo de protección."
+    "es": "El Tema 6 trata el resto del equipo de protección.",
+    "uk": "Решту захисного спорядження описано в темі 6."
    }
   },
   {
@@ -2311,25 +2757,30 @@ window.DGT_DATA = {
    "tag": "equip",
    "q": {
     "en": "What is it a good idea to carry on a moped?",
-    "es": "¿Qué conviene llevar en un ciclomotor?"
+    "es": "¿Qué conviene llevar en un ciclomotor?",
+    "uk": "Що варто возити на мопеді?"
    },
    "o": [
     {
      "en": "Spare fuses and bulbs, a few tools and a first-aid kit.",
-     "es": "Fusibles y lámparas de repuesto, unas herramientas y un botiquín."
+     "es": "Fusibles y lámparas de repuesto, unas herramientas y un botiquín.",
+     "uk": "Запасні запобіжники й лампи, трохи інструментів і аптечку."
     },
     {
      "en": "A spare wheel.",
-     "es": "Una rueda de repuesto."
+     "es": "Una rueda de repuesto.",
+     "uk": "Запасне колесо."
     },
     {
      "en": "A can of petrol under the seat.",
-     "es": "Una lata de gasolina bajo el asiento."
+     "es": "Una lata de gasolina bajo el asiento.",
+     "uk": "Каністру бензину під сидінням."
     }
    ],
    "why": {
     "en": "Recommended, not compulsory.",
-    "es": "Recomendable, no obligatorio."
+    "es": "Recomendable, no obligatorio.",
+    "uk": "Рекомендовано, а не обов’язково."
    }
   },
   {
@@ -2337,25 +2788,30 @@ window.DGT_DATA = {
    "tag": "equip",
    "q": {
     "en": "You fit a headlight that is not approved. Is it allowed?",
-    "es": "Montas un faro que no está homologado. ¿Está permitido?"
+    "es": "Montas un faro que no está homologado. ¿Está permitido?",
+    "uk": "Ви ставите фару, що не затверджена. Чи це дозволено?"
    },
    "o": [
     {
      "en": "No: lights must be approved.",
-     "es": "No: las luces deben estar homologadas."
+     "es": "No: las luces deben estar homologadas.",
+     "uk": "Ні: світлові прилади мають бути затвердженими."
     },
     {
      "en": "Yes, if it is brighter.",
-     "es": "Sí, si alumbra más."
+     "es": "Sí, si alumbra más.",
+     "uk": "Так, якщо вона яскравіша."
     },
     {
      "en": "Yes, in town.",
-     "es": "Sí, en poblado."
+     "es": "Sí, en poblado.",
+     "uk": "Так, у місті."
     }
    ],
    "why": {
     "en": "An unapproved light can dazzle and will fail the ITV.",
-    "es": "Una luz no homologada puede deslumbrar y no pasará la ITV."
+    "es": "Una luz no homologada puede deslumbrar y no pasará la ITV.",
+    "uk": "Незатверджена фара може засліплювати й не пройде ITV."
    }
   },
   {
@@ -2363,25 +2819,30 @@ window.DGT_DATA = {
    "tag": "equip",
    "q": {
     "en": "How can you protect your moped against theft?",
-    "es": "¿Cómo puedes proteger tu ciclomotor contra el robo?"
+    "es": "¿Cómo puedes proteger tu ciclomotor contra el robo?",
+    "uk": "Як захистити мопед від крадіжки?"
    },
    "o": [
     {
      "en": "Lock the steering and use a disc lock or a chain.",
-     "es": "Bloquear la dirección y usar un antirrobo de disco o una cadena."
+     "es": "Bloquear la dirección y usar un antirrobo de disco o una cadena.",
+     "uk": "Заблокувати кермо й користуватися замком на диск чи ланцюгом."
     },
     {
      "en": "Leave the key in it so it isn’t forced.",
-     "es": "Dejar la llave puesta para que no lo fuercen."
+     "es": "Dejar la llave puesta para que no lo fuercen.",
+     "uk": "Залишити в ньому ключ, щоб його не зламали."
     },
     {
      "en": "Park in dark, quiet places.",
-     "es": "Aparcar en sitios oscuros y solitarios."
+     "es": "Aparcar en sitios oscuros y solitarios.",
+     "uk": "Паркуватися в темних тихих місцях."
     }
    ],
    "why": {
     "en": "Park in lit, busy places.",
-    "es": "Aparca en sitios iluminados y concurridos."
+    "es": "Aparca en sitios iluminados y concurridos.",
+    "uk": "Паркуйтеся в освітлених людних місцях."
    }
   },
   {
@@ -2389,25 +2850,30 @@ window.DGT_DATA = {
    "tag": "equip",
    "q": {
     "en": "Must a light quadricycle carry a V-16 and a spare wheel like a car?",
-    "es": "¿Debe llevar un cuatriciclo ligero una V-16 y una rueda de repuesto como un turismo?"
+    "es": "¿Debe llevar un cuatriciclo ligero una V-16 y una rueda de repuesto como un turismo?",
+    "uk": "Чи мусить легкий квадрицикл возити V-16 і запасне колесо, як автомобіль?"
    },
    "o": [
     {
      "en": "No: that list leaves out quadricycles.",
-     "es": "No: esa lista excluye a los cuatriciclos."
+     "es": "No: esa lista excluye a los cuatriciclos.",
+     "uk": "Ні: цей перелік не стосується квадрициклів."
     },
     {
      "en": "Yes, like a car.",
-     "es": "Sí, como un turismo."
+     "es": "Sí, como un turismo.",
+     "uk": "Так, як автомобіль."
     },
     {
      "en": "Only the V-16.",
-     "es": "Solo la V-16."
+     "es": "Solo la V-16.",
+     "uk": "Лише V-16."
     }
    ],
    "why": {
     "en": "Annex XII of the RGV excludes three-wheelers and quadricycles.",
-    "es": "El anexo XII del RGV excluye a los vehículos de tres ruedas y a los cuatriciclos."
+    "es": "El anexo XII del RGV excluye a los vehículos de tres ruedas y a los cuatriciclos.",
+    "uk": "Додаток XII RGV виключає триколісні ТЗ і квадрицикли."
    }
   }
  ],
@@ -2416,243 +2882,297 @@ window.DGT_DATA = {
    "sec": 1,
    "en": "How a moped is built",
    "es": "Estructura del ciclomotor",
+   "uk": "Як побудований мопед",
    "recap": [
     [
      "The frame carries everything: engine, transmission, wheels, brakes, suspension, steering, lights.",
-     "El bastidor lo sostiene todo: motor, transmisión, ruedas, frenos, suspensión, dirección y alumbrado."
+     "El bastidor lo sostiene todo: motor, transmisión, ruedas, frenos, suspensión, dirección y alumbrado.",
+     "Рама несе все: двигун, трансмісію, колеса, гальма, підвіску, рульове керування, світло."
     ],
     [
      "Scooter: engine and automatic transmission in one unit that swings with the rear wheel.",
-     "Scooter: motor y transmisión automática en un conjunto que oscila con la rueda trasera."
+     "Scooter: motor y transmisión automática en un conjunto que oscila con la rueda trasera.",
+     "Скутер: двигун і автоматична трансмісія — один блок, що хитається разом із заднім колесом."
     ],
     [
      "Geared moped: clutch lever, gear pedal, rear-brake pedal, usually a chain.",
-     "Con marchas: maneta de embrague, pedal de cambio, pedal de freno trasero y normalmente cadena."
+     "Con marchas: maneta de embrague, pedal de cambio, pedal de freno trasero y normalmente cadena.",
+     "Мопед із передачами: важіль зчеплення, педаль передач, педаль заднього гальма, зазвичай ланцюг."
     ],
     [
      "Light quadricycle: four wheels, steering wheel, two pedals, belts — still a moped.",
-     "Cuatriciclo ligero: cuatro ruedas, volante, dos pedales y cinturones; sigue siendo ciclomotor."
+     "Cuatriciclo ligero: cuatro ruedas, volante, dos pedales y cinturones; sigue siendo ciclomotor.",
+     "Легкий квадрицикл: чотири колеса, кермо, дві педалі, паски — однаково мопед."
     ]
    ],
    "trap": [
     "Looking for a clutch lever on an automatic scooter.",
-    "Buscar la maneta de embrague en un scooter automático."
+    "Buscar la maneta de embrague en un scooter automático.",
+    "Шукати важіль зчеплення на скутері-автоматі."
    ]
   },
   "controls": {
    "sec": 2,
    "en": "The controls",
    "es": "Los mandos",
+   "uk": "Органи керування",
    "recap": [
     [
      "Scooter: right lever front brake, left lever rear brake, throttle on the right.",
-     "Scooter: maneta derecha freno delantero, izquierda freno trasero, acelerador a la derecha."
+     "Scooter: maneta derecha freno delantero, izquierda freno trasero, acelerador a la derecha.",
+     "Скутер: правий важіль — переднє гальмо, лівий — заднє, газ праворуч."
     ],
     [
      "Geared: left hand clutch, left foot gears, right foot rear brake.",
-     "Con marchas: mano izquierda embrague, pie izquierdo marchas, pie derecho freno trasero."
+     "Con marchas: mano izquierda embrague, pie izquierdo marchas, pie derecho freno trasero.",
+     "З передачами: ліва рука — зчеплення, ліва нога — передачі, права нога — заднє гальмо."
     ],
     [
      "Blue lamp = main beam; red oil-can or battery lamp = act on it.",
-     "Testigo azul = luz de carretera; testigo rojo de aceite o batería = actuar."
+     "Testigo azul = luz de carretera; testigo rojo de aceite o batería = actuar.",
+     "Синя лампа = дальнє світло; червона маслянка чи акумулятор = дійте."
     ],
     [
      "Two-wheeled moped: left mirror compulsory; closed quadricycle: interior and left.",
-     "Ciclomotor de dos ruedas: espejo izquierdo obligatorio; cuatriciclo cerrado: interior e izquierdo."
+     "Ciclomotor de dos ruedas: espejo izquierdo obligatorio; cuatriciclo cerrado: interior e izquierdo.",
+     "Двоколісний мопед: обов’язкове ліве дзеркало; закритий квадрицикл: внутрішнє й ліве."
     ]
    ],
    "trap": [
     "Thinking the right mirror is the compulsory one.",
-    "Creer que el espejo obligatorio es el derecho."
+    "Creer que el espejo obligatorio es el derecho.",
+    "Думати, що обов’язкове праве дзеркало."
    ]
   },
   "engine": {
    "sec": 3,
    "en": "Engine, fuel and exhaust",
    "es": "Motor, alimentación y escape",
+   "uk": "Двигун, пальне й вихлоп",
    "recap": [
     [
      "Four phases: intake, compression, explosion, exhaust; the spark plug lights the mixture.",
-     "Cuatro fases: admisión, compresión, explosión y escape; la bujía enciende la mezcla."
+     "Cuatro fases: admisión, compresión, explosión y escape; la bujía enciende la mezcla.",
+     "Чотири фази: впуск, стиснення, згоряння, випуск; свічка запалює суміш."
     ],
     [
      "Two-stroke: two piston movements, oil with the petrol (2T). Four-stroke: four, oil in the crankcase.",
-     "Dos tiempos: dos movimientos, aceite con la gasolina (2T). Cuatro tiempos: cuatro, aceite en el cárter."
+     "Dos tiempos: dos movimientos, aceite con la gasolina (2T). Cuatro tiempos: cuatro, aceite en el cárter.",
+     "Двотактний: два рухи поршня, олива з бензином (2T). Чотиритактний: чотири, олива в картері."
     ],
     [
      "Dirty air filter: more fuel, less power, more pollution.",
-     "Filtro de aire sucio: más consumo, menos potencia, más contaminación."
+     "Filtro de aire sucio: más consumo, menos potencia, más contaminación.",
+     "Брудний повітряний фільтр: більше пального, менша потужність, більше забруднення."
     ],
     [
      "The silencer is compulsory; the catalytic converter cleans the gases.",
-     "El silenciador es obligatorio; el catalizador depura los gases."
+     "El silenciador es obligatorio; el catalizador depura los gases.",
+     "Глушник обов’язковий; каталізатор очищає гази."
     ]
    ],
    "trap": [
     "Putting more oil in the two-stroke mixture “to protect the engine”.",
-    "Echar más aceite a la mezcla «para proteger el motor»."
+    "Echar más aceite a la mezcla «para proteger el motor».",
+    "Лити більше оливи в двотактну суміш, «щоб захистити двигун»."
    ]
   },
   "lube": {
    "sec": 3,
    "en": "Lubrication and cooling",
    "es": "Engrase y refrigeración",
+   "uk": "Змащення й охолодження",
    "recap": [
     [
      "Oil level: engine stopped and cold, moped upright and level, between MIN and MAX.",
-     "Nivel de aceite: motor parado y frío, ciclomotor derecho y en llano, entre MIN y MAX."
+     "Nivel de aceite: motor parado y frío, ciclomotor derecho y en llano, entre MIN y MAX.",
+     "Рівень оливи: двигун вимкнений і холодний, мопед стоїть рівно, між MIN і MAX."
     ],
     [
      "Oil change with the engine warm; used oil to a collection point.",
-     "Cambio de aceite con el motor caliente; aceite usado al punto de recogida."
+     "Cambio de aceite con el motor caliente; aceite usado al punto de recogida.",
+     "Заміна оливи на теплому двигуні; відпрацьовану оливу — в пункт збору."
     ],
     [
      "Air cooling: keep the fins and the fan clean.",
-     "Refrigeración por aire: aletas y ventilador limpios."
+     "Refrigeración por aire: aletas y ventilador limpios.",
+     "Повітряне охолодження: тримайте ребра й вентилятор чистими."
     ],
     [
      "Liquid cooling: level cold; never open the tank hot.",
-     "Por líquido: nivel en frío; nunca abrir el depósito en caliente."
+     "Por líquido: nivel en frío; nunca abrir el depósito en caliente.",
+     "Рідинне: рівень на холодному; ніколи не відкривайте бачок гарячим."
     ]
    ],
    "trap": [
     "Checking the oil on the side stand right after a ride.",
-    "Comprobar el aceite sobre la pata de cabra nada más llegar."
+    "Comprobar el aceite sobre la pata de cabra nada más llegar.",
+    "Перевіряти оливу на бічній підніжці одразу після поїздки."
    ]
   },
   "elec": {
    "sec": 3,
    "en": "Electrics and electric mopeds",
    "es": "Sistema eléctrico y ciclomotores eléctricos",
+   "uk": "Електрообладнання й електромопеди",
    "recap": [
     [
      "The battery powers the moped with the engine stopped; the generator recharges it.",
-     "La batería da electricidad con el motor parado; el generador la recarga."
+     "La batería da electricidad con el motor parado; el generador la recarga.",
+     "Акумулятор живить мопед, коли двигун вимкнений; генератор його заряджає."
     ],
     [
      "Battery lamp on while riding: the charging fails. Top up only with distilled water.",
-     "Testigo de batería en marcha: falla la carga. Rellenar solo con agua destilada."
+     "Testigo de batería en marcha: falla la carga. Rellenar solo con agua destilada.",
+     "Лампа акумулятора світиться під час їзди: зарядка не працює. Доливайте лише дистильовану воду."
     ],
     [
      "Several lights fail at once: a fuse — replace it with one of the same rating.",
-     "Fallan varias luces a la vez: un fusible; cambiarlo por otro del mismo amperaje."
+     "Fallan varias luces a la vez: un fusible; cambiarlo por otro del mismo amperaje.",
+     "Кілька світлових приладів відмовили разом: запобіжник — замініть на такий самого номіналу."
     ],
     [
      "Electric: up to 4 kW; maker’s charger, dry and ventilated place; range falls with cold.",
-     "Eléctrico: hasta 4 kW; cargador del fabricante, lugar seco y ventilado; la autonomía baja con frío."
+     "Eléctrico: hasta 4 kW; cargador del fabricante, lugar seco y ventilado; la autonomía baja con frío.",
+     "Електромопед: до 4 кВт; зарядний пристрій виробника, сухе провітрюване місце; від холоду запас ходу падає."
     ]
    ],
    "trap": [
     "Fitting a stronger fuse so it doesn’t blow again.",
-    "Poner un fusible más fuerte para que no vuelva a fundirse."
+    "Poner un fusible más fuerte para que no vuelva a fundirse.",
+    "Поставити сильніший запобіжник, щоб він більше не перегорав."
    ]
   },
   "trans": {
    "sec": 3,
    "en": "The transmission",
    "es": "La transmisión",
+   "uk": "Трансмісія",
    "recap": [
     [
      "Scooter: a belt between two pulleys changes the ratio by itself; a centrifugal clutch.",
-     "Scooter: una correa entre dos poleas cambia sola la relación; embrague centrífugo."
+     "Scooter: una correa entre dos poleas cambia sola la relación; embrague centrífugo.",
+     "Скутер: пас між двома шківами сам змінює передавальне число; відцентрове зчеплення."
     ],
     [
      "Belt and rollers: changed when the maker says; a worn belt slips or breaks.",
-     "Correa y rodillos: se cambian cuando dice el fabricante; una correa gastada patina o se rompe."
+     "Correa y rodillos: se cambian cuando dice el fabricante; una correa gastada patina o se rompe.",
+     "Пас і ролики міняють, коли каже виробник; зношений пас прослизає чи рветься."
     ],
     [
      "Geared: clutch, gearbox, chain. Grease and tension the chain, always after rain.",
-     "Con marchas: embrague, caja de cambios, cadena. Engrasar y tensar la cadena, siempre tras la lluvia."
+     "Con marchas: embrague, caja de cambios, cadena. Engrasar y tensar la cadena, siempre tras la lluvia.",
+     "З передачами: зчеплення, коробка, ланцюг. Змащуйте й натягуйте ланцюг, завжди після дощу."
     ],
     [
      "Too slack, the chain jumps off; too tight, it wears everything.",
-     "Muy floja, la cadena se sale; muy tensa, lo desgasta todo."
+     "Muy floja, la cadena se sale; muy tensa, lo desgasta todo.",
+     "Надто провислий ланцюг злітає; надто натягнутий усе зношує."
     ]
    ],
    "trap": [
     "Tightening the chain as hard as possible.",
-    "Tensar la cadena al máximo."
+    "Tensar la cadena al máximo.",
+    "Натягувати ланцюг якомога сильніше."
    ]
   },
   "safety": {
    "sec": 4,
    "en": "Active and passive safety",
    "es": "Seguridad activa y pasiva",
+   "uk": "Активна й пасивна безпека",
    "recap": [
     [
      "Active safety avoids the accident: tyres, brakes, suspension, steering, lights.",
-     "La activa evita el accidente: neumáticos, frenos, suspensión, dirección y alumbrado."
+     "La activa evita el accidente: neumáticos, frenos, suspensión, dirección y alumbrado.",
+     "Активна безпека запобігає аварії: шини, гальма, підвіска, рульове керування, світло."
     ],
     [
      "Passive safety reduces the harm: on a moped, above all the helmet and your gear.",
-     "La pasiva reduce los daños: en ciclomotor, sobre todo el casco y tu equipo."
+     "La pasiva reduce los daños: en ciclomotor, sobre todo el casco y tu equipo.",
+     "Пасивна безпека зменшує шкоду: на мопеді передусім шолом і ваше спорядження."
     ],
     [
      "Tyres: maker’s pressure, checked cold; change at the wear indicators; no bulges or cracks.",
-     "Neumáticos: presión del fabricante, en frío; cambiar en los indicadores de desgaste; sin bultos ni grietas."
+     "Neumáticos: presión del fabricante, en frío; cambiar en los indicadores de desgaste; sin bultos ni grietas.",
+     "Шини: тиск виробника, на холодних; міняти за індикаторами зносу; без здуттів і тріщин."
     ],
     [
      "Brake fluid between MIN and MAX; a falling level = worn pads or a leak.",
-     "Líquido de frenos entre MIN y MAX; si baja = pastillas gastadas o fuga."
+     "Líquido de frenos entre MIN y MAX; si baja = pastillas gastadas o fuga.",
+     "Гальмівна рідина між MIN і MAX; рівень падає = зношені колодки чи витік."
     ]
    ],
    "trap": [
     "Checking the tyre pressure when the tyres are hot.",
-    "Comprobar la presión con los neumáticos calientes."
+    "Comprobar la presión con los neumáticos calientes.",
+    "Перевіряти тиск у шинах, коли вони гарячі."
    ]
   },
   "check": {
    "sec": 5,
    "en": "Checks, maintenance and breakdowns",
    "es": "Comprobaciones, mantenimiento y averías",
+   "uk": "Перевірки, обслуговування й несправності",
    "recap": [
     [
      "Before riding: tyres, brakes, lights and horn, mirrors, fuel or charge, steering, disc lock off.",
-     "Antes de salir: neumáticos, frenos, luces y claxon, espejos, combustible o carga, dirección, antirrobo quitado."
+     "Antes de salir: neumáticos, frenos, luces y claxon, espejos, combustible o carga, dirección, antirrobo quitado.",
+     "Перед поїздкою: шини, гальма, світло й сигнал, дзеркала, пальне чи заряд, кермо, замок із диска знято."
     ],
     [
      "Follow the maker’s schedule; pass the ITV when due; check after a fall.",
-     "Seguir el plan del fabricante; pasar la ITV cuando toque; revisar tras una caída."
+     "Seguir el plan del fabricante; pasar la ITV cuando toque; revisar tras una caída.",
+     "Дотримуйтеся графіка виробника; проходьте ITV вчасно; перевірка після падіння."
     ],
     [
      "Black smoke = too much fuel or too little air; bluish white = burnt oil.",
-     "Humo negro = exceso de combustible o falta de aire; blanco azulado = aceite quemado."
+     "Humo negro = exceso de combustible o falta de aire; blanco azulado = aceite quemado.",
+     "Чорний дим = забагато пального чи замало повітря; синювато-білий = олива згоряє."
     ],
     [
      "White smoke on a cold start that goes away = water vapour, normal.",
-     "Humo blanco al arrancar en frío que desaparece = vapor de agua, normal."
+     "Humo blanco al arrancar en frío que desaparece = vapor de agua, normal.",
+     "Білий дим на холодному пуску, що зникає, = водяна пара, це нормально."
     ]
    ],
    "trap": [
     "Taking white smoke on a cold morning for a breakdown.",
-    "Tomar por avería el humo blanco de una mañana fría."
+    "Tomar por avería el humo blanco de una mañana fría.",
+    "Вважати білий дим холодного ранку несправністю."
    ]
   },
   "equip": {
    "sec": 6,
    "en": "Accessories, spares and equipment",
    "es": "Accesorios, repuestos y equipamiento",
+   "uk": "Приладдя, запчастини й обладнання",
    "recap": [
     [
      "Accessories must be approved; a major change needs the ITV.",
-     "Los accesorios deben estar homologados; una reforma importante necesita la ITV."
+     "Los accesorios deben estar homologados; una reforma importante necesita la ITV.",
+     "Приладдя має бути затвердженим; суттєва зміна потребує ITV."
     ],
     [
      "Tuning a moped beyond 45 km/h is an illegal modification.",
-     "Trucar el ciclomotor por encima de 45 km/h es una reforma ilegal."
+     "Trucar el ciclomotor por encima de 45 km/h es una reforma ilegal.",
+     "Форсування мопеда понад 45 км/год — незаконне переобладнання."
     ],
     [
      "No compulsory spares or equipment on a moped or light quadricycle.",
-     "Sin repuestos ni equipamiento obligatorios en ciclomotor o cuatriciclo ligero."
+     "Sin repuestos ni equipamiento obligatorios en ciclomotor o cuatriciclo ligero.",
+     "На мопеді чи легкому квадрициклі обов’язкових запчастин чи обладнання немає."
     ],
     [
      "Riding for work: a high-visibility vest on. Anti-theft: steering lock, disc lock with reminder cable.",
-     "Por trabajo: chaleco de alta visibilidad puesto. Antirrobo: bloqueo de dirección, antirrobo de disco con cable recordatorio."
+     "Por trabajo: chaleco de alta visibilidad puesto. Antirrobo: bloqueo de dirección, antirrobo de disco con cable recordatorio.",
+     "Їзда по роботі: жилет вдягнено. Від крадіжки: блокування керма, замок на диск із тросиком-нагадувачем."
     ]
    ],
    "trap": [
     "Thinking a moped must carry the V-16 like a car.",
-    "Creer que el ciclomotor debe llevar la V-16 como un turismo."
+    "Creer que el ciclomotor debe llevar la V-16 como un turismo.",
+    "Думати, що мопед мусить возити V-16, як автомобіль."
    ]
   }
  }

@@ -62,7 +62,7 @@ CATEGORIES = [
                  10: T("Accidents and their factors", "Los accidentes y sus factores", "ДТП та їхні чинники"),
                  11: T("First aid", "Primeros auxilios", "Перша допомога"),
                  12: T("Riding techniques", "Técnicas de conducción", "Техніка керування"),
-                 13: T("Maintenance and accessories", "Mantenimiento del vehículo y accesorios")}),
+                 13: T("Maintenance and accessories", "Mantenimiento del vehículo y accesorios", "Технічне обслуговування та приладдя")}),
 ]
 
 

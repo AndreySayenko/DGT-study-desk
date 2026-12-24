@@ -660,13 +660,15 @@ window.DGT_CATALOG = {
      "n": 13,
      "title": {
       "en": "Maintenance and accessories",
-      "es": "Mantenimiento del vehículo y accesorios"
+      "es": "Mantenimiento del vehículo y accesorios",
+      "uk": "Технічне обслуговування та приладдя"
      },
      "page": "topics/am-13.html",
      "questions": 89,
      "langs": [
       "en",
-      "es"
+      "es",
+      "uk"
      ]
     }
    ]
