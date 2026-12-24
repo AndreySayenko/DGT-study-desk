@@ -13,11 +13,13 @@ window.DGT_DATA = {
  },
  "langs": [
   "en",
-  "es"
+  "es",
+  "uk"
  ],
  "title": {
   "en": "Topic 10 · Accidents and risk factors",
-  "es": "Tema 10 · Accidentes y factores de riesgo"
+  "es": "Tema 10 · Accidentes y factores de riesgo",
+  "uk": "Тема 10 · ДТП та чинники ризику"
  },
  "bank": [
   {
@@ -25,25 +27,30 @@ window.DGT_DATA = {
    "tag": "accid",
    "q": {
     "en": "Which factor is behind most traffic accidents?",
-    "es": "¿Qué factor está detrás de la mayoría de los accidentes de tráfico?"
+    "es": "¿Qué factor está detrás de la mayoría de los accidentes de tráfico?",
+    "uk": "Який чинник стоїть за більшістю дорожніх аварій?"
    },
    "o": [
     {
      "en": "The human factor.",
-     "es": "El factor humano."
+     "es": "El factor humano.",
+     "uk": "Людський чинник."
     },
     {
      "en": "The vehicle.",
-     "es": "El vehículo."
+     "es": "El vehículo.",
+     "uk": "Транспортний засіб."
     },
     {
      "en": "The road.",
-     "es": "La vía."
+     "es": "La vía.",
+     "uk": "Дорога."
     }
    ],
    "why": {
     "en": "The human factor causes 70–90 % of accidents; the road 10–35 %, the vehicle 4–13 %.",
-    "es": "El factor humano causa el 70–90 % de los accidentes; la vía, el 10–35 %; el vehículo, el 4–13 %."
+    "es": "El factor humano causa el 70–90 % de los accidentes; la vía, el 10–35 %; el vehículo, el 4–13 %.",
+    "uk": "Людський чинник спричиняє 70–90 % аварій; дорога — 10–35 %, транспортний засіб — 4–13 %."
    }
   },
   {
@@ -51,25 +58,30 @@ window.DGT_DATA = {
    "tag": "accid",
    "q": {
     "en": "Are moped riders vulnerable road users?",
-    "es": "¿Los conductores de ciclomotor son usuarios vulnerables de la vía?"
+    "es": "¿Los conductores de ciclomotor son usuarios vulnerables de la vía?",
+    "uk": "Чи є водії мопедів уразливими учасниками руху?"
    },
    "o": [
     {
      "en": "Yes, riders and their passengers.",
-     "es": "Sí, los conductores y sus pasajeros."
+     "es": "Sí, los conductores y sus pasajeros.",
+     "uk": "Так, водії та їхні пасажири."
     },
     {
      "en": "Only riders under 18.",
-     "es": "Solo los menores de 18 años."
+     "es": "Solo los menores de 18 años.",
+     "uk": "Лише водії, молодші за 18."
     },
     {
      "en": "No, only pedestrians and cyclists.",
-     "es": "No, solo los peatones y los ciclistas."
+     "es": "No, solo los peatones y los ciclistas.",
+     "uk": "Ні, лише пішоходи й велосипедисти."
     }
    ],
    "why": {
     "en": "The law includes moped and motorcycle riders and passengers among the vulnerable users.",
-    "es": "La ley incluye a conductores y pasajeros de ciclomotores y motocicletas entre los usuarios vulnerables."
+    "es": "La ley incluye a conductores y pasajeros de ciclomotores y motocicletas entre los usuarios vulnerables.",
+    "uk": "Закон відносить водіїв і пасажирів мопедів і мотоциклів до уразливих учасників руху."
    }
   },
   {
@@ -77,25 +89,30 @@ window.DGT_DATA = {
    "tag": "accid",
    "q": {
     "en": "Where do more accidents with victims happen?",
-    "es": "¿Dónde se producen más accidentes con víctimas?"
+    "es": "¿Dónde se producen más accidentes con víctimas?",
+    "uk": "Де стається більше аварій із потерпілими?"
    },
    "o": [
     {
      "en": "In towns, although more people die on interurban roads.",
-     "es": "En vías urbanas, aunque mueren más personas en las interurbanas."
+     "es": "En vías urbanas, aunque mueren más personas en las interurbanas.",
+     "uk": "У населених пунктах, хоча більше людей гине на заміських дорогах."
     },
     {
      "en": "On autopistas and autovías.",
-     "es": "En autopistas y autovías."
+     "es": "En autopistas y autovías.",
+     "uk": "На autopistas та autovías."
     },
     {
      "en": "On interurban roads, although more people die in towns.",
-     "es": "En vías interurbanas, aunque mueren más personas en ciudad."
+     "es": "En vías interurbanas, aunque mueren más personas en ciudad.",
+     "uk": "На заміських дорогах, хоча більше людей гине в містах."
     }
    ],
    "why": {
     "en": "More accidents in town; more deaths out of town, where speeds are higher.",
-    "es": "Más accidentes en ciudad; más fallecidos fuera, donde se circula más deprisa."
+    "es": "Más accidentes en ciudad; más fallecidos fuera, donde se circula más deprisa.",
+    "uk": "Більше аварій у місті; більше смертей за містом, де швидкості вищі."
    }
   },
   {
@@ -103,25 +120,30 @@ window.DGT_DATA = {
    "tag": "accid",
    "q": {
     "en": "Why are moped accidents so often serious?",
-    "es": "¿Por qué los accidentes de ciclomotor son a menudo graves?"
+    "es": "¿Por qué los accidentes de ciclomotor son a menudo graves?",
+    "uk": "Чому аварії з мопедами так часто бувають тяжкими?"
    },
    "o": [
     {
      "en": "The rider has no bodywork to protect them.",
-     "es": "El conductor no tiene carrocería que le proteja."
+     "es": "El conductor no tiene carrocería que le proteja.",
+     "uk": "Водія не захищає кузов."
     },
     {
      "en": "Mopeds are faster than cars.",
-     "es": "Los ciclomotores son más rápidos que los turismos."
+     "es": "Los ciclomotores son más rápidos que los turismos.",
+     "uk": "Мопеди швидші за легковики."
     },
     {
      "en": "Moped brakes don’t work in town.",
-     "es": "Los frenos del ciclomotor no funcionan en ciudad."
+     "es": "Los frenos del ciclomotor no funcionan en ciudad.",
+     "uk": "Гальма мопеда не працюють у місті."
     }
    ],
    "why": {
     "en": "In a crash the body takes the blow; the head injury is what kills.",
-    "es": "En un choque el golpe lo recibe el cuerpo; lo que mata es la lesión en la cabeza."
+    "es": "En un choque el golpe lo recibe el cuerpo; lo que mata es la lesión en la cabeza.",
+    "uk": "В аварії удар приймає тіло; вбиває травма голови."
    }
   },
   {
@@ -129,25 +151,30 @@ window.DGT_DATA = {
    "tag": "accid",
    "q": {
     "en": "Which is one of the main reasons for the high death rate of moped riders?",
-    "es": "¿Cuál es uno de los principales motivos de la alta mortalidad de los conductores de ciclomotor?"
+    "es": "¿Cuál es uno de los principales motivos de la alta mortalidad de los conductores de ciclomotor?",
+    "uk": "Яка одна з головних причин високої смертності водіїв мопедів?"
    },
    "o": [
     {
      "en": "Not wearing the helmet, or wearing it unfastened.",
-     "es": "No usar el casco, o llevarlo sin abrochar."
+     "es": "No usar el casco, o llevarlo sin abrochar.",
+     "uk": "Їзда без шолома чи з незастебнутим шоломом."
     },
     {
      "en": "Riding with the dipped beam on.",
-     "es": "Circular con la luz de cruce encendida."
+     "es": "Circular con la luz de cruce encendida.",
+     "uk": "Їзда з увімкненим ближнім світлом."
     },
     {
      "en": "Using both brakes at once.",
-     "es": "Usar los dos frenos a la vez."
+     "es": "Usar los dos frenos a la vez.",
+     "uk": "Гальмування обома гальмами одночасно."
     }
    ],
    "why": {
     "en": "The helmet absorbs much of the impact; unfastened, it can fly off.",
-    "es": "El casco absorbe gran parte del impacto; sin abrochar, puede salir despedido."
+    "es": "El casco absorbe gran parte del impacto; sin abrochar, puede salir despedido.",
+    "uk": "Шолом поглинає значну частину удару; незастебнутий — може злетіти."
    }
   },
   {
@@ -155,25 +182,30 @@ window.DGT_DATA = {
    "tag": "accid",
    "q": {
     "en": "Which of these is among the most frequent causes of accidents?",
-    "es": "¿Cuál de estas es una de las causas más frecuentes de accidente?"
+    "es": "¿Cuál de estas es una de las causas más frecuentes de accidente?",
+    "uk": "Що з цього належить до найчастіших причин аварій?"
    },
    "o": [
     {
      "en": "Distraction, not keeping the safety distance, unsuitable speed.",
-     "es": "La distracción, no guardar la distancia de seguridad, la velocidad inadecuada."
+     "es": "La distracción, no guardar la distancia de seguridad, la velocidad inadecuada.",
+     "uk": "Відволікання, недотримання безпечної дистанції, невідповідна швидкість."
     },
     {
      "en": "Wearing bright clothing.",
-     "es": "Llevar ropa de colores vivos."
+     "es": "Llevar ropa de colores vivos.",
+     "uk": "Яскравий одяг."
     },
     {
      "en": "Signalling too early.",
-     "es": "Señalizar demasiado pronto."
+     "es": "Señalizar demasiado pronto.",
+     "uk": "Завчасний сигнал."
     }
    ],
    "why": {
     "en": "Also: not giving way, wrong turns, illegal overtaking.",
-    "es": "También: no ceder el paso, giros indebidos, adelantamientos antirreglamentarios."
+    "es": "También: no ceder el paso, giros indebidos, adelantamientos antirreglamentarios.",
+    "uk": "А також ненадання переваги, неправильні повороти, незаконний обгін."
    }
   },
   {
@@ -181,25 +213,30 @@ window.DGT_DATA = {
    "tag": "novice",
    "q": {
     "en": "When do young riders have the most accidents?",
-    "es": "¿Cuándo tienen más accidentes los conductores jóvenes?"
+    "es": "¿Cuándo tienen más accidentes los conductores jóvenes?",
+    "uk": "Коли молоді водії потрапляють в аварії найчастіше?"
    },
    "o": [
     {
      "en": "At night and in the early hours, at weekends, going out with friends.",
-     "es": "De noche y de madrugada, los fines de semana, al salir con amigos."
+     "es": "De noche y de madrugada, los fines de semana, al salir con amigos.",
+     "uk": "Уночі й ранніми годинами, у вихідні, після вечірки з друзями."
     },
     {
      "en": "On weekday mornings with little traffic.",
-     "es": "Las mañanas laborables con poco tráfico."
+     "es": "Las mañanas laborables con poco tráfico.",
+     "uk": "Буднього ранку, коли мало транспорту."
     },
     {
      "en": "Only in summer at midday.",
-     "es": "Solo en verano a mediodía."
+     "es": "Solo en verano a mediodía.",
+     "uk": "Лише влітку опівдні."
     }
    ],
    "why": {
     "en": "Leisure, night, alcohol and several occupants: the classic combination.",
-    "es": "Ocio, noche, alcohol y varios ocupantes: la combinación clásica."
+    "es": "Ocio, noche, alcohol y varios ocupantes: la combinación clásica.",
+    "uk": "Дозвілля, ніч, алкоголь і кілька людей у ТЗ: класичне поєднання."
    }
   },
   {
@@ -207,25 +244,30 @@ window.DGT_DATA = {
    "tag": "novice",
    "q": {
     "en": "Why do young riders have a higher accident rate?",
-    "es": "¿Por qué los conductores jóvenes tienen más accidentes?"
+    "es": "¿Por qué los conductores jóvenes tienen más accidentes?",
+    "uk": "Чому аварійність молодих водіїв вища?"
    },
    "o": [
     {
      "en": "Inexperience, speeding, breaking rules, alcohol and drugs.",
-     "es": "Inexperiencia, velocidad, infracciones, alcohol y drogas."
+     "es": "Inexperiencia, velocidad, infracciones, alcohol y drogas.",
+     "uk": "Недосвідченість, перевищення швидкості, порушення правил, алкоголь і наркотики."
     },
     {
      "en": "Because their reflexes are slower.",
-     "es": "Porque sus reflejos son más lentos."
+     "es": "Porque sus reflejos son más lentos.",
+     "uk": "Бо в них повільніші рефлекси."
     },
     {
      "en": "Because they always ride older mopeds.",
-     "es": "Porque siempre llevan ciclomotores más viejos."
+     "es": "Porque siempre llevan ciclomotores más viejos.",
+     "uk": "Бо вони завжди їздять на старіших мопедах."
     }
    ],
    "why": {
     "en": "Good reflexes don’t make up for a lack of experience.",
-    "es": "Unos buenos reflejos no compensan la falta de experiencia."
+    "es": "Unos buenos reflejos no compensan la falta de experiencia.",
+    "uk": "Добрі рефлекси не замінюють досвіду."
    }
   },
   {
@@ -233,25 +275,30 @@ window.DGT_DATA = {
    "tag": "novice",
    "q": {
     "en": "Riding with a group of friends, a young rider tends to…",
-    "es": "Circulando con un grupo de amigos, un conductor joven tiende a…"
+    "es": "Circulando con un grupo de amigos, un conductor joven tiende a…",
+    "uk": "Їдучи з компанією друзів, молодий водій схильний…"
    },
    "o": [
     {
      "en": "Take more risks, to show off.",
-     "es": "Asumir más riesgos, para lucirse."
+     "es": "Asumir más riesgos, para lucirse.",
+     "uk": "Ризикувати більше, щоб похизуватися."
     },
     {
      "en": "Ride more carefully.",
-     "es": "Conducir con más prudencia."
+     "es": "Conducir con más prudencia.",
+     "uk": "Їхати обережніше."
     },
     {
      "en": "Ride more slowly than alone.",
-     "es": "Ir más despacio que solo."
+     "es": "Ir más despacio que solo.",
+     "uk": "Їхати повільніше, ніж сам."
     }
    ],
    "why": {
     "en": "The group pushes up the risk; don’t let others set your speed.",
-    "es": "El grupo aumenta el riesgo; no dejes que otros marquen tu velocidad."
+    "es": "El grupo aumenta el riesgo; no dejes que otros marquen tu velocidad.",
+    "uk": "Компанія підвищує ризик; не дозволяйте іншим задавати вам швидкість."
    }
   },
   {
@@ -259,25 +306,30 @@ window.DGT_DATA = {
    "tag": "novice",
    "q": {
     "en": "What is typical of a new rider?",
-    "es": "¿Qué es típico de un conductor novel?"
+    "es": "¿Qué es típico de un conductor novel?",
+    "uk": "Що типово для нового водія?"
    },
    "o": [
     {
      "en": "Overestimating their skill and underestimating the risk.",
-     "es": "Sobrevalorar su habilidad e infravalorar el riesgo."
+     "es": "Sobrevalorar su habilidad e infravalorar el riesgo.",
+     "uk": "Переоцінювати своє вміння й недооцінювати ризик."
     },
     {
      "en": "Seeing danger everywhere and never taking risks.",
-     "es": "Ver peligro en todas partes y no arriesgar nunca."
+     "es": "Ver peligro en todas partes y no arriesgar nunca.",
+     "uk": "Бачити небезпеку всюди й ніколи не ризикувати."
     },
     {
      "en": "Having the most experience on the road.",
-     "es": "Tener la mayor experiencia en la vía."
+     "es": "Tener la mayor experiencia en la vía.",
+     "uk": "Мати найбільше досвіду на дорозі."
     }
    ],
    "why": {
     "en": "Feeling in control is not the same as being in control.",
-    "es": "Sentirse en control no es lo mismo que tener el control."
+    "es": "Sentirse en control no es lo mismo que tener el control.",
+    "uk": "Відчувати контроль — не те саме, що мати контроль."
    }
   },
   {
@@ -285,25 +337,30 @@ window.DGT_DATA = {
    "tag": "novice",
    "q": {
     "en": "From what age does the accident risk of young people rise sharply?",
-    "es": "¿Desde qué edad aumenta mucho el riesgo de accidente de los jóvenes?"
+    "es": "¿Desde qué edad aumenta mucho el riesgo de accidente de los jóvenes?",
+    "uk": "З якого віку ризик аварії в молоді різко зростає?"
    },
    "o": [
     {
      "en": "From 14–15, the age of the first moped riders.",
-     "es": "Desde los 14–15 años, la edad de los primeros ciclomotoristas."
+     "es": "Desde los 14–15 años, la edad de los primeros ciclomotoristas.",
+     "uk": "З 14–15 років — віку перших водіїв мопедів."
     },
     {
      "en": "From 25.",
-     "es": "Desde los 25 años."
+     "es": "Desde los 25 años.",
+     "uk": "З 25."
     },
     {
      "en": "Only from 18.",
-     "es": "Solo desde los 18 años."
+     "es": "Solo desde los 18 años.",
+     "uk": "Лише з 18."
     }
    ],
    "why": {
     "en": "Road accidents are the main cause of injury and death at 15–29.",
-    "es": "Los accidentes son la primera causa de lesiones y muerte entre los 15 y los 29 años."
+    "es": "Los accidentes son la primera causa de lesiones y muerte entre los 15 y los 29 años.",
+    "uk": "ДТП — головна причина травм і смертей у віці 15–29 років."
    }
   },
   {
@@ -311,25 +368,30 @@ window.DGT_DATA = {
    "tag": "decide",
    "q": {
     "en": "About how much of the information you need to ride comes through your eyes?",
-    "es": "¿Qué parte de la información necesaria para conducir llega por la vista?"
+    "es": "¿Qué parte de la información necesaria para conducir llega por la vista?",
+    "uk": "Яка частка інформації, потрібної для їзди, надходить через очі?"
    },
    "o": [
     {
      "en": "About 90 %.",
-     "es": "Cerca del 90 %."
+     "es": "Cerca del 90 %.",
+     "uk": "Близько 90 %."
     },
     {
      "en": "About 50 %.",
-     "es": "Cerca del 50 %."
+     "es": "Cerca del 50 %.",
+     "uk": "Близько 50 %."
     },
     {
      "en": "About 25 %.",
-     "es": "Cerca del 25 %."
+     "es": "Cerca del 25 %.",
+     "uk": "Близько 25 %."
     }
    ],
    "why": {
     "en": "Vision is by far the main source: look far ahead and check the mirrors.",
-    "es": "La vista es con mucho la fuente principal: mira a lo lejos y revisa los espejos."
+    "es": "La vista es con mucho la fuente principal: mira a lo lejos y revisa los espejos.",
+    "uk": "Зір — головне джерело: дивіться далеко вперед і перевіряйте дзеркала."
    }
   },
   {
@@ -337,25 +399,30 @@ window.DGT_DATA = {
    "tag": "decide",
    "q": {
     "en": "What is the right order of the steps of a decision in traffic?",
-    "es": "¿Cuál es el orden correcto de los pasos de una decisión en el tráfico?"
+    "es": "¿Cuál es el orden correcto de los pasos de una decisión en el tráfico?",
+    "uk": "Який правильний порядок кроків рішення в русі?"
    },
    "o": [
     {
      "en": "Perceive, predict, decide, act.",
-     "es": "Percibir, prever, decidir, actuar."
+     "es": "Percibir, prever, decidir, actuar.",
+     "uk": "Сприйняти, передбачити, вирішити, діяти."
     },
     {
      "en": "Act, decide, perceive, predict.",
-     "es": "Actuar, decidir, percibir, prever."
+     "es": "Actuar, decidir, percibir, prever.",
+     "uk": "Діяти, вирішити, сприйняти, передбачити."
     },
     {
      "en": "Decide, act, predict, perceive.",
-     "es": "Decidir, actuar, prever, percibir."
+     "es": "Decidir, actuar, prever, percibir.",
+     "uk": "Вирішити, діяти, передбачити, сприйняти."
     }
    ],
    "why": {
     "en": "From perceiving to acting is your reaction time.",
-    "es": "De percibir a actuar transcurre tu tiempo de reacción."
+    "es": "De percibir a actuar transcurre tu tiempo de reacción.",
+    "uk": "Від сприйняття до дії — це ваш час реакції."
    }
   },
   {
@@ -363,25 +430,30 @@ window.DGT_DATA = {
    "tag": "decide",
    "q": {
     "en": "Most accidents begin with…",
-    "es": "La mayoría de los accidentes empiezan por…"
+    "es": "La mayoría de los accidentes empiezan por…",
+    "uk": "Більшість аварій починається з…"
    },
    "o": [
     {
      "en": "A mistake in seeing or judging the situation.",
-     "es": "Un fallo al ver o valorar la situación."
+     "es": "Un fallo al ver o valorar la situación.",
+     "uk": "Помилки в тому, що побачили, чи в оцінці ситуації."
     },
     {
      "en": "A lack of physical strength.",
-     "es": "Falta de fuerza física."
+     "es": "Falta de fuerza física.",
+     "uk": "Нестачі фізичної сили."
     },
     {
      "en": "A mechanical breakdown.",
-     "es": "Una avería mecánica."
+     "es": "Una avería mecánica.",
+     "uk": "Механічної поломки."
     }
    ],
    "why": {
     "en": "Not seeing, or misjudging, comes before the crash.",
-    "es": "No ver, o valorar mal, es lo que precede al accidente."
+    "es": "No ver, o valorar mal, es lo que precede al accidente.",
+    "uk": "Не побачили чи неправильно оцінили — це буває до зіткнення."
    }
   },
   {
@@ -389,25 +461,30 @@ window.DGT_DATA = {
    "tag": "decide",
    "q": {
     "en": "Before moving sideways or changing lane, besides using the mirrors you should…",
-    "es": "Antes de desplazarte lateralmente o cambiar de carril, además de mirar los espejos debes…"
+    "es": "Antes de desplazarte lateralmente o cambiar de carril, además de mirar los espejos debes…",
+    "uk": "Перед бічним рухом чи зміною смуги, крім дзеркал, слід…"
    },
    "o": [
     {
      "en": "Turn your head to check the blind spot.",
-     "es": "Girar la cabeza para comprobar el ángulo muerto."
+     "es": "Girar la cabeza para comprobar el ángulo muerto.",
+     "uk": "Повернути голову й перевірити мертву зону."
     },
     {
      "en": "Sound the horn.",
-     "es": "Tocar el claxon."
+     "es": "Tocar el claxon.",
+     "uk": "Подати звуковий сигнал."
     },
     {
      "en": "Switch on the main beam.",
-     "es": "Encender la luz de carretera."
+     "es": "Encender la luz de carretera.",
+     "uk": "Увімкнути дальнє світло."
     }
    ],
    "why": {
     "en": "Mirrors leave gaps: a quick look over your shoulder covers them.",
-    "es": "Los espejos dejan huecos: un vistazo por encima del hombro los cubre."
+    "es": "Los espejos dejan huecos: un vistazo por encima del hombro los cubre.",
+    "uk": "Дзеркала мають сліпі ділянки: швидкий погляд через плече їх закриває."
    }
   },
   {
@@ -415,25 +492,30 @@ window.DGT_DATA = {
    "tag": "decide",
    "q": {
     "en": "A car is waiting to come out of a side road on your right. What should you predict?",
-    "es": "Un turismo espera para salir de una vía lateral a tu derecha. ¿Qué debes prever?"
+    "es": "Un turismo espera para salir de una vía lateral a tu derecha. ¿Qué debes prever?",
+    "uk": "Автомобіль праворуч чекає, щоб виїхати з бічної дороги. Що слід передбачити?"
    },
    "o": [
     {
      "en": "That it may pull out because its driver hasn’t seen you.",
-     "es": "Que puede salir porque su conductor no te ha visto."
+     "es": "Que puede salir porque su conductor no te ha visto.",
+     "uk": "Що він може виїхати, бо водій вас не побачив."
     },
     {
      "en": "That it will always wait for you.",
-     "es": "Que siempre te esperará."
+     "es": "Que siempre te esperará.",
+     "uk": "Що він завжди на вас зачекає."
     },
     {
      "en": "That it will flash its lights before moving.",
-     "es": "Que hará ráfagas antes de moverse."
+     "es": "Que hará ráfagas antes de moverse.",
+     "uk": "Що він блимне фарами, перш ніж рушити."
     }
    ],
    "why": {
     "en": "Slow down and keep your fingers ready on the brakes.",
-    "es": "Reduce y lleva los dedos preparados sobre los frenos."
+    "es": "Reduce y lleva los dedos preparados sobre los frenos.",
+    "uk": "Сповільніться й тримайте пальці напоготові на гальмах."
    }
   },
   {
@@ -441,25 +523,30 @@ window.DGT_DATA = {
    "tag": "seen",
    "q": {
     "en": "Why do other drivers often fail to see a moped?",
-    "es": "¿Por qué los demás conductores a menudo no ven un ciclomotor?"
+    "es": "¿Por qué los demás conductores a menudo no ven un ciclomotor?",
+    "uk": "Чому інші водії часто не помічають мопед?"
    },
    "o": [
     {
      "en": "It is narrow and small, and they misjudge its speed and distance.",
-     "es": "Es estrecho y pequeño, y calculan mal su velocidad y distancia."
+     "es": "Es estrecho y pequeño, y calculan mal su velocidad y distancia.",
+     "uk": "Він вузький і маленький, і вони неправильно оцінюють його швидкість і відстань."
     },
     {
      "en": "Because mopeds are always too loud.",
-     "es": "Porque los ciclomotores siempre hacen demasiado ruido."
+     "es": "Porque los ciclomotores siempre hacen demasiado ruido.",
+     "uk": "Бо мопеди завжди надто гучні."
     },
     {
      "en": "Because moped lights are too bright.",
-     "es": "Porque las luces del ciclomotor son demasiado intensas."
+     "es": "Porque las luces del ciclomotor son demasiado intensas.",
+     "uk": "Бо фари мопедів надто яскраві."
     }
    ],
    "why": {
     "en": "The classic crash: a car turns across you, its driver “looked but didn’t see”.",
-    "es": "El accidente clásico: un coche te corta el paso; su conductor «miró pero no vio»."
+    "es": "El accidente clásico: un coche te corta el paso; su conductor «miró pero no vio».",
+    "uk": "Класична аварія: автомобіль повертає вам навперейми, його водій «дивився, але не побачив»."
    }
   },
   {
@@ -467,29 +554,35 @@ window.DGT_DATA = {
    "tag": "seen",
    "q": {
     "en": "You are beside this lorry, which is indicating right. What do you do?",
-    "es": "Vas al lado de este camión, que señaliza a la derecha. ¿Qué haces?"
+    "es": "Vas al lado de este camión, que señaliza a la derecha. ¿Qué haces?",
+    "uk": "Ви поруч із цією вантажівкою, що вмикає правий покажчик. Що ви робите?"
    },
    "o": [
     {
      "en": "Stay behind it and let it turn: its driver can’t see you.",
-     "es": "Me quedo detrás y le dejo girar: su conductor no me ve."
+     "es": "Me quedo detrás y le dejo girar: su conductor no me ve.",
+     "uk": "Залишаюся позаду й даю їй повернути: її водій мене не бачить."
     },
     {
      "en": "Overtake it on the right before it turns.",
-     "es": "Lo adelanto por la derecha antes de que gire."
+     "es": "Lo adelanto por la derecha antes de que gire.",
+     "uk": "Обганяю її праворуч, доки вона не повернула."
     },
     {
      "en": "Sound the horn and stay level with it.",
-     "es": "Toco el claxon y sigo a su altura."
+     "es": "Toco el claxon y sigo a su altura.",
+     "uk": "Сигналю й тримаюся поруч."
     }
    ],
    "why": {
     "en": "Along a lorry’s right side you are in its biggest blind spot.",
-    "es": "A lo largo del lado derecho de un camión estás en su mayor ángulo muerto."
+    "es": "A lo largo del lado derecho de un camión estás en su mayor ángulo muerto.",
+    "uk": "Уздовж правого боку вантажівки ви в її найбільшій мертвій зоні."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A lorry indicating right; you are beside it, on its right\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"60\" y=\"0\" width=\"220\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"28\" width=\"80\" height=\"64\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"280\" y=\"26\" width=\"80\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"91\" width=\"80\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(215 140) rotate(0) scale(1.15)\"><rect x=\"-15\" y=\"-50\" width=\"30\" height=\"100\" rx=\"5\" fill=\"#e2e8f0\"/><rect x=\"-12\" y=\"-46\" width=\"24\" height=\"8\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10\" y=\"-24\" width=\"20\" height=\"52\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.25\"/></g><circle cx=\"230\" cy=\"85\" r=\"5\" fill=\"#b45309\"/><circle cx=\"230\" cy=\"196\" r=\"5\" fill=\"#b45309\"/><path d=\"M215 78 Q215 58 270 58\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><g transform=\"translate(258 150) rotate(0) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un camión señaliza a la derecha; tú vas a su lado, por su derecha\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"60\" y=\"0\" width=\"220\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"28\" width=\"80\" height=\"64\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"280\" y=\"26\" width=\"80\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"91\" width=\"80\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(215 140) rotate(0) scale(1.15)\"><rect x=\"-15\" y=\"-50\" width=\"30\" height=\"100\" rx=\"5\" fill=\"#e2e8f0\"/><rect x=\"-12\" y=\"-46\" width=\"24\" height=\"8\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10\" y=\"-24\" width=\"20\" height=\"52\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.25\"/></g><circle cx=\"230\" cy=\"85\" r=\"5\" fill=\"#b45309\"/><circle cx=\"230\" cy=\"196\" r=\"5\" fill=\"#b45309\"/><path d=\"M215 78 Q215 58 270 58\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><g transform=\"translate(258 150) rotate(0) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un camión señaliza a la derecha; tú vas a su lado, por su derecha\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"60\" y=\"0\" width=\"220\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"28\" width=\"80\" height=\"64\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"280\" y=\"26\" width=\"80\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"91\" width=\"80\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(215 140) rotate(0) scale(1.15)\"><rect x=\"-15\" y=\"-50\" width=\"30\" height=\"100\" rx=\"5\" fill=\"#e2e8f0\"/><rect x=\"-12\" y=\"-46\" width=\"24\" height=\"8\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10\" y=\"-24\" width=\"20\" height=\"52\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.25\"/></g><circle cx=\"230\" cy=\"85\" r=\"5\" fill=\"#b45309\"/><circle cx=\"230\" cy=\"196\" r=\"5\" fill=\"#b45309\"/><path d=\"M215 78 Q215 58 270 58\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><g transform=\"translate(258 150) rotate(0) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Вантажівка вмикає правий покажчик; ви поруч із нею, праворуч\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"60\" y=\"0\" width=\"220\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"28\" width=\"80\" height=\"64\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"280\" y=\"26\" width=\"80\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"280\" y=\"91\" width=\"80\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(215 140) rotate(0) scale(1.15)\"><rect x=\"-15\" y=\"-50\" width=\"30\" height=\"100\" rx=\"5\" fill=\"#e2e8f0\"/><rect x=\"-12\" y=\"-46\" width=\"24\" height=\"8\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10\" y=\"-24\" width=\"20\" height=\"52\" rx=\"3\" fill=\"#ffffff\" opacity=\"0.25\"/></g><circle cx=\"230\" cy=\"85\" r=\"5\" fill=\"#b45309\"/><circle cx=\"230\" cy=\"196\" r=\"5\" fill=\"#b45309\"/><path d=\"M215 78 Q215 58 270 58\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><g transform=\"translate(258 150) rotate(0) scale(0.4)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>"
    }
   },
   {
@@ -497,29 +590,35 @@ window.DGT_DATA = {
    "tag": "seen",
    "q": {
     "en": "This oncoming car is waiting to turn left across your lane. What should you assume?",
-    "es": "Este turismo, que viene de frente, espera para girar a la izquierda cruzando tu carril. ¿Qué debes suponer?"
+    "es": "Este turismo, que viene de frente, espera para girar a la izquierda cruzando tu carril. ¿Qué debes suponer?",
+    "uk": "Цей зустрічний автомобіль чекає, щоб повернути ліворуч через вашу смугу. Що слід припустити?"
    },
    "o": [
     {
      "en": "That its driver may not have seen you: slow down and be ready to brake.",
-     "es": "Que su conductor puede no haberte visto: reduce y prepárate para frenar."
+     "es": "Que su conductor puede no haberte visto: reduce y prepárate para frenar.",
+     "uk": "Що його водій міг вас не побачити: сповільніться й будьте готові гальмувати."
     },
     {
      "en": "That it will always give way to you.",
-     "es": "Que siempre te cederá el paso."
+     "es": "Que siempre te cederá el paso.",
+     "uk": "Що він завжди вас пропустить."
     },
     {
      "en": "That it will wait until you flash your light.",
-     "es": "Que esperará a que le hagas una ráfaga."
+     "es": "Que esperará a que le hagas una ráfaga.",
+     "uk": "Що він чекатиме, доки ви блимнете фарою."
     }
    ],
    "why": {
     "en": "It must give way, but many moped crashes are exactly this one.",
-    "es": "Debe cederte el paso, pero muchos accidentes de ciclomotor son justo este."
+    "es": "Debe cederte el paso, pero muchos accidentes de ciclomotor son justo este.",
+    "uk": "Він мусить вас пропустити, але багато аварій з мопедами саме такі."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"An oncoming car waits to turn left, across your lane\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"90\" y=\"0\" width=\"180\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"178.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"270\" y=\"40\" width=\"90\" height=\"60\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"270\" y=\"38\" width=\"90\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"270\" y=\"99\" width=\"90\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(135 62) rotate(180) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><circle cx=\"146\" cy=\"88\" r=\"4.5\" fill=\"#b45309\"/><path d=\"M135 92 C140 122, 230 118, 300 70\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><g transform=\"translate(225 182) rotate(0) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un turismo de frente espera para girar a la izquierda, cruzando tu carril\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"90\" y=\"0\" width=\"180\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"178.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"270\" y=\"40\" width=\"90\" height=\"60\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"270\" y=\"38\" width=\"90\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"270\" y=\"99\" width=\"90\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(135 62) rotate(180) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><circle cx=\"146\" cy=\"88\" r=\"4.5\" fill=\"#b45309\"/><path d=\"M135 92 C140 122, 230 118, 300 70\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><g transform=\"translate(225 182) rotate(0) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un turismo de frente espera para girar a la izquierda, cruzando tu carril\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"90\" y=\"0\" width=\"180\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"178.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"270\" y=\"40\" width=\"90\" height=\"60\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"270\" y=\"38\" width=\"90\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"270\" y=\"99\" width=\"90\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(135 62) rotate(180) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><circle cx=\"146\" cy=\"88\" r=\"4.5\" fill=\"#b45309\"/><path d=\"M135 92 C140 122, 230 118, 300 70\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><g transform=\"translate(225 182) rotate(0) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Зустрічний автомобіль чекає, щоб повернути ліворуч через вашу смугу\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"90\" y=\"0\" width=\"180\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"178.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"178.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"270\" y=\"40\" width=\"90\" height=\"60\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"270\" y=\"38\" width=\"90\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"270\" y=\"99\" width=\"90\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><g transform=\"translate(135 62) rotate(180) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#64748b\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><circle cx=\"146\" cy=\"88\" r=\"4.5\" fill=\"#b45309\"/><path d=\"M135 92 C140 122, 230 118, 300 70\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"3\" stroke-dasharray=\"7 5\"/><g transform=\"translate(225 182) rotate(0) scale(0.42)\"><rect x=\"-5.0\" y=\"-58.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-5.0\" y=\"34.0\" width=\"10\" height=\"24\" rx=\"4\" fill=\"#334155\"/><rect x=\"-9\" y=\"-36\" width=\"18\" height=\"74\" rx=\"8\" fill=\"#d97706\"/><rect x=\"-24\" y=\"-34\" width=\"48\" height=\"6\" rx=\"3\" fill=\"#0f172a\"/><ellipse cx=\"0\" cy=\"2\" rx=\"17\" ry=\"13\" fill=\"#d97706\"/><circle cx=\"0\" cy=\"-4\" r=\"11\" fill=\"#1e293b\"/></g></svg>"
    }
   },
   {
@@ -527,25 +626,30 @@ window.DGT_DATA = {
    "tag": "seen",
    "q": {
     "en": "You can’t see the driver’s face in the mirror of the vehicle ahead. What does that mean?",
-    "es": "No ves la cara del conductor en el retrovisor del vehículo de delante. ¿Qué significa?"
+    "es": "No ves la cara del conductor en el retrovisor del vehículo de delante. ¿Qué significa?",
+    "uk": "Ви не бачите обличчя водія в дзеркалі ТЗ попереду. Що це означає?"
    },
    "o": [
     {
      "en": "The driver can’t see you either.",
-     "es": "Que el conductor tampoco te ve a ti."
+     "es": "Que el conductor tampoco te ve a ti.",
+     "uk": "Водій теж вас не бачить."
     },
     {
      "en": "You are at a safe distance.",
-     "es": "Que vas a una distancia segura."
+     "es": "Que vas a una distancia segura.",
+     "uk": "Ви на безпечній відстані."
     },
     {
      "en": "Their mirror is broken.",
-     "es": "Que su espejo está roto."
+     "es": "Que su espejo está roto.",
+     "uk": "Його дзеркало зламане."
     }
    ],
    "why": {
     "en": "Move to where you can see their mirror — and they can see you.",
-    "es": "Colócate donde veas su espejo, y él a ti."
+    "es": "Colócate donde veas su espejo, y él a ti.",
+    "uk": "Займіть місце, звідки бачите його дзеркало — і він бачить вас."
    }
   },
   {
@@ -553,29 +657,35 @@ window.DGT_DATA = {
    "tag": "seen",
    "q": {
     "en": "You ride past these parked cars. Which is the safest position?",
-    "es": "Pasas junto a estos coches aparcados. ¿Cuál es la posición más segura?"
+    "es": "Pasas junto a estos coches aparcados. ¿Cuál es la posición más segura?",
+    "uk": "Ви проїжджаєте повз ці припарковані автомобілі. Яке положення найбезпечніше?"
    },
    "o": [
     {
      "en": "2.",
-     "es": "La 2."
+     "es": "La 2.",
+     "uk": "2."
     },
     {
      "en": "1.",
-     "es": "La 1."
+     "es": "La 1.",
+     "uk": "1."
     },
     {
      "en": "3.",
-     "es": "La 3."
+     "es": "La 3.",
+     "uk": "3."
     }
    ],
    "why": {
     "en": "About a door’s width (≈ 1 m) from the cars. 1 is where doors open; 3 is in the oncoming lane.",
-    "es": "Cerca de una puerta (≈ 1 m) de los coches. En la 1 se abren las puertas; la 3 es el carril contrario."
+    "es": "Cerca de una puerta (≈ 1 m) de los coches. En la 1 se abren las puertas; la 3 es el carril contrario.",
+    "uk": "Приблизно ширина дверей (≈ 1 м) від автомобілів. 1 — там, де відчиняються двері; 3 — на зустрічній смузі."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Parked cars on your right; one door is opening\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"30\" y=\"0\" width=\"304\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"334\" y=\"0\" width=\"26\" height=\"220\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(307 40) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 100) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 160) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(294 88) rotate(-35)\"><rect x=\"-24\" y=\"-3\" width=\"24\" height=\"7\" rx=\"2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g><line x1=\"266\" y1=\"200\" x2=\"266.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"266.0,168.0 270.9,177.0 261.1,177.0\" fill=\"#ffffff\"/><circle cx=\"266\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"226\" y1=\"200\" x2=\"226.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"226.0,168.0 230.9,177.0 221.1,177.0\" fill=\"#ffffff\"/><circle cx=\"226\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"226\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"200\" x2=\"140.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"140.0,168.0 144.9,177.0 135.1,177.0\" fill=\"#ffffff\"/><circle cx=\"140\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"140\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Coches aparcados a tu derecha; una puerta se está abriendo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"30\" y=\"0\" width=\"304\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"334\" y=\"0\" width=\"26\" height=\"220\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(307 40) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 100) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 160) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(294 88) rotate(-35)\"><rect x=\"-24\" y=\"-3\" width=\"24\" height=\"7\" rx=\"2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g><line x1=\"266\" y1=\"200\" x2=\"266.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"266.0,168.0 270.9,177.0 261.1,177.0\" fill=\"#ffffff\"/><circle cx=\"266\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"226\" y1=\"200\" x2=\"226.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"226.0,168.0 230.9,177.0 221.1,177.0\" fill=\"#ffffff\"/><circle cx=\"226\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"226\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"200\" x2=\"140.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"140.0,168.0 144.9,177.0 135.1,177.0\" fill=\"#ffffff\"/><circle cx=\"140\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"140\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Coches aparcados a tu derecha; una puerta se está abriendo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"30\" y=\"0\" width=\"304\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"334\" y=\"0\" width=\"26\" height=\"220\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(307 40) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 100) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 160) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(294 88) rotate(-35)\"><rect x=\"-24\" y=\"-3\" width=\"24\" height=\"7\" rx=\"2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g><line x1=\"266\" y1=\"200\" x2=\"266.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"266.0,168.0 270.9,177.0 261.1,177.0\" fill=\"#ffffff\"/><circle cx=\"266\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"226\" y1=\"200\" x2=\"226.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"226.0,168.0 230.9,177.0 221.1,177.0\" fill=\"#ffffff\"/><circle cx=\"226\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"226\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"200\" x2=\"140.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"140.0,168.0 144.9,177.0 135.1,177.0\" fill=\"#ffffff\"/><circle cx=\"140\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"140\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Праворуч припарковані автомобілі; одні двері відчиняються\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"30\" y=\"0\" width=\"304\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"334\" y=\"0\" width=\"26\" height=\"220\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(307 40) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 100) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 160) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(294 88) rotate(-35)\"><rect x=\"-24\" y=\"-3\" width=\"24\" height=\"7\" rx=\"2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g><line x1=\"266\" y1=\"200\" x2=\"266.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"266.0,168.0 270.9,177.0 261.1,177.0\" fill=\"#ffffff\"/><circle cx=\"266\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"226\" y1=\"200\" x2=\"226.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"226.0,168.0 230.9,177.0 221.1,177.0\" fill=\"#ffffff\"/><circle cx=\"226\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"226\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"200\" x2=\"140.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"140.0,168.0 144.9,177.0 135.1,177.0\" fill=\"#ffffff\"/><circle cx=\"140\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"140\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
    }
   },
   {
@@ -583,29 +693,35 @@ window.DGT_DATA = {
    "tag": "seen",
    "q": {
     "en": "What is the main danger in this picture?",
-    "es": "¿Cuál es el principal peligro de esta imagen?"
+    "es": "¿Cuál es el principal peligro de esta imagen?",
+    "uk": "Яка головна небезпека на цьому малюнку?"
    },
    "o": [
     {
      "en": "A car door opening into your path.",
-     "es": "Una puerta que se abre en tu trayectoria."
+     "es": "Una puerta que se abre en tu trayectoria.",
+     "uk": "Двері автомобіля, що відчиняються перед вами."
     },
     {
      "en": "A car reversing at speed.",
-     "es": "Un coche que da marcha atrás a gran velocidad."
+     "es": "Un coche que da marcha atrás a gran velocidad.",
+     "uk": "Автомобіль, що швидко їде заднім ходом."
     },
     {
      "en": "The road ending.",
-     "es": "Que la vía se termina."
+     "es": "Que la vía se termina.",
+     "uk": "Кінець дороги."
     }
    ],
    "why": {
     "en": "Leave a door’s width, and watch for people in parked cars.",
-    "es": "Deja una puerta de separación y fíjate en si hay gente dentro de los coches aparcados."
+    "es": "Deja una puerta de separación y fíjate en si hay gente dentro de los coches aparcados.",
+    "uk": "Залишайте ширину дверей і стежте за людьми в припаркованих автомобілях."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Parked cars on your right; one door is opening\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"30\" y=\"0\" width=\"304\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"334\" y=\"0\" width=\"26\" height=\"220\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(307 40) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 100) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 160) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(294 88) rotate(-35)\"><rect x=\"-24\" y=\"-3\" width=\"24\" height=\"7\" rx=\"2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g><line x1=\"266\" y1=\"200\" x2=\"266.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"266.0,168.0 270.9,177.0 261.1,177.0\" fill=\"#ffffff\"/><circle cx=\"266\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"226\" y1=\"200\" x2=\"226.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"226.0,168.0 230.9,177.0 221.1,177.0\" fill=\"#ffffff\"/><circle cx=\"226\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"226\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"200\" x2=\"140.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"140.0,168.0 144.9,177.0 135.1,177.0\" fill=\"#ffffff\"/><circle cx=\"140\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"140\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Coches aparcados a tu derecha; una puerta se está abriendo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"30\" y=\"0\" width=\"304\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"334\" y=\"0\" width=\"26\" height=\"220\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(307 40) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 100) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 160) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(294 88) rotate(-35)\"><rect x=\"-24\" y=\"-3\" width=\"24\" height=\"7\" rx=\"2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g><line x1=\"266\" y1=\"200\" x2=\"266.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"266.0,168.0 270.9,177.0 261.1,177.0\" fill=\"#ffffff\"/><circle cx=\"266\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"226\" y1=\"200\" x2=\"226.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"226.0,168.0 230.9,177.0 221.1,177.0\" fill=\"#ffffff\"/><circle cx=\"226\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"226\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"200\" x2=\"140.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"140.0,168.0 144.9,177.0 135.1,177.0\" fill=\"#ffffff\"/><circle cx=\"140\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"140\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Coches aparcados a tu derecha; una puerta se está abriendo\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"30\" y=\"0\" width=\"304\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"334\" y=\"0\" width=\"26\" height=\"220\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(307 40) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 100) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 160) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(294 88) rotate(-35)\"><rect x=\"-24\" y=\"-3\" width=\"24\" height=\"7\" rx=\"2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g><line x1=\"266\" y1=\"200\" x2=\"266.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"266.0,168.0 270.9,177.0 261.1,177.0\" fill=\"#ffffff\"/><circle cx=\"266\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"226\" y1=\"200\" x2=\"226.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"226.0,168.0 230.9,177.0 221.1,177.0\" fill=\"#ffffff\"/><circle cx=\"226\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"226\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"200\" x2=\"140.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"140.0,168.0 144.9,177.0 135.1,177.0\" fill=\"#ffffff\"/><circle cx=\"140\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"140\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Праворуч припарковані автомобілі; одні двері відчиняються\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"30\" y=\"0\" width=\"304\" height=\"220\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"168.5\" y=\"4\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"30\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"56\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"82\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"108\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"134\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"160\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"186\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"168.5\" y=\"212\" width=\"3\" height=\"14\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"278.5\" y=\"0\" width=\"3\" height=\"220\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"334\" y=\"0\" width=\"26\" height=\"220\" rx=\"0\" fill=\"#cbd5e1\"/><g transform=\"translate(307 40) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 100) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(307 160) rotate(0) scale(1.0)\"><rect x=\"-13.0\" y=\"-23.0\" width=\"26\" height=\"46\" rx=\"7\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"-15.0\" width=\"20\" height=\"9\" rx=\"2\" fill=\"#cbd5e1\"/><rect x=\"-10.0\" y=\"11.0\" width=\"20\" height=\"6\" rx=\"2\" fill=\"#cbd5e1\"/></g><g transform=\"translate(294 88) rotate(-35)\"><rect x=\"-24\" y=\"-3\" width=\"24\" height=\"7\" rx=\"2\" fill=\"#cbd5e1\" stroke=\"#0f172a\" stroke-width=\"1.2\"/></g><line x1=\"266\" y1=\"200\" x2=\"266.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"266.0,168.0 270.9,177.0 261.1,177.0\" fill=\"#ffffff\"/><circle cx=\"266\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"266\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">1</text><line x1=\"226\" y1=\"200\" x2=\"226.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"226.0,168.0 230.9,177.0 221.1,177.0\" fill=\"#ffffff\"/><circle cx=\"226\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"226\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">2</text><line x1=\"140\" y1=\"200\" x2=\"140.0\" y2=\"177.0\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"140.0,168.0 144.9,177.0 135.1,177.0\" fill=\"#ffffff\"/><circle cx=\"140\" cy=\"190\" r=\"11\" fill=\"#12355b\" stroke=\"#fff\" stroke-width=\"2\"/><text x=\"140\" y=\"194.5\" font-size=\"13\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
    }
   },
   {
@@ -613,25 +729,30 @@ window.DGT_DATA = {
    "tag": "seen",
    "q": {
     "en": "For a moped, riding with the dipped beam on by day is…",
-    "es": "En un ciclomotor, circular de día con la luz de cruce encendida es…"
+    "es": "En un ciclomotor, circular de día con la luz de cruce encendida es…",
+    "uk": "Для мопеда їзда з увімкненим ближнім світлом удень…"
    },
    "o": [
     {
      "en": "Recommended, though not compulsory.",
-     "es": "Recomendable, aunque no obligatorio."
+     "es": "Recomendable, aunque no obligatorio.",
+     "uk": "Рекомендована, хоча й не обов’язкова."
     },
     {
      "en": "Compulsory on every road.",
-     "es": "Obligatorio en todas las vías."
+     "es": "Obligatorio en todas las vías.",
+     "uk": "Обов’язкова на будь-якій дорозі."
     },
     {
      "en": "Prohibited.",
-     "es": "Prohibido."
+     "es": "Prohibido.",
+     "uk": "Заборонена."
     }
    ],
    "why": {
     "en": "Compulsory by day for motorcycles; for mopeds, only on reversible and similar lanes.",
-    "es": "Obligatorio de día para motocicletas; para ciclomotores, solo en carriles reversibles y similares."
+    "es": "Obligatorio de día para motocicletas; para ciclomotores, solo en carriles reversibles y similares.",
+    "uk": "Удень обов’язкова для мотоциклів; для мопедів — лише на реверсивних і подібних смугах."
    }
   },
   {
@@ -639,25 +760,30 @@ window.DGT_DATA = {
    "tag": "seen",
    "q": {
     "en": "Which clothing helps other drivers see you?",
-    "es": "¿Qué ropa ayuda a que los demás te vean?"
+    "es": "¿Qué ropa ayuda a que los demás te vean?",
+    "uk": "Який одяг допомагає іншим водіям вас побачити?"
    },
    "o": [
     {
      "en": "Bright or reflective clothing.",
-     "es": "Ropa de colores vivos o reflectante."
+     "es": "Ropa de colores vivos o reflectante.",
+     "uk": "Яскравий чи світловідбивний."
     },
     {
      "en": "Dark clothing, so as not to dazzle.",
-     "es": "Ropa oscura, para no deslumbrar."
+     "es": "Ropa oscura, para no deslumbrar.",
+     "uk": "Темний, щоб не засліплювати."
     },
     {
      "en": "The colour makes no difference.",
-     "es": "El color no influye."
+     "es": "El color no influye.",
+     "uk": "Колір не має значення."
     }
    ],
    "why": {
     "en": "At night, reflective elements make the difference.",
-    "es": "De noche, los elementos reflectantes marcan la diferencia."
+    "es": "De noche, los elementos reflectantes marcan la diferencia.",
+    "uk": "Уночі світловідбивні елементи вирішують усе."
    }
   },
   {
@@ -665,25 +791,30 @@ window.DGT_DATA = {
    "tag": "seen",
    "q": {
     "en": "For the driver of a lorry or bus, where are you hardest to see?",
-    "es": "Para el conductor de un camión o autobús, ¿dónde es más difícil verte?"
+    "es": "Para el conductor de un camión o autobús, ¿dónde es más difícil verte?",
+    "uk": "Де водієві вантажівки чи автобуса найважче вас побачити?"
    },
    "o": [
     {
      "en": "Along its right side, and just in front of or behind it.",
-     "es": "A lo largo de su lado derecho, y justo delante o detrás."
+     "es": "A lo largo de su lado derecho, y justo delante o detrás.",
+     "uk": "Уздовж його правого боку, а також просто попереду чи позаду."
     },
     {
      "en": "Two vehicles behind it.",
-     "es": "Dos vehículos por detrás."
+     "es": "Dos vehículos por detrás.",
+     "uk": "За два ТЗ позаду нього."
     },
     {
      "en": "Far ahead in the oncoming lane.",
-     "es": "Lejos, en el carril contrario."
+     "es": "Lejos, en el carril contrario.",
+     "uk": "Далеко попереду на зустрічній смузі."
     }
    ],
    "why": {
     "en": "Big vehicles have big blind spots.",
-    "es": "Los vehículos grandes tienen grandes ángulos muertos."
+    "es": "Los vehículos grandes tienen grandes ángulos muertos.",
+    "uk": "У великих ТЗ великі мертві зони."
    }
   },
   {
@@ -691,25 +822,30 @@ window.DGT_DATA = {
    "tag": "speed",
    "q": {
     "en": "What is the “tunnel effect”?",
-    "es": "¿Qué es el «efecto túnel»?"
+    "es": "¿Qué es el «efecto túnel»?",
+    "uk": "Що таке «тунельний ефект»?"
    },
    "o": [
     {
      "en": "At speed the field of vision narrows: only the centre is seen sharply.",
-     "es": "Con la velocidad se reduce el campo visual: solo se ve nítido el centro."
+     "es": "Con la velocidad se reduce el campo visual: solo se ve nítido el centro.",
+     "uk": "На швидкості поле зору звужується: чітко видно лише середину."
     },
     {
      "en": "The darkness on entering a tunnel.",
-     "es": "La oscuridad al entrar en un túnel."
+     "es": "La oscuridad al entrar en un túnel.",
+     "uk": "Темрява на в’їзді в тунель."
     },
     {
      "en": "The noise inside the helmet.",
-     "es": "El ruido dentro del casco."
+     "es": "El ruido dentro del casco.",
+     "uk": "Шум усередині шолома."
     }
    ],
    "why": {
     "en": "The sides go by too fast to be taken in — dangerous at junctions.",
-    "es": "Los laterales pasan demasiado rápido para captarlos: peligroso en las intersecciones."
+    "es": "Los laterales pasan demasiado rápido para captarlos: peligroso en las intersecciones.",
+    "uk": "Бокові частини пролітають надто швидко, щоб їх помітити, — небезпечно на перехрестях."
    }
   },
   {
@@ -717,25 +853,30 @@ window.DGT_DATA = {
    "tag": "speed",
    "q": {
     "en": "The stopping distance is…",
-    "es": "La distancia de detención es…"
+    "es": "La distancia de detención es…",
+    "uk": "Зупинний шлях — це…"
    },
    "o": [
     {
      "en": "The reaction distance plus the braking distance.",
-     "es": "La distancia de reacción más la de frenado."
+     "es": "La distancia de reacción más la de frenado.",
+     "uk": "Шлях реакції плюс гальмівний шлях."
     },
     {
      "en": "Only the braking distance.",
-     "es": "Solo la distancia de frenado."
+     "es": "Solo la distancia de frenado.",
+     "uk": "Лише гальмівний шлях."
     },
     {
      "en": "Only the reaction distance.",
-     "es": "Solo la distancia de reacción."
+     "es": "Solo la distancia de reacción.",
+     "uk": "Лише шлях реакції."
     }
    ],
    "why": {
     "en": "From seeing the obstacle to stopping.",
-    "es": "Desde que se ve el obstáculo hasta que se para."
+    "es": "Desde que se ve el obstáculo hasta que se para.",
+    "uk": "Від моменту, коли ви побачили перешкоду, до зупинки."
    }
   },
   {
@@ -743,25 +884,30 @@ window.DGT_DATA = {
    "tag": "speed",
    "q": {
     "en": "What is a typical reaction time?",
-    "es": "¿Cuál es un tiempo de reacción habitual?"
+    "es": "¿Cuál es un tiempo de reacción habitual?",
+    "uk": "Який типовий час реакції?"
    },
    "o": [
     {
      "en": "About 0.75 seconds.",
-     "es": "Unos 0,75 segundos."
+     "es": "Unos 0,75 segundos.",
+     "uk": "Близько 0,75 секунди."
     },
     {
      "en": "About 3 seconds.",
-     "es": "Unos 3 segundos."
+     "es": "Unos 3 segundos.",
+     "uk": "Близько 3 секунд."
     },
     {
      "en": "About 0.1 seconds.",
-     "es": "Unos 0,1 segundos."
+     "es": "Unos 0,1 segundos.",
+     "uk": "Близько 0,1 секунди."
     }
    ],
    "why": {
     "en": "Normally between half a second and one second.",
-    "es": "Normalmente entre medio segundo y un segundo."
+    "es": "Normalmente entre medio segundo y un segundo.",
+    "uk": "Зазвичай від половини секунди до секунди."
    }
   },
   {
@@ -769,29 +915,35 @@ window.DGT_DATA = {
    "tag": "speed",
    "q": {
     "en": "At the speed shown, how many metres do you cover every second?",
-    "es": "A la velocidad indicada, ¿cuántos metros recorres cada segundo?"
+    "es": "A la velocidad indicada, ¿cuántos metros recorres cada segundo?",
+    "uk": "Скільки метрів щосекунди ви проїжджаєте на показаній швидкості?"
    },
    "o": [
     {
      "en": "12.5 m.",
-     "es": "12,5 m."
+     "es": "12,5 m.",
+     "uk": "12,5 м."
     },
     {
      "en": "4.5 m.",
-     "es": "4,5 m."
+     "es": "4,5 m.",
+     "uk": "4,5 м."
     },
     {
      "en": "45 m.",
-     "es": "45 m."
+     "es": "45 m.",
+     "uk": "45 м."
     }
    ],
    "why": {
     "en": "km/h ÷ 3.6 = m/s: 45 ÷ 3.6 = 12.5.",
-    "es": "km/h ÷ 3,6 = m/s: 45 ÷ 3,6 = 12,5."
+    "es": "km/h ÷ 3,6 = m/s: 45 ÷ 3,6 = 12,5.",
+    "uk": "км/год ÷ 3,6 = м/с: 45 ÷ 3,6 = 12,5."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Your speedometer shows 45 km/h\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#0f172a\"/><path d=\"M76 150 A104 104 0 0 1 284 150\" fill=\"none\" stroke=\"#334155\" stroke-width=\"16\"/><line x1=\"94.0\" y1=\"150.0\" x2=\"78.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">0</text><line x1=\"105.5\" y1=\"107.0\" x2=\"91.7\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"119.4\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">10</text><line x1=\"137.0\" y1=\"75.5\" x2=\"129.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"145.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">20</text><line x1=\"180.0\" y1=\"64.0\" x2=\"180.0\" y2=\"48.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"85.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">30</text><line x1=\"223.0\" y1=\"75.5\" x2=\"231.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">40</text><line x1=\"254.5\" y1=\"107.0\" x2=\"268.3\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"240.6\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">50</text><line x1=\"266.0\" y1=\"150.0\" x2=\"282.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">60</text><line x1=\"180\" y1=\"150\" x2=\"235.2\" y2=\"94.8\" stroke=\"#f97316\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"150\" r=\"9\" fill=\"#f97316\"/><text x=\"180\" y=\"184\" font-size=\"14\" font-weight=\"700\" fill=\"#94a3b8\" text-anchor=\"middle\">km/h</text><text x=\"180\" y=\"208\" font-size=\"22\" font-weight=\"900\" fill=\"#ffffff\" text-anchor=\"middle\">45</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu velocímetro marca 45 km/h\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#0f172a\"/><path d=\"M76 150 A104 104 0 0 1 284 150\" fill=\"none\" stroke=\"#334155\" stroke-width=\"16\"/><line x1=\"94.0\" y1=\"150.0\" x2=\"78.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">0</text><line x1=\"105.5\" y1=\"107.0\" x2=\"91.7\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"119.4\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">10</text><line x1=\"137.0\" y1=\"75.5\" x2=\"129.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"145.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">20</text><line x1=\"180.0\" y1=\"64.0\" x2=\"180.0\" y2=\"48.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"85.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">30</text><line x1=\"223.0\" y1=\"75.5\" x2=\"231.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">40</text><line x1=\"254.5\" y1=\"107.0\" x2=\"268.3\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"240.6\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">50</text><line x1=\"266.0\" y1=\"150.0\" x2=\"282.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">60</text><line x1=\"180\" y1=\"150\" x2=\"235.2\" y2=\"94.8\" stroke=\"#f97316\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"150\" r=\"9\" fill=\"#f97316\"/><text x=\"180\" y=\"184\" font-size=\"14\" font-weight=\"700\" fill=\"#94a3b8\" text-anchor=\"middle\">km/h</text><text x=\"180\" y=\"208\" font-size=\"22\" font-weight=\"900\" fill=\"#ffffff\" text-anchor=\"middle\">45</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu velocímetro marca 45 km/h\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#0f172a\"/><path d=\"M76 150 A104 104 0 0 1 284 150\" fill=\"none\" stroke=\"#334155\" stroke-width=\"16\"/><line x1=\"94.0\" y1=\"150.0\" x2=\"78.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">0</text><line x1=\"105.5\" y1=\"107.0\" x2=\"91.7\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"119.4\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">10</text><line x1=\"137.0\" y1=\"75.5\" x2=\"129.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"145.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">20</text><line x1=\"180.0\" y1=\"64.0\" x2=\"180.0\" y2=\"48.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"85.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">30</text><line x1=\"223.0\" y1=\"75.5\" x2=\"231.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">40</text><line x1=\"254.5\" y1=\"107.0\" x2=\"268.3\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"240.6\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">50</text><line x1=\"266.0\" y1=\"150.0\" x2=\"282.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">60</text><line x1=\"180\" y1=\"150\" x2=\"235.2\" y2=\"94.8\" stroke=\"#f97316\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"150\" r=\"9\" fill=\"#f97316\"/><text x=\"180\" y=\"184\" font-size=\"14\" font-weight=\"700\" fill=\"#94a3b8\" text-anchor=\"middle\">km/h</text><text x=\"180\" y=\"208\" font-size=\"22\" font-weight=\"900\" fill=\"#ffffff\" text-anchor=\"middle\">45</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ваш спідометр показує 45 км/год\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#0f172a\"/><path d=\"M76 150 A104 104 0 0 1 284 150\" fill=\"none\" stroke=\"#334155\" stroke-width=\"16\"/><line x1=\"94.0\" y1=\"150.0\" x2=\"78.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">0</text><line x1=\"105.5\" y1=\"107.0\" x2=\"91.7\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"119.4\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">10</text><line x1=\"137.0\" y1=\"75.5\" x2=\"129.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"145.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">20</text><line x1=\"180.0\" y1=\"64.0\" x2=\"180.0\" y2=\"48.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"85.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">30</text><line x1=\"223.0\" y1=\"75.5\" x2=\"231.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">40</text><line x1=\"254.5\" y1=\"107.0\" x2=\"268.3\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"240.6\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">50</text><line x1=\"266.0\" y1=\"150.0\" x2=\"282.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">60</text><line x1=\"180\" y1=\"150\" x2=\"235.2\" y2=\"94.8\" stroke=\"#f97316\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"150\" r=\"9\" fill=\"#f97316\"/><text x=\"180\" y=\"184\" font-size=\"14\" font-weight=\"700\" fill=\"#94a3b8\" text-anchor=\"middle\">км/год</text><text x=\"180\" y=\"208\" font-size=\"22\" font-weight=\"900\" fill=\"#ffffff\" text-anchor=\"middle\">45</text></svg>"
    }
   },
   {
@@ -799,29 +951,35 @@ window.DGT_DATA = {
    "tag": "speed",
    "q": {
     "en": "You ride at the speed shown on a town street with one lane in each direction, with no speed sign. Is it right?",
-    "es": "Circulas a la velocidad indicada por una calle de poblado con un único carril por sentido, sin señal de velocidad. ¿Es correcto?"
+    "es": "Circulas a la velocidad indicada por una calle de poblado con un único carril por sentido, sin señal de velocidad. ¿Es correcto?",
+    "uk": "Ви їдете з показаною швидкістю міською вулицею з однією смугою в кожному напрямку, без знака швидкості. Чи це правильно?"
    },
    "o": [
     {
      "en": "No: the limit there is 30 km/h.",
-     "es": "No: allí el límite es de 30 km/h."
+     "es": "No: allí el límite es de 30 km/h.",
+     "uk": "Ні: там обмеження 30 км/год."
     },
     {
      "en": "Yes: a moped may go at 45 km/h anywhere.",
-     "es": "Sí: el ciclomotor puede ir a 45 km/h en cualquier vía."
+     "es": "Sí: el ciclomotor puede ir a 45 km/h en cualquier vía.",
+     "uk": "Так: мопед може їхати 45 км/год будь-де."
     },
     {
      "en": "Yes, if there are no pedestrians.",
-     "es": "Sí, si no hay peatones."
+     "es": "Sí, si no hay peatones.",
+     "uk": "Так, якщо немає пішоходів."
     }
    ],
    "why": {
     "en": "45 km/h is the moped’s ceiling; lower limits come first.",
-    "es": "45 km/h es el techo del ciclomotor; antes mandan los límites más bajos."
+    "es": "45 km/h es el techo del ciclomotor; antes mandan los límites más bajos.",
+    "uk": "45 км/год — межа мопеда; нижчі обмеження мають перевагу."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Your speedometer shows 45 km/h\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#0f172a\"/><path d=\"M76 150 A104 104 0 0 1 284 150\" fill=\"none\" stroke=\"#334155\" stroke-width=\"16\"/><line x1=\"94.0\" y1=\"150.0\" x2=\"78.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">0</text><line x1=\"105.5\" y1=\"107.0\" x2=\"91.7\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"119.4\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">10</text><line x1=\"137.0\" y1=\"75.5\" x2=\"129.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"145.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">20</text><line x1=\"180.0\" y1=\"64.0\" x2=\"180.0\" y2=\"48.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"85.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">30</text><line x1=\"223.0\" y1=\"75.5\" x2=\"231.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">40</text><line x1=\"254.5\" y1=\"107.0\" x2=\"268.3\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"240.6\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">50</text><line x1=\"266.0\" y1=\"150.0\" x2=\"282.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">60</text><line x1=\"180\" y1=\"150\" x2=\"235.2\" y2=\"94.8\" stroke=\"#f97316\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"150\" r=\"9\" fill=\"#f97316\"/><text x=\"180\" y=\"184\" font-size=\"14\" font-weight=\"700\" fill=\"#94a3b8\" text-anchor=\"middle\">km/h</text><text x=\"180\" y=\"208\" font-size=\"22\" font-weight=\"900\" fill=\"#ffffff\" text-anchor=\"middle\">45</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu velocímetro marca 45 km/h\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#0f172a\"/><path d=\"M76 150 A104 104 0 0 1 284 150\" fill=\"none\" stroke=\"#334155\" stroke-width=\"16\"/><line x1=\"94.0\" y1=\"150.0\" x2=\"78.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">0</text><line x1=\"105.5\" y1=\"107.0\" x2=\"91.7\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"119.4\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">10</text><line x1=\"137.0\" y1=\"75.5\" x2=\"129.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"145.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">20</text><line x1=\"180.0\" y1=\"64.0\" x2=\"180.0\" y2=\"48.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"85.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">30</text><line x1=\"223.0\" y1=\"75.5\" x2=\"231.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">40</text><line x1=\"254.5\" y1=\"107.0\" x2=\"268.3\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"240.6\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">50</text><line x1=\"266.0\" y1=\"150.0\" x2=\"282.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">60</text><line x1=\"180\" y1=\"150\" x2=\"235.2\" y2=\"94.8\" stroke=\"#f97316\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"150\" r=\"9\" fill=\"#f97316\"/><text x=\"180\" y=\"184\" font-size=\"14\" font-weight=\"700\" fill=\"#94a3b8\" text-anchor=\"middle\">km/h</text><text x=\"180\" y=\"208\" font-size=\"22\" font-weight=\"900\" fill=\"#ffffff\" text-anchor=\"middle\">45</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tu velocímetro marca 45 km/h\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#0f172a\"/><path d=\"M76 150 A104 104 0 0 1 284 150\" fill=\"none\" stroke=\"#334155\" stroke-width=\"16\"/><line x1=\"94.0\" y1=\"150.0\" x2=\"78.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">0</text><line x1=\"105.5\" y1=\"107.0\" x2=\"91.7\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"119.4\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">10</text><line x1=\"137.0\" y1=\"75.5\" x2=\"129.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"145.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">20</text><line x1=\"180.0\" y1=\"64.0\" x2=\"180.0\" y2=\"48.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"85.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">30</text><line x1=\"223.0\" y1=\"75.5\" x2=\"231.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">40</text><line x1=\"254.5\" y1=\"107.0\" x2=\"268.3\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"240.6\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">50</text><line x1=\"266.0\" y1=\"150.0\" x2=\"282.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">60</text><line x1=\"180\" y1=\"150\" x2=\"235.2\" y2=\"94.8\" stroke=\"#f97316\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"150\" r=\"9\" fill=\"#f97316\"/><text x=\"180\" y=\"184\" font-size=\"14\" font-weight=\"700\" fill=\"#94a3b8\" text-anchor=\"middle\">km/h</text><text x=\"180\" y=\"208\" font-size=\"22\" font-weight=\"900\" fill=\"#ffffff\" text-anchor=\"middle\">45</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Ваш спідометр показує 45 км/год\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#0f172a\"/><path d=\"M76 150 A104 104 0 0 1 284 150\" fill=\"none\" stroke=\"#334155\" stroke-width=\"16\"/><line x1=\"94.0\" y1=\"150.0\" x2=\"78.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"110.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">0</text><line x1=\"105.5\" y1=\"107.0\" x2=\"91.7\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"119.4\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">10</text><line x1=\"137.0\" y1=\"75.5\" x2=\"129.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"145.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">20</text><line x1=\"180.0\" y1=\"64.0\" x2=\"180.0\" y2=\"48.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"180.0\" y=\"85.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">30</text><line x1=\"223.0\" y1=\"75.5\" x2=\"231.0\" y2=\"61.7\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"215.0\" y=\"94.4\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">40</text><line x1=\"254.5\" y1=\"107.0\" x2=\"268.3\" y2=\"99.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"240.6\" y=\"120.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">50</text><line x1=\"266.0\" y1=\"150.0\" x2=\"282.0\" y2=\"150.0\" stroke=\"#e2e8f0\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"250.0\" y=\"155.0\" font-size=\"14\" font-weight=\"700\" fill=\"#e2e8f0\" text-anchor=\"middle\">60</text><line x1=\"180\" y1=\"150\" x2=\"235.2\" y2=\"94.8\" stroke=\"#f97316\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"150\" r=\"9\" fill=\"#f97316\"/><text x=\"180\" y=\"184\" font-size=\"14\" font-weight=\"700\" fill=\"#94a3b8\" text-anchor=\"middle\">км/год</text><text x=\"180\" y=\"208\" font-size=\"22\" font-weight=\"900\" fill=\"#ffffff\" text-anchor=\"middle\">45</text></svg>"
    }
   },
   {
@@ -829,25 +987,30 @@ window.DGT_DATA = {
    "tag": "speed",
    "q": {
     "en": "Which of these makes your reaction time longer?",
-    "es": "¿Cuál de estas cosas alarga tu tiempo de reacción?"
+    "es": "¿Cuál de estas cosas alarga tu tiempo de reacción?",
+    "uk": "Що з цього подовжує ваш час реакції?"
    },
    "o": [
     {
      "en": "Fatigue, alcohol or distractions.",
-     "es": "La fatiga, el alcohol o las distracciones."
+     "es": "La fatiga, el alcohol o las distracciones.",
+     "uk": "Утома, алкоголь чи відволікання."
     },
     {
      "en": "Wearing gloves.",
-     "es": "Llevar guantes."
+     "es": "Llevar guantes.",
+     "uk": "Рукавички."
     },
     {
      "en": "Riding by day.",
-     "es": "Circular de día."
+     "es": "Circular de día.",
+     "uk": "Їзда вдень."
     }
    ],
    "why": {
     "en": "Also drugs, some medicines, illness, stress and heat.",
-    "es": "También las drogas, algunos medicamentos, la enfermedad, el estrés y el calor."
+    "es": "También las drogas, algunos medicamentos, la enfermedad, el estrés y el calor.",
+    "uk": "А також наркотики, деякі ліки, хвороба, стрес і спека."
    }
   },
   {
@@ -855,25 +1018,30 @@ window.DGT_DATA = {
    "tag": "speed",
    "q": {
     "en": "How does rain affect the braking distance?",
-    "es": "¿Cómo afecta la lluvia a la distancia de frenado?"
+    "es": "¿Cómo afecta la lluvia a la distancia de frenado?",
+    "uk": "Як дощ впливає на гальмівний шлях?"
    },
    "o": [
     {
      "en": "It can double it.",
-     "es": "Puede duplicarla."
+     "es": "Puede duplicarla.",
+     "uk": "Може його подвоїти."
     },
     {
      "en": "It doesn’t change it.",
-     "es": "No la cambia."
+     "es": "No la cambia.",
+     "uk": "Не змінює його."
     },
     {
      "en": "It halves it.",
-     "es": "La reduce a la mitad."
+     "es": "La reduce a la mitad.",
+     "uk": "Скорочує вдвічі."
     }
    ],
    "why": {
     "en": "Rain ×2; snow or ice ×10.",
-    "es": "Lluvia ×2; nieve o hielo ×10."
+    "es": "Lluvia ×2; nieve o hielo ×10.",
+    "uk": "Дощ ×2; сніг чи лід ×10."
    }
   },
   {
@@ -881,25 +1049,30 @@ window.DGT_DATA = {
    "tag": "speed",
    "q": {
     "en": "On snow or ice, the braking distance can be multiplied by…",
-    "es": "Con nieve o hielo, la distancia de frenado puede multiplicarse por…"
+    "es": "Con nieve o hielo, la distancia de frenado puede multiplicarse por…",
+    "uk": "На снігу чи льоду гальмівний шлях може збільшитися в…"
    },
    "o": [
     {
      "en": "10.",
-     "es": "10."
+     "es": "10.",
+     "uk": "10 разів."
     },
     {
      "en": "2.",
-     "es": "2."
+     "es": "2.",
+     "uk": "2 рази."
     },
     {
      "en": "1.5.",
-     "es": "1,5."
+     "es": "1,5.",
+     "uk": "1,5 раза."
     }
    ],
    "why": {
     "en": "Grip is almost nil.",
-    "es": "La adherencia es casi nula."
+    "es": "La adherencia es casi nula.",
+    "uk": "Зчеплення майже немає."
    }
   },
   {
@@ -907,25 +1080,30 @@ window.DGT_DATA = {
    "tag": "speed",
    "q": {
     "en": "Riding at 45 km/h at night in heavy rain…",
-    "es": "Circular a 45 km/h de noche y con lluvia intensa…"
+    "es": "Circular a 45 km/h de noche y con lluvia intensa…",
+    "uk": "Їзда на 45 км/год уночі під сильним дощем…"
    },
    "o": [
     {
      "en": "May be too fast: speed must suit the conditions.",
-     "es": "Puede ser demasiado rápido: la velocidad debe adecuarse a las circunstancias."
+     "es": "Puede ser demasiado rápido: la velocidad debe adecuarse a las circunstancias.",
+     "uk": "Може бути надто швидкою: швидкість має відповідати умовам."
     },
     {
      "en": "Is always right, because it is the limit.",
-     "es": "Siempre es correcto, porque es el límite."
+     "es": "Siempre es correcto, porque es el límite.",
+     "uk": "Завжди правильна, бо це межа."
     },
     {
      "en": "Is compulsory, to keep traffic flowing.",
-     "es": "Es obligatorio, para no entorpecer."
+     "es": "Es obligatorio, para no entorpecer.",
+     "uk": "Обов’язкова, щоб не заважати руху."
     }
    ],
    "why": {
     "en": "Ride at a speed at which you can stop within the distance you see to be clear.",
-    "es": "Circula a una velocidad que te permita detenerte en el espacio que ves libre."
+    "es": "Circula a una velocidad que te permita detenerte en el espacio que ves libre.",
+    "uk": "Їдьте зі швидкістю, на якій можете зупинитися в межах відстані, яку бачите вільною."
    }
   },
   {
@@ -933,25 +1111,30 @@ window.DGT_DATA = {
    "tag": "fatigue",
    "q": {
     "en": "What is the main cause of fatigue?",
-    "es": "¿Cuál es la principal causa de la fatiga?"
+    "es": "¿Cuál es la principal causa de la fatiga?",
+    "uk": "Яка головна причина втоми?"
    },
    "o": [
     {
      "en": "Riding for long periods without proper breaks.",
-     "es": "Conducir mucho tiempo sin descansar o descansando mal."
+     "es": "Conducir mucho tiempo sin descansar o descansando mal.",
+     "uk": "Довга їзда без належних перерв."
     },
     {
      "en": "Riding with gloves.",
-     "es": "Conducir con guantes."
+     "es": "Conducir con guantes.",
+     "uk": "Їзда в рукавичках."
     },
     {
      "en": "Riding in town.",
-     "es": "Circular por ciudad."
+     "es": "Circular por ciudad.",
+     "uk": "Їзда містом."
     }
    ],
    "why": {
     "en": "Rest before it’s too late.",
-    "es": "Descansa antes de que sea tarde."
+    "es": "Descansa antes de que sea tarde.",
+    "uk": "Відпочивайте, поки не пізно."
    }
   },
   {
@@ -959,25 +1142,30 @@ window.DGT_DATA = {
    "tag": "fatigue",
    "q": {
     "en": "On a long trip, how often should you rest?",
-    "es": "En un viaje largo, ¿cada cuánto debes descansar?"
+    "es": "En un viaje largo, ¿cada cuánto debes descansar?",
+    "uk": "Як часто відпочивати в довгій поїздці?"
    },
    "o": [
     {
      "en": "At least every 2 hours or 200 km, for 20–30 minutes.",
-     "es": "Como máximo cada 2 horas o 200 km, de 20 a 30 minutos."
+     "es": "Como máximo cada 2 horas o 200 km, de 20 a 30 minutos.",
+     "uk": "Щонайменше кожні 2 години чи 200 км, по 20–30 хвилин."
     },
     {
      "en": "Every 5 hours.",
-     "es": "Cada 5 horas."
+     "es": "Cada 5 horas.",
+     "uk": "Кожні 5 годин."
     },
     {
      "en": "Only when you feel sleepy.",
-     "es": "Solo cuando tengas sueño."
+     "es": "Solo cuando tengas sueño.",
+     "uk": "Лише коли хочеться спати."
     }
    ],
    "why": {
     "en": "At moped speeds the 2 hours come long before the 200 km.",
-    "es": "A la velocidad del ciclomotor, las 2 horas llegan mucho antes que los 200 km."
+    "es": "A la velocidad del ciclomotor, las 2 horas llegan mucho antes que los 200 km.",
+    "uk": "На швидкості мопеда 2 години минають задовго до 200 км."
    }
   },
   {
@@ -985,29 +1173,35 @@ window.DGT_DATA = {
    "tag": "fatigue",
    "q": {
     "en": "Why is it especially risky to ride at the time shown?",
-    "es": "¿Por qué es especialmente arriesgado conducir a la hora indicada?"
+    "es": "¿Por qué es especialmente arriesgado conducir a la hora indicada?",
+    "uk": "Чому особливо небезпечно їхати в показаний час?"
    },
    "o": [
     {
      "en": "It is one of the peak times for drowsiness.",
-     "es": "Es una de las horas de más somnolencia."
+     "es": "Es una de las horas de más somnolencia.",
+     "uk": "Це один із піків сонливості."
     },
     {
      "en": "Because there is more traffic.",
-     "es": "Porque hay más tráfico."
+     "es": "Porque hay más tráfico.",
+     "uk": "Бо транспорту більше."
     },
     {
      "en": "Because speed limits are lower at night.",
-     "es": "Porque de noche los límites de velocidad son menores."
+     "es": "Porque de noche los límites de velocidad son menores.",
+     "uk": "Бо вночі обмеження швидкості нижчі."
     }
    ],
    "why": {
     "en": "Peaks: early hours (3–5 h) and early afternoon (14–16 h).",
-    "es": "Picos: madrugada (3–5 h) y primera hora de la tarde (14–16 h)."
+    "es": "Picos: madrugada (3–5 h) y primera hora de la tarde (14–16 h).",
+    "uk": "Піки: ранні години (3–5 год) і рання друга половина дня (14–16 год)."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"3:30 in the morning\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#1e293b\"/><circle cx=\"250\" cy=\"40\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"300\" cy=\"70\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"330\" cy=\"30\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"270\" cy=\"150\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"320\" cy=\"180\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"30\" cy=\"30\" r=\"2\" fill=\"#fde68a\"/><path d=\"M292 96 A28 28 0 1 1 262 128 A22 22 0 1 0 292 96 Z\" fill=\"#fde68a\"/><circle cx=\"150\" cy=\"112\" r=\"70\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"4\"/><line x1=\"150.0\" y1=\"50.0\" x2=\"150.0\" y2=\"44.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"58.3\" x2=\"184.0\" y2=\"53.1\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"203.7\" y1=\"81.0\" x2=\"208.9\" y2=\"78.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"112.0\" x2=\"218.0\" y2=\"112.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"203.7\" y1=\"143.0\" x2=\"208.9\" y2=\"146.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"165.7\" x2=\"184.0\" y2=\"170.9\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"174.0\" x2=\"150.0\" y2=\"180.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"119.0\" y1=\"165.7\" x2=\"116.0\" y2=\"170.9\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"96.3\" y1=\"143.0\" x2=\"91.1\" y2=\"146.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"112.0\" x2=\"82.0\" y2=\"112.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"96.3\" y1=\"81.0\" x2=\"91.1\" y2=\"78.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"119.0\" y1=\"58.3\" x2=\"116.0\" y2=\"53.1\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"112\" x2=\"184.8\" y2=\"121.3\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"112\" x2=\"150\" y2=\"166\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"112\" r=\"5\" fill=\"#0f172a\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Las 3:30 de la madrugada\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#1e293b\"/><circle cx=\"250\" cy=\"40\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"300\" cy=\"70\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"330\" cy=\"30\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"270\" cy=\"150\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"320\" cy=\"180\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"30\" cy=\"30\" r=\"2\" fill=\"#fde68a\"/><path d=\"M292 96 A28 28 0 1 1 262 128 A22 22 0 1 0 292 96 Z\" fill=\"#fde68a\"/><circle cx=\"150\" cy=\"112\" r=\"70\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"4\"/><line x1=\"150.0\" y1=\"50.0\" x2=\"150.0\" y2=\"44.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"58.3\" x2=\"184.0\" y2=\"53.1\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"203.7\" y1=\"81.0\" x2=\"208.9\" y2=\"78.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"112.0\" x2=\"218.0\" y2=\"112.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"203.7\" y1=\"143.0\" x2=\"208.9\" y2=\"146.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"165.7\" x2=\"184.0\" y2=\"170.9\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"174.0\" x2=\"150.0\" y2=\"180.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"119.0\" y1=\"165.7\" x2=\"116.0\" y2=\"170.9\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"96.3\" y1=\"143.0\" x2=\"91.1\" y2=\"146.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"112.0\" x2=\"82.0\" y2=\"112.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"96.3\" y1=\"81.0\" x2=\"91.1\" y2=\"78.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"119.0\" y1=\"58.3\" x2=\"116.0\" y2=\"53.1\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"112\" x2=\"184.8\" y2=\"121.3\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"112\" x2=\"150\" y2=\"166\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"112\" r=\"5\" fill=\"#0f172a\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Las 3:30 de la madrugada\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#1e293b\"/><circle cx=\"250\" cy=\"40\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"300\" cy=\"70\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"330\" cy=\"30\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"270\" cy=\"150\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"320\" cy=\"180\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"30\" cy=\"30\" r=\"2\" fill=\"#fde68a\"/><path d=\"M292 96 A28 28 0 1 1 262 128 A22 22 0 1 0 292 96 Z\" fill=\"#fde68a\"/><circle cx=\"150\" cy=\"112\" r=\"70\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"4\"/><line x1=\"150.0\" y1=\"50.0\" x2=\"150.0\" y2=\"44.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"58.3\" x2=\"184.0\" y2=\"53.1\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"203.7\" y1=\"81.0\" x2=\"208.9\" y2=\"78.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"112.0\" x2=\"218.0\" y2=\"112.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"203.7\" y1=\"143.0\" x2=\"208.9\" y2=\"146.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"165.7\" x2=\"184.0\" y2=\"170.9\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"174.0\" x2=\"150.0\" y2=\"180.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"119.0\" y1=\"165.7\" x2=\"116.0\" y2=\"170.9\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"96.3\" y1=\"143.0\" x2=\"91.1\" y2=\"146.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"112.0\" x2=\"82.0\" y2=\"112.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"96.3\" y1=\"81.0\" x2=\"91.1\" y2=\"78.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"119.0\" y1=\"58.3\" x2=\"116.0\" y2=\"53.1\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"112\" x2=\"184.8\" y2=\"121.3\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"112\" x2=\"150\" y2=\"166\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"112\" r=\"5\" fill=\"#0f172a\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"3:30 ночі\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#1e293b\"/><circle cx=\"250\" cy=\"40\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"300\" cy=\"70\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"330\" cy=\"30\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"270\" cy=\"150\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"320\" cy=\"180\" r=\"2\" fill=\"#fde68a\"/><circle cx=\"30\" cy=\"30\" r=\"2\" fill=\"#fde68a\"/><path d=\"M292 96 A28 28 0 1 1 262 128 A22 22 0 1 0 292 96 Z\" fill=\"#fde68a\"/><circle cx=\"150\" cy=\"112\" r=\"70\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"4\"/><line x1=\"150.0\" y1=\"50.0\" x2=\"150.0\" y2=\"44.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"58.3\" x2=\"184.0\" y2=\"53.1\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"203.7\" y1=\"81.0\" x2=\"208.9\" y2=\"78.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"212.0\" y1=\"112.0\" x2=\"218.0\" y2=\"112.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"203.7\" y1=\"143.0\" x2=\"208.9\" y2=\"146.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"181.0\" y1=\"165.7\" x2=\"184.0\" y2=\"170.9\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150.0\" y1=\"174.0\" x2=\"150.0\" y2=\"180.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"119.0\" y1=\"165.7\" x2=\"116.0\" y2=\"170.9\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"96.3\" y1=\"143.0\" x2=\"91.1\" y2=\"146.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"88.0\" y1=\"112.0\" x2=\"82.0\" y2=\"112.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"96.3\" y1=\"81.0\" x2=\"91.1\" y2=\"78.0\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"119.0\" y1=\"58.3\" x2=\"116.0\" y2=\"53.1\" stroke=\"#0f172a\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"112\" x2=\"184.8\" y2=\"121.3\" stroke=\"#0f172a\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"112\" x2=\"150\" y2=\"166\" stroke=\"#0f172a\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"112\" r=\"5\" fill=\"#0f172a\"/></svg>"
    }
   },
   {
@@ -1015,25 +1209,30 @@ window.DGT_DATA = {
    "tag": "fatigue",
    "q": {
     "en": "What is a microsleep?",
-    "es": "¿Qué es un microsueño?"
+    "es": "¿Qué es un microsueño?",
+    "uk": "Що таке мікросон?"
    },
    "o": [
     {
      "en": "A few seconds asleep without realising it.",
-     "es": "Unos segundos dormido sin darse cuenta."
+     "es": "Unos segundos dormido sin darse cuenta.",
+     "uk": "Кілька секунд сну, яких ви не помічаєте."
     },
     {
      "en": "A short nap during a break.",
-     "es": "Una pequeña siesta durante un descanso."
+     "es": "Una pequeña siesta durante un descanso.",
+     "uk": "Коротка дрімота під час перерви."
     },
     {
      "en": "An illness that prevents getting a licence.",
-     "es": "Una enfermedad que impide obtener el permiso."
+     "es": "Una enfermedad que impide obtener el permiso.",
+     "uk": "Хвороба, з якою не дають посвідчення."
     }
    ],
    "why": {
     "en": "At 45 km/h, three seconds asleep is almost 40 m with nobody in control.",
-    "es": "A 45 km/h, tres segundos dormido son casi 40 m sin nadie al mando."
+    "es": "A 45 km/h, tres segundos dormido son casi 40 m sin nadie al mando.",
+    "uk": "На 45 км/год три секунди сну — це майже 40 м, коли ніхто не керує."
    }
   },
   {
@@ -1041,25 +1240,30 @@ window.DGT_DATA = {
    "tag": "fatigue",
    "q": {
     "en": "You feel sleepy while riding. What is best?",
-    "es": "Tienes sueño mientras conduces. ¿Qué es lo mejor?"
+    "es": "Tienes sueño mientras conduces. ¿Qué es lo mejor?",
+    "uk": "Під час їзди вам хочеться спати. Що найкраще?"
    },
    "o": [
     {
      "en": "Stop somewhere safe and rest.",
-     "es": "Parar en un lugar seguro y descansar."
+     "es": "Parar en un lugar seguro y descansar.",
+     "uk": "Зупинитися в безпечному місці й відпочити."
     },
     {
      "en": "Open the visor and carry on.",
-     "es": "Abrir la visera y seguir."
+     "es": "Abrir la visera y seguir.",
+     "uk": "Відкрити візор і їхати далі."
     },
     {
      "en": "Speed up to arrive sooner.",
-     "es": "Acelerar para llegar antes."
+     "es": "Acelerar para llegar antes.",
+     "uk": "Прискоритися, щоб швидше доїхати."
     }
    ],
    "why": {
     "en": "Only rest works.",
-    "es": "Solo funciona descansar."
+    "es": "Solo funciona descansar.",
+    "uk": "Допомагає лише відпочинок."
    }
   },
   {
@@ -1067,25 +1271,30 @@ window.DGT_DATA = {
    "tag": "fatigue",
    "q": {
     "en": "Coffee or tea to fight sleep…",
-    "es": "El café o el té para combatir el sueño…"
+    "es": "El café o el té para combatir el sueño…",
+    "uk": "Кава чи чай проти сонливості…"
    },
    "o": [
     {
      "en": "Have a rebound effect: sleep comes back suddenly.",
-     "es": "Tienen efecto rebote: el sueño vuelve de golpe."
+     "es": "Tienen efecto rebote: el sueño vuelve de golpe.",
+     "uk": "Мають ефект віддачі: сон раптово повертається."
     },
     {
      "en": "Remove sleep completely.",
-     "es": "Lo eliminan por completo."
+     "es": "Lo eliminan por completo.",
+     "uk": "Повністю знімають сонливість."
     },
     {
      "en": "Are compulsory on long trips.",
-     "es": "Son obligatorios en viajes largos."
+     "es": "Son obligatorios en viajes largos.",
+     "uk": "Обов’язкові в довгих поїздках."
     }
    ],
    "why": {
     "en": "They delay sleep, they don’t replace it.",
-    "es": "Retrasan el sueño, no lo sustituyen."
+    "es": "Retrasan el sueño, no lo sustituyen.",
+    "uk": "Вони відкладають сон, а не замінюють його."
    }
   },
   {
@@ -1093,25 +1302,30 @@ window.DGT_DATA = {
    "tag": "fatigue",
    "q": {
     "en": "Compared with a car, on a moped fatigue…",
-    "es": "Comparado con un coche, en ciclomotor la fatiga…"
+    "es": "Comparado con un coche, en ciclomotor la fatiga…",
+    "uk": "Порівняно з автомобілем, на мопеді втома…"
    },
    "o": [
     {
      "en": "Comes sooner, because of wind, noise, vibration and temperature.",
-     "es": "Aparece antes, por el viento, el ruido, las vibraciones y la temperatura."
+     "es": "Aparece antes, por el viento, el ruido, las vibraciones y la temperatura.",
+     "uk": "Приходить раніше через вітер, шум, вібрацію й температуру."
     },
     {
      "en": "Comes later.",
-     "es": "Aparece más tarde."
+     "es": "Aparece más tarde.",
+     "uk": "Приходить пізніше."
     },
     {
      "en": "Is exactly the same.",
-     "es": "Es exactamente igual."
+     "es": "Es exactamente igual.",
+     "uk": "Точно така сама."
     }
    ],
    "why": {
     "en": "Plan your breaks with that in mind.",
-    "es": "Tenlo en cuenta al planificar los descansos."
+    "es": "Tenlo en cuenta al planificar los descansos.",
+    "uk": "Плануйте перерви з огляду на це."
    }
   },
   {
@@ -1119,25 +1333,30 @@ window.DGT_DATA = {
    "tag": "fatigue",
    "q": {
     "en": "What does heat do to the rider?",
-    "es": "¿Qué efecto tiene el calor en el conductor?"
+    "es": "¿Qué efecto tiene el calor en el conductor?",
+    "uk": "Що спека робить із водієм?"
    },
    "o": [
     {
      "en": "Longer reaction time, more mistakes and more fatigue.",
-     "es": "Más tiempo de reacción, más errores y más fatiga."
+     "es": "Más tiempo de reacción, más errores y más fatiga.",
+     "uk": "Довший час реакції, більше помилок і більше втоми."
     },
     {
      "en": "Faster reactions.",
-     "es": "Reacciones más rápidas."
+     "es": "Reacciones más rápidas.",
+     "uk": "Швидші реакції."
     },
     {
      "en": "Nothing, if you wear a helmet.",
-     "es": "Ninguno, si llevas casco."
+     "es": "Ninguno, si llevas casco.",
+     "uk": "Нічого, якщо ви в шоломі."
     }
    ],
    "why": {
     "en": "Drink water and wear light, ventilated gear with its protections.",
-    "es": "Bebe agua y lleva equipación ligera y ventilada con sus protecciones."
+    "es": "Bebe agua y lleva equipación ligera y ventilada con sus protecciones.",
+    "uk": "Пийте воду й вдягайте легке, провітрюване спорядження із захистом."
    }
   },
   {
@@ -1145,25 +1364,30 @@ window.DGT_DATA = {
    "tag": "medic",
    "q": {
     "en": "You must start a new medicine. What should you do before riding?",
-    "es": "Tienes que empezar un medicamento nuevo. ¿Qué debes hacer antes de conducir?"
+    "es": "Tienes que empezar un medicamento nuevo. ¿Qué debes hacer antes de conducir?",
+    "uk": "Ви мусите почати приймати нові ліки. Що робити, перш ніж їхати?"
    },
    "o": [
     {
      "en": "Ask the doctor or pharmacist and read the leaflet.",
-     "es": "Consultar al médico o farmacéutico y leer el prospecto."
+     "es": "Consultar al médico o farmacéutico y leer el prospecto.",
+     "uk": "Запитати лікаря чи фармацевта й прочитати інструкцію."
     },
     {
      "en": "Nothing, if it was prescribed.",
-     "es": "Nada, si está recetado."
+     "es": "Nada, si está recetado.",
+     "uk": "Нічого, якщо їх призначили."
     },
     {
      "en": "Drink coffee to cancel its effects.",
-     "es": "Tomar café para anular sus efectos."
+     "es": "Tomar café para anular sus efectos.",
+     "uk": "Випити кави, щоб скасувати їхню дію."
     }
    ],
    "why": {
     "en": "Not everyone reacts the same; take extra care at the start of a treatment.",
-    "es": "No todos reaccionan igual; extrema el cuidado al empezar un tratamiento."
+    "es": "No todos reaccionan igual; extrema el cuidado al empezar un tratamiento.",
+    "uk": "Не всі реагують однаково; будьте особливо обережні на початку лікування."
    }
   },
   {
@@ -1171,25 +1395,30 @@ window.DGT_DATA = {
    "tag": "medic",
    "q": {
     "en": "Can natural or alternative remedies affect your riding?",
-    "es": "¿Pueden los remedios naturales o alternativos afectar a la conducción?"
+    "es": "¿Pueden los remedios naturales o alternativos afectar a la conducción?",
+    "uk": "Чи можуть натуральні чи альтернативні засоби впливати на вашу їзду?"
    },
    "o": [
     {
      "en": "Yes, they can have negative effects too.",
-     "es": "Sí, también pueden tener efectos negativos."
+     "es": "Sí, también pueden tener efectos negativos.",
+     "uk": "Так, вони теж можуть мати негативну дію."
     },
     {
      "en": "No, never.",
-     "es": "No, nunca."
+     "es": "No, nunca.",
+     "uk": "Ні, ніколи."
     },
     {
      "en": "Only if taken with water.",
-     "es": "Solo si se toman con agua."
+     "es": "Solo si se toman con agua.",
+     "uk": "Лише якщо запивати їх водою."
     }
    ],
    "why": {
     "en": "Read their leaflet as well.",
-    "es": "Lee también su prospecto."
+    "es": "Lee también su prospecto.",
+    "uk": "Їхню інструкцію теж читайте."
    }
   },
   {
@@ -1197,25 +1426,30 @@ window.DGT_DATA = {
    "tag": "medic",
    "q": {
     "en": "When is extra care needed with a medicine?",
-    "es": "¿Cuándo hay que tener más cuidado con un medicamento?"
+    "es": "¿Cuándo hay que tener más cuidado con un medicamento?",
+    "uk": "Коли з ліками потрібна особлива обережність?"
    },
    "o": [
     {
      "en": "At the start of the treatment.",
-     "es": "Al comienzo del tratamiento."
+     "es": "Al comienzo del tratamiento.",
+     "uk": "На початку лікування."
     },
     {
      "en": "Only after a year of taking it.",
-     "es": "Solo tras un año tomándolo."
+     "es": "Solo tras un año tomándolo.",
+     "uk": "Лише після року прийому."
     },
     {
      "en": "Only on motorways.",
-     "es": "Solo en autopistas."
+     "es": "Solo en autopistas.",
+     "uk": "Лише на автомагістралях."
     }
    ],
    "why": {
     "en": "Try not to ride, or be very careful, in the first days.",
-    "es": "Procura no conducir, o hazlo con mucha precaución, los primeros días."
+    "es": "Procura no conducir, o hazlo con mucha precaución, los primeros días.",
+    "uk": "Перші дні намагайтеся не їздити або будьте дуже обережні."
    }
   },
   {
@@ -1223,29 +1457,35 @@ window.DGT_DATA = {
    "tag": "medic",
    "q": {
     "en": "What does the pictogram on this box mean?",
-    "es": "¿Qué significa el pictograma de esta caja?"
+    "es": "¿Qué significa el pictograma de esta caja?",
+    "uk": "Що означає піктограма на цій упаковці?"
    },
    "o": [
     {
      "en": "Read the leaflet: it may affect your ability to drive.",
-     "es": "Leer el prospecto: puede afectar a la capacidad de conducir."
+     "es": "Leer el prospecto: puede afectar a la capacidad de conducir.",
+     "uk": "Прочитайте інструкцію: ліки можуть впливати на здатність керувати."
     },
     {
      "en": "Riding is forbidden while you take it.",
-     "es": "Está prohibido conducir mientras se toma."
+     "es": "Está prohibido conducir mientras se toma.",
+     "uk": "Поки ви їх приймаєте, їздити заборонено."
     },
     {
      "en": "It is only for professional drivers.",
-     "es": "Es solo para conductores profesionales."
+     "es": "Es solo para conductores profesionales.",
+     "uk": "Вони лише для професійних водіїв."
     }
    ],
    "why": {
     "en": "It warns, it doesn’t forbid.",
-    "es": "Advierte, no prohíbe."
+    "es": "Advierte, no prohíbe.",
+    "uk": "Вона попереджає, а не забороняє."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A medicine box with a pictogram\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><polygon points=\"70,70 100,44 310,44 280,70\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><polygon points=\"280,70 310,44 310,154 280,180\" fill=\"#cbd5e1\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"70\" width=\"210\" height=\"110\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"70\" width=\"210\" height=\"16\" rx=\"3\" fill=\"#0ea5e9\"/><text x=\"86\" y=\"112\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">TABLETS</text><text x=\"86\" y=\"132\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"start\">20 × 10 mg</text><text x=\"86\" y=\"160\" font-size=\"11\" font-weight=\"500\" fill=\"#64748b\" text-anchor=\"start\">Oral use</text><svg x=\"214\" y=\"88\" width=\"64\" height=\"64\" viewBox=\"0 0 100 100\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(50 63) scale(1.25 1.25)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g></svg></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una caja de medicamento con un pictograma\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><polygon points=\"70,70 100,44 310,44 280,70\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><polygon points=\"280,70 310,44 310,154 280,180\" fill=\"#cbd5e1\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"70\" width=\"210\" height=\"110\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"70\" width=\"210\" height=\"16\" rx=\"3\" fill=\"#0ea5e9\"/><text x=\"86\" y=\"112\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">COMPRIMIDOS</text><text x=\"86\" y=\"132\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"start\">20 × 10 mg</text><text x=\"86\" y=\"160\" font-size=\"11\" font-weight=\"500\" fill=\"#64748b\" text-anchor=\"start\">Vía oral</text><svg x=\"214\" y=\"88\" width=\"64\" height=\"64\" viewBox=\"0 0 100 100\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(50 63) scale(1.25 1.25)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g></svg></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una caja de medicamento con un pictograma\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><polygon points=\"70,70 100,44 310,44 280,70\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><polygon points=\"280,70 310,44 310,154 280,180\" fill=\"#cbd5e1\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"70\" width=\"210\" height=\"110\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"70\" width=\"210\" height=\"16\" rx=\"3\" fill=\"#0ea5e9\"/><text x=\"86\" y=\"112\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">COMPRIMIDOS</text><text x=\"86\" y=\"132\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"start\">20 × 10 mg</text><text x=\"86\" y=\"160\" font-size=\"11\" font-weight=\"500\" fill=\"#64748b\" text-anchor=\"start\">Vía oral</text><svg x=\"214\" y=\"88\" width=\"64\" height=\"64\" viewBox=\"0 0 100 100\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(50 63) scale(1.25 1.25)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g></svg></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Упаковка ліків із піктограмою\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><polygon points=\"70,70 100,44 310,44 280,70\" fill=\"#e2e8f0\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><polygon points=\"280,70 310,44 310,154 280,180\" fill=\"#cbd5e1\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"70\" width=\"210\" height=\"110\" rx=\"4\" fill=\"#ffffff\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/><rect x=\"70\" y=\"70\" width=\"210\" height=\"16\" rx=\"3\" fill=\"#0ea5e9\"/><text x=\"86\" y=\"112\" font-size=\"15\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"start\">ТАБЛЕТКИ</text><text x=\"86\" y=\"132\" font-size=\"12\" font-weight=\"600\" fill=\"#475569\" text-anchor=\"start\">20 × 10 мг</text><text x=\"86\" y=\"160\" font-size=\"11\" font-weight=\"500\" fill=\"#64748b\" text-anchor=\"start\">Для перорального застосування</text><svg x=\"214\" y=\"88\" width=\"64\" height=\"64\" viewBox=\"0 0 100 100\"><path d=\"M50 10 L93 87 L7 87 Z\" fill=\"#ffffff\" stroke=\"#d7191f\" stroke-width=\"9\" stroke-linejoin=\"round\"/><g transform=\"translate(50 63) scale(1.25 1.25)\"><path d=\"M-20 6 L-20 1 Q-20 -1 -17 -1.5 L-10 -2.5 L-5 -8 Q-4 -9 -2 -9 L9 -9 Q11 -9 12 -7.5 L16 -2.5 L20 -1.5 Q22 -1 22 1 L22 6 Z\" fill=\"#111111\"/><path d=\"M-3.5 -7.5 L8.5 -7.5 L11 -3 L-6.5 -3 Z\" fill=\"#ffffff\"/><line x1=\"2.5\" y1=\"-7.5\" x2=\"2.5\" y2=\"-3\" stroke=\"#111111\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"-11\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"13\" cy=\"6\" r=\"4.5\" fill=\"#111111\"/><circle cx=\"-11\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/><circle cx=\"13\" cy=\"6\" r=\"1.7\" fill=\"#ffffff\"/></g></svg></svg>"
    }
   },
   {
@@ -1253,25 +1493,30 @@ window.DGT_DATA = {
    "tag": "medic",
    "q": {
     "en": "Antihistamines for allergies can cause…",
-    "es": "Los antihistamínicos para la alergia pueden provocar…"
+    "es": "Los antihistamínicos para la alergia pueden provocar…",
+    "uk": "Антигістамінні засоби від алергії можуть спричиняти…"
    },
    "o": [
     {
      "en": "Drowsiness, especially the older ones.",
-     "es": "Somnolencia, sobre todo los más antiguos."
+     "es": "Somnolencia, sobre todo los más antiguos.",
+     "uk": "Сонливість, особливо старіші."
     },
     {
      "en": "Better concentration.",
-     "es": "Mejor concentración."
+     "es": "Mejor concentración.",
+     "uk": "Кращу зосередженість."
     },
     {
      "en": "No effect at all.",
-     "es": "Ningún efecto."
+     "es": "Ningún efecto.",
+     "uk": "Жодної дії."
     }
    ],
    "why": {
     "en": "Newer ones are safer, but never with alcohol.",
-    "es": "Los más nuevos son más seguros, pero nunca con alcohol."
+    "es": "Los más nuevos son más seguros, pero nunca con alcohol.",
+    "uk": "Новіші безпечніші, але ніколи не з алкоголем."
    }
   },
   {
@@ -1279,25 +1524,30 @@ window.DGT_DATA = {
    "tag": "distract",
    "q": {
     "en": "Using a phone held in your hand while riding a moped…",
-    "es": "Usar el móvil sujeto con la mano mientras conduces un ciclomotor…"
+    "es": "Usar el móvil sujeto con la mano mientras conduces un ciclomotor…",
+    "uk": "Користування телефоном у руці під час їзди на мопеді…"
    },
    "o": [
     {
      "en": "Costs 6 points and 200 €, even when stopped at a red light.",
-     "es": "Cuesta 6 puntos y 200 €, aunque estés parado en un semáforo."
+     "es": "Cuesta 6 puntos y 200 €, aunque estés parado en un semáforo.",
+     "uk": "Коштує 6 балів і 200 €, навіть коли стоїте на червоне."
     },
     {
      "en": "Costs only 3 points.",
-     "es": "Cuesta solo 3 puntos."
+     "es": "Cuesta solo 3 puntos.",
+     "uk": "Коштує лише 3 бали."
     },
     {
      "en": "Is allowed at a red light.",
-     "es": "Está permitido en un semáforo en rojo."
+     "es": "Está permitido en un semáforo en rojo.",
+     "uk": "Дозволене на червоне."
     }
    ],
    "why": {
     "en": "Stopped at a red light you are still riding.",
-    "es": "Parado en un semáforo sigues conduciendo."
+    "es": "Parado en un semáforo sigues conduciendo.",
+    "uk": "Стоячи на червоне, ви досі керуєте."
    }
   },
   {
@@ -1305,29 +1555,35 @@ window.DGT_DATA = {
    "tag": "distract",
    "q": {
     "en": "Is this use of the phone allowed while you ride?",
-    "es": "¿Está permitido este uso del móvil mientras conduces?"
+    "es": "¿Está permitido este uso del móvil mientras conduces?",
+    "uk": "Чи дозволене таке користування телефоном під час їзди?"
    },
    "o": [
     {
      "en": "Yes, fixed in a mount and only looked at, without handling it.",
-     "es": "Sí, sujeto en un soporte y solo mirándolo, sin manipularlo."
+     "es": "Sí, sujeto en un soporte y solo mirándolo, sin manipularlo.",
+     "uk": "Так, закріплений у тримачі, лише щоб дивитися, не торкаючись."
     },
     {
      "en": "No: a phone may never be on the handlebar.",
-     "es": "No: el móvil nunca puede ir en el manillar."
+     "es": "No: el móvil nunca puede ir en el manillar.",
+     "uk": "Ні: телефону ніколи не можна бути на кермі."
     },
     {
      "en": "Yes, and you may also type a new address while riding.",
-     "es": "Sí, y también puedes escribir una nueva dirección circulando."
+     "es": "Sí, y también puedes escribir una nueva dirección circulando.",
+     "uk": "Так, і ще можна вводити нову адресу під час їзди."
     }
    ],
    "why": {
     "en": "Handling a sat-nav while riding costs 3 points.",
-    "es": "Manipular el navegador circulando cuesta 3 puntos."
+    "es": "Manipular el navegador circulando cuesta 3 puntos.",
+    "uk": "Керування навігатором руками під час їзди коштує 3 бали."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A phone used as sat-nav, mounted on the handlebar\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><rect x=\"150\" y=\"104\" width=\"60\" height=\"84\" rx=\"9\" fill=\"#111827\"/><rect x=\"155\" y=\"110\" width=\"50\" height=\"70\" rx=\"4\" fill=\"#e0f2fe\"/><path d=\"M162 172 L170 150 L188 140 L196 118\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"162\" cy=\"172\" r=\"4\" fill=\"#b45309\"/><line x1=\"180\" y1=\"186\" x2=\"180\" y2=\"196\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un móvil usado como navegador, sujeto al manillar\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><rect x=\"150\" y=\"104\" width=\"60\" height=\"84\" rx=\"9\" fill=\"#111827\"/><rect x=\"155\" y=\"110\" width=\"50\" height=\"70\" rx=\"4\" fill=\"#e0f2fe\"/><path d=\"M162 172 L170 150 L188 140 L196 118\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"162\" cy=\"172\" r=\"4\" fill=\"#b45309\"/><line x1=\"180\" y1=\"186\" x2=\"180\" y2=\"196\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un móvil usado como navegador, sujeto al manillar\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><rect x=\"150\" y=\"104\" width=\"60\" height=\"84\" rx=\"9\" fill=\"#111827\"/><rect x=\"155\" y=\"110\" width=\"50\" height=\"70\" rx=\"4\" fill=\"#e0f2fe\"/><path d=\"M162 172 L170 150 L188 140 L196 118\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"162\" cy=\"172\" r=\"4\" fill=\"#b45309\"/><line x1=\"180\" y1=\"186\" x2=\"180\" y2=\"196\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Телефон у ролі навігатора, закріплений на кермі\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><rect x=\"150\" y=\"104\" width=\"60\" height=\"84\" rx=\"9\" fill=\"#111827\"/><rect x=\"155\" y=\"110\" width=\"50\" height=\"70\" rx=\"4\" fill=\"#e0f2fe\"/><path d=\"M162 172 L170 150 L188 140 L196 118\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"162\" cy=\"172\" r=\"4\" fill=\"#b45309\"/><line x1=\"180\" y1=\"186\" x2=\"180\" y2=\"196\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
    }
   },
   {
@@ -1335,29 +1591,35 @@ window.DGT_DATA = {
    "tag": "distract",
    "q": {
     "en": "You want to change the route on this sat-nav. What do you do?",
-    "es": "Quieres cambiar la ruta en este navegador. ¿Qué haces?"
+    "es": "Quieres cambiar la ruta en este navegador. ¿Qué haces?",
+    "uk": "Ви хочете змінити маршрут на цьому навігаторі. Що ви робите?"
    },
    "o": [
     {
      "en": "Stop somewhere safe first.",
-     "es": "Detenerme antes en un lugar seguro."
+     "es": "Detenerme antes en un lugar seguro.",
+     "uk": "Спершу зупиняюся в безпечному місці."
     },
     {
      "en": "Do it while riding slowly.",
-     "es": "Hacerlo circulando despacio."
+     "es": "Hacerlo circulando despacio.",
+     "uk": "Роблю це, їдучи повільно."
     },
     {
      "en": "Do it with one hand on the handlebar.",
-     "es": "Hacerlo con una mano en el manillar."
+     "es": "Hacerlo con una mano en el manillar.",
+     "uk": "Роблю це однією рукою на кермі."
     }
    ],
    "why": {
     "en": "Set the route before moving off, or stop to change it.",
-    "es": "Programa la ruta antes de salir o detente para cambiarla."
+    "es": "Programa la ruta antes de salir o detente para cambiarla.",
+    "uk": "Задавайте маршрут до початку руху чи зупиняйтеся, щоб його змінити."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A phone used as sat-nav, mounted on the handlebar\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><rect x=\"150\" y=\"104\" width=\"60\" height=\"84\" rx=\"9\" fill=\"#111827\"/><rect x=\"155\" y=\"110\" width=\"50\" height=\"70\" rx=\"4\" fill=\"#e0f2fe\"/><path d=\"M162 172 L170 150 L188 140 L196 118\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"162\" cy=\"172\" r=\"4\" fill=\"#b45309\"/><line x1=\"180\" y1=\"186\" x2=\"180\" y2=\"196\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un móvil usado como navegador, sujeto al manillar\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><rect x=\"150\" y=\"104\" width=\"60\" height=\"84\" rx=\"9\" fill=\"#111827\"/><rect x=\"155\" y=\"110\" width=\"50\" height=\"70\" rx=\"4\" fill=\"#e0f2fe\"/><path d=\"M162 172 L170 150 L188 140 L196 118\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"162\" cy=\"172\" r=\"4\" fill=\"#b45309\"/><line x1=\"180\" y1=\"186\" x2=\"180\" y2=\"196\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Un móvil usado como navegador, sujeto al manillar\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><rect x=\"150\" y=\"104\" width=\"60\" height=\"84\" rx=\"9\" fill=\"#111827\"/><rect x=\"155\" y=\"110\" width=\"50\" height=\"70\" rx=\"4\" fill=\"#e0f2fe\"/><path d=\"M162 172 L170 150 L188 140 L196 118\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"162\" cy=\"172\" r=\"4\" fill=\"#b45309\"/><line x1=\"180\" y1=\"186\" x2=\"180\" y2=\"196\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Телефон у ролі навігатора, закріплений на кермі\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><rect x=\"150\" y=\"104\" width=\"60\" height=\"84\" rx=\"9\" fill=\"#111827\"/><rect x=\"155\" y=\"110\" width=\"50\" height=\"70\" rx=\"4\" fill=\"#e0f2fe\"/><path d=\"M162 172 L170 150 L188 140 L196 118\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"162\" cy=\"172\" r=\"4\" fill=\"#b45309\"/><line x1=\"180\" y1=\"186\" x2=\"180\" y2=\"196\" stroke=\"#334155\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
    }
   },
   {
@@ -1365,25 +1627,30 @@ window.DGT_DATA = {
    "tag": "distract",
    "q": {
     "en": "Riding with earphones, listening to music…",
-    "es": "Conducir con auriculares escuchando música…"
+    "es": "Conducir con auriculares escuchando música…",
+    "uk": "Їзда в навушниках із музикою…"
    },
    "o": [
     {
      "en": "Is forbidden and costs 3 points.",
-     "es": "Está prohibido y cuesta 3 puntos."
+     "es": "Está prohibido y cuesta 3 puntos.",
+     "uk": "Заборонена й коштує 3 бали."
     },
     {
      "en": "Is allowed at low volume.",
-     "es": "Está permitido a poco volumen."
+     "es": "Está permitido a poco volumen.",
+     "uk": "Дозволена на малій гучності."
     },
     {
      "en": "Is allowed in one ear.",
-     "es": "Está permitido en un oído."
+     "es": "Está permitido en un oído.",
+     "uk": "Дозволена в одному вусі."
     }
    ],
    "why": {
     "en": "They take your attention and your hearing.",
-    "es": "Restan atención y oído."
+    "es": "Restan atención y oído.",
+    "uk": "Вони забирають увагу й слух."
    }
   },
   {
@@ -1391,25 +1658,30 @@ window.DGT_DATA = {
    "tag": "distract",
    "q": {
     "en": "May you use an intercom built into your helmet?",
-    "es": "¿Puedes usar un intercomunicador integrado en el casco?"
+    "es": "¿Puedes usar un intercomunicador integrado en el casco?",
+    "uk": "Чи можна користуватися переговорним пристроєм, вбудованим у шолом?"
    },
    "o": [
     {
      "en": "Yes, if it is certified or approved and used only to talk or navigate.",
-     "es": "Sí, si está certificado u homologado y se usa solo para intercomunicarse o navegar."
+     "es": "Sí, si está certificado u homologado y se usa solo para intercomunicarse o navegar.",
+     "uk": "Так, якщо він сертифікований чи затверджений і використовується лише для розмови чи навігації."
     },
     {
      "en": "No, never.",
-     "es": "No, nunca."
+     "es": "No, nunca.",
+     "uk": "Ні, ніколи."
     },
     {
      "en": "Yes, any device, also to watch videos.",
-     "es": "Sí, cualquier dispositivo, también para ver vídeos."
+     "es": "Sí, cualquier dispositivo, también para ver vídeos.",
+     "uk": "Так, будь-яким пристроєм, також щоб дивитися відео."
     }
    ],
    "why": {
     "en": "Only certified wireless devices built into the helmet, and without affecting safety.",
-    "es": "Solo dispositivos inalámbricos certificados integrados en el casco, y sin afectar a la seguridad."
+    "es": "Solo dispositivos inalámbricos certificados integrados en el casco, y sin afectar a la seguridad.",
+    "uk": "Лише сертифіковані бездротові пристрої, вбудовані в шолом, і без впливу на безпеку."
    }
   },
   {
@@ -1417,25 +1689,30 @@ window.DGT_DATA = {
    "tag": "distract",
    "q": {
     "en": "May you wedge your phone between the helmet and your head to talk?",
-    "es": "¿Puedes llevar el móvil metido entre el casco y la cabeza para hablar?"
+    "es": "¿Puedes llevar el móvil metido entre el casco y la cabeza para hablar?",
+    "uk": "Чи можна затиснути телефон між шоломом і головою, щоб розмовляти?"
    },
    "o": [
     {
      "en": "No: it is an offence with 3 points.",
-     "es": "No: es una infracción de 3 puntos."
+     "es": "No: es una infracción de 3 puntos.",
+     "uk": "Ні: це порушення на 3 бали."
     },
     {
      "en": "Yes, because your hands are free.",
-     "es": "Sí, porque llevas las manos libres."
+     "es": "Sí, porque llevas las manos libres.",
+     "uk": "Так, бо руки вільні."
     },
     {
      "en": "Yes, in town only.",
-     "es": "Sí, solo en ciudad."
+     "es": "Sí, solo en ciudad.",
+     "uk": "Так, лише в місті."
     }
    ],
    "why": {
     "en": "The law names it expressly.",
-    "es": "La ley lo menciona expresamente."
+    "es": "La ley lo menciona expresamente.",
+    "uk": "Закон прямо це називає."
    }
   },
   {
@@ -1443,25 +1720,30 @@ window.DGT_DATA = {
    "tag": "distract",
    "q": {
     "en": "Using the phone while riding has been compared to riding with about…",
-    "es": "Usar el móvil conduciendo se ha comparado con conducir con aproximadamente…"
+    "es": "Usar el móvil conduciendo se ha comparado con conducir con aproximadamente…",
+    "uk": "Користування телефоном під час їзди порівнюють з їздою з приблизно…"
    },
    "o": [
     {
      "en": "1 g/l of alcohol in the blood.",
-     "es": "1 g/l de alcohol en sangre."
+     "es": "1 g/l de alcohol en sangre.",
+     "uk": "1 г/л алкоголю в крові."
     },
     {
      "en": "0.1 g/l of alcohol in the blood.",
-     "es": "0,1 g/l de alcohol en sangre."
+     "es": "0,1 g/l de alcohol en sangre.",
+     "uk": "0,1 г/л алкоголю в крові."
     },
     {
      "en": "No alcohol: it has no effect.",
-     "es": "Nada de alcohol: no tiene efecto."
+     "es": "Nada de alcohol: no tiene efecto.",
+     "uk": "Без алкоголю: воно ні на що не впливає."
     }
    ],
    "why": {
     "en": "Attention drops, signs go unnoticed, distances are misjudged.",
-    "es": "Baja la atención, se pasan señales por alto y se calculan mal las distancias."
+    "es": "Baja la atención, se pasan señales por alto y se calculan mal las distancias.",
+    "uk": "Увага падає, знаки лишаються непоміченими, відстані оцінюються неправильно."
    }
   },
   {
@@ -1469,25 +1751,30 @@ window.DGT_DATA = {
    "tag": "alcohol",
    "q": {
     "en": "What alcohol limit applies to a 16-year-old moped rider?",
-    "es": "¿Qué tasa de alcohol se aplica a un conductor de ciclomotor de 16 años?"
+    "es": "¿Qué tasa de alcohol se aplica a un conductor de ciclomotor de 16 años?",
+    "uk": "Яка межа алкоголю для 16-річного водія мопеда?"
    },
    "o": [
     {
      "en": "0.0 mg/l.",
-     "es": "0,0 mg/l."
+     "es": "0,0 mg/l.",
+     "uk": "0,0 мг/л."
     },
     {
      "en": "0.15 mg/l.",
-     "es": "0,15 mg/l."
+     "es": "0,15 mg/l.",
+     "uk": "0,15 мг/л."
     },
     {
      "en": "0.25 mg/l.",
-     "es": "0,25 mg/l."
+     "es": "0,25 mg/l.",
+     "uk": "0,25 мг/л."
     }
    ],
    "why": {
     "en": "Under 18: no alcohol at all, on any vehicle.",
-    "es": "Menores de 18: nada de alcohol, en cualquier vehículo."
+    "es": "Menores de 18: nada de alcohol, en cualquier vehículo.",
+    "uk": "До 18: жодного алкоголю, на будь-якому ТЗ."
    }
   },
   {
@@ -1495,25 +1782,30 @@ window.DGT_DATA = {
    "tag": "alcohol",
    "q": {
     "en": "How does alcohol act on the nervous system?",
-    "es": "¿Cómo actúa el alcohol sobre el sistema nervioso?"
+    "es": "¿Cómo actúa el alcohol sobre el sistema nervioso?",
+    "uk": "Як алкоголь діє на нервову систему?"
    },
    "o": [
     {
      "en": "As a depressant, after a first euphoric phase.",
-     "es": "Como depresor, tras una primera fase euforizante."
+     "es": "Como depresor, tras una primera fase euforizante.",
+     "uk": "Як депресант, після першої фази ейфорії."
     },
     {
      "en": "As a stimulant that sharpens reflexes.",
-     "es": "Como estimulante que agudiza los reflejos."
+     "es": "Como estimulante que agudiza los reflejos.",
+     "uk": "Як стимулятор, що загострює рефлекси."
     },
     {
      "en": "It has no effect in small amounts.",
-     "es": "No tiene efecto en pequeñas cantidades."
+     "es": "No tiene efecto en pequeñas cantidades.",
+     "uk": "У малих кількостях ніяк."
     }
    ],
    "why": {
     "en": "It gives a false sense of safety and control.",
-    "es": "Da una falsa sensación de seguridad y control."
+    "es": "Da una falsa sensación de seguridad y control.",
+    "uk": "Він дає хибне відчуття безпеки й контролю."
    }
   },
   {
@@ -1521,29 +1813,35 @@ window.DGT_DATA = {
    "tag": "alcohol",
    "q": {
     "en": "This 16-year-old rider gives this result. Is it allowed?",
-    "es": "Este conductor de 16 años da este resultado. ¿Está permitido?"
+    "es": "Este conductor de 16 años da este resultado. ¿Está permitido?",
+    "uk": "Цей 16-річний водій показує такий результат. Чи це дозволено?"
    },
    "o": [
     {
      "en": "No: under 18 the limit is 0.",
-     "es": "No: para los menores de 18 la tasa es 0."
+     "es": "No: para los menores de 18 la tasa es 0.",
+     "uk": "Ні: до 18 межа — 0."
     },
     {
      "en": "Yes: it is below 0.15 mg/l.",
-     "es": "Sí: está por debajo de 0,15 mg/l."
+     "es": "Sí: está por debajo de 0,15 mg/l.",
+     "uk": "Так: це менше 0,15 мг/л."
     },
     {
      "en": "Yes: it is below 0.25 mg/l.",
-     "es": "Sí: está por debajo de 0,25 mg/l."
+     "es": "Sí: está por debajo de 0,25 mg/l.",
+     "uk": "Так: це менше 0,25 мг/л."
     }
    ],
    "why": {
     "en": "The 0.15 of new riders only matters from 18.",
-    "es": "Los 0,15 de los noveles solo cuentan desde los 18."
+    "es": "Los 0,15 de los noveles solo cuentan desde los 18.",
+    "uk": "0,15 нових водіїв має значення лише з 18."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A breath test: 0.12 mg/l\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0.12</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">mg/l</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">RIDER</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Age</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">16</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Licence</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 8 months</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Vehicle</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">moped</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una prueba de alcohol: 0,12 mg/l\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0,12</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">mg/l</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">CONDUCTOR</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Edad</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">16 años</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Permiso</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 8 meses</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Vehículo</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">ciclomotor</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una prueba de alcohol: 0,12 mg/l\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0,12</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">mg/l</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">CONDUCTOR</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Edad</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">16 años</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Permiso</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 8 meses</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Vehículo</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">ciclomotor</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Алкотест: 0,12 мг/л\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0,12</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">мг/л</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">ВОДІЙ</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Вік</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">16</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Посвідчення</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 8 місяців</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Транспортний засіб</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">мопед</text></svg>"
    }
   },
   {
@@ -1551,29 +1849,35 @@ window.DGT_DATA = {
    "tag": "alcohol",
    "q": {
     "en": "This 19-year-old rider gives this result. Is it within the limit?",
-    "es": "Este conductor de 19 años da este resultado. ¿Está dentro del límite?"
+    "es": "Este conductor de 19 años da este resultado. ¿Está dentro del límite?",
+    "uk": "Цей 19-річний водій показує такий результат. Чи це в межах норми?"
    },
    "o": [
     {
      "en": "No: in the first two years of the licence the limit is 0.15 mg/l.",
-     "es": "No: los dos primeros años del permiso la tasa es de 0,15 mg/l."
+     "es": "No: los dos primeros años del permiso la tasa es de 0,15 mg/l.",
+     "uk": "Ні: перші два роки посвідчення межа — 0,15 мг/л."
     },
     {
      "en": "Yes: it is below 0.25 mg/l.",
-     "es": "Sí: está por debajo de 0,25 mg/l."
+     "es": "Sí: está por debajo de 0,25 mg/l.",
+     "uk": "Так: це менше 0,25 мг/л."
     },
     {
      "en": "Yes: adults have no limit on mopeds.",
-     "es": "Sí: los adultos no tienen límite en ciclomotor."
+     "es": "Sí: los adultos no tienen límite en ciclomotor.",
+     "uk": "Так: для дорослих на мопеді межі немає."
     }
    ],
    "why": {
     "en": "Over 0.15 and up to 0.30 for a new rider: 500 € and 4 points.",
-    "es": "Más de 0,15 y hasta 0,30 en un novel: 500 € y 4 puntos."
+    "es": "Más de 0,15 y hasta 0,30 en un novel: 500 € y 4 puntos.",
+    "uk": "Понад 0,15 і до 0,30 для нового водія: 500 € і 4 бали."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A breath test: 0.18 mg/l\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0.18</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">mg/l</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">RIDER</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Age</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">19</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Licence</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 1 year</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Vehicle</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">moped</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una prueba de alcohol: 0,18 mg/l\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0,18</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">mg/l</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">CONDUCTOR</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Edad</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">19 años</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Permiso</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 1 año</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Vehículo</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">ciclomotor</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una prueba de alcohol: 0,18 mg/l\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0,18</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">mg/l</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">CONDUCTOR</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Edad</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">19 años</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Permiso</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 1 año</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Vehículo</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">ciclomotor</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Алкотест: 0,18 мг/л\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0,18</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">мг/л</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">ВОДІЙ</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Вік</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">19</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Посвідчення</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 1 рік</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Транспортний засіб</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">мопед</text></svg>"
    }
   },
   {
@@ -1581,29 +1885,35 @@ window.DGT_DATA = {
    "tag": "alcohol",
    "q": {
     "en": "This rider gives this result. Which statement is correct?",
-    "es": "Este conductor da este resultado. ¿Qué afirmación es correcta?"
+    "es": "Este conductor da este resultado. ¿Qué afirmación es correcta?",
+    "uk": "Цей водій показує такий результат. Яке твердження правильне?"
    },
    "o": [
     {
      "en": "It is below their limit of 0.25 mg/l, but alcohol already affects them.",
-     "es": "Está por debajo de su tasa de 0,25 mg/l, pero el alcohol ya le afecta."
+     "es": "Está por debajo de su tasa de 0,25 mg/l, pero el alcohol ya le afecta.",
+     "uk": "Це менше за його межу 0,25 мг/л, але алкоголь уже на нього впливає."
     },
     {
      "en": "It is over the limit: 4 points.",
-     "es": "Supera la tasa: 4 puntos."
+     "es": "Supera la tasa: 4 puntos.",
+     "uk": "Це понад межу: 4 бали."
     },
     {
      "en": "It is a crime.",
-     "es": "Es un delito."
+     "es": "Es un delito.",
+     "uk": "Це злочин."
     }
    ],
    "why": {
     "en": "Licence held for more than two years: general limit. The only safe level is 0.",
-    "es": "Permiso con más de dos años: tasa general. La única tasa segura es 0."
+    "es": "Permiso con más de dos años: tasa general. La única tasa segura es 0.",
+    "uk": "Посвідчення понад два роки: загальна межа. Єдиний безпечний рівень — 0."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A breath test: 0.20 mg/l\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0.20</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">mg/l</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">RIDER</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Age</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">30</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Licence</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 12 years</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Vehicle</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">moped</text></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una prueba de alcohol: 0,20 mg/l\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0,20</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">mg/l</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">CONDUCTOR</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Edad</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">30 años</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Permiso</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 12 años</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Vehículo</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">ciclomotor</text></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una prueba de alcohol: 0,20 mg/l\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0,20</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">mg/l</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">CONDUCTOR</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Edad</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">30 años</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Permiso</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 12 años</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Vehículo</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">ciclomotor</text></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Алкотест: 0,20 мг/л\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" rx=\"0\" fill=\"#f1f5f9\"/><rect x=\"58\" y=\"14\" width=\"20\" height=\"26\" rx=\"4\" fill=\"#e5e7eb\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"34\" width=\"84\" height=\"166\" rx=\"18\" fill=\"#1f2937\"/><rect x=\"38\" y=\"54\" width=\"60\" height=\"46\" rx=\"6\" fill=\"#a7f3d0\"/><text x=\"68\" y=\"82\" font-size=\"19\" font-weight=\"900\" fill=\"#0f172a\" text-anchor=\"middle\">0,20</text><text x=\"68\" y=\"95\" font-size=\"10\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"middle\">мг/л</text><circle cx=\"54\" cy=\"130\" r=\"9\" fill=\"#475569\"/><circle cx=\"82\" cy=\"130\" r=\"9\" fill=\"#475569\"/><rect x=\"44\" y=\"156\" width=\"48\" height=\"10\" rx=\"4\" fill=\"#475569\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"93.5\" rx=\"8\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/><rect x=\"134\" y=\"40\" width=\"212\" height=\"24\" rx=\"8\" fill=\"#12355b\"/><rect x=\"134\" y=\"54\" width=\"212\" height=\"10\" rx=\"0\" fill=\"#12355b\"/><text x=\"144\" y=\"56.5\" font-size=\"11\" font-weight=\"800\" fill=\"#fff\" text-anchor=\"start\">ВОДІЙ</text><text x=\"144\" y=\"80.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Вік</text><text x=\"336\" y=\"80.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">30</text><line x1=\"142\" y1=\"88.5\" x2=\"338\" y2=\"88.5\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"101.0\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Посвідчення</text><text x=\"336\" y=\"101.0\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">AM, 12 років</text><line x1=\"142\" y1=\"109.0\" x2=\"338\" y2=\"109.0\" stroke=\"#e2e8f0\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"144\" y=\"121.5\" font-size=\"10.5\" font-weight=\"500\" fill=\"#475569\" text-anchor=\"start\">Транспортний засіб</text><text x=\"336\" y=\"121.5\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f172a\" text-anchor=\"end\">мопед</text></svg>"
    }
   },
   {
@@ -1611,25 +1921,30 @@ window.DGT_DATA = {
    "tag": "alcohol",
    "q": {
     "en": "After drinking, when does the alcohol level reach its peak?",
-    "es": "Después de beber, ¿cuándo alcanza su máximo la tasa de alcohol?"
+    "es": "Después de beber, ¿cuándo alcanza su máximo la tasa de alcohol?",
+    "uk": "Коли після вживання рівень алкоголю досягає піку?"
    },
    "o": [
     {
      "en": "30–90 minutes later.",
-     "es": "Entre 30 y 90 minutos después."
+     "es": "Entre 30 y 90 minutos después.",
+     "uk": "Через 30–90 хвилин."
     },
     {
      "en": "Immediately.",
-     "es": "Inmediatamente."
+     "es": "Inmediatamente.",
+     "uk": "Одразу."
     },
     {
      "en": "12 hours later.",
-     "es": "12 horas después."
+     "es": "12 horas después.",
+     "uk": "Через 12 годин."
     }
    ],
    "why": {
     "en": "It is in the blood after 5 minutes and leaves very slowly.",
-    "es": "Pasa a la sangre a los 5 minutos y desaparece muy lentamente."
+    "es": "Pasa a la sangre a los 5 minutos y desaparece muy lentamente.",
+    "uk": "У крові він уже через 5 хвилин, а виводиться дуже повільно."
    }
   },
   {
@@ -1637,25 +1952,30 @@ window.DGT_DATA = {
    "tag": "alcohol",
    "q": {
     "en": "Which of these lowers the alcohol level before a breath test?",
-    "es": "¿Cuál de estas cosas reduce la tasa de alcohol antes de una prueba?"
+    "es": "¿Cuál de estas cosas reduce la tasa de alcohol antes de una prueba?",
+    "uk": "Що з цього знижує рівень алкоголю перед алкотестом?"
    },
    "o": [
     {
      "en": "None: only time.",
-     "es": "Ninguna: solo el tiempo."
+     "es": "Ninguna: solo el tiempo.",
+     "uk": "Ніщо: лише час."
     },
     {
      "en": "A strong coffee.",
-     "es": "Un café cargado."
+     "es": "Un café cargado.",
+     "uk": "Міцна кава."
     },
     {
      "en": "Chewing gum.",
-     "es": "Un chicle."
+     "es": "Un chicle.",
+     "uk": "Жувальна гумка."
     }
    ],
    "why": {
     "en": "Exercise, sweets, water or a nap don’t work either.",
-    "es": "Tampoco funcionan el ejercicio, los caramelos, el agua ni una siesta."
+    "es": "Tampoco funcionan el ejercicio, los caramelos, el agua ni una siesta.",
+    "uk": "Фізичні вправи, цукерки, вода чи сон теж не допомагають."
    }
   },
   {
@@ -1663,25 +1983,30 @@ window.DGT_DATA = {
    "tag": "alcohol",
    "q": {
     "en": "When does alcohol pass into the blood faster?",
-    "es": "¿Cuándo pasa el alcohol más rápido a la sangre?"
+    "es": "¿Cuándo pasa el alcohol más rápido a la sangre?",
+    "uk": "Коли алкоголь потрапляє в кров швидше?"
    },
    "o": [
     {
      "en": "On an empty stomach.",
-     "es": "Con el estómago vacío."
+     "es": "Con el estómago vacío.",
+     "uk": "Натщесерце."
     },
     {
      "en": "After a big meal.",
-     "es": "Después de una comida abundante."
+     "es": "Después de una comida abundante.",
+     "uk": "Після ситного обіду."
     },
     {
      "en": "With beer rather than spirits.",
-     "es": "Con cerveza más que con destilados."
+     "es": "Con cerveza más que con destilados.",
+     "uk": "З пивом, а не з міцними напоями."
     }
    ],
    "why": {
     "en": "Fizzy and hot drinks also act faster; spirits faster than beer or wine.",
-    "es": "Las bebidas con gas o calientes también actúan antes; los destilados, más que la cerveza o el vino."
+    "es": "Las bebidas con gas o calientes también actúan antes; los destilados, más que la cerveza o el vino.",
+    "uk": "Газовані й гарячі напої теж діють швидше; міцні — швидше за пиво чи вино."
    }
   },
   {
@@ -1689,25 +2014,30 @@ window.DGT_DATA = {
    "tag": "alcohol",
    "q": {
     "en": "May you ride with drugs in your body?",
-    "es": "¿Puedes conducir con drogas en el organismo?"
+    "es": "¿Puedes conducir con drogas en el organismo?",
+    "uk": "Чи можна їздити з наркотиками в організмі?"
    },
    "o": [
     {
      "en": "No, except prescribed medicines that don’t affect riding.",
-     "es": "No, salvo medicamentos con receta que no afecten a la conducción."
+     "es": "No, salvo medicamentos con receta que no afecten a la conducción.",
+     "uk": "Ні, крім призначених ліків, що не впливають на керування."
     },
     {
      "en": "Yes, in small amounts.",
-     "es": "Sí, en pequeñas cantidades."
+     "es": "Sí, en pequeñas cantidades.",
+     "uk": "Так, у малих кількостях."
     },
     {
      "en": "Yes, in town.",
-     "es": "Sí, en ciudad."
+     "es": "Sí, en ciudad.",
+     "uk": "Так, у місті."
     }
    ],
    "why": {
     "en": "Mixed with alcohol, the effects become unpredictable.",
-    "es": "Mezcladas con alcohol, los efectos son imprevisibles."
+    "es": "Mezcladas con alcohol, los efectos son imprevisibles.",
+    "uk": "У поєднанні з алкоголем дія стає непередбачуваною."
    }
   },
   {
@@ -1715,25 +2045,30 @@ window.DGT_DATA = {
    "tag": "alcohol",
    "q": {
     "en": "Who is affected more by the same amount of alcohol?",
-    "es": "¿A quién afecta más la misma cantidad de alcohol?"
+    "es": "¿A quién afecta más la misma cantidad de alcohol?",
+    "uk": "На кого та сама кількість алкоголю впливає сильніше?"
    },
    "o": [
     {
      "en": "Inexperienced and young riders.",
-     "es": "A los conductores inexpertos y jóvenes."
+     "es": "A los conductores inexpertos y jóvenes.",
+     "uk": "На недосвідчених і молодих водіїв."
     },
     {
      "en": "Experienced riders.",
-     "es": "A los conductores experimentados."
+     "es": "A los conductores experimentados.",
+     "uk": "На досвідчених водіїв."
     },
     {
      "en": "It affects everyone the same.",
-     "es": "Afecta a todos por igual."
+     "es": "Afecta a todos por igual.",
+     "uk": "На всіх однаково."
     }
    ],
    "why": {
     "en": "That is why their limit is lower.",
-    "es": "Por eso su tasa es más baja."
+    "es": "Por eso su tasa es más baja.",
+    "uk": "Тому їхня межа нижча."
    }
   },
   {
@@ -1741,25 +2076,30 @@ window.DGT_DATA = {
    "tag": "law",
    "q": {
     "en": "At a preventive check, without any offence or accident, can an agent test you for alcohol?",
-    "es": "En un control preventivo, sin infracción ni accidente, ¿puede un agente hacerte la prueba de alcohol?"
+    "es": "En un control preventivo, sin infracción ni accidente, ¿puede un agente hacerte la prueba de alcohol?",
+    "uk": "На профілактичному контролі, без жодного порушення чи аварії, чи може поліцейський перевірити вас на алкоголь?"
    },
    "o": [
     {
      "en": "Yes.",
-     "es": "Sí."
+     "es": "Sí.",
+     "uk": "Так."
     },
     {
      "en": "No, only after an accident.",
-     "es": "No, solo tras un accidente."
+     "es": "No, solo tras un accidente.",
+     "uk": "Ні, лише після аварії."
     },
     {
      "en": "Only if you are over 18.",
-     "es": "Solo si eres mayor de 18 años."
+     "es": "Solo si eres mayor de 18 años.",
+     "uk": "Лише якщо вам понад 18."
     }
    ],
    "why": {
     "en": "Any driver can be tested at a preventive check.",
-    "es": "Cualquier conductor puede ser sometido a la prueba en un control preventivo."
+    "es": "Cualquier conductor puede ser sometido a la prueba en un control preventivo.",
+    "uk": "На профілактичному контролі перевірити можуть будь-якого водія."
    }
   },
   {
@@ -1767,25 +2107,30 @@ window.DGT_DATA = {
    "tag": "law",
    "q": {
     "en": "After a positive breath test, when is the second test done?",
-    "es": "Tras una prueba de alcohol positiva, ¿cuándo se hace la segunda?"
+    "es": "Tras una prueba de alcohol positiva, ¿cuándo se hace la segunda?",
+    "uk": "Після позитивного алкотесту коли роблять другий тест?"
    },
    "o": [
     {
      "en": "At least 10 minutes after the first.",
-     "es": "Al menos 10 minutos después de la primera."
+     "es": "Al menos 10 minutos después de la primera.",
+     "uk": "Щонайменше через 10 хвилин після першого."
     },
     {
      "en": "Immediately.",
-     "es": "Inmediatamente."
+     "es": "Inmediatamente.",
+     "uk": "Одразу."
     },
     {
      "en": "The next day.",
-     "es": "Al día siguiente."
+     "es": "Al día siguiente.",
+     "uk": "Наступного дня."
     }
    ],
    "why": {
     "en": "You, your companions or witnesses may check the time.",
-    "es": "Tú, tus acompañantes o testigos podéis controlar el tiempo."
+    "es": "Tú, tus acompañantes o testigos podéis controlar el tiempo.",
+    "uk": "Ви, ваші супутники чи свідки можете перевірити час."
    }
   },
   {
@@ -1793,25 +2138,30 @@ window.DGT_DATA = {
    "tag": "law",
    "q": {
     "en": "Who pays for a contrast analysis (for example, a blood test)?",
-    "es": "¿Quién paga un análisis de contraste (por ejemplo, de sangre)?"
+    "es": "¿Quién paga un análisis de contraste (por ejemplo, de sangre)?",
+    "uk": "Хто платить за контрольний аналіз (наприклад, крові)?"
    },
    "o": [
     {
      "en": "You pay in advance; it is refunded if negative.",
-     "es": "Lo pagas tú por adelantado; se devuelve si es negativo."
+     "es": "Lo pagas tú por adelantado; se devuelve si es negativo.",
+     "uk": "Ви платите наперед; якщо він негативний, гроші повертають."
     },
     {
      "en": "Always the State.",
-     "es": "Siempre el Estado."
+     "es": "Siempre el Estado.",
+     "uk": "Завжди держава."
     },
     {
      "en": "Your insurer.",
-     "es": "Tu aseguradora."
+     "es": "Tu aseguradora.",
+     "uk": "Ваш страховик."
     }
    ],
    "why": {
     "en": "If positive, it is charged to you.",
-    "es": "Si es positivo, corre de tu cuenta."
+    "es": "Si es positivo, corre de tu cuenta.",
+    "uk": "Якщо позитивний, витрати покладають на вас."
    }
   },
   {
@@ -1819,25 +2169,30 @@ window.DGT_DATA = {
    "tag": "law",
    "q": {
     "en": "Refusing the alcohol or drug test is…",
-    "es": "Negarse a la prueba de alcohol o drogas es…"
+    "es": "Negarse a la prueba de alcohol o drogas es…",
+    "uk": "Відмова від тесту на алкоголь чи наркотики — це…"
    },
    "o": [
     {
      "en": "A crime.",
-     "es": "Un delito."
+     "es": "Un delito.",
+     "uk": "Злочин."
     },
     {
      "en": "A minor offence.",
-     "es": "Una infracción leve."
+     "es": "Una infracción leve.",
+     "uk": "Незначне порушення."
     },
     {
      "en": "Allowed if you feel fine.",
-     "es": "Está permitido si te encuentras bien."
+     "es": "Está permitido si te encuentras bien.",
+     "uk": "Дозволено, якщо почуваєтеся добре."
     }
    ],
    "why": {
     "en": "It can mean prison, besides losing your licence.",
-    "es": "Puede acarrear prisión, además de la privación del permiso."
+    "es": "Puede acarrear prisión, además de la privación del permiso.",
+    "uk": "Це може означати позбавлення волі, крім втрати посвідчення."
    }
   },
   {
@@ -1845,25 +2200,30 @@ window.DGT_DATA = {
    "tag": "law",
    "q": {
     "en": "A 17-year-old rider is fined for riding after drinking alcohol. Who answers for the fine?",
-    "es": "Multan a un conductor de 17 años por circular tras beber alcohol. ¿Quién responde de la multa?"
+    "es": "Multan a un conductor de 17 años por circular tras beber alcohol. ¿Quién responde de la multa?",
+    "uk": "17-річного водія штрафують за їзду після алкоголю. Хто відповідає за штраф?"
    },
    "o": [
     {
      "en": "The rider, and jointly the parents or guardians.",
-     "es": "El conductor y, solidariamente, sus padres o tutores."
+     "es": "El conductor y, solidariamente, sus padres o tutores.",
+     "uk": "Водій, а солідарно — батьки чи опікуни."
     },
     {
      "en": "Nobody: minors are not fined.",
-     "es": "Nadie: a los menores no se les multa."
+     "es": "Nadie: a los menores no se les multa.",
+     "uk": "Ніхто: неповнолітніх не штрафують."
     },
     {
      "en": "Only the bar that served the drink.",
-     "es": "Solo el bar que sirvió la bebida."
+     "es": "Solo el bar que sirvió la bebida.",
+     "uk": "Лише бар, що продав напій."
     }
    ],
    "why": {
     "en": "Same rule as for any other offence by a minor (Topic 9).",
-    "es": "La misma regla que para cualquier otra infracción de un menor (Tema 9)."
+    "es": "La misma regla que para cualquier otra infracción de un menor (Tema 9).",
+    "uk": "Те саме правило, що й для будь-якого іншого порушення неповнолітнього (тема 9)."
    }
   },
   {
@@ -1871,25 +2231,30 @@ window.DGT_DATA = {
    "tag": "law",
    "q": {
     "en": "Above which level in exhaled air is riding after drinking a crime?",
-    "es": "¿A partir de qué tasa en aire espirado es delito conducir tras beber?"
+    "es": "¿A partir de qué tasa en aire espirado es delito conducir tras beber?",
+    "uk": "Понад який рівень у видихуваному повітрі їзда після алкоголю — злочин?"
    },
    "o": [
     {
      "en": "0.60 mg/l.",
-     "es": "0,60 mg/l."
+     "es": "0,60 mg/l.",
+     "uk": "0,60 мг/л."
     },
     {
      "en": "0.30 mg/l.",
-     "es": "0,30 mg/l."
+     "es": "0,30 mg/l.",
+     "uk": "0,30 мг/л."
     },
     {
      "en": "1.00 mg/l.",
-     "es": "1,00 mg/l."
+     "es": "1,00 mg/l.",
+     "uk": "1,00 мг/л."
     }
    ],
    "why": {
     "en": "That is 1.2 g/l in blood. Riding under the influence is a crime at any level.",
-    "es": "Equivale a 1,2 g/l en sangre. Conducir bajo la influencia es delito con cualquier tasa."
+    "es": "Equivale a 1,2 g/l en sangre. Conducir bajo la influencia es delito con cualquier tasa.",
+    "uk": "Це 1,2 г/л у крові. Керування під впливом — злочин за будь-якого рівня."
    }
   },
   {
@@ -1897,25 +2262,30 @@ window.DGT_DATA = {
    "tag": "law",
    "q": {
     "en": "A rider who has held the licence for 1 year gives 0.35 mg/l. How many points do they lose?",
-    "es": "Un conductor con el permiso desde hace 1 año da 0,35 mg/l. ¿Cuántos puntos pierde?"
+    "es": "Un conductor con el permiso desde hace 1 año da 0,35 mg/l. ¿Cuántos puntos pierde?",
+    "uk": "Водій, що має посвідчення 1 рік, показує 0,35 мг/л. Скільки балів він втрачає?"
    },
    "o": [
     {
      "en": "6.",
-     "es": "6."
+     "es": "6.",
+     "uk": "6."
     },
     {
      "en": "4.",
-     "es": "4."
+     "es": "4.",
+     "uk": "4."
     },
     {
      "en": "None.",
-     "es": "Ninguno."
+     "es": "Ninguno.",
+     "uk": "Жодного."
     }
    ],
    "why": {
     "en": "New riders: over 0.30 mg/l is over twice their limit — 1,000 € and 6 points.",
-    "es": "Noveles: más de 0,30 mg/l es más del doble de su tasa: 1.000 € y 6 puntos."
+    "es": "Noveles: más de 0,30 mg/l es más del doble de su tasa: 1.000 € y 6 puntos.",
+    "uk": "Нові водії: понад 0,30 мг/л — це понад подвійну межу: 1 000 € і 6 балів."
    }
   },
   {
@@ -1923,25 +2293,30 @@ window.DGT_DATA = {
    "tag": "road",
    "q": {
     "en": "Which surface gives the best grip?",
-    "es": "¿Qué superficie ofrece mejor adherencia?"
+    "es": "¿Qué superficie ofrece mejor adherencia?",
+    "uk": "Яке покриття дає найкраще зчеплення?"
    },
    "o": [
     {
      "en": "Dry, clean, rough asphalt.",
-     "es": "Asfalto seco, limpio y rugoso."
+     "es": "Asfalto seco, limpio y rugoso.",
+     "uk": "Сухий, чистий, шорсткий асфальт."
     },
     {
      "en": "Wet cobbles.",
-     "es": "Adoquines mojados."
+     "es": "Adoquines mojados.",
+     "uk": "Мокра бруківка."
     },
     {
      "en": "Wet painted markings.",
-     "es": "Marcas viales mojadas."
+     "es": "Marcas viales mojadas.",
+     "uk": "Мокра намальована розмітка."
     }
    ],
    "why": {
     "en": "Smooth, shiny or wet surfaces grip less.",
-    "es": "Las superficies lisas, brillantes o mojadas agarran menos."
+    "es": "Las superficies lisas, brillantes o mojadas agarran menos.",
+    "uk": "Гладкі, блискучі чи мокрі покриття тримають гірше."
    }
   },
   {
@@ -1949,29 +2324,35 @@ window.DGT_DATA = {
    "tag": "road",
    "q": {
     "en": "How should you cross these rails?",
-    "es": "¿Cómo debes cruzar estos raíles?"
+    "es": "¿Cómo debes cruzar estos raíles?",
+    "uk": "Як перетинати ці рейки?"
    },
    "o": [
     {
      "en": "Upright, as close to a right angle as possible.",
-     "es": "Enderezado, lo más perpendicular posible."
+     "es": "Enderezado, lo más perpendicular posible.",
+     "uk": "Рівно, якомога ближче до прямого кута."
     },
     {
      "en": "Riding along them, inside the groove.",
-     "es": "Circulando a lo largo de ellos, dentro de la ranura."
+     "es": "Circulando a lo largo de ellos, dentro de la ranura.",
+     "uk": "Уздовж них, у жолобі."
     },
     {
      "en": "Leaning over and braking on them.",
-     "es": "Inclinado y frenando encima de ellos."
+     "es": "Inclinado y frenando encima de ellos.",
+     "uk": "Нахилившись і гальмуючи на них."
     }
    ],
    "why": {
     "en": "At a shallow angle the wheel can drop into the groove.",
-    "es": "Con poco ángulo la rueda puede meterse en la ranura."
+    "es": "Con poco ángulo la rueda puede meterse en la ranura.",
+    "uk": "Під гострим кутом колесо може потрапити в жолоб."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Tram rails cross the road at a slant\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><line x1=\"112.2\" y1=\"168\" x2=\"210.6\" y2=\"108\" stroke=\"#4b5563\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"112.2\" y1=\"166\" x2=\"210.6\" y2=\"106\" stroke=\"#d1d5db\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"102.3\" y1=\"184\" x2=\"220.5\" y2=\"124\" stroke=\"#4b5563\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"102.3\" y1=\"182\" x2=\"220.5\" y2=\"122\" stroke=\"#d1d5db\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Unos raíles de tranvía cruzan la calzada en diagonal\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><line x1=\"112.2\" y1=\"168\" x2=\"210.6\" y2=\"108\" stroke=\"#4b5563\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"112.2\" y1=\"166\" x2=\"210.6\" y2=\"106\" stroke=\"#d1d5db\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"102.3\" y1=\"184\" x2=\"220.5\" y2=\"124\" stroke=\"#4b5563\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"102.3\" y1=\"182\" x2=\"220.5\" y2=\"122\" stroke=\"#d1d5db\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Unos raíles de tranvía cruzan la calzada en diagonal\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><line x1=\"112.2\" y1=\"168\" x2=\"210.6\" y2=\"108\" stroke=\"#4b5563\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"112.2\" y1=\"166\" x2=\"210.6\" y2=\"106\" stroke=\"#d1d5db\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"102.3\" y1=\"184\" x2=\"220.5\" y2=\"124\" stroke=\"#4b5563\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"102.3\" y1=\"182\" x2=\"220.5\" y2=\"122\" stroke=\"#d1d5db\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Трамвайні рейки перетинають дорогу навскіс\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><line x1=\"112.2\" y1=\"168\" x2=\"210.6\" y2=\"108\" stroke=\"#4b5563\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"112.2\" y1=\"166\" x2=\"210.6\" y2=\"106\" stroke=\"#d1d5db\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"102.3\" y1=\"184\" x2=\"220.5\" y2=\"124\" stroke=\"#4b5563\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"102.3\" y1=\"182\" x2=\"220.5\" y2=\"122\" stroke=\"#d1d5db\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -1979,29 +2360,35 @@ window.DGT_DATA = {
    "tag": "road",
    "q": {
     "en": "It is raining and there is a pedestrian crossing ahead. What do you do?",
-    "es": "Llueve y hay un paso de peatones delante. ¿Qué haces?"
+    "es": "Llueve y hay un paso de peatones delante. ¿Qué haces?",
+    "uk": "Іде дощ, попереду пішохідний перехід. Що ви робите?"
    },
    "o": [
     {
      "en": "Slow down before it and cross upright, without braking on the white stripes.",
-     "es": "Reduzco antes y paso enderezado, sin frenar sobre las franjas blancas."
+     "es": "Reduzco antes y paso enderezado, sin frenar sobre las franjas blancas.",
+     "uk": "Сповільнююся до нього й перетинаю рівно, не гальмуючи на білих смугах."
     },
     {
      "en": "Brake firmly on the white stripes.",
-     "es": "Freno con fuerza sobre las franjas blancas."
+     "es": "Freno con fuerza sobre las franjas blancas.",
+     "uk": "Різко гальмую на білих смугах."
     },
     {
      "en": "Speed up to cross it quickly.",
-     "es": "Acelero para pasarlo rápido."
+     "es": "Acelero para pasarlo rápido.",
+     "uk": "Прискорююся, щоб швидше проїхати."
     }
    ],
    "why": {
     "en": "Wet paint is very slippery.",
-    "es": "La pintura mojada es muy deslizante."
+    "es": "La pintura mojada es muy deslizante.",
+    "uk": "Мокра фарба дуже слизька."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Rain, and a pedestrian crossing ahead\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><polygon points=\"146.6,120 151.9,120 138.1,150 130.2,150\" fill=\"#f8fafc\"/><polygon points=\"156.4,120 161.8,120 152.8,150 144.9,150\" fill=\"#f8fafc\"/><polygon points=\"166.3,120 171.6,120 167.5,150 159.6,150\" fill=\"#f8fafc\"/><polygon points=\"176.2,120 181.5,120 182.3,150 174.3,150\" fill=\"#f8fafc\"/><polygon points=\"186.1,120 191.4,120 197.0,150 189.1,150\" fill=\"#f8fafc\"/><polygon points=\"196.0,120 201.3,120 211.7,150 203.8,150\" fill=\"#f8fafc\"/><polygon points=\"205.8,120 211.2,120 226.4,150 218.5,150\" fill=\"#f8fafc\"/><ellipse cx=\"200\" cy=\"166\" rx=\"46\" ry=\"6\" fill=\"#bfdbfe\" opacity=\"0.7\"/><line x1=\"85.7\" y1=\"98.0\" x2=\"79.7\" y2=\"114.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"133.2\" y1=\"108.7\" x2=\"127.2\" y2=\"124.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.3\" y1=\"11.8\" x2=\"219.3\" y2=\"27.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"4.7\" y1=\"150.7\" x2=\"-1.3\" y2=\"166.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"93.4\" y1=\"42.2\" x2=\"87.4\" y2=\"58.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"358.4\" y1=\"84.6\" x2=\"352.4\" y2=\"100.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"301.1\" y1=\"85.7\" x2=\"295.1\" y2=\"101.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"230.1\" y1=\"27.1\" x2=\"224.1\" y2=\"43.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"228.5\" y1=\"156.2\" x2=\"222.5\" y2=\"172.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"188.3\" y1=\"133.4\" x2=\"182.3\" y2=\"149.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"241.7\" y1=\"11.5\" x2=\"235.7\" y2=\"27.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"273.0\" y1=\"106.4\" x2=\"267.0\" y2=\"122.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"108.5\" y1=\"5.6\" x2=\"102.5\" y2=\"21.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"311.6\" y1=\"85.1\" x2=\"305.6\" y2=\"101.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"258.8\" y1=\"158.2\" x2=\"252.8\" y2=\"174.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"257.1\" y1=\"165.8\" x2=\"251.1\" y2=\"181.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"142.2\" y1=\"144.2\" x2=\"136.2\" y2=\"160.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"160.1\" y1=\"168.4\" x2=\"154.1\" y2=\"184.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"316.4\" y1=\"17.5\" x2=\"310.4\" y2=\"33.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"48.9\" y1=\"39.1\" x2=\"42.9\" y2=\"55.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"347.6\" y1=\"78.5\" x2=\"341.6\" y2=\"94.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.6\" y1=\"54.2\" x2=\"219.6\" y2=\"70.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"182.6\" y1=\"69.5\" x2=\"176.6\" y2=\"85.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"126.3\" y1=\"105.3\" x2=\"120.3\" y2=\"121.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"210.3\" y1=\"162.8\" x2=\"204.3\" y2=\"178.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"245.5\" y1=\"167.2\" x2=\"239.5\" y2=\"183.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Lluvia y un paso de peatones delante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><polygon points=\"146.6,120 151.9,120 138.1,150 130.2,150\" fill=\"#f8fafc\"/><polygon points=\"156.4,120 161.8,120 152.8,150 144.9,150\" fill=\"#f8fafc\"/><polygon points=\"166.3,120 171.6,120 167.5,150 159.6,150\" fill=\"#f8fafc\"/><polygon points=\"176.2,120 181.5,120 182.3,150 174.3,150\" fill=\"#f8fafc\"/><polygon points=\"186.1,120 191.4,120 197.0,150 189.1,150\" fill=\"#f8fafc\"/><polygon points=\"196.0,120 201.3,120 211.7,150 203.8,150\" fill=\"#f8fafc\"/><polygon points=\"205.8,120 211.2,120 226.4,150 218.5,150\" fill=\"#f8fafc\"/><ellipse cx=\"200\" cy=\"166\" rx=\"46\" ry=\"6\" fill=\"#bfdbfe\" opacity=\"0.7\"/><line x1=\"85.7\" y1=\"98.0\" x2=\"79.7\" y2=\"114.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"133.2\" y1=\"108.7\" x2=\"127.2\" y2=\"124.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.3\" y1=\"11.8\" x2=\"219.3\" y2=\"27.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"4.7\" y1=\"150.7\" x2=\"-1.3\" y2=\"166.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"93.4\" y1=\"42.2\" x2=\"87.4\" y2=\"58.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"358.4\" y1=\"84.6\" x2=\"352.4\" y2=\"100.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"301.1\" y1=\"85.7\" x2=\"295.1\" y2=\"101.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"230.1\" y1=\"27.1\" x2=\"224.1\" y2=\"43.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"228.5\" y1=\"156.2\" x2=\"222.5\" y2=\"172.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"188.3\" y1=\"133.4\" x2=\"182.3\" y2=\"149.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"241.7\" y1=\"11.5\" x2=\"235.7\" y2=\"27.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"273.0\" y1=\"106.4\" x2=\"267.0\" y2=\"122.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"108.5\" y1=\"5.6\" x2=\"102.5\" y2=\"21.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"311.6\" y1=\"85.1\" x2=\"305.6\" y2=\"101.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"258.8\" y1=\"158.2\" x2=\"252.8\" y2=\"174.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"257.1\" y1=\"165.8\" x2=\"251.1\" y2=\"181.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"142.2\" y1=\"144.2\" x2=\"136.2\" y2=\"160.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"160.1\" y1=\"168.4\" x2=\"154.1\" y2=\"184.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"316.4\" y1=\"17.5\" x2=\"310.4\" y2=\"33.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"48.9\" y1=\"39.1\" x2=\"42.9\" y2=\"55.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"347.6\" y1=\"78.5\" x2=\"341.6\" y2=\"94.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.6\" y1=\"54.2\" x2=\"219.6\" y2=\"70.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"182.6\" y1=\"69.5\" x2=\"176.6\" y2=\"85.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"126.3\" y1=\"105.3\" x2=\"120.3\" y2=\"121.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"210.3\" y1=\"162.8\" x2=\"204.3\" y2=\"178.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"245.5\" y1=\"167.2\" x2=\"239.5\" y2=\"183.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Lluvia y un paso de peatones delante\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><polygon points=\"146.6,120 151.9,120 138.1,150 130.2,150\" fill=\"#f8fafc\"/><polygon points=\"156.4,120 161.8,120 152.8,150 144.9,150\" fill=\"#f8fafc\"/><polygon points=\"166.3,120 171.6,120 167.5,150 159.6,150\" fill=\"#f8fafc\"/><polygon points=\"176.2,120 181.5,120 182.3,150 174.3,150\" fill=\"#f8fafc\"/><polygon points=\"186.1,120 191.4,120 197.0,150 189.1,150\" fill=\"#f8fafc\"/><polygon points=\"196.0,120 201.3,120 211.7,150 203.8,150\" fill=\"#f8fafc\"/><polygon points=\"205.8,120 211.2,120 226.4,150 218.5,150\" fill=\"#f8fafc\"/><ellipse cx=\"200\" cy=\"166\" rx=\"46\" ry=\"6\" fill=\"#bfdbfe\" opacity=\"0.7\"/><line x1=\"85.7\" y1=\"98.0\" x2=\"79.7\" y2=\"114.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"133.2\" y1=\"108.7\" x2=\"127.2\" y2=\"124.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.3\" y1=\"11.8\" x2=\"219.3\" y2=\"27.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"4.7\" y1=\"150.7\" x2=\"-1.3\" y2=\"166.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"93.4\" y1=\"42.2\" x2=\"87.4\" y2=\"58.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"358.4\" y1=\"84.6\" x2=\"352.4\" y2=\"100.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"301.1\" y1=\"85.7\" x2=\"295.1\" y2=\"101.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"230.1\" y1=\"27.1\" x2=\"224.1\" y2=\"43.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"228.5\" y1=\"156.2\" x2=\"222.5\" y2=\"172.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"188.3\" y1=\"133.4\" x2=\"182.3\" y2=\"149.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"241.7\" y1=\"11.5\" x2=\"235.7\" y2=\"27.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"273.0\" y1=\"106.4\" x2=\"267.0\" y2=\"122.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"108.5\" y1=\"5.6\" x2=\"102.5\" y2=\"21.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"311.6\" y1=\"85.1\" x2=\"305.6\" y2=\"101.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"258.8\" y1=\"158.2\" x2=\"252.8\" y2=\"174.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"257.1\" y1=\"165.8\" x2=\"251.1\" y2=\"181.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"142.2\" y1=\"144.2\" x2=\"136.2\" y2=\"160.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"160.1\" y1=\"168.4\" x2=\"154.1\" y2=\"184.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"316.4\" y1=\"17.5\" x2=\"310.4\" y2=\"33.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"48.9\" y1=\"39.1\" x2=\"42.9\" y2=\"55.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"347.6\" y1=\"78.5\" x2=\"341.6\" y2=\"94.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.6\" y1=\"54.2\" x2=\"219.6\" y2=\"70.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"182.6\" y1=\"69.5\" x2=\"176.6\" y2=\"85.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"126.3\" y1=\"105.3\" x2=\"120.3\" y2=\"121.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"210.3\" y1=\"162.8\" x2=\"204.3\" y2=\"178.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"245.5\" y1=\"167.2\" x2=\"239.5\" y2=\"183.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Дощ, і попереду пішохідний перехід\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><polygon points=\"146.6,120 151.9,120 138.1,150 130.2,150\" fill=\"#f8fafc\"/><polygon points=\"156.4,120 161.8,120 152.8,150 144.9,150\" fill=\"#f8fafc\"/><polygon points=\"166.3,120 171.6,120 167.5,150 159.6,150\" fill=\"#f8fafc\"/><polygon points=\"176.2,120 181.5,120 182.3,150 174.3,150\" fill=\"#f8fafc\"/><polygon points=\"186.1,120 191.4,120 197.0,150 189.1,150\" fill=\"#f8fafc\"/><polygon points=\"196.0,120 201.3,120 211.7,150 203.8,150\" fill=\"#f8fafc\"/><polygon points=\"205.8,120 211.2,120 226.4,150 218.5,150\" fill=\"#f8fafc\"/><ellipse cx=\"200\" cy=\"166\" rx=\"46\" ry=\"6\" fill=\"#bfdbfe\" opacity=\"0.7\"/><line x1=\"85.7\" y1=\"98.0\" x2=\"79.7\" y2=\"114.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"133.2\" y1=\"108.7\" x2=\"127.2\" y2=\"124.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.3\" y1=\"11.8\" x2=\"219.3\" y2=\"27.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"4.7\" y1=\"150.7\" x2=\"-1.3\" y2=\"166.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"93.4\" y1=\"42.2\" x2=\"87.4\" y2=\"58.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"358.4\" y1=\"84.6\" x2=\"352.4\" y2=\"100.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"301.1\" y1=\"85.7\" x2=\"295.1\" y2=\"101.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"230.1\" y1=\"27.1\" x2=\"224.1\" y2=\"43.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"228.5\" y1=\"156.2\" x2=\"222.5\" y2=\"172.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"188.3\" y1=\"133.4\" x2=\"182.3\" y2=\"149.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"241.7\" y1=\"11.5\" x2=\"235.7\" y2=\"27.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"273.0\" y1=\"106.4\" x2=\"267.0\" y2=\"122.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"108.5\" y1=\"5.6\" x2=\"102.5\" y2=\"21.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"311.6\" y1=\"85.1\" x2=\"305.6\" y2=\"101.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"258.8\" y1=\"158.2\" x2=\"252.8\" y2=\"174.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"257.1\" y1=\"165.8\" x2=\"251.1\" y2=\"181.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"142.2\" y1=\"144.2\" x2=\"136.2\" y2=\"160.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"160.1\" y1=\"168.4\" x2=\"154.1\" y2=\"184.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"316.4\" y1=\"17.5\" x2=\"310.4\" y2=\"33.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"48.9\" y1=\"39.1\" x2=\"42.9\" y2=\"55.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"347.6\" y1=\"78.5\" x2=\"341.6\" y2=\"94.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.6\" y1=\"54.2\" x2=\"219.6\" y2=\"70.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"182.6\" y1=\"69.5\" x2=\"176.6\" y2=\"85.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"126.3\" y1=\"105.3\" x2=\"120.3\" y2=\"121.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"210.3\" y1=\"162.8\" x2=\"204.3\" y2=\"178.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"245.5\" y1=\"167.2\" x2=\"239.5\" y2=\"183.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -2009,29 +2396,35 @@ window.DGT_DATA = {
    "tag": "road",
    "q": {
     "en": "There is a metal cover on this wet road. What do you do?",
-    "es": "En esta calzada mojada hay una tapa metálica. ¿Qué haces?"
+    "es": "En esta calzada mojada hay una tapa metálica. ¿Qué haces?",
+    "uk": "На цій мокрій дорозі металева кришка. Що ви робите?"
    },
    "o": [
     {
      "en": "Avoid it if it is safe to do so, or cross it upright without braking or leaning.",
-     "es": "La evito si puedo hacerlo con seguridad, o paso enderezado sin frenar ni inclinar."
+     "es": "La evito si puedo hacerlo con seguridad, o paso enderezado sin frenar ni inclinar.",
+     "uk": "Об’їжджаю її, якщо це безпечно, або перетинаю рівно, не гальмуючи й не нахиляючись."
     },
     {
      "en": "Brake on it.",
-     "es": "Freno encima de ella."
+     "es": "Freno encima de ella.",
+     "uk": "Гальмую на ній."
     },
     {
      "en": "Lean over it to turn.",
-     "es": "Me inclino encima para girar."
+     "es": "Me inclino encima para girar.",
+     "uk": "Нахиляюся на ній, щоб повернути."
     }
    ],
    "why": {
     "en": "Wet metal has very little grip.",
-    "es": "El metal mojado tiene muy poca adherencia."
+    "es": "El metal mojado tiene muy poca adherencia.",
+    "uk": "Мокрий метал тримає дуже погано."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A metal cover on the wet road ahead\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><ellipse cx=\"196\" cy=\"160\" rx=\"34\" ry=\"11\" fill=\"#6b7280\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"172\" y1=\"152\" x2=\"172\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"152\" x2=\"180\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"188\" y1=\"152\" x2=\"188\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"152\" x2=\"196\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"204\" y1=\"152\" x2=\"204\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"212\" y1=\"152\" x2=\"212\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"152\" x2=\"220\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><ellipse cx=\"140\" cy=\"186\" rx=\"30\" ry=\"4\" fill=\"#bfdbfe\" opacity=\"0.7\"/><line x1=\"116.6\" y1=\"27.2\" x2=\"110.6\" y2=\"43.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"234.3\" y1=\"13.0\" x2=\"228.3\" y2=\"29.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"192.9\" y1=\"65.8\" x2=\"186.9\" y2=\"81.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.9\" y1=\"91.3\" x2=\"14.9\" y2=\"107.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"13.5\" y1=\"78.1\" x2=\"7.5\" y2=\"94.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"25.1\" y1=\"16.3\" x2=\"19.1\" y2=\"32.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"152.8\" y1=\"148.8\" x2=\"146.8\" y2=\"164.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"44.6\" y1=\"40.2\" x2=\"38.6\" y2=\"56.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.9\" y1=\"170.6\" x2=\"219.9\" y2=\"186.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"207.8\" y1=\"71.4\" x2=\"201.8\" y2=\"87.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"351.5\" y1=\"8.4\" x2=\"345.5\" y2=\"24.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"309.0\" y1=\"52.1\" x2=\"303.0\" y2=\"68.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"51.9\" y1=\"21.2\" x2=\"45.9\" y2=\"37.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"111.1\" y1=\"146.9\" x2=\"105.1\" y2=\"162.9\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.1\" y1=\"104.7\" x2=\"59.1\" y2=\"120.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"67.0\" x2=\"224.0\" y2=\"83.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"11.3\" x2=\"191.2\" y2=\"27.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"21.5\" y1=\"37.1\" x2=\"15.5\" y2=\"53.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"244.9\" y1=\"77.0\" x2=\"238.9\" y2=\"93.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"113.1\" y1=\"105.4\" x2=\"107.1\" y2=\"121.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"163.1\" y1=\"54.0\" x2=\"157.1\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"125.8\" x2=\"280.0\" y2=\"141.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"87.9\" y1=\"103.4\" x2=\"81.9\" y2=\"119.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"189.1\" y1=\"157.5\" x2=\"183.1\" y2=\"173.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"262.6\" y1=\"51.8\" x2=\"256.6\" y2=\"67.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"352.9\" y1=\"21.3\" x2=\"346.9\" y2=\"37.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una tapa metálica en la calzada mojada\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><ellipse cx=\"196\" cy=\"160\" rx=\"34\" ry=\"11\" fill=\"#6b7280\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"172\" y1=\"152\" x2=\"172\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"152\" x2=\"180\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"188\" y1=\"152\" x2=\"188\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"152\" x2=\"196\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"204\" y1=\"152\" x2=\"204\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"212\" y1=\"152\" x2=\"212\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"152\" x2=\"220\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><ellipse cx=\"140\" cy=\"186\" rx=\"30\" ry=\"4\" fill=\"#bfdbfe\" opacity=\"0.7\"/><line x1=\"116.6\" y1=\"27.2\" x2=\"110.6\" y2=\"43.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"234.3\" y1=\"13.0\" x2=\"228.3\" y2=\"29.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"192.9\" y1=\"65.8\" x2=\"186.9\" y2=\"81.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.9\" y1=\"91.3\" x2=\"14.9\" y2=\"107.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"13.5\" y1=\"78.1\" x2=\"7.5\" y2=\"94.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"25.1\" y1=\"16.3\" x2=\"19.1\" y2=\"32.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"152.8\" y1=\"148.8\" x2=\"146.8\" y2=\"164.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"44.6\" y1=\"40.2\" x2=\"38.6\" y2=\"56.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.9\" y1=\"170.6\" x2=\"219.9\" y2=\"186.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"207.8\" y1=\"71.4\" x2=\"201.8\" y2=\"87.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"351.5\" y1=\"8.4\" x2=\"345.5\" y2=\"24.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"309.0\" y1=\"52.1\" x2=\"303.0\" y2=\"68.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"51.9\" y1=\"21.2\" x2=\"45.9\" y2=\"37.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"111.1\" y1=\"146.9\" x2=\"105.1\" y2=\"162.9\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.1\" y1=\"104.7\" x2=\"59.1\" y2=\"120.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"67.0\" x2=\"224.0\" y2=\"83.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"11.3\" x2=\"191.2\" y2=\"27.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"21.5\" y1=\"37.1\" x2=\"15.5\" y2=\"53.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"244.9\" y1=\"77.0\" x2=\"238.9\" y2=\"93.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"113.1\" y1=\"105.4\" x2=\"107.1\" y2=\"121.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"163.1\" y1=\"54.0\" x2=\"157.1\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"125.8\" x2=\"280.0\" y2=\"141.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"87.9\" y1=\"103.4\" x2=\"81.9\" y2=\"119.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"189.1\" y1=\"157.5\" x2=\"183.1\" y2=\"173.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"262.6\" y1=\"51.8\" x2=\"256.6\" y2=\"67.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"352.9\" y1=\"21.3\" x2=\"346.9\" y2=\"37.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una tapa metálica en la calzada mojada\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><ellipse cx=\"196\" cy=\"160\" rx=\"34\" ry=\"11\" fill=\"#6b7280\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"172\" y1=\"152\" x2=\"172\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"152\" x2=\"180\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"188\" y1=\"152\" x2=\"188\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"152\" x2=\"196\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"204\" y1=\"152\" x2=\"204\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"212\" y1=\"152\" x2=\"212\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"152\" x2=\"220\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><ellipse cx=\"140\" cy=\"186\" rx=\"30\" ry=\"4\" fill=\"#bfdbfe\" opacity=\"0.7\"/><line x1=\"116.6\" y1=\"27.2\" x2=\"110.6\" y2=\"43.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"234.3\" y1=\"13.0\" x2=\"228.3\" y2=\"29.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"192.9\" y1=\"65.8\" x2=\"186.9\" y2=\"81.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.9\" y1=\"91.3\" x2=\"14.9\" y2=\"107.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"13.5\" y1=\"78.1\" x2=\"7.5\" y2=\"94.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"25.1\" y1=\"16.3\" x2=\"19.1\" y2=\"32.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"152.8\" y1=\"148.8\" x2=\"146.8\" y2=\"164.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"44.6\" y1=\"40.2\" x2=\"38.6\" y2=\"56.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.9\" y1=\"170.6\" x2=\"219.9\" y2=\"186.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"207.8\" y1=\"71.4\" x2=\"201.8\" y2=\"87.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"351.5\" y1=\"8.4\" x2=\"345.5\" y2=\"24.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"309.0\" y1=\"52.1\" x2=\"303.0\" y2=\"68.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"51.9\" y1=\"21.2\" x2=\"45.9\" y2=\"37.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"111.1\" y1=\"146.9\" x2=\"105.1\" y2=\"162.9\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.1\" y1=\"104.7\" x2=\"59.1\" y2=\"120.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"67.0\" x2=\"224.0\" y2=\"83.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"11.3\" x2=\"191.2\" y2=\"27.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"21.5\" y1=\"37.1\" x2=\"15.5\" y2=\"53.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"244.9\" y1=\"77.0\" x2=\"238.9\" y2=\"93.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"113.1\" y1=\"105.4\" x2=\"107.1\" y2=\"121.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"163.1\" y1=\"54.0\" x2=\"157.1\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"125.8\" x2=\"280.0\" y2=\"141.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"87.9\" y1=\"103.4\" x2=\"81.9\" y2=\"119.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"189.1\" y1=\"157.5\" x2=\"183.1\" y2=\"173.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"262.6\" y1=\"51.8\" x2=\"256.6\" y2=\"67.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"352.9\" y1=\"21.3\" x2=\"346.9\" y2=\"37.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Металева кришка на мокрій дорозі попереду\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#cbd5e1\"/><rect x=\"0\" y=\"70\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#d9ead3\"/><polygon points=\"80.0,220 280.0,220 187.0,70 173.0,70\" fill=\"#4b5563\"/><polygon points=\"175.5,220 184.5,220 183.825,196.0 176.175,196.0\" fill=\"#ffffff\"/><polygon points=\"176.944608,171.8464 183.055392,171.8464 182.5970832,155.550976 177.4029168,155.550976\" fill=\"#ffffff\"/><polygon points=\"177.925462161408,139.1512612864 182.074537838592,139.1512612864 181.7633571628032,128.087059480576 178.2366428371968,128.087059480576\" fill=\"#ffffff\"/><polygon points=\"178.59143859650416,116.95204678319473 181.40856140349584,116.95204678319473 181.19727719297146,109.43971929788357 178.80272280702854,109.43971929788357\" fill=\"#ffffff\"/><polygon points=\"179.0436206125,101.87931291666642 180.9563793875,101.87931291666642 180.812922479375,96.77862284999979 179.187077520625,96.77862284999979\" fill=\"#ffffff\"/><polygon points=\"179.2,91.6452883669065 180.8,91.6452883669065 180.68,88.18204222820145 179.32,88.18204222820145\" fill=\"#ffffff\"/><polygon points=\"179.2,84.53571761433096 180.8,84.53571761433096 180.68,81.53571761433096 179.32,81.53571761433096\" fill=\"#ffffff\"/><polygon points=\"179.2,77.93571761433097 180.8,77.93571761433097 180.68,74.93571761433097 179.32,74.93571761433097\" fill=\"#ffffff\"/><ellipse cx=\"196\" cy=\"160\" rx=\"34\" ry=\"11\" fill=\"#6b7280\" stroke=\"#d1d5db\" stroke-width=\"2\"/><line x1=\"172\" y1=\"152\" x2=\"172\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"152\" x2=\"180\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"188\" y1=\"152\" x2=\"188\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"152\" x2=\"196\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"204\" y1=\"152\" x2=\"204\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"212\" y1=\"152\" x2=\"212\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><line x1=\"220\" y1=\"152\" x2=\"220\" y2=\"168\" stroke=\"#9ca3af\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><ellipse cx=\"140\" cy=\"186\" rx=\"30\" ry=\"4\" fill=\"#bfdbfe\" opacity=\"0.7\"/><line x1=\"116.6\" y1=\"27.2\" x2=\"110.6\" y2=\"43.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"234.3\" y1=\"13.0\" x2=\"228.3\" y2=\"29.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"192.9\" y1=\"65.8\" x2=\"186.9\" y2=\"81.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"20.9\" y1=\"91.3\" x2=\"14.9\" y2=\"107.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"13.5\" y1=\"78.1\" x2=\"7.5\" y2=\"94.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"25.1\" y1=\"16.3\" x2=\"19.1\" y2=\"32.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"152.8\" y1=\"148.8\" x2=\"146.8\" y2=\"164.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"44.6\" y1=\"40.2\" x2=\"38.6\" y2=\"56.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"225.9\" y1=\"170.6\" x2=\"219.9\" y2=\"186.6\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"207.8\" y1=\"71.4\" x2=\"201.8\" y2=\"87.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"351.5\" y1=\"8.4\" x2=\"345.5\" y2=\"24.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"309.0\" y1=\"52.1\" x2=\"303.0\" y2=\"68.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"51.9\" y1=\"21.2\" x2=\"45.9\" y2=\"37.2\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"111.1\" y1=\"146.9\" x2=\"105.1\" y2=\"162.9\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"65.1\" y1=\"104.7\" x2=\"59.1\" y2=\"120.7\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"230.0\" y1=\"67.0\" x2=\"224.0\" y2=\"83.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"197.2\" y1=\"11.3\" x2=\"191.2\" y2=\"27.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"21.5\" y1=\"37.1\" x2=\"15.5\" y2=\"53.1\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"244.9\" y1=\"77.0\" x2=\"238.9\" y2=\"93.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"113.1\" y1=\"105.4\" x2=\"107.1\" y2=\"121.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"163.1\" y1=\"54.0\" x2=\"157.1\" y2=\"70.0\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"286.0\" y1=\"125.8\" x2=\"280.0\" y2=\"141.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"87.9\" y1=\"103.4\" x2=\"81.9\" y2=\"119.4\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"189.1\" y1=\"157.5\" x2=\"183.1\" y2=\"173.5\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"262.6\" y1=\"51.8\" x2=\"256.6\" y2=\"67.8\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"352.9\" y1=\"21.3\" x2=\"346.9\" y2=\"37.3\" stroke=\"#94a3b8\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -2039,29 +2432,35 @@ window.DGT_DATA = {
    "tag": "road",
    "q": {
     "en": "There is loose gravel on the bend ahead. What do you do?",
-    "es": "Hay gravilla suelta en la curva de delante. ¿Qué haces?"
+    "es": "Hay gravilla suelta en la curva de delante. ¿Qué haces?",
+    "uk": "У повороті попереду розсипаний гравій. Що ви робите?"
    },
    "o": [
     {
      "en": "Slow down before the bend and take it as upright as possible, with no sudden moves.",
-     "es": "Reduzco antes de la curva y la tomo lo más enderezado posible, sin movimientos bruscos."
+     "es": "Reduzco antes de la curva y la tomo lo más enderezado posible, sin movimientos bruscos.",
+     "uk": "Сповільнююся до повороту й проходжу його якомога рівніше, без різких рухів."
     },
     {
      "en": "Brake hard in the middle of the gravel.",
-     "es": "Freno fuerte en medio de la gravilla."
+     "es": "Freno fuerte en medio de la gravilla.",
+     "uk": "Різко гальмую посеред гравію."
     },
     {
      "en": "Lean more to get through faster.",
-     "es": "Me inclino más para pasar antes."
+     "es": "Me inclino más para pasar antes.",
+     "uk": "Нахиляюся сильніше, щоб проїхати швидше."
     }
    ],
    "why": {
     "en": "Brake before, not on, the gravel.",
-    "es": "Frena antes de la gravilla, no encima."
+    "es": "Frena antes de la gravilla, no encima.",
+    "uk": "Гальмуйте до гравію, а не на ньому."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Loose gravel on a right-hand bend\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"76\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"76\" width=\"360\" height=\"144\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M80 220 Q120 116 360 90 L360 112 Q262 130 300 220 Z\" fill=\"#4b5563\"/><path d=\"M190 220 Q196 124 360 101\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-dasharray=\"14 12\"/><circle cx=\"187.8\" cy=\"140.2\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"223.6\" cy=\"140.1\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"121.2\" cy=\"129.7\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"190.7\" cy=\"146.2\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"170.5\" cy=\"121.4\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"182.3\" cy=\"112.5\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"149.3\" cy=\"146.8\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"135.9\" cy=\"142.3\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"187.2\" cy=\"116.8\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"215.6\" cy=\"120.0\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"228.0\" cy=\"145.2\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"225.7\" cy=\"132.5\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"140.9\" cy=\"147.8\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"226.3\" cy=\"146.0\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"158.5\" cy=\"118.3\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"125.3\" cy=\"123.5\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"118.4\" cy=\"137.8\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"152.7\" cy=\"143.1\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"153.4\" cy=\"130.3\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"124.4\" cy=\"149.1\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"202.0\" cy=\"144.1\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"206.2\" cy=\"125.9\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"119.0\" cy=\"113.8\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"225.0\" cy=\"119.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"222.1\" cy=\"147.8\" r=\"2.0\" fill=\"#a8a29e\"/><circle cx=\"157.7\" cy=\"131.9\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"130.1\" cy=\"140.4\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"214.3\" cy=\"113.4\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"128.2\" cy=\"124.9\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"220.8\" cy=\"124.9\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"179.1\" cy=\"123.9\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"137.9\" cy=\"115.0\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"195.2\" cy=\"149.9\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"123.4\" cy=\"149.5\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"163.5\" cy=\"121.0\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"210.5\" cy=\"129.3\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"124.2\" cy=\"146.8\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"173.3\" cy=\"143.9\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"199.9\" cy=\"148.1\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"206.3\" cy=\"116.1\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"134.7\" cy=\"144.1\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"168.8\" cy=\"150.0\" r=\"2.8\" fill=\"#a8a29e\"/><circle cx=\"227.3\" cy=\"129.2\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"199.7\" cy=\"130.2\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"163.2\" cy=\"117.6\" r=\"2.0\" fill=\"#a8a29e\"/><circle cx=\"228.7\" cy=\"148.5\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"173.9\" cy=\"124.9\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"148.5\" cy=\"141.7\" r=\"2.8\" fill=\"#a8a29e\"/><circle cx=\"158.5\" cy=\"141.9\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"195.8\" cy=\"137.2\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"158.7\" cy=\"138.8\" r=\"1.8\" fill=\"#a8a29e\"/><circle cx=\"172.4\" cy=\"141.3\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"150.9\" cy=\"147.9\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"183.0\" cy=\"112.4\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"146.1\" cy=\"137.5\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"209.5\" cy=\"136.6\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"157.0\" cy=\"136.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"210.8\" cy=\"125.3\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"215.4\" cy=\"138.2\" r=\"3.0\" fill=\"#a8a29e\"/><circle cx=\"225.1\" cy=\"131.7\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"136.6\" cy=\"143.8\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"171.5\" cy=\"138.3\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"199.8\" cy=\"118.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"183.1\" cy=\"137.3\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"187.9\" cy=\"141.4\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"198.7\" cy=\"113.0\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"167.4\" cy=\"136.7\" r=\"1.8\" fill=\"#a8a29e\"/><circle cx=\"194.8\" cy=\"136.0\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"170.8\" cy=\"120.6\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"133.0\" cy=\"124.1\" r=\"1.7\" fill=\"#a8a29e\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Gravilla suelta en una curva a la derecha\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"76\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"76\" width=\"360\" height=\"144\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M80 220 Q120 116 360 90 L360 112 Q262 130 300 220 Z\" fill=\"#4b5563\"/><path d=\"M190 220 Q196 124 360 101\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-dasharray=\"14 12\"/><circle cx=\"187.8\" cy=\"140.2\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"223.6\" cy=\"140.1\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"121.2\" cy=\"129.7\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"190.7\" cy=\"146.2\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"170.5\" cy=\"121.4\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"182.3\" cy=\"112.5\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"149.3\" cy=\"146.8\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"135.9\" cy=\"142.3\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"187.2\" cy=\"116.8\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"215.6\" cy=\"120.0\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"228.0\" cy=\"145.2\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"225.7\" cy=\"132.5\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"140.9\" cy=\"147.8\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"226.3\" cy=\"146.0\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"158.5\" cy=\"118.3\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"125.3\" cy=\"123.5\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"118.4\" cy=\"137.8\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"152.7\" cy=\"143.1\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"153.4\" cy=\"130.3\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"124.4\" cy=\"149.1\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"202.0\" cy=\"144.1\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"206.2\" cy=\"125.9\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"119.0\" cy=\"113.8\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"225.0\" cy=\"119.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"222.1\" cy=\"147.8\" r=\"2.0\" fill=\"#a8a29e\"/><circle cx=\"157.7\" cy=\"131.9\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"130.1\" cy=\"140.4\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"214.3\" cy=\"113.4\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"128.2\" cy=\"124.9\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"220.8\" cy=\"124.9\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"179.1\" cy=\"123.9\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"137.9\" cy=\"115.0\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"195.2\" cy=\"149.9\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"123.4\" cy=\"149.5\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"163.5\" cy=\"121.0\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"210.5\" cy=\"129.3\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"124.2\" cy=\"146.8\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"173.3\" cy=\"143.9\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"199.9\" cy=\"148.1\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"206.3\" cy=\"116.1\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"134.7\" cy=\"144.1\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"168.8\" cy=\"150.0\" r=\"2.8\" fill=\"#a8a29e\"/><circle cx=\"227.3\" cy=\"129.2\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"199.7\" cy=\"130.2\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"163.2\" cy=\"117.6\" r=\"2.0\" fill=\"#a8a29e\"/><circle cx=\"228.7\" cy=\"148.5\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"173.9\" cy=\"124.9\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"148.5\" cy=\"141.7\" r=\"2.8\" fill=\"#a8a29e\"/><circle cx=\"158.5\" cy=\"141.9\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"195.8\" cy=\"137.2\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"158.7\" cy=\"138.8\" r=\"1.8\" fill=\"#a8a29e\"/><circle cx=\"172.4\" cy=\"141.3\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"150.9\" cy=\"147.9\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"183.0\" cy=\"112.4\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"146.1\" cy=\"137.5\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"209.5\" cy=\"136.6\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"157.0\" cy=\"136.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"210.8\" cy=\"125.3\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"215.4\" cy=\"138.2\" r=\"3.0\" fill=\"#a8a29e\"/><circle cx=\"225.1\" cy=\"131.7\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"136.6\" cy=\"143.8\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"171.5\" cy=\"138.3\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"199.8\" cy=\"118.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"183.1\" cy=\"137.3\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"187.9\" cy=\"141.4\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"198.7\" cy=\"113.0\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"167.4\" cy=\"136.7\" r=\"1.8\" fill=\"#a8a29e\"/><circle cx=\"194.8\" cy=\"136.0\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"170.8\" cy=\"120.6\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"133.0\" cy=\"124.1\" r=\"1.7\" fill=\"#a8a29e\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Gravilla suelta en una curva a la derecha\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"76\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"76\" width=\"360\" height=\"144\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M80 220 Q120 116 360 90 L360 112 Q262 130 300 220 Z\" fill=\"#4b5563\"/><path d=\"M190 220 Q196 124 360 101\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-dasharray=\"14 12\"/><circle cx=\"187.8\" cy=\"140.2\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"223.6\" cy=\"140.1\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"121.2\" cy=\"129.7\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"190.7\" cy=\"146.2\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"170.5\" cy=\"121.4\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"182.3\" cy=\"112.5\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"149.3\" cy=\"146.8\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"135.9\" cy=\"142.3\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"187.2\" cy=\"116.8\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"215.6\" cy=\"120.0\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"228.0\" cy=\"145.2\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"225.7\" cy=\"132.5\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"140.9\" cy=\"147.8\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"226.3\" cy=\"146.0\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"158.5\" cy=\"118.3\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"125.3\" cy=\"123.5\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"118.4\" cy=\"137.8\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"152.7\" cy=\"143.1\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"153.4\" cy=\"130.3\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"124.4\" cy=\"149.1\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"202.0\" cy=\"144.1\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"206.2\" cy=\"125.9\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"119.0\" cy=\"113.8\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"225.0\" cy=\"119.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"222.1\" cy=\"147.8\" r=\"2.0\" fill=\"#a8a29e\"/><circle cx=\"157.7\" cy=\"131.9\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"130.1\" cy=\"140.4\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"214.3\" cy=\"113.4\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"128.2\" cy=\"124.9\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"220.8\" cy=\"124.9\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"179.1\" cy=\"123.9\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"137.9\" cy=\"115.0\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"195.2\" cy=\"149.9\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"123.4\" cy=\"149.5\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"163.5\" cy=\"121.0\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"210.5\" cy=\"129.3\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"124.2\" cy=\"146.8\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"173.3\" cy=\"143.9\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"199.9\" cy=\"148.1\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"206.3\" cy=\"116.1\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"134.7\" cy=\"144.1\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"168.8\" cy=\"150.0\" r=\"2.8\" fill=\"#a8a29e\"/><circle cx=\"227.3\" cy=\"129.2\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"199.7\" cy=\"130.2\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"163.2\" cy=\"117.6\" r=\"2.0\" fill=\"#a8a29e\"/><circle cx=\"228.7\" cy=\"148.5\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"173.9\" cy=\"124.9\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"148.5\" cy=\"141.7\" r=\"2.8\" fill=\"#a8a29e\"/><circle cx=\"158.5\" cy=\"141.9\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"195.8\" cy=\"137.2\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"158.7\" cy=\"138.8\" r=\"1.8\" fill=\"#a8a29e\"/><circle cx=\"172.4\" cy=\"141.3\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"150.9\" cy=\"147.9\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"183.0\" cy=\"112.4\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"146.1\" cy=\"137.5\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"209.5\" cy=\"136.6\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"157.0\" cy=\"136.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"210.8\" cy=\"125.3\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"215.4\" cy=\"138.2\" r=\"3.0\" fill=\"#a8a29e\"/><circle cx=\"225.1\" cy=\"131.7\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"136.6\" cy=\"143.8\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"171.5\" cy=\"138.3\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"199.8\" cy=\"118.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"183.1\" cy=\"137.3\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"187.9\" cy=\"141.4\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"198.7\" cy=\"113.0\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"167.4\" cy=\"136.7\" r=\"1.8\" fill=\"#a8a29e\"/><circle cx=\"194.8\" cy=\"136.0\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"170.8\" cy=\"120.6\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"133.0\" cy=\"124.1\" r=\"1.7\" fill=\"#a8a29e\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Розсипаний гравій у повороті праворуч\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"76\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"76\" width=\"360\" height=\"144\" rx=\"0\" fill=\"#d9ead3\"/><path d=\"M80 220 Q120 116 360 90 L360 112 Q262 130 300 220 Z\" fill=\"#4b5563\"/><path d=\"M190 220 Q196 124 360 101\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"3\" stroke-dasharray=\"14 12\"/><circle cx=\"187.8\" cy=\"140.2\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"223.6\" cy=\"140.1\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"121.2\" cy=\"129.7\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"190.7\" cy=\"146.2\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"170.5\" cy=\"121.4\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"182.3\" cy=\"112.5\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"149.3\" cy=\"146.8\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"135.9\" cy=\"142.3\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"187.2\" cy=\"116.8\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"215.6\" cy=\"120.0\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"228.0\" cy=\"145.2\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"225.7\" cy=\"132.5\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"140.9\" cy=\"147.8\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"226.3\" cy=\"146.0\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"158.5\" cy=\"118.3\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"125.3\" cy=\"123.5\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"118.4\" cy=\"137.8\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"152.7\" cy=\"143.1\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"153.4\" cy=\"130.3\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"124.4\" cy=\"149.1\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"202.0\" cy=\"144.1\" r=\"1.4\" fill=\"#a8a29e\"/><circle cx=\"206.2\" cy=\"125.9\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"119.0\" cy=\"113.8\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"225.0\" cy=\"119.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"222.1\" cy=\"147.8\" r=\"2.0\" fill=\"#a8a29e\"/><circle cx=\"157.7\" cy=\"131.9\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"130.1\" cy=\"140.4\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"214.3\" cy=\"113.4\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"128.2\" cy=\"124.9\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"220.8\" cy=\"124.9\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"179.1\" cy=\"123.9\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"137.9\" cy=\"115.0\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"195.2\" cy=\"149.9\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"123.4\" cy=\"149.5\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"163.5\" cy=\"121.0\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"210.5\" cy=\"129.3\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"124.2\" cy=\"146.8\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"173.3\" cy=\"143.9\" r=\"1.6\" fill=\"#a8a29e\"/><circle cx=\"199.9\" cy=\"148.1\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"206.3\" cy=\"116.1\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"134.7\" cy=\"144.1\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"168.8\" cy=\"150.0\" r=\"2.8\" fill=\"#a8a29e\"/><circle cx=\"227.3\" cy=\"129.2\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"199.7\" cy=\"130.2\" r=\"1.9\" fill=\"#a8a29e\"/><circle cx=\"163.2\" cy=\"117.6\" r=\"2.0\" fill=\"#a8a29e\"/><circle cx=\"228.7\" cy=\"148.5\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"173.9\" cy=\"124.9\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"148.5\" cy=\"141.7\" r=\"2.8\" fill=\"#a8a29e\"/><circle cx=\"158.5\" cy=\"141.9\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"195.8\" cy=\"137.2\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"158.7\" cy=\"138.8\" r=\"1.8\" fill=\"#a8a29e\"/><circle cx=\"172.4\" cy=\"141.3\" r=\"2.5\" fill=\"#a8a29e\"/><circle cx=\"150.9\" cy=\"147.9\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"183.0\" cy=\"112.4\" r=\"2.3\" fill=\"#a8a29e\"/><circle cx=\"146.1\" cy=\"137.5\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"209.5\" cy=\"136.6\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"157.0\" cy=\"136.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"210.8\" cy=\"125.3\" r=\"2.7\" fill=\"#a8a29e\"/><circle cx=\"215.4\" cy=\"138.2\" r=\"3.0\" fill=\"#a8a29e\"/><circle cx=\"225.1\" cy=\"131.7\" r=\"2.2\" fill=\"#a8a29e\"/><circle cx=\"136.6\" cy=\"143.8\" r=\"2.9\" fill=\"#a8a29e\"/><circle cx=\"171.5\" cy=\"138.3\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"199.8\" cy=\"118.5\" r=\"2.6\" fill=\"#a8a29e\"/><circle cx=\"183.1\" cy=\"137.3\" r=\"2.1\" fill=\"#a8a29e\"/><circle cx=\"187.9\" cy=\"141.4\" r=\"2.4\" fill=\"#a8a29e\"/><circle cx=\"198.7\" cy=\"113.0\" r=\"1.7\" fill=\"#a8a29e\"/><circle cx=\"167.4\" cy=\"136.7\" r=\"1.8\" fill=\"#a8a29e\"/><circle cx=\"194.8\" cy=\"136.0\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"170.8\" cy=\"120.6\" r=\"1.5\" fill=\"#a8a29e\"/><circle cx=\"133.0\" cy=\"124.1\" r=\"1.7\" fill=\"#a8a29e\"/><path d=\"M60 206 Q120 194 180 196 Q240 194 300 206\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"7\" stroke-linecap=\"round\"/><rect x=\"46\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"290\" y=\"200\" width=\"24\" height=\"12\" rx=\"5\" fill=\"#334155\"/><rect x=\"154\" y=\"186\" width=\"52\" height=\"30\" rx=\"8\" fill=\"#1e293b\"/><circle cx=\"180\" cy=\"200\" r=\"9\" fill=\"#475569\" stroke=\"#94a3b8\" stroke-width=\"2\"/><line x1=\"84\" y1=\"198\" x2=\"76\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"74\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/><line x1=\"276\" y1=\"198\" x2=\"284\" y2=\"174\" stroke=\"#334155\" stroke-width=\"3\" stroke-linecap=\"round\"/><ellipse cx=\"286\" cy=\"168\" rx=\"12\" ry=\"8\" fill=\"#334155\"/></svg>"
    }
   },
   {
@@ -2069,25 +2468,30 @@ window.DGT_DATA = {
    "tag": "road",
    "q": {
     "en": "Where are oil and diesel stains most common?",
-    "es": "¿Dónde son más frecuentes las manchas de aceite y gasoil?"
+    "es": "¿Dónde son más frecuentes las manchas de aceite y gasoil?",
+    "uk": "Де плями мастила й дизпалива трапляються найчастіше?"
    },
    "o": [
     {
      "en": "At roundabouts, bus stops and petrol stations.",
-     "es": "En glorietas, paradas de autobús y gasolineras."
+     "es": "En glorietas, paradas de autobús y gasolineras.",
+     "uk": "На кільцях, автобусних зупинках і заправках."
     },
     {
      "en": "On long motorway straights.",
-     "es": "En las rectas largas de autopista."
+     "es": "En las rectas largas de autopista.",
+     "uk": "На довгих прямих ділянках автомагістралей."
     },
     {
      "en": "Only in car parks.",
-     "es": "Solo en los aparcamientos."
+     "es": "Solo en los aparcamientos.",
+     "uk": "Лише на стоянках."
     }
    ],
    "why": {
     "en": "On a wet road, a rainbow sheen gives them away.",
-    "es": "Con el suelo mojado, los reflejos de colores las delatan."
+    "es": "Con el suelo mojado, los reflejos de colores las delatan.",
+    "uk": "На мокрій дорозі їх видає райдужний відблиск."
    }
   },
   {
@@ -2095,25 +2499,30 @@ window.DGT_DATA = {
    "tag": "road",
    "q": {
     "en": "In the rain, why are painted road markings dangerous on a moped?",
-    "es": "Con lluvia, ¿por qué las marcas viales son peligrosas en ciclomotor?"
+    "es": "Con lluvia, ¿por qué las marcas viales son peligrosas en ciclomotor?",
+    "uk": "Чому в дощ намальована розмітка небезпечна на мопеді?"
    },
    "o": [
     {
      "en": "They are very slippery.",
-     "es": "Son muy deslizantes."
+     "es": "Son muy deslizantes.",
+     "uk": "Вона дуже слизька."
     },
     {
      "en": "They hide potholes.",
-     "es": "Ocultan baches."
+     "es": "Ocultan baches.",
+     "uk": "Вона ховає вибоїни."
     },
     {
      "en": "They dazzle.",
-     "es": "Deslumbran."
+     "es": "Deslumbran.",
+     "uk": "Вона засліплює."
     }
    ],
    "why": {
     "en": "Slow down before them, cross upright and don’t brake on them.",
-    "es": "Reduce antes, pasa enderezado y no frenes encima."
+    "es": "Reduce antes, pasa enderezado y no frenes encima.",
+    "uk": "Сповільнюйтеся до неї, перетинайте рівно й не гальмуйте на ній."
    }
   },
   {
@@ -2121,25 +2530,30 @@ window.DGT_DATA = {
    "tag": "weather",
    "q": {
     "en": "When is rain most dangerous?",
-    "es": "¿Cuándo es más peligrosa la lluvia?"
+    "es": "¿Cuándo es más peligrosa la lluvia?",
+    "uk": "Коли дощ найнебезпечніший?"
    },
    "o": [
     {
      "en": "With the first drops.",
-     "es": "Con las primeras gotas."
+     "es": "Con las primeras gotas.",
+     "uk": "У перші краплі."
     },
     {
      "en": "After an hour of rain.",
-     "es": "Tras una hora lloviendo."
+     "es": "Tras una hora lloviendo.",
+     "uk": "Після години дощу."
     },
     {
      "en": "When it stops.",
-     "es": "Cuando para."
+     "es": "Cuando para.",
+     "uk": "Коли він припиняється."
     }
    ],
    "why": {
     "en": "The first drops mix with dust and oil into a slippery film.",
-    "es": "Las primeras gotas forman con el polvo y el aceite una película deslizante."
+    "es": "Las primeras gotas forman con el polvo y el aceite una película deslizante.",
+    "uk": "Перші краплі змішуються з пилом і мастилом у слизьку плівку."
    }
   },
   {
@@ -2147,25 +2561,30 @@ window.DGT_DATA = {
    "tag": "weather",
    "q": {
     "en": "Where does ice usually form first?",
-    "es": "¿Dónde suele formarse antes el hielo?"
+    "es": "¿Dónde suele formarse antes el hielo?",
+    "uk": "Де лід зазвичай утворюється найперше?"
    },
    "o": [
     {
      "en": "On bridges, in shade and in dips.",
-     "es": "En puentes, zonas de sombra y hondonadas."
+     "es": "En puentes, zonas de sombra y hondonadas.",
+     "uk": "На мостах, у тіні й у низинах."
     },
     {
      "en": "On sunny straights.",
-     "es": "En rectas soleadas."
+     "es": "En rectas soleadas.",
+     "uk": "На сонячних прямих ділянках."
     },
     {
      "en": "On roads with heavy traffic at midday.",
-     "es": "En vías con mucho tráfico a mediodía."
+     "es": "En vías con mucho tráfico a mediodía.",
+     "uk": "На жвавих дорогах опівдні."
     }
    ],
    "why": {
     "en": "Also near 0 °C, at night and at dawn.",
-    "es": "También cerca de 0 °C, de noche y al amanecer."
+    "es": "También cerca de 0 °C, de noche y al amanecer.",
+    "uk": "А також біля 0 °C, уночі й на світанку."
    }
   },
   {
@@ -2173,25 +2592,30 @@ window.DGT_DATA = {
    "tag": "weather",
    "q": {
     "en": "In fog, why shouldn’t you use the main beam?",
-    "es": "Con niebla, ¿por qué no debes usar la luz de carretera?"
+    "es": "Con niebla, ¿por qué no debes usar la luz de carretera?",
+    "uk": "Чому в тумані не слід вмикати дальнє світло?"
    },
    "o": [
     {
      "en": "It reflects back and dazzles you.",
-     "es": "Se refleja y te deslumbra."
+     "es": "Se refleja y te deslumbra.",
+     "uk": "Воно відбивається й засліплює вас."
     },
     {
      "en": "It is not bright enough.",
-     "es": "No ilumina lo suficiente."
+     "es": "No ilumina lo suficiente.",
+     "uk": "Воно недостатньо яскраве."
     },
     {
      "en": "It drains the battery.",
-     "es": "Gasta la batería."
+     "es": "Gasta la batería.",
+     "uk": "Воно розряджає акумулятор."
     }
    ],
    "why": {
     "en": "The mirror effect: use the dipped beam and slow down.",
-    "es": "Efecto espejo: usa la de cruce y reduce la velocidad."
+    "es": "Efecto espejo: usa la de cruce y reduce la velocidad.",
+    "uk": "Ефект дзеркала: вмикайте ближнє й сповільніться."
    }
   },
   {
@@ -2199,29 +2623,35 @@ window.DGT_DATA = {
    "tag": "weather",
    "q": {
     "en": "What does this device beside the road show?",
-    "es": "¿Qué indica este dispositivo junto a la carretera?"
+    "es": "¿Qué indica este dispositivo junto a la carretera?",
+    "uk": "Що показує цей пристрій біля дороги?"
    },
    "o": [
     {
      "en": "The side and the strength of the wind.",
-     "es": "El lado y la intensidad del viento."
+     "es": "El lado y la intensidad del viento.",
+     "uk": "Бік і силу вітру."
     },
     {
      "en": "A rest area.",
-     "es": "Una zona de descanso."
+     "es": "Una zona de descanso.",
+     "uk": "Місце відпочинку."
     },
     {
      "en": "Falling rocks.",
-     "es": "Desprendimientos."
+     "es": "Desprendimientos.",
+     "uk": "Падіння каміння."
     }
    ],
    "why": {
     "en": "The P-29 sign warns of crosswind; the windsock also shows its side and strength.",
-    "es": "La señal P-29 avisa del viento lateral; la manga indica además su lado e intensidad."
+    "es": "La señal P-29 avisa del viento lateral; la manga indica además su lado e intensidad.",
+    "uk": "Знак P-29 попереджає про боковий вітер; вітровказ показує ще й його бік і силу."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A windsock beside the road\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"168\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"229.5\" y=\"40\" width=\"5\" height=\"128\" rx=\"2\" fill=\"#94a3b8\"/><polygon points=\"226,48.0 204,50.5 204,75.5 226,78.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"204,50.5 182,53.0 182,73.0 204,75.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"182,53.0 160,55.5 160,70.5 182,73.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"160,55.5 138,58.0 138,68.0 160,70.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"138,58.0 116,60.5 116,65.5 138,68.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><path d=\"M40 60 Q70 50 100 60 M30 90 Q64 80 96 90\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una manga de viento junto a la carretera\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"168\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"229.5\" y=\"40\" width=\"5\" height=\"128\" rx=\"2\" fill=\"#94a3b8\"/><polygon points=\"226,48.0 204,50.5 204,75.5 226,78.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"204,50.5 182,53.0 182,73.0 204,75.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"182,53.0 160,55.5 160,70.5 182,73.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"160,55.5 138,58.0 138,68.0 160,70.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"138,58.0 116,60.5 116,65.5 138,68.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><path d=\"M40 60 Q70 50 100 60 M30 90 Q64 80 96 90\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una manga de viento junto a la carretera\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"168\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"229.5\" y=\"40\" width=\"5\" height=\"128\" rx=\"2\" fill=\"#94a3b8\"/><polygon points=\"226,48.0 204,50.5 204,75.5 226,78.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"204,50.5 182,53.0 182,73.0 204,75.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"182,53.0 160,55.5 160,70.5 182,73.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"160,55.5 138,58.0 138,68.0 160,70.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"138,58.0 116,60.5 116,65.5 138,68.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><path d=\"M40 60 Q70 50 100 60 M30 90 Q64 80 96 90\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Вітровказ біля дороги\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"168\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"229.5\" y=\"40\" width=\"5\" height=\"128\" rx=\"2\" fill=\"#94a3b8\"/><polygon points=\"226,48.0 204,50.5 204,75.5 226,78.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"204,50.5 182,53.0 182,73.0 204,75.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"182,53.0 160,55.5 160,70.5 182,73.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"160,55.5 138,58.0 138,68.0 160,70.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"138,58.0 116,60.5 116,65.5 138,68.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><path d=\"M40 60 Q70 50 100 60 M30 90 Q64 80 96 90\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
    }
   },
   {
@@ -2229,29 +2659,35 @@ window.DGT_DATA = {
    "tag": "weather",
    "q": {
     "en": "The windsock is stretched out almost horizontal. What do you do?",
-    "es": "La manga de viento está casi horizontal. ¿Qué haces?"
+    "es": "La manga de viento está casi horizontal. ¿Qué haces?",
+    "uk": "Вітровказ витягнутий майже горизонтально. Що ви робите?"
    },
    "o": [
     {
      "en": "Slow down and hold the handlebar firmly: the wind is strong.",
-     "es": "Reduzco y sujeto el manillar con firmeza: el viento es fuerte."
+     "es": "Reduzco y sujeto el manillar con firmeza: el viento es fuerte.",
+     "uk": "Сповільнююся й міцно тримаю кермо: вітер сильний."
     },
     {
      "en": "Speed up to get past quickly.",
-     "es": "Acelero para pasar rápido."
+     "es": "Acelero para pasar rápido.",
+     "uk": "Прискорююся, щоб швидко проїхати."
     },
     {
      "en": "Nothing: it is only for aircraft.",
-     "es": "Nada: es solo para aviones."
+     "es": "Nada: es solo para aviones.",
+     "uk": "Нічого: це лише для літаків."
     }
    ],
    "why": {
     "en": "Mopeds are among the vehicles most affected by wind.",
-    "es": "Los ciclomotores están entre los vehículos más afectados por el viento."
+    "es": "Los ciclomotores están entre los vehículos más afectados por el viento.",
+    "uk": "Мопеди — серед ТЗ, на які вітер діє найбільше."
    },
    "img": {
     "en": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"A windsock beside the road\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"168\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"229.5\" y=\"40\" width=\"5\" height=\"128\" rx=\"2\" fill=\"#94a3b8\"/><polygon points=\"226,48.0 204,50.5 204,75.5 226,78.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"204,50.5 182,53.0 182,73.0 204,75.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"182,53.0 160,55.5 160,70.5 182,73.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"160,55.5 138,58.0 138,68.0 160,70.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"138,58.0 116,60.5 116,65.5 138,68.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><path d=\"M40 60 Q70 50 100 60 M30 90 Q64 80 96 90\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
-    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una manga de viento junto a la carretera\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"168\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"229.5\" y=\"40\" width=\"5\" height=\"128\" rx=\"2\" fill=\"#94a3b8\"/><polygon points=\"226,48.0 204,50.5 204,75.5 226,78.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"204,50.5 182,53.0 182,73.0 204,75.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"182,53.0 160,55.5 160,70.5 182,73.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"160,55.5 138,58.0 138,68.0 160,70.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"138,58.0 116,60.5 116,65.5 138,68.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><path d=\"M40 60 Q70 50 100 60 M30 90 Q64 80 96 90\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
+    "es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Una manga de viento junto a la carretera\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"168\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"229.5\" y=\"40\" width=\"5\" height=\"128\" rx=\"2\" fill=\"#94a3b8\"/><polygon points=\"226,48.0 204,50.5 204,75.5 226,78.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"204,50.5 182,53.0 182,73.0 204,75.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"182,53.0 160,55.5 160,70.5 182,73.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"160,55.5 138,58.0 138,68.0 160,70.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"138,58.0 116,60.5 116,65.5 138,68.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><path d=\"M40 60 Q70 50 100 60 M30 90 Q64 80 96 90\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+    "uk": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"100%\" role=\"img\" aria-label=\"Вітровказ біля дороги\" style=\"font-family:Inter, 'DejaVu Sans', Arial, sans-serif;\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"220\" fill=\"#ffffff\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"150\" rx=\"0\" fill=\"#e0f2fe\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"70\" rx=\"0\" fill=\"#d9ead3\"/><rect x=\"0\" y=\"168\" width=\"360\" height=\"40\" rx=\"0\" fill=\"#4b5563\"/><rect x=\"0\" y=\"186\" width=\"360\" height=\"3\" rx=\"0\" fill=\"#ffffff\"/><rect x=\"229.5\" y=\"40\" width=\"5\" height=\"128\" rx=\"2\" fill=\"#94a3b8\"/><polygon points=\"226,48.0 204,50.5 204,75.5 226,78.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"204,50.5 182,53.0 182,73.0 204,75.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"182,53.0 160,55.5 160,70.5 182,73.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"160,55.5 138,58.0 138,68.0 160,70.5\" fill=\"#ffffff\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><polygon points=\"138,58.0 116,60.5 116,65.5 138,68.0\" fill=\"#dc2626\" stroke=\"#7f1d1d\" stroke-width=\"1\"/><path d=\"M40 60 Q70 50 100 60 M30 90 Q64 80 96 90\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"
    }
   },
   {
@@ -2259,25 +2695,30 @@ window.DGT_DATA = {
    "tag": "weather",
    "q": {
     "en": "What is the “screen effect” with wind?",
-    "es": "¿Qué es el «efecto pantalla» con viento?"
+    "es": "¿Qué es el «efecto pantalla» con viento?",
+    "uk": "Що таке «ефект екрана» з вітром?"
    },
    "o": [
     {
      "en": "A sudden change of wind as a building, tunnel or lorry blocks it or stops blocking it.",
-     "es": "Un cambio brusco del viento cuando un edificio, un túnel o un camión lo tapan o dejan de taparlo."
+     "es": "Un cambio brusco del viento cuando un edificio, un túnel o un camión lo tapan o dejan de taparlo.",
+     "uk": "Раптова зміна вітру, коли будівля, тунель чи вантажівка затуляє його або перестає затуляти."
     },
     {
      "en": "Dazzle on the visor.",
-     "es": "El deslumbramiento en la visera."
+     "es": "El deslumbramiento en la visera.",
+     "uk": "Засліплення на візорі."
     },
     {
      "en": "Mist on the visor.",
-     "es": "El vaho en la visera."
+     "es": "El vaho en la visera.",
+     "uk": "Запотівання візора."
     }
    ],
    "why": {
     "en": "Expect a push as you pass a lorry or leave a tunnel.",
-    "es": "Espera un empujón al pasar un camión o salir de un túnel."
+    "es": "Espera un empujón al pasar un camión o salir de un túnel.",
+    "uk": "Чекайте поштовху, коли проїжджаєте повз вантажівку чи виїжджаєте з тунелю."
    }
   },
   {
@@ -2285,25 +2726,30 @@ window.DGT_DATA = {
    "tag": "weather",
    "q": {
     "en": "What is aquaplaning?",
-    "es": "¿Qué es el aquaplaning?"
+    "es": "¿Qué es el aquaplaning?",
+    "uk": "Що таке аквапланування?"
    },
    "o": [
     {
      "en": "The tyre floats on water and stops obeying steering and brakes.",
-     "es": "El neumático flota sobre el agua y deja de obedecer a la dirección y a los frenos."
+     "es": "El neumático flota sobre el agua y deja de obedecer a la dirección y a los frenos.",
+     "uk": "Шина пливе по воді й перестає слухатися керма й гальм."
     },
     {
      "en": "Ice on the road.",
-     "es": "Hielo en la calzada."
+     "es": "Hielo en la calzada.",
+     "uk": "Лід на дорозі."
     },
     {
      "en": "Water splashed by another vehicle.",
-     "es": "Agua salpicada por otro vehículo."
+     "es": "Agua salpicada por otro vehículo.",
+     "uk": "Вода, яку розбризкує інший ТЗ."
     }
    ],
    "why": {
     "en": "Worse with too much speed, worn tyres and on two wheels.",
-    "es": "Peor con exceso de velocidad, neumáticos gastados y en dos ruedas."
+    "es": "Peor con exceso de velocidad, neumáticos gastados y en dos ruedas.",
+    "uk": "Гірше на надто високій швидкості, зі зношеними шинами й на двох колесах."
    }
   },
   {
@@ -2311,25 +2757,30 @@ window.DGT_DATA = {
    "tag": "weather",
    "q": {
     "en": "The road is icy. What is the best advice for a moped rider?",
-    "es": "La calzada tiene hielo. ¿Cuál es el mejor consejo para un conductor de ciclomotor?"
+    "es": "La calzada tiene hielo. ¿Cuál es el mejor consejo para un conductor de ciclomotor?",
+    "uk": "Дорога вкрита льодом. Яка найкраща порада водієві мопеда?"
    },
    "o": [
     {
      "en": "Not to ride.",
-     "es": "No circular."
+     "es": "No circular.",
+     "uk": "Не їхати."
     },
     {
      "en": "Ride fast to cross the ice quickly.",
-     "es": "Ir rápido para pasar pronto el hielo."
+     "es": "Ir rápido para pasar pronto el hielo.",
+     "uk": "Їхати швидко, щоб швидше проїхати лід."
     },
     {
      "en": "Brake firmly to test the grip.",
-     "es": "Frenar fuerte para probar la adherencia."
+     "es": "Frenar fuerte para probar la adherencia.",
+     "uk": "Різко загальмувати, щоб перевірити зчеплення."
     }
    ],
    "why": {
     "en": "Ice is the most dangerous situation: stopping distance ×10.",
-    "es": "El hielo es la situación más peligrosa: distancia de detención ×10."
+    "es": "El hielo es la situación más peligrosa: distancia de detención ×10.",
+    "uk": "Лід — найнебезпечніша ситуація: зупинний шлях ×10."
    }
   }
  ],
@@ -2338,324 +2789,396 @@ window.DGT_DATA = {
    "sec": 1,
    "en": "Moped accidents",
    "es": "La accidentalidad de los ciclomotores",
+   "uk": "Аварії з мопедами",
    "recap": [
     [
      "Moped riders and passengers are vulnerable users: more risk of injury, and more serious injuries.",
-     "Conductores y pasajeros de ciclomotor son usuarios vulnerables: más riesgo de lesiones, y más graves."
+     "Conductores y pasajeros de ciclomotor son usuarios vulnerables: más riesgo de lesiones, y más graves.",
+     "Водії мопедів і пасажири — уразливі учасники руху: більший ризик травм, і травми тяжчі."
     ],
     [
      "Human factor 70–90 %; road 10–35 %; vehicle 4–13 %.",
-     "Factor humano 70–90 %; vía 10–35 %; vehículo 4–13 %."
+     "Factor humano 70–90 %; vía 10–35 %; vehículo 4–13 %.",
+     "Людський чинник 70–90 %; дорога 10–35 %; транспортний засіб 4–13 %."
     ],
     [
      "More accidents in towns, more deaths on interurban roads.",
-     "Más accidentes en ciudad, más fallecidos en carretera."
+     "Más accidentes en ciudad, más fallecidos en carretera.",
+     "Більше аварій у містах, більше загиблих на заміських дорогах."
     ],
     [
      "No bodywork: the fastened helmet is what saves lives.",
-     "Sin carrocería: lo que salva vidas es el casco abrochado."
+     "Sin carrocería: lo que salva vidas es el casco abrochado.",
+     "Кузова немає: життя рятує застебнутий шолом."
     ]
    ],
    "trap": [
     "Thinking the vehicle is the main cause of accidents.",
-    "Creer que el vehículo es la causa principal de los accidentes."
+    "Creer que el vehículo es la causa principal de los accidentes.",
+    "Думати, що головна причина аварій — транспортний засіб."
    ]
   },
   "novice": {
    "sec": 2,
    "en": "Young and new riders",
    "es": "Jóvenes y conductores noveles",
+   "uk": "Молоді й нові водії",
    "recap": [
     [
      "Road accidents are the main cause of injury and death at 15–29.",
-     "Los accidentes de tráfico son la primera causa de lesiones y muerte entre los 15 y los 29 años."
+     "Los accidentes de tráfico son la primera causa de lesiones y muerte entre los 15 y los 29 años.",
+     "ДТП — головна причина травм і смертей у віці 15–29 років."
     ],
     [
      "The risk rises from 14–15, the age of the first moped riders.",
-     "El riesgo crece desde los 14–15 años, la edad de los primeros ciclomotoristas."
+     "El riesgo crece desde los 14–15 años, la edad de los primeros ciclomotoristas.",
+     "Ризик зростає з 14–15 років — віку перших водіїв мопедів."
     ],
     [
      "Why: inexperience, speeding, breaking rules, alcohol and drugs.",
-     "Por qué: inexperiencia, velocidad, infracciones, alcohol y drogas."
+     "Por qué: inexperiencia, velocidad, infracciones, alcohol y drogas.",
+     "Чому: недосвідченість, перевищення швидкості, порушення правил, алкоголь і наркотики."
     ],
     [
      "With friends, young riders take more risks.",
-     "Con amigos, los jóvenes asumen más riesgos."
+     "Con amigos, los jóvenes asumen más riesgos.",
+     "З друзями молоді водії ризикують більше."
     ]
    ],
    "trap": [
     "Overestimating your own skill.",
-    "Sobrevalorar la propia habilidad."
+    "Sobrevalorar la propia habilidad.",
+    "Переоцінювати власні вміння."
    ]
   },
   "decide": {
    "sec": 2,
    "en": "Decision-making",
    "es": "La toma de decisiones",
+   "uk": "Ухвалення рішень",
    "recap": [
     [
      "Perceive → predict → decide → act.",
-     "Percibir → prever → decidir → actuar."
+     "Percibir → prever → decidir → actuar.",
+     "Сприйняти → передбачити → вирішити → діяти."
     ],
     [
      "About 90 % of the information comes through the eyes.",
-     "Cerca del 90 % de la información llega por la vista."
+     "Cerca del 90 % de la información llega por la vista.",
+     "Близько 90 % інформації надходить через очі."
     ],
     [
      "Most accidents start with not seeing or misjudging.",
-     "La mayoría de los accidentes empiezan por no ver o valorar mal."
+     "La mayoría de los accidentes empiezan por no ver o valorar mal.",
+     "Більшість аварій починається з того, що не побачили чи неправильно оцінили."
     ],
     [
      "When in doubt, don’t.",
-     "Ante la duda, abstente."
+     "Ante la duda, abstente.",
+     "Сумніваєтеся — не робіть."
     ]
    ],
    "trap": [
     "Relying only on the mirrors: turn your head before moving sideways.",
-    "Fiarse solo de los espejos: gira la cabeza antes de desplazarte lateralmente."
+    "Fiarse solo de los espejos: gira la cabeza antes de desplazarte lateralmente.",
+    "Покладатися лише на дзеркала: перед бічним рухом повертайте голову."
    ]
   },
   "seen": {
    "sec": 3,
    "en": "Seeing and being seen",
    "es": "Ver y ser visto",
+   "uk": "Бачити й бути видимим",
    "recap": [
     [
      "Others see a moped late and misjudge its speed and distance.",
-     "Los demás ven tarde el ciclomotor y calculan mal su velocidad y distancia."
+     "Los demás ven tarde el ciclomotor y calculan mal su velocidad y distancia.",
+     "Інші помічають мопед пізно й неправильно оцінюють його швидкість і відстань."
     ],
     [
      "Blind spots: beside and just behind a car; along a lorry’s right side, just in front and behind.",
-     "Ángulos muertos: al lado y justo detrás de un turismo; a lo largo del lado derecho de un camión, justo delante y detrás."
+     "Ángulos muertos: al lado y justo detrás de un turismo; a lo largo del lado derecho de un camión, justo delante y detrás.",
+     "Мертві зони: збоку й просто позаду легковика; уздовж правого боку вантажівки, просто попереду й позаду."
     ],
     [
      "No face in their mirror = they don’t see you.",
-     "Sin cara en su espejo, no te ve."
+     "Sin cara en su espejo, no te ve.",
+     "Немає обличчя в їхньому дзеркалі = вас не бачать."
     ],
     [
      "Dipped beam by day recommended; bright or reflective clothing; a door’s width from parked cars.",
-     "Luz de cruce de día recomendable; ropa viva o reflectante; una puerta de separación de los aparcados."
+     "Luz de cruce de día recomendable; ropa viva o reflectante; una puerta de separación de los aparcados.",
+     "Ближнє вдень — рекомендовано; яскравий чи світловідбивний одяг; ширина дверей від припаркованих авто."
     ]
    ],
    "trap": [
     "Squeezing along the right of a lorry at a junction.",
-    "Meterse por la derecha de un camión en un cruce."
+    "Meterse por la derecha de un camión en un cruce.",
+    "Протискатися праворуч від вантажівки на перехресті."
    ]
   },
   "speed": {
    "sec": 4,
    "en": "Unsuitable speed",
    "es": "La velocidad inadecuada",
+   "uk": "Невідповідна швидкість",
    "recap": [
     [
      "More speed: tunnel vision, worse anticipation and reaction, worse injuries.",
-     "Más velocidad: efecto túnel, peor anticipación y reacción, lesiones más graves."
+     "Más velocidad: efecto túnel, peor anticipación y reacción, lesiones más graves.",
+     "Більша швидкість: тунельний зір, гірше передбачення й реакція, тяжчі травми."
     ],
     [
      "Reaction time ≈ 0.75 s; stopping distance = reaction + braking.",
-     "Tiempo de reacción ≈ 0,75 s; detención = reacción + frenado."
+     "Tiempo de reacción ≈ 0,75 s; detención = reacción + frenado.",
+     "Час реакції ≈ 0,75 с; зупинний шлях = реакція + гальмування."
     ],
     [
      "At 45 km/h: 12.5 m every second.",
-     "A 45 km/h: 12,5 m cada segundo."
+     "A 45 km/h: 12,5 m cada segundo.",
+     "На 45 км/год: 12,5 м щосекунди."
     ],
     [
      "Rain ×2, snow or ice ×10.",
-     "Lluvia ×2, nieve o hielo ×10."
+     "Lluvia ×2, nieve o hielo ×10.",
+     "Дощ ×2, сніг чи лід ×10."
     ]
    ],
    "trap": [
     "Thinking 45 km/h is always a suitable speed.",
-    "Creer que 45 km/h siempre es una velocidad adecuada."
+    "Creer que 45 km/h siempre es una velocidad adecuada.",
+    "Думати, що 45 км/год — завжди відповідна швидкість."
    ]
   },
   "fatigue": {
    "sec": 5,
    "en": "Sleep and fatigue",
    "es": "El sueño y la fatiga",
+   "uk": "Сон і втома",
    "recap": [
     [
      "Main cause of fatigue: riding for long periods without proper breaks.",
-     "Principal causa de fatiga: conducir mucho tiempo sin descansar."
+     "Principal causa de fatiga: conducir mucho tiempo sin descansar.",
+     "Головна причина втоми: довга їзда без належних перерв."
     ],
     [
      "Breaks every 2 hours or 200 km, for 20–30 minutes.",
-     "Descansos cada 2 horas o 200 km, de 20 a 30 minutos."
+     "Descansos cada 2 horas o 200 km, de 20 a 30 minutos.",
+     "Перерви кожні 2 години чи 200 км, по 20–30 хвилин."
     ],
     [
      "Drowsiness peaks: 3–5 h and 14–16 h; microsleeps.",
-     "Picos de somnolencia: 3–5 h y 14–16 h; microsueños."
+     "Picos de somnolencia: 3–5 h y 14–16 h; microsueños.",
+     "Піки сонливості: 3–5 год і 14–16 год; мікросон."
     ],
     [
      "Coffee has a rebound effect; only rest works.",
-     "El café tiene efecto rebote; solo funciona descansar."
+     "El café tiene efecto rebote; solo funciona descansar.",
+     "Кава має ефект віддачі; допомагає лише відпочинок."
     ]
    ],
    "trap": [
     "Thinking you must fall asleep to crash from drowsiness.",
-    "Creer que hay que dormirse para tener un accidente por sueño."
+    "Creer que hay que dormirse para tener un accidente por sueño.",
+    "Думати, що для аварії через сонливість треба заснути."
    ]
   },
   "medic": {
    "sec": 6,
    "en": "Illness and medicines",
    "es": "Enfermedades y medicamentos",
+   "uk": "Хвороби й ліки",
    "recap": [
     [
      "Know your illness and your medicines’ side effects; ask the doctor.",
-     "Conoce tu enfermedad y los efectos de tus medicamentos; consulta al médico."
+     "Conoce tu enfermedad y los efectos de tus medicamentos; consulta al médico.",
+     "Знайте свою хворобу й побічні дії ліків; питайте лікаря."
     ],
     [
      "Never mix medicines with alcohol; don’t self-medicate.",
-     "Nunca mezcles medicamentos y alcohol; no te automediques."
+     "Nunca mezcles medicamentos y alcohol; no te automediques.",
+     "Ніколи не змішуйте ліки з алкоголем; не займайтеся самолікуванням."
     ],
     [
      "Extra care at the start of a treatment.",
-     "Más cuidado al empezar un tratamiento."
+     "Más cuidado al empezar un tratamiento.",
+     "Особлива обережність на початку лікування."
     ],
     [
      "The pictogram warns: read the leaflet.",
-     "El pictograma advierte: lee el prospecto."
+     "El pictograma advierte: lee el prospecto.",
+     "Піктограма попереджає: прочитайте інструкцію."
     ]
    ],
    "trap": [
     "Thinking the pictogram forbids riding.",
-    "Creer que el pictograma prohíbe conducir."
+    "Creer que el pictograma prohíbe conducir.",
+    "Думати, що піктограма забороняє керувати."
    ]
   },
   "distract": {
    "sec": 6,
    "en": "Distractions and devices",
    "es": "Distracciones y dispositivos",
+   "uk": "Відволікання й пристрої",
    "recap": [
     [
      "Phone held in the hand: forbidden, 6 points, 200 €.",
-     "Móvil sujeto con la mano: prohibido, 6 puntos, 200 €."
+     "Móvil sujeto con la mano: prohibido, 6 puntos, 200 €.",
+     "Телефон у руці: заборонено, 6 балів, 200 €."
     ],
     [
      "Earphones, a phone inside the helmet, handling the sat-nav: 3 points.",
-     "Auriculares, móvil dentro del casco, manipular el navegador: 3 puntos."
+     "Auriculares, móvil dentro del casco, manipular el navegador: 3 puntos.",
+     "Навушники, телефон у шоломі, керування навігатором руками: 3 бали."
     ],
     [
      "A certified wireless device built into the helmet: allowed for intercom or navigation.",
-     "Dispositivo inalámbrico certificado integrado en el casco: permitido para intercomunicación o navegación."
+     "Dispositivo inalámbrico certificado integrado en el casco: permitido para intercomunicación o navegación.",
+     "Сертифікований бездротовий пристрій, вбудований у шолом: дозволено для зв’язку чи навігації."
     ],
     [
      "A mounted sat-nav may be looked at, not handled.",
-     "El navegador sujeto se puede mirar, no manipular."
+     "El navegador sujeto se puede mirar, no manipular.",
+     "На закріплений навігатор можна дивитися, але не керувати ним."
     ]
    ],
    "trap": [
     "Thinking music through earphones at low volume is allowed.",
-    "Creer que la música con auriculares a poco volumen está permitida."
+    "Creer que la música con auriculares a poco volumen está permitida.",
+    "Думати, що музика в навушниках на малій гучності дозволена."
    ]
   },
   "alcohol": {
    "sec": 7,
    "en": "Alcohol and drugs",
    "es": "Alcohol y drogas",
+   "uk": "Алкоголь і наркотики",
    "recap": [
     [
      "Under 18: 0.0, on any vehicle.",
-     "Menores de 18: 0,0, en cualquier vehículo."
+     "Menores de 18: 0,0, en cualquier vehículo.",
+     "До 18: 0,0, на будь-якому ТЗ."
     ],
     [
      "First 2 years of the licence: 0.15 mg/l in air (0.3 g/l blood); then 0.25 (0.5).",
-     "Dos primeros años del permiso: 0,15 mg/l en aire (0,3 g/l en sangre); después 0,25 (0,5)."
+     "Dos primeros años del permiso: 0,15 mg/l en aire (0,3 g/l en sangre); después 0,25 (0,5).",
+     "Перші 2 роки посвідчення: 0,15 мг/л у повітрі (0,3 г/л у крові); далі 0,25 (0,5)."
     ],
     [
      "Peak 30–90 minutes after drinking; nothing fools the breathalyser.",
-     "Pico entre 30 y 90 minutos después de beber; nada engaña al etilómetro."
+     "Pico entre 30 y 90 minutos después de beber; nada engaña al etilómetro.",
+     "Пік через 30–90 хвилин після вживання; алкотестер нічим не обдуриш."
     ],
     [
      "Drugs: forbidden, except prescribed medicines that don’t affect riding.",
-     "Drogas: prohibidas, salvo medicamentos con receta que no afecten a la conducción."
+     "Drogas: prohibidas, salvo medicamentos con receta que no afecten a la conducción.",
+     "Наркотики: заборонено, крім призначених ліків, що не впливають на керування."
     ]
    ],
    "trap": [
     "Applying the 0.15 mg/l of new riders to a rider under 18.",
-    "Aplicar los 0,15 mg/l de los noveles a un menor de 18."
+    "Aplicar los 0,15 mg/l de los noveles a un menor de 18.",
+    "Застосовувати 0,15 мг/л нових водіїв до водія, молодшого за 18."
    ]
   },
   "law": {
    "sec": 7,
    "en": "Tests and penalties",
    "es": "Pruebas y sanciones",
+   "uk": "Тести й покарання",
    "recap": [
     [
      "Any rider can be tested, also at a preventive check.",
-     "Cualquier conductor puede ser sometido a las pruebas, también en un control preventivo."
+     "Cualquier conductor puede ser sometido a las pruebas, también en un control preventivo.",
+     "Перевірити можуть будь-якого водія, зокрема на профілактичному контролі."
     ],
     [
      "Second test at least 10 minutes later; contrast analysis paid in advance, refunded if negative.",
-     "Segunda prueba al menos 10 minutos después; análisis de contraste pagado antes y devuelto si es negativo."
+     "Segunda prueba al menos 10 minutos después; análisis de contraste pagado antes y devuelto si es negativo.",
+     "Другий тест щонайменше через 10 хвилин; контрольний аналіз оплачують наперед, повертають, якщо негативний."
     ],
     [
      "Up to twice the limit: 500 €, 4 points; more: 1,000 €, 6 points; drugs: 1,000 €, 6 points.",
-     "Hasta el doble: 500 €, 4 puntos; más: 1.000 €, 6 puntos; drogas: 1.000 €, 6 puntos."
+     "Hasta el doble: 500 €, 4 puntos; más: 1.000 €, 6 puntos; drogas: 1.000 €, 6 puntos.",
+     "До подвійної межі: 500 €, 4 бали; більше: 1 000 €, 6 балів; наркотики: 1 000 €, 6 балів."
     ],
     [
      "Crime: over 0.60 mg/l in air, or refusing the tests.",
-     "Delito: más de 0,60 mg/l en aire, o negarse a las pruebas."
+     "Delito: más de 0,60 mg/l en aire, o negarse a las pruebas.",
+     "Злочин: понад 0,60 мг/л у повітрі чи відмова від тестів."
     ]
    ],
    "trap": [
     "Thinking only those involved in an accident can be tested.",
-    "Creer que solo se puede hacer la prueba a los implicados en un accidente."
+    "Creer que solo se puede hacer la prueba a los implicados en un accidente.",
+    "Думати, що перевіряти можуть лише учасників аварії."
    ]
   },
   "road": {
    "sec": 8,
    "en": "Slippery surfaces",
    "es": "Zonas deslizantes",
+   "uk": "Слизькі покриття",
    "recap": [
     [
      "Paint, metal covers, rails, gravel, oil, wet leaves: low grip.",
-     "Pintura, tapas metálicas, raíles, gravilla, aceite, hojas mojadas: poca adherencia."
+     "Pintura, tapas metálicas, raíles, gravilla, aceite, hojas mojadas: poca adherencia.",
+     "Розмітка, металеві кришки, рейки, гравій, мастило, мокре листя: слабке зчеплення."
     ],
     [
      "Slow down before them and cross upright, without braking or leaning on them.",
-     "Reduce antes y pasa enderezado, sin frenar ni inclinar encima."
+     "Reduce antes y pasa enderezado, sin frenar ni inclinar encima.",
+     "Сповільнюйтеся до них і перетинайте рівно, не гальмуючи й не нахиляючись на них."
     ],
     [
      "Rails: as close to a right angle as possible.",
-     "Raíles: lo más perpendicular posible."
+     "Raíles: lo más perpendicular posible.",
+     "Рейки: якомога ближче до прямого кута."
     ],
     [
      "The road is a factor in 10–35 % of accidents.",
-     "La vía interviene en el 10–35 % de los accidentes."
+     "La vía interviene en el 10–35 % de los accidentes.",
+     "Дорога — чинник у 10–35 % аварій."
     ]
    ],
    "trap": [
     "Braking hard on top of the slippery patch.",
-    "Frenar fuerte encima de la zona deslizante."
+    "Frenar fuerte encima de la zona deslizante.",
+    "Різко гальмувати просто на слизькій ділянці."
    ]
   },
   "weather": {
    "sec": 8,
    "en": "Bad weather",
    "es": "Meteorología adversa",
+   "uk": "Погана погода",
    "recap": [
     [
      "Rain: most dangerous with the first drops; braking distance can double.",
-     "Lluvia: más peligrosa con las primeras gotas; la distancia de frenado puede duplicarse."
+     "Lluvia: más peligrosa con las primeras gotas; la distancia de frenado puede duplicarse.",
+     "Дощ: найнебезпечніший у перші краплі; гальмівний шлях може подвоїтися."
     ],
     [
      "No main beam in rain or fog: it reflects back.",
-     "Sin luz de carretera con lluvia o niebla: se refleja."
+     "Sin luz de carretera con lluvia o niebla: se refleja.",
+     "Без дальнього в дощ чи туман: воно відбивається."
     ],
     [
      "Ice: the most dangerous, ×10; bridges and shade. Best not to ride.",
-     "Hielo: lo más peligroso, ×10; puentes y sombras. Mejor no circular."
+     "Hielo: lo más peligroso, ×10; puentes y sombras. Mejor no circular.",
+     "Лід — найнебезпечніший, ×10; мости й тінь. Краще не їхати."
     ],
     [
      "Wind: slow down, firm grip; screen effect; the windsock shows side and strength.",
-     "Viento: reduce, sujeta firme; efecto pantalla; la manga indica lado e intensidad."
+     "Viento: reduce, sujeta firme; efecto pantalla; la manga indica lado e intensidad.",
+     "Вітер: сповільніться, міцно тримайте кермо; ефект екрана; вітровказ показує бік і силу."
     ]
    ],
    "trap": [
     "Thinking heavy rain is more dangerous than the first drops.",
-    "Creer que la lluvia intensa es más peligrosa que las primeras gotas."
+    "Creer que la lluvia intensa es más peligrosa que las primeras gotas.",
+    "Думати, що сильний дощ небезпечніший за перші краплі."
    ]
   }
  }

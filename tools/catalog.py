@@ -59,7 +59,7 @@ CATEGORIES = [
                  7: T("Lights", "Las luces", "Світлові прилади"),
                  8: T("Signs and signals", "Las señales", "Знаки та сигнали"),
                  9: T("Documentation", "Documentación", "Документи"),
-                 10: T("Accidents and their factors", "Los accidentes y sus factores"),
+                 10: T("Accidents and their factors", "Los accidentes y sus factores", "ДТП та їхні чинники"),
                  11: T("First aid", "Primeros auxilios"),
                  12: T("Riding techniques", "Técnicas de conducción"),
                  13: T("Maintenance and accessories", "Mantenimiento del vehículo y accesorios")}),

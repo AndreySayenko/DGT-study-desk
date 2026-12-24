@@ -612,13 +612,15 @@ window.DGT_CATALOG = {
      "n": 10,
      "title": {
       "en": "Accidents and their factors",
-      "es": "Los accidentes y sus factores"
+      "es": "Los accidentes y sus factores",
+      "uk": "ДТП та їхні чинники"
      },
      "page": "topics/am-10.html",
      "questions": 86,
      "langs": [
       "en",
-      "es"
+      "es",
+      "uk"
      ]
     },
     {
