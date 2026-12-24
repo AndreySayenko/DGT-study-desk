@@ -594,9 +594,12 @@ window.DGT_CATALOG = {
       "en": "Accidents and their factors",
       "es": "Los accidentes y sus factores"
      },
-     "page": null,
-     "questions": 0,
-     "langs": []
+     "page": "topics/am-10.html",
+     "questions": 86,
+     "langs": [
+      "en",
+      "es"
+     ]
     },
     {
      "id": "am-11",
