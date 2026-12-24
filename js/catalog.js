@@ -608,9 +608,12 @@ window.DGT_CATALOG = {
       "en": "First aid",
       "es": "Primeros auxilios"
      },
-     "page": null,
-     "questions": 0,
-     "langs": []
+     "page": "topics/am-11.html",
+     "questions": 78,
+     "langs": [
+      "en",
+      "es"
+     ]
     },
     {
      "id": "am-12",
