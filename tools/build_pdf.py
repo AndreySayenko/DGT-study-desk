@@ -3,10 +3,12 @@
 
 Usage: python3 tools/build_pdf.py [version-tag] [topic-id ...]     e.g. python3 tools/build_pdf.py v1 b-02
 Without topic ids it builds every written topic (topics.BUILT). A topic with a Ukrainian translation (uk.py, see
-i18n.py) also gets a Ukrainian PDF.
+i18n.py) also gets a Ukrainian PDF. A PDF whose new print differs from the file on disk only in Chrome's stamps
+(print date, Chrome version) is left as it was, so rebuilding an unchanged topic changes no file.
 Needs Google Chrome. Set CHROME to its path if it is not found automatically."""
 import html
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -19,6 +21,20 @@ VER = sys.argv[1] if len(sys.argv) > 1 else "v1"
 OUT = Path(__file__).resolve().parent.parent / "pdf"
 CHROME = (os.environ.get("CHROME") or shutil.which("google-chrome") or shutil.which("chromium")
           or "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
+
+# What Chrome writes differently on every print of the same page: the dates and its own version.
+STAMPS = re.compile(rb"/(CreationDate|ModDate|Producer|Creator) \((?:\\.|[^\\)])*\)")
+
+
+def same_print(a, b):
+    """True when two PDFs (bytes) differ only in Chrome's stamps. The offset table at the end is left out of the
+    comparison: it moves when a stamp changes length, and it follows from the rest."""
+    def strip(d):
+        d = STAMPS.sub(rb"/\1 ()", d)
+        i = d.rfind(b"\nxref\n")
+        return d if i < 0 else d[:i]
+    return strip(a) == strip(b)
+
 
 # Labels shared by every topic. Titles, intro text and footers come from each topic's META.
 UI = {
@@ -121,7 +137,9 @@ table.small td { padding: 2.5px 7px; }
 .pb { break-before: page; }
 h2 + p { break-after: avoid; }
 table.keep { break-inside: avoid; }
-.quiz .q { margin: 3px 0 5px; line-height: 1.3; font-size: 8.8pt; }
+.quiz .q { margin: 3px 0 5px; line-height: 1.3; font-size: 8.8pt; break-inside: avoid; }
+.quiz .qfig { width: 62mm; margin: 4px 0 2px; }
+.quiz .qfig svg { display: block; width: 100%; height: auto; }
 .quiz h2 { margin-top: 0; }
 """
 
@@ -130,7 +148,7 @@ def pick(x, lang):
     return x[lang] if isinstance(x, dict) else x
 
 
-def render_block(b, lang):
+def render_block(b, lang, keep=False):
     kind = b[0]
     if kind == "h2":
         return f'<h2><span class="n">{b[1]}</span><span>{pick(b[2], lang)}</span></h2>'
@@ -158,7 +176,7 @@ def render_block(b, lang):
             cg = "<colgroup>" + "".join(f'<col style="width:{w}">' for w in widths) + "</colgroup>"
         th = "<tr>" + "".join(f"<th>{pick(h, lang)}</th>" for h in head) + "</tr>"
         tr = "".join("<tr>" + "".join(f"<td>{pick(c, lang)}</td>" for c in r) + "</tr>" for r in rows)
-        if len(rows) <= 9:
+        if keep or len(rows) <= 9:
             cls = (cls + " keep").strip()
         return f'<table class="{cls}">{cg}<thead>{th}</thead><tbody>{tr}</tbody></table>'
     if kind == "box":
@@ -174,12 +192,13 @@ def render_quiz(mod, lang, n):
     ui = UI[lang]
     Q = mod.quiz()
     parts = [f'<div class="quiz"><h2 class="pb"><span class="n">{n}</span><span>{ui["quiz"]}</span></h2>', f'<p class="note">{mod.META[lang]["quiz_sub"]}</p>']
-    for i, (q, opts, correct, ex) in enumerate(Q, 1):
+    for i, (q, opts, correct, ex, *fig) in enumerate(Q, 1):
         opt_html = "".join(f'<div class="opt"><b>{"ABC"[j]})</b> {pick(o, lang)}</div>' for j, o in enumerate(opts))
-        parts.append(f'<div class="q"><div class="qt">{i}. {pick(q, lang)}</div>{opt_html}</div>')
+        pic = f'<div class="qfig">{fig[0](lang)}</div>' if fig and fig[0] else ""
+        parts.append(f'<div class="q">{pic}<div class="qt">{i}. {pick(q, lang)}</div>{opt_html}</div>')
     parts.append('</div>')
     parts.append(f'<h2 class="pb"><span class="n">✓</span><span>{ui["answers"]}</span></h2>')
-    for i, (q, opts, correct, ex) in enumerate(Q, 1):
+    for i, (q, opts, correct, ex, *_) in enumerate(Q, 1):
         parts.append(f'<div class="ans"><b>{i}.</b> <span class="ok">{"ABC"[correct]}) {pick(opts[correct], lang)}</span> — {pick(ex, lang)}</div>')
     return "".join(parts)
 
@@ -206,8 +225,11 @@ def build(tid, lang):
     body = [
         f'<div class="band"><div class="eyebrow">{meta["eyebrow"]}</div><h1>{meta["title"]}</h1><p>{meta["lead"]}</p><div class="stamp">{ui["lawdate"]} · {VER}</div></div>'
     ]
-    for b in blks:
-        body.append(render_block(b, lang))
+    # The last section is the topic's "key numbers on one page" table: kept whole like the short tables, so it starts
+    # a new page (its heading with it) when it does not fit below the section before it.
+    last = max(i for i, b in enumerate(blks) if b[0] == "h2")
+    for i, b in enumerate(blks):
+        body.append(render_block(b, lang, keep=i > last))
     body.append(render_quiz(mod, lang, n + 1))
     body.append(render_glossary(mod, lang, n + 2))
     body.append(render_sources(mod, lang, n + 3))
@@ -217,13 +239,19 @@ def build(tid, lang):
     hp = OUT / f"{mod.META['pdf']}_{lang.upper()}_{VER}.html"
     hp.write_text(doc, encoding="utf-8")
     pdf = OUT / f"{mod.META['pdf']}_{lang.upper()}_{VER}.pdf"
+    new = pdf.with_name(pdf.stem + ".new.pdf")
     subprocess.run(
         [CHROME, "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
-         f"--print-to-pdf={pdf}", f"file://{hp}"],
+         f"--print-to-pdf={new}", f"file://{hp}"],
         check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=180,
     )
     hp.unlink()
-    print("built", pdf)
+    if pdf.exists() and same_print(pdf.read_bytes(), new.read_bytes()):
+        new.unlink()
+        print("unchanged", pdf)
+    else:
+        new.replace(pdf)
+        print("built", pdf)
     if mod.missing:
         print(f"  warning: {len(mod.missing)} texts are not translated yet and appear in English. List them with: python3 tools/i18n.py todo {tid}")
 

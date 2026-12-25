@@ -318,9 +318,9 @@ def blocks():
     B.append(TABLE(
         [T("Situation", "Situación"), T("Points", "Puntos")],
         [
-            [T("Licence held for <b>more than 2 years</b> (or 2 years without losing points)", "Permiso de <b>más de 2 años</b> (o 2 años sin perder puntos)"), T("<b>12</b>", "<b>12</b>")],
-            [T("Licence held for <b>2 years or less</b>, unless you already held another licence for more than 2 years", "Permiso de <b>2 años o menos</b>, salvo que ya fuera titular de otro con más de 2 años"), T("<b>8</b>", "<b>8</b>")],
+            [T("Licence <b>up to 3 years old</b>, unless you already held another licence for 3 years", "Permiso de <b>hasta 3 años</b> de antigüedad, salvo que ya fuera titular de otro con esa antigüedad"), T("<b>8</b>", "<b>8</b>")],
             [T("Licence <b>obtained again</b> after losing all the points", "Permiso <b>obtenido de nuevo</b> tras perder todos los puntos"), T("<b>8</b>", "<b>8</b>")],
+            [T("After <b>2 years</b> without a firm sanction that takes points", "Tras <b>2 años</b> sin sanción firme que reste puntos"), T("<b>12</b>", "<b>12</b>")],
             [T("<b>Bonus</b>: with all your points and no firm sanction, <b>+2</b> after 3 years, then <b>+1</b> after 3 more", "<b>Bonificación</b>: con todos los puntos y sin sanción firme, <b>+2</b> a los 3 años y <b>+1</b> a los 3 siguientes"), T("up to <b>15</b>", "hasta <b>15</b>")],
         ],
         widths=["78%", "22%"],

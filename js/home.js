@@ -1,7 +1,7 @@
 // Main screen: choose a licence category, then one of its topics. Shows progress per topic and holds
 // Export / Import for the progress of all topics (a JSON file, to back it up or move it to another device). Categories and topics come from js/catalog.js.
 //   index.html      categories
-//   index.html#b    topics of category B (#a for A1 / A2)
+//   index.html#b    topics of category B (#a for A1 / A2, #am for AM)
 (function () {
   'use strict';
   var CATS = window.DGT_CATALOG.categories;

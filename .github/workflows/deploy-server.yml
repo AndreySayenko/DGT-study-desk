@@ -3,7 +3,7 @@
 # `fly secrets set SESSION_SECRET=... GOOGLE_CLIENT_ID=... GOOGLE_CLIENT_SECRET=...`, then add a
 # deploy token as the repo secret FLY_API_TOKEN (`fly tokens create deploy`).
 # Payments: off unless the repo variable PAYMENTS is "on". Then they need the repo secrets STRIPE_SECRET_KEY
-# and STRIPE_WEBHOOK_SECRET, and the repo variables STRIPE_PRICE_B, STRIPE_PRICE_A and (optional)
+# and STRIPE_WEBHOOK_SECRET, and the repo variables STRIPE_PRICE_B, STRIPE_PRICE_A, STRIPE_PRICE_AM and (optional)
 # ACCESS_DAYS. The deploy job hands them to Fly. Changing them doesn't start a deploy by itself: run this
 # workflow by hand (Actions > Deploy server > Run workflow).
 name: Deploy server
@@ -64,6 +64,7 @@ jobs:
           STRIPE_WEBHOOK_SECRET: ${{ secrets.STRIPE_WEBHOOK_SECRET }}
           STRIPE_PRICE_B: ${{ vars.STRIPE_PRICE_B }}
           STRIPE_PRICE_A: ${{ vars.STRIPE_PRICE_A }}
+          STRIPE_PRICE_AM: ${{ vars.STRIPE_PRICE_AM }}
           ACCESS_DAYS: ${{ vars.ACCESS_DAYS }}
         run: |
           if [ "$PAYMENTS" != "on" ]; then
@@ -75,7 +76,7 @@ jobs:
             const e = process.env;
             const env = { NODE_ENV: "production", PUBLIC_URL: "https://example.com", SESSION_SECRET: "x".repeat(32), PAYMENTS: "on",
               STRIPE_SECRET_KEY: e.STRIPE_SECRET_KEY, STRIPE_WEBHOOK_SECRET: e.STRIPE_WEBHOOK_SECRET,
-              STRIPE_PRICE_B: e.STRIPE_PRICE_B, STRIPE_PRICE_A: e.STRIPE_PRICE_A, ACCESS_DAYS: e.ACCESS_DAYS };
+              STRIPE_PRICE_B: e.STRIPE_PRICE_B, STRIPE_PRICE_A: e.STRIPE_PRICE_A, STRIPE_PRICE_AM: e.STRIPE_PRICE_AM, ACCESS_DAYS: e.ACCESS_DAYS };
             try { require("./server/config").load(env); } catch (err) { console.log("::error::" + err.message); process.exit(1); }'
           {
             echo "PAYMENTS=on"
@@ -83,6 +84,7 @@ jobs:
             echo "STRIPE_WEBHOOK_SECRET=$STRIPE_WEBHOOK_SECRET"
             if [ -n "$STRIPE_PRICE_B" ]; then echo "STRIPE_PRICE_B=$STRIPE_PRICE_B"; fi
             if [ -n "$STRIPE_PRICE_A" ]; then echo "STRIPE_PRICE_A=$STRIPE_PRICE_A"; fi
+            if [ -n "$STRIPE_PRICE_AM" ]; then echo "STRIPE_PRICE_AM=$STRIPE_PRICE_AM"; fi
             if [ -n "$ACCESS_DAYS" ]; then echo "ACCESS_DAYS=$ACCESS_DAYS"; fi
           } | flyctl secrets import --stage
 

@@ -260,6 +260,8 @@ class View:
             nq["why"][lang] = t[2] if t else q["why"]["en"]
             for j, o in enumerate(nq["o"]):
                 o[lang] = t[1][j] if t else o["en"]
+            if q.get("fig"):
+                nq["fig"] = tr.figure(q["fig"], "figure " + getattr(q["fig"], "__name__", "figure"))
             self.BANK.append(nq)
         self.TAGS = {}
         for k, v in mod.TAGS.items():
@@ -275,7 +277,10 @@ class View:
             self.TAGS[k] = nv
         self.GLOSSARY = [(es, tr.text(en, None, "glossary")) for es, en in mod.GLOSSARY]
         self._blocks = lambda: [_block(tr, x, i) for i, x in enumerate(mod.blocks())]
-        self._quiz = lambda: tr.walk(mod.quiz(), "self-test")
+        # A self-test question may carry a picture as a fifth element (None when it has none): its labels are
+        # translated like a figure's.
+        self._quiz = lambda: [x[:4] + tuple(tr.figure(f, "figure " + getattr(f, "__name__", "figure")) if f else None for f in x[4:5])
+                              for x in tr.walk(mod.quiz(), "self-test")]
         self.missing = tr.missing
 
     def blocks(self):

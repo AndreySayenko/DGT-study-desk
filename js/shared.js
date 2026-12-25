@@ -18,7 +18,7 @@
   var K_AUTH_PING = 'dgt-auth-ping';                              // written on sign-in and sign-out, so other tabs notice
   var K_ACCOUNT = 'dgt-account';                                  // {uid}: the account this browser's progress was last synced with
   var K_V1 = 'dgt-topic1-v1', V1_TOPIC = 'b-01';                  // before topics existed, Topic 1 was the only one
-  var TOPIC_ID = /^[a-z]-\d{2}$/;
+  var TOPIC_ID = /^[a-z]{1,2}-\d{2}$/;   // b-01, a-13, am-05
   // Every page has English and Spanish; a page translated further lists its languages in <html data-langs>.
   var LANGS = ['en', 'es', 'uk'];
   var NAMES = { en: 'English', es: 'Español', uk: 'Українська' };

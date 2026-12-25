@@ -448,6 +448,230 @@ window.DGT_CATALOG = {
      ]
     }
    ]
+  },
+  {
+   "id": "am",
+   "tag": "AM",
+   "name": {
+    "en": "Category AM",
+    "es": "Permiso AM",
+    "uk": "Категорія AM"
+   },
+   "sub": {
+    "en": "Mopeds",
+    "es": "Ciclomotores",
+    "uk": "Мопеди"
+   },
+   "topics": [
+    {
+     "id": "am-01",
+     "n": 1,
+     "title": {
+      "en": "Definitions and general concepts",
+      "es": "Definiciones y conceptos generales",
+      "uk": "Визначення та загальні поняття"
+     },
+     "page": "topics/am-01.html",
+     "questions": 64,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-02",
+     "n": 2,
+     "title": {
+      "en": "Use of the road",
+      "es": "Uso de las vías",
+      "uk": "Користування дорогами"
+     },
+     "page": "topics/am-02.html",
+     "questions": 65,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-03",
+     "n": 3,
+     "title": {
+      "en": "Speed",
+      "es": "La velocidad",
+      "uk": "Швидкість"
+     },
+     "page": "topics/am-03.html",
+     "questions": 67,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-04",
+     "n": 4,
+     "title": {
+      "en": "Priority",
+      "es": "La prioridad",
+      "uk": "Перевага в русі"
+     },
+     "page": "topics/am-04.html",
+     "questions": 62,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-05",
+     "n": 5,
+     "title": {
+      "en": "Manoeuvres",
+      "es": "Las maniobras",
+      "uk": "Маневри"
+     },
+     "page": "topics/am-05.html",
+     "questions": 84,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-06",
+     "n": 6,
+     "title": {
+      "en": "Carrying people and goods",
+      "es": "Transporte de personas y mercancías",
+      "uk": "Перевезення людей і вантажів"
+     },
+     "page": "topics/am-06.html",
+     "questions": 66,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-07",
+     "n": 7,
+     "title": {
+      "en": "Lights",
+      "es": "Las luces",
+      "uk": "Світлові прилади"
+     },
+     "page": "topics/am-07.html",
+     "questions": 71,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-08",
+     "n": 8,
+     "title": {
+      "en": "Signs and signals",
+      "es": "Las señales",
+      "uk": "Знаки та сигнали"
+     },
+     "page": "topics/am-08.html",
+     "questions": 77,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-09",
+     "n": 9,
+     "title": {
+      "en": "Documentation",
+      "es": "Documentación",
+      "uk": "Документи"
+     },
+     "page": "topics/am-09.html",
+     "questions": 85,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-10",
+     "n": 10,
+     "title": {
+      "en": "Accidents and their factors",
+      "es": "Los accidentes y sus factores",
+      "uk": "ДТП та їхні чинники"
+     },
+     "page": "topics/am-10.html",
+     "questions": 86,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-11",
+     "n": 11,
+     "title": {
+      "en": "First aid",
+      "es": "Primeros auxilios",
+      "uk": "Перша допомога"
+     },
+     "page": "topics/am-11.html",
+     "questions": 78,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-12",
+     "n": 12,
+     "title": {
+      "en": "Riding techniques",
+      "es": "Técnicas de conducción",
+      "uk": "Техніка керування"
+     },
+     "page": "topics/am-12.html",
+     "questions": 81,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    },
+    {
+     "id": "am-13",
+     "n": 13,
+     "title": {
+      "en": "Maintenance and accessories",
+      "es": "Mantenimiento del vehículo y accesorios",
+      "uk": "Технічне обслуговування та приладдя"
+     },
+     "page": "topics/am-13.html",
+     "questions": 89,
+     "langs": [
+      "en",
+      "es",
+      "uk"
+     ]
+    }
+   ]
   }
  ]
 };

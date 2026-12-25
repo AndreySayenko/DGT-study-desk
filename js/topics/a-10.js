@@ -2,6 +2,15 @@
 window.DGT_DATA = {
  "topic": "a-10",
  "category": "a",
+ "categoryName": {
+  "en": "Category A1 / A2",
+  "es": "Permiso A1 / A2",
+  "uk": "Категорія A1 / A2"
+ },
+ "exam": {
+  "n": 30,
+  "maxErr": 3
+ },
  "langs": [
   "en",
   "es",
@@ -2534,9 +2543,9 @@ window.DGT_DATA = {
    },
    "o": [
     {
-     "en": "Ice: grip is almost nil and the stopping distance ×10",
-     "es": "El hielo: adherencia casi nula y distancia de detención ×10",
-     "uk": "Лід: зчеплення майже нульове, а зупинний шлях ×10"
+     "en": "Ice: grip is almost nil and the braking distance ×10",
+     "es": "El hielo: adherencia casi nula y distancia de frenado ×10",
+     "uk": "Лід: зчеплення майже нульове, а гальмівний шлях ×10"
     },
     {
      "en": "Light rain",

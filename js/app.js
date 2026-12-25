@@ -6,15 +6,17 @@
   var QMAP = {};
   BANK.forEach(function (q) { QMAP[q.id] = q; });
   var TOPIC = window.DGT_DATA.topic;   // e.g. "b-01"
-  var EXAM_N = 30, EXAM_MAX_ERR = 3;
+  // The exam simulation's format comes with the topic: 20 questions and 2 mistakes for AM, 30 and 3 otherwise.
+  var EXAM = window.DGT_DATA.exam || { n: 30, maxErr: 3 };
+  var EXAM_N = EXAM.n, EXAM_MAX_ERR = EXAM.maxErr;
 
   var TXT = {
     en: {
       tests: 'Tests',
       xferHome: 'To back up your progress or move it to another device, use Export and Import on the <a href="../index.html">main screen</a>.',
       answered: 'answers given', accuracy: 'accuracy', open: 'open mistakes', seen: 'questions seen',
-      exam: 'Exam simulation (30 questions)', all: 'All questions by section', resume: 'Resume unfinished test', mistakes: 'Practise my mistakes',
-      examNote: 'The exam simulation follows the DGT format: 30 questions, pass with 3 mistakes or fewer.',
+      exam: 'Exam simulation ({n} questions)', all: 'All questions by section', resume: 'Resume unfinished test', mistakes: 'Practise my mistakes',
+      examNote: 'The exam simulation follows the DGT format: {n} questions, pass with {e} mistakes or fewer.',
       bySection: 'Results by section', sNew: 'not started', sWeak: 'weak', sMid: 'improving', sOk: 'solid',
       myErr: 'My mistakes', noErr: 'No open mistakes. Take a test and any wrong answer will be kept here until you get it right twice in a row.',
       you: 'You answered', right: 'Correct answer', times: 'wrong', review: 'Review the section',
@@ -36,8 +38,8 @@
       tests: 'Tests',
       xferHome: 'Para hacer una copia de seguridad o llevar tu progreso a otro dispositivo, usa Exportar e Importar en la <a href="../index.html">pantalla principal</a>.',
       answered: 'respuestas dadas', accuracy: 'aciertos', open: 'errores pendientes', seen: 'preguntas vistas',
-      exam: 'Simulacro de examen (30 preguntas)', all: 'Todas las preguntas por apartado', resume: 'Continuar el test sin terminar', mistakes: 'Practicar mis errores',
-      examNote: 'El simulacro sigue el formato de la DGT: 30 preguntas y se aprueba con 3 fallos o menos.',
+      exam: 'Simulacro de examen ({n} preguntas)', all: 'Todas las preguntas por apartado', resume: 'Continuar el test sin terminar', mistakes: 'Practicar mis errores',
+      examNote: 'El simulacro sigue el formato de la DGT: {n} preguntas y se aprueba con {e} fallos o menos.',
       bySection: 'Resultados por apartado', sNew: 'sin empezar', sWeak: 'flojo', sMid: 'mejorando', sOk: 'sólido',
       myErr: 'Mis errores', noErr: 'No hay errores pendientes. Haz un test: cada fallo se guarda aquí hasta que aciertes esa pregunta dos veces seguidas.',
       you: 'Respondiste', right: 'Respuesta correcta', times: 'fallos', review: 'Repasar el apartado',
@@ -59,8 +61,8 @@
       tests: 'Тести',
       xferHome: 'Щоб зробити резервну копію прогресу або перенести його на інший пристрій, скористайтеся кнопками «Експортувати» та «Імпортувати» на <a href="../index.html">головному екрані</a>.',
       answered: 'відповідей дано', accuracy: 'правильних', open: 'невиправлених помилок', seen: 'питань переглянуто',
-      exam: 'Пробний іспит (30 питань)', all: 'Усі питання за розділами', resume: 'Продовжити незавершений тест', mistakes: 'Повторити мої помилки',
-      examNote: 'Пробний іспит повторює формат DGT: 30 питань, іспит складено, якщо помилок не більше трьох.',
+      exam: 'Пробний іспит ({n} питань)', all: 'Усі питання за розділами', resume: 'Продовжити незавершений тест', mistakes: 'Повторити мої помилки',
+      examNote: 'Пробний іспит повторює формат DGT: {n} питань, іспит складено, якщо помилок не більше {e}.',
       bySection: 'Результати за розділами', sNew: 'не розпочато', sWeak: 'слабко', sMid: 'покращується', sOk: 'впевнено',
       myErr: 'Мої помилки', noErr: 'Невиправлених помилок немає. Пройдіть тест: кожна хибна відповідь зберігатиметься тут, доки ви не відповісте на це питання правильно двічі поспіль.',
       you: 'Ваша відповідь', right: 'Правильна відповідь', times: 'разів помилково', review: 'Повторити розділ',
@@ -112,7 +114,7 @@
 
   // ------------------------------------------------------------------ helpers
   function lang() { return DGT.lang(); }
-  function t(k) { return TXT[lang()][k] || TXT.en[k] || k; }
+  function t(k) { return (TXT[lang()][k] || TXT.en[k] || k).replace('{n}', EXAM_N).replace('{e}', EXAM_MAX_ERR); }
   function pickL(arr) { return arr[LI[lang()]] || arr[0]; }
   // "3 mistakes": a number and the word that follows it, in the plural form the language needs.
   function tn(k, n) {
@@ -122,6 +124,8 @@
     return n + ' ' + f[a === 1 && b !== 11 ? 0 : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 1 : 2];
   }
   function L(o) { return o ? (o[lang()] || o.en || '') : ''; }
+  // A question's picture (img: an SVG per language, written by the build from the bank's fig=), or nothing.
+  function pic(q, small) { return q && q.img ? '<div class="qfig' + (small ? ' sm' : '') + '">' + L(q.img) + '</div>' : ''; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function getQ(id) {
     if (QMAP[id]) return QMAP[id];
@@ -226,7 +230,7 @@
       return '- [' + q.tag + '] Q: ' + q.q.en.replace(/<[^>]+>/g, '') + ' | learner chose: ' + (q.o[st.pick] ? q.o[st.pick].en.replace(/<[^>]+>/g, '') : '?') +
         ' | correct: ' + q.o[0].en.replace(/<[^>]+>/g, '') + ' | wrong ' + st.w + ' time(s)';
     }).join('\n');
-    var about = (window.DGT_DATA.category === 'a' ? 'category A1/A2' : 'category B') + ', ' + ((window.DGT_DATA.title || {}).en || 'this topic');
+    var about = ((window.DGT_DATA.categoryName || {}).en || 'Category ' + window.DGT_DATA.category.toUpperCase()) + ', ' + ((window.DGT_DATA.title || {}).en || 'this topic');
     var prompt = 'You are a tutor for the Spanish DGT driving theory exam (' + about + ').\n' +
       'Use ONLY the facts below. Do not add numbers or rules that are not listed.\n\nFACTS\n' + facts +
       '\n\nLEARNER MISTAKES\n' + (errs || '(none yet; the learner has practised these sections least)') +
@@ -315,7 +319,7 @@
     if (!errs.length) h += '<p class="note">' + t('noErr') + '</p>';
     errs.forEach(function (id) {
       var q = getQ(id), st = S.stats[id];
-      h += '<div class="err"><div class="q">' + L(q.q) + '</div>' +
+      h += '<div class="err">' + pic(q, true) + '<div class="q">' + L(q.q) + '</div>' +
         (q.o[st.pick] ? '<div class="you">' + t('you') + ': ' + L(q.o[st.pick]) + '</div>' : '') +
         '<div class="right">' + t('right') + ': ' + L(q.o[0]) + '</div><div>' + L(q.why) + '</div>' +
         '<div class="meta">' + tn('times', st.w) + ' · ' + sectionLink(q.tag, t('review') + ' ' + TAGS[q.tag].sec) + '</div></div>';
@@ -358,7 +362,7 @@
     var ord = c.order[id];
     var h = '<div class="qcard"><div class="prog"><span>' + modeName(c.mode) + ' · ' + t('q') + ' ' + (c.idx + 1) + ' ' + t('of') + ' ' + c.ids.length + '</span>' +
       '<div class="meter"><span style="width:' + Math.round(100 * c.idx / c.ids.length) + '%"></span></div></div>' +
-      '<div class="qtext">' + L(q.q) + '</div><div class="opts">';
+      pic(q) + '<div class="qtext">' + L(q.q) + '</div><div class="opts">';
     ord.forEach(function (oi, pos) {
       var cls = 'opt';
       if (answeredNow) { if (oi === 0) cls += ' right'; else if (oi === answeredNow.pick) cls += ' wrong'; }
@@ -384,7 +388,7 @@
     h += '<button class="btn" data-act="task">' + t('genTask') + '</button><button class="btn" data-act="home">' + t('back') + '</button></div>';
     r.wrong.forEach(function (id) {
       var q = getQ(id), st = S.stats[id]; if (!q || !st) return;
-      h += '<div class="err"><div class="q">' + L(q.q) + '</div>' + (q.o[st.pick] ? '<div class="you">' + t('you') + ': ' + L(q.o[st.pick]) + '</div>' : '') +
+      h += '<div class="err">' + pic(q, true) + '<div class="q">' + L(q.q) + '</div>' + (q.o[st.pick] ? '<div class="you">' + t('you') + ': ' + L(q.o[st.pick]) + '</div>' : '') +
         '<div class="right">' + t('right') + ': ' + L(q.o[0]) + '</div><div>' + L(q.why) + '</div></div>';
     });
     return h + '</div>';

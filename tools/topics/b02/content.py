@@ -240,7 +240,7 @@ def blocks():
          "<b>Excepción:</b> los ciclistas <b>mayores de 14 años</b> pueden circular por el <b>arcén de las autovías</b> (nunca de las autopistas), salvo prohibición señalizada."),
     ]))
     B.append(E(
-        "<i>Vía para automóviles</i> (road for automobiles) · sign S-1b", "Vía para automóviles · señal S-1b",
+        "<i>Vía para automóviles</i> (road for automobiles) · sign S-3", "Vía para automóviles · señal S-3",
         "Reserved <b>only for automobiles</b> and signed as such, with a <b>single carriageway</b> and no access to neighbouring properties.",
         "Vía reservada <b>exclusivamente a automóviles</b>, señalizada como tal, con <b>una sola calzada</b> y sin accesos a las propiedades colindantes."))
     B.append(E(

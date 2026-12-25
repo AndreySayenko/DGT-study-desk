@@ -2,6 +2,15 @@
 window.DGT_DATA = {
  "topic": "b-11",
  "category": "b",
+ "categoryName": {
+  "en": "Category B",
+  "es": "Permiso B",
+  "uk": "Категорія B"
+ },
+ "exam": {
+  "n": 30,
+  "maxErr": 3
+ },
  "langs": [
   "en",
   "es",
@@ -3483,7 +3492,7 @@ window.DGT_DATA = {
     [
      "A: head-tilt, chin-lift; hooked finger to remove an object. B: see, feel, hear.",
      "A: maniobra frente-mentón; dedo en gancho para sacar objetos. B: ver, sentir, oír.",
-     "A: закидання голови й підняття підборіддя; гачкуватим пальцем вийняти предмет. B: бачити, відчувати, чути."
+     "A: закидання голови й підняття підборіддя; гачкуватим пальцем вийняти предмет. B: бачити, відчути, почути."
     ],
     [
      "Snoring breathing: airway partly blocked; irregular: possible brain damage. No breathing/pulse: CPR.",

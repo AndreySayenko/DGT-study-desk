@@ -359,7 +359,7 @@ Q("wt7", "weather", "On an autovía, snow makes driving difficult. What is the r
   [("No overtaking, and ride in the right-hand lane", "Prohibido adelantar y circular por el carril de la derecha"), ("Ride in the left-hand lane, which is cleaner", "Circular por el carril izquierdo, que está más limpio"), ("Nothing special", "Nada especial")],
   "The left lanes stay free for emergency vehicles and snowploughs.", "Los carriles de la izquierda quedan libres para emergencias y quitanieves.")
 Q("wt8", "weather", "Which is the most dangerous situation on the road?", "¿Cuál es la situación más peligrosa en la vía?",
-  [("Ice: grip is almost nil and the stopping distance ×10", "El hielo: adherencia casi nula y distancia de detención ×10"), ("Light rain", "La lluvia ligera"), ("Strong sun", "El sol fuerte")],
+  [("Ice: grip is almost nil and the braking distance ×10", "El hielo: adherencia casi nula y distancia de frenado ×10"), ("Light rain", "La lluvia ligera"), ("Strong sun", "El sol fuerte")],
   "The best advice is not to ride on icy roads.", "Lo recomendable es no circular con hielo en la calzada.")
 Q("wt9", "weather", "On hard snow or ice, what must you avoid?", "Sobre nieve endurecida o hielo, ¿qué debes evitar?",
   [("Braking or accelerating", "Frenar o acelerar"), ("Keeping a steady speed", "Mantener una velocidad constante"), ("Using a high gear", "Usar una marcha larga")],

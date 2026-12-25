@@ -59,7 +59,7 @@ def a2_power(lang):
         (L(lang, ["35 kW · 190 kg"], ["35 kW · 190 kg"]), f"35 ÷ 190 = {_n(lang, 0.18)} kW/kg", True, L(lang, ["Fits A2"], ["Vale con el A2"])),
         (L(lang, ["35 kW · 150 kg"], ["35 kW · 150 kg"]), f"35 ÷ 150 = {_n(lang, 0.23)} kW/kg", False, L(lang, ["Over 0.2 kW/kg:", "needs A"], ["Más de 0,2 kW/kg:", "exige el A"])),
         (L(lang, ["Limited to 35 kW", "from 60 kW"], ["Limitada a 35 kW", "desde 60 kW"]), "60 ≤ 2 × 35 = 70", True, L(lang, ["Fits A2"], ["Vale con el A2"])),
-        (L(lang, ["Limited to 35 kW", "from 95 kW"], ["Limitada a 35 kW", "desde 95 kW"]), "95 > 2 × 35 = 70", False, L(lang, ["Derived from more than", "twice: needs A"], ["Deriva de más del", "doble: exige el A"])),
+        (L(lang, ["Limited to 35 kW", "from 95 kW"], ["Limitada a 35 kW", "desde 95 kW"]), "95 > 2 × 35 = 70", False, L(lang, ["Derived from over", "twice: needs A"], ["Deriva de más del", "doble: exige el A"])),
     ]
     p = []
     for i, (head, calc, ok, verdict) in enumerate(cards):

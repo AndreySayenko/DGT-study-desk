@@ -56,13 +56,14 @@ function payments(env, prod) {
   const prices = {};
   if (env.STRIPE_PRICE_B) prices.b = env.STRIPE_PRICE_B;
   if (env.STRIPE_PRICE_A) prices.a = env.STRIPE_PRICE_A;
+  if (env.STRIPE_PRICE_AM) prices.am = env.STRIPE_PRICE_AM;
   if (!key) throw new Error('PAYMENTS=on needs STRIPE_SECRET_KEY, a Stripe restricted key (rk_…)');
   const m = /^(rk|sk)_(test|live)_[A-Za-z0-9]+$/.exec(key);
   if (!m) throw new Error('STRIPE_SECRET_KEY must be a Stripe restricted key (rk_…) or secret key (sk_…)');
   const live = m[2] === 'live';
   if (live && !prod) throw new Error('STRIPE_SECRET_KEY is a live key: use a test or sandbox key unless NODE_ENV=production');
   if (!/^whsec_[A-Za-z0-9]+$/.test(hook)) throw new Error('Set STRIPE_WEBHOOK_SECRET (whsec_…), the signing secret of the webhook endpoint');
-  if (!Object.keys(prices).length) throw new Error('Set STRIPE_PRICE_B and/or STRIPE_PRICE_A (price_…), the price of each category');
+  if (!Object.keys(prices).length) throw new Error('Set STRIPE_PRICE_B, STRIPE_PRICE_A and/or STRIPE_PRICE_AM (price_…), the price of each category');
   for (const [cat, id] of Object.entries(prices)) {
     if (!/^price_[A-Za-z0-9]+$/.test(id)) throw new Error('STRIPE_PRICE_' + cat.toUpperCase() + ' must be a Stripe price id (price_…)');
   }
