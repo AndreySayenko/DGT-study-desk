@@ -3,10 +3,12 @@
 
 Usage: python3 tools/build_pdf.py [version-tag] [topic-id ...]     e.g. python3 tools/build_pdf.py v1 b-02
 Without topic ids it builds every written topic (topics.BUILT). A topic with a Ukrainian translation (uk.py, see
-i18n.py) also gets a Ukrainian PDF.
+i18n.py) also gets a Ukrainian PDF. A PDF whose new print differs from the file on disk only in Chrome's stamps
+(print date, Chrome version) is left as it was, so rebuilding an unchanged topic changes no file.
 Needs Google Chrome. Set CHROME to its path if it is not found automatically."""
 import html
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -19,6 +21,20 @@ VER = sys.argv[1] if len(sys.argv) > 1 else "v1"
 OUT = Path(__file__).resolve().parent.parent / "pdf"
 CHROME = (os.environ.get("CHROME") or shutil.which("google-chrome") or shutil.which("chromium")
           or "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
+
+# What Chrome writes differently on every print of the same page: the dates and its own version.
+STAMPS = re.compile(rb"/(CreationDate|ModDate|Producer|Creator) \((?:\\.|[^\\)])*\)")
+
+
+def same_print(a, b):
+    """True when two PDFs (bytes) differ only in Chrome's stamps. The offset table at the end is left out of the
+    comparison: it moves when a stamp changes length, and it follows from the rest."""
+    def strip(d):
+        d = STAMPS.sub(rb"/\1 ()", d)
+        i = d.rfind(b"\nxref\n")
+        return d if i < 0 else d[:i]
+    return strip(a) == strip(b)
+
 
 # Labels shared by every topic. Titles, intro text and footers come from each topic's META.
 UI = {
@@ -220,13 +236,19 @@ def build(tid, lang):
     hp = OUT / f"{mod.META['pdf']}_{lang.upper()}_{VER}.html"
     hp.write_text(doc, encoding="utf-8")
     pdf = OUT / f"{mod.META['pdf']}_{lang.upper()}_{VER}.pdf"
+    new = pdf.with_name(pdf.stem + ".new.pdf")
     subprocess.run(
         [CHROME, "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
-         f"--print-to-pdf={pdf}", f"file://{hp}"],
+         f"--print-to-pdf={new}", f"file://{hp}"],
         check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=180,
     )
     hp.unlink()
-    print("built", pdf)
+    if pdf.exists() and same_print(pdf.read_bytes(), new.read_bytes()):
+        new.unlink()
+        print("unchanged", pdf)
+    else:
+        new.replace(pdf)
+        print("built", pdf)
     if mod.missing:
         print(f"  warning: {len(mod.missing)} texts are not translated yet and appear in English. List them with: python3 tools/i18n.py todo {tid}")
 
