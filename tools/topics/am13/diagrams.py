@@ -6,6 +6,7 @@ Study figures: the parts of a scooter and its controls are this topic's own; the
 colours of exhaust smoke come from Category A1/A2, Topic 13, so every category shows the same picture.
 Question pictures (q_…) are small drawings for the test, built with tools/qpics.py. Positions are numbered, never
 lettered (the answer options are A, B, C)."""
+import math
 
 from svgkit import NAVY, TEAL, AMBER, RED, SLATE, INK, svg, txt, lines  # noqa: F401
 from qpics import L, frame, at, scooter, tag, moped_top, CARD, LINE, W, H
@@ -119,7 +120,6 @@ def _dash(lamps):
     """An instrument panel: a speedometer and a row of warning lamps; lamps is a list of (svg, lit)."""
     out = [R(0, 0, W, H, CARD), R(40, 30, 280, 160, DARK, 26), '<circle cx="120" cy="110" r="56" fill="#f8fafc"/>', Ln(120, 110, 90, 82, RED, 4), '<circle cx="120" cy="110" r="5" fill="#1e293b"/>']
     for k in range(9):
-        import math
         a = math.radians(220 - k * 32.5)
         out.append(Ln(round(120 + 44 * math.cos(a), 1), round(110 - 44 * math.sin(a), 1), round(120 + 52 * math.cos(a), 1), round(110 - 52 * math.sin(a), 1), INK, 2))
     for i, icon in enumerate(lamps):
@@ -324,7 +324,6 @@ def q_disc_lock(lang):
     inner = [R(0, 0, W, H, CARD), '<circle cx="150" cy="120" r="84" fill="#1f2937"/><circle cx="150" cy="120" r="56" fill="#e2e8f0"/>',
              '<circle cx="150" cy="120" r="40" fill="#cbd5e1" stroke="#94a3b8" stroke-width="3"/><circle cx="150" cy="120" r="10" fill="#64748b"/>']
     for k in range(8):
-        import math
         a = math.radians(k * 45)
         inner.append(f'<circle cx="{150 + 28 * math.cos(a):.1f}" cy="{120 + 28 * math.sin(a):.1f}" r="3.5" fill="#94a3b8"/>')
     inner.append(R(172, 108, 40, 24, "#facc15", 6, "#a16207", 2))
