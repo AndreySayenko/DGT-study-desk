@@ -148,7 +148,7 @@ def pick(x, lang):
     return x[lang] if isinstance(x, dict) else x
 
 
-def render_block(b, lang):
+def render_block(b, lang, keep=False):
     kind = b[0]
     if kind == "h2":
         return f'<h2><span class="n">{b[1]}</span><span>{pick(b[2], lang)}</span></h2>'
@@ -176,7 +176,7 @@ def render_block(b, lang):
             cg = "<colgroup>" + "".join(f'<col style="width:{w}">' for w in widths) + "</colgroup>"
         th = "<tr>" + "".join(f"<th>{pick(h, lang)}</th>" for h in head) + "</tr>"
         tr = "".join("<tr>" + "".join(f"<td>{pick(c, lang)}</td>" for c in r) + "</tr>" for r in rows)
-        if len(rows) <= 9:
+        if keep or len(rows) <= 9:
             cls = (cls + " keep").strip()
         return f'<table class="{cls}">{cg}<thead>{th}</thead><tbody>{tr}</tbody></table>'
     if kind == "box":
@@ -225,8 +225,11 @@ def build(tid, lang):
     body = [
         f'<div class="band"><div class="eyebrow">{meta["eyebrow"]}</div><h1>{meta["title"]}</h1><p>{meta["lead"]}</p><div class="stamp">{ui["lawdate"]} · {VER}</div></div>'
     ]
-    for b in blks:
-        body.append(render_block(b, lang))
+    # The last section is the topic's "key numbers on one page" table: kept whole like the short tables, so it starts
+    # a new page (its heading with it) when it does not fit below the section before it.
+    last = max(i for i, b in enumerate(blks) if b[0] == "h2")
+    for i, b in enumerate(blks):
+        body.append(render_block(b, lang, keep=i > last))
     body.append(render_quiz(mod, lang, n + 1))
     body.append(render_glossary(mod, lang, n + 2))
     body.append(render_sources(mod, lang, n + 3))
