@@ -59,7 +59,7 @@ TAGS = {
                ("Agents check the FIVA. Uninsured: banned, impounded, fined. Accident form: off the road, report to your insurer in 7 days.", "Los agentes consultan el FIVA. Sin seguro: prohibición, depósito o precinto y multa. Parte: fuera de la vía, comunicar en 7 días.")],
         trap=("Thinking the insurance pays the guilty driver’s own injuries.", "Pensar que el seguro paga las lesiones del propio conductor culpable.")),
     "points": dict(sec=3, en="Points balance", es="Crédito de puntos",
-        recap=[("12 points; 8 for licences under 2 years and for licences regained.", "12 puntos; 8 los permisos de menos de 2 años y los recuperados."),
+        recap=[("12 points; 8 for licences up to 3 years old and for licences regained, then 12 after 2 years without sanctions.", "12 puntos; 8 los permisos de hasta 3 años de antigüedad y los recuperados, y 12 tras 2 años sin sanciones."),
                ("Bonus without firm sanctions: +2 after 3 years, +1 after 3 more, maximum 15.", "Bonificación sin sanciones firmes: +2 a los 3 años, +1 a los 3 siguientes, máximo 15."),
                ("One single credit for all licences. Max 8 points lost per day unless a very serious offence.", "Un único crédito para todas las autorizaciones. Máximo 8 puntos al día salvo infracción muy grave."),
                ("2 years without firm sanctions: back to the full initial 12.", "2 años sin sanciones firmes: se recupera el crédito inicial de 12.")],
@@ -310,7 +310,7 @@ Q("pt1", "points", "A driver with more than 2 years’ licence and no sanctions 
   "Bonus points come later.", "La bonificación llega después.")
 Q("pt2", "points", "A newly qualified driver has…", "Un conductor que acaba de obtener el permiso tiene…",
   [("8 points", "8 puntos"), ("12 points", "12 puntos"), ("6 points", "6 puntos")],
-  "Unless they held another licence for more than 2 years.", "Salvo que tuviera otro permiso de más de 2 años.")
+  "Unless they already held another licence for three years.", "Salvo que ya fuera titular de otro permiso con tres años de antigüedad.")
 Q("pt3", "points", "The maximum number of points is…", "El máximo de puntos es…",
   [("15", "15"), ("12", "12"), ("14", "14")],
   "+2 after 3 clean years, +1 after 3 more.", "+2 tras 3 años sin sanción, +1 tras otros 3.")

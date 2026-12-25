@@ -157,7 +157,7 @@ TAGS = {
     "weather": dict(sec=4, en="Weather", es="Climatología",
         recap=[("Rain: first drops are the worst; braking distance can double; aquaplaning with speed and worn tyres.", "Lluvia: las primeras gotas, lo peor; la frenada puede duplicarse; aquaplaning con velocidad y neumáticos gastados."),
                ("Snow: second gear, highest gear possible; thick in the ruts, thin outside them; motorway: no overtaking, right lane.", "Nieve: arrancar en segunda, la marcha más alta posible; gruesa por las rodaduras, fina fuera; autovía: no adelantar, carril derecho."),
-               ("Ice: the most dangerous, stopping ×10; near 0 °C, night, bridges and shade. Chains can be compulsory — sprays don’t count.", "Hielo: lo más peligroso, detención ×10; cerca de 0 °C, de noche, puentes y sombra. Cadenas obligatorias si lo exigen; los sprays no valen."),
+               ("Ice: the most dangerous, braking ×10; near 0 °C, night, bridges and shade. Chains can be compulsory — sprays don’t count.", "Hielo: lo más peligroso, frenado ×10; cerca de 0 °C, de noche, puentes y sombra. Cadenas obligatorias si lo exigen; los sprays no valen."),
                ("Fog: lights, markings, slow down, no overtaking. Wind: steer into it, watch the screen effect. Sun: no sunglasses at night or in tunnels.", "Niebla: luces, marcas viales, reducir, no adelantar. Viento: girar contra él, efecto pantalla. Sol: sin gafas de sol de noche ni en túneles.")],
         trap=("Driving outside the ruts in thick snow.", "Circular fuera de las rodaduras con nieve gruesa.")),
 }

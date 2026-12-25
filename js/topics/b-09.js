@@ -2311,9 +2311,9 @@ window.DGT_DATA = {
     }
    ],
    "why": {
-    "en": "Unless they held another licence for more than 2 years.",
-    "es": "Salvo que tuviera otro permiso de más de 2 años.",
-    "uk": "Якщо він не мав іншого посвідчення понад 2 роки."
+    "en": "Unless they already held another licence for three years.",
+    "es": "Salvo que ya fuera titular de otro permiso con tres años de antigüedad.",
+    "uk": "Хіба що він уже мав інше посвідчення три роки."
    }
   },
   {
@@ -3858,9 +3858,9 @@ window.DGT_DATA = {
    "uk": "Баланс балів",
    "recap": [
     [
-     "12 points; 8 for licences under 2 years and for licences regained.",
-     "12 puntos; 8 los permisos de menos de 2 años y los recuperados.",
-     "12 балів; 8 — для посвідчень до 2 років і повернутих посвідчень."
+     "12 points; 8 for licences up to 3 years old and for licences regained, then 12 after 2 years without sanctions.",
+     "12 puntos; 8 los permisos de hasta 3 años de antigüedad y los recuperados, y 12 tras 2 años sin sanciones.",
+     "12 балів; 8 — для посвідчень до 3 років і повернутих посвідчень, а через 2 роки без санкцій — 12."
     ],
     [
      "Bonus without firm sanctions: +2 after 3 years, +1 after 3 more, maximum 15.",

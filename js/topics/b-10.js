@@ -8829,9 +8829,9 @@ window.DGT_DATA = {
      "Сніг: друга передача, найвища можлива; товстий шар — у коліях, тонкий — поза ними; автомагістраль: без обгону, права смуга."
     ],
     [
-     "Ice: the most dangerous, stopping ×10; near 0 °C, night, bridges and shade. Chains can be compulsory — sprays don’t count.",
-     "Hielo: lo más peligroso, detención ×10; cerca de 0 °C, de noche, puentes y sombra. Cadenas obligatorias si lo exigen; los sprays no valen.",
-     "Лід: найнебезпечніший, зупинка ×10; біля 0 °C, уночі, на мостах і в затінку. Ланцюги можуть бути обов’язковими — спреї не рахуються."
+     "Ice: the most dangerous, braking ×10; near 0 °C, night, bridges and shade. Chains can be compulsory — sprays don’t count.",
+     "Hielo: lo más peligroso, frenado ×10; cerca de 0 °C, de noche, puentes y sombra. Cadenas obligatorias si lo exigen; los sprays no valen.",
+     "Лід: найнебезпечніший, гальмівний шлях ×10; біля 0 °C, уночі, на мостах і в затінку. Ланцюги можуть бути обов’язковими — спреї не рахуються."
     ],
     [
      "Fog: lights, markings, slow down, no overtaking. Wind: steer into it, watch the screen effect. Sun: no sunglasses at night or in tunnels.",

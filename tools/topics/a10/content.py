@@ -61,9 +61,9 @@ def blocks():
          "and the <b>road and the weather</b>.",
          "Por qué se producen los accidentes y cómo evitarlos en moto: el <b>factor humano</b> (velocidad, fatiga, enfermedades, alcohol y drogas), el <b>factor vehículo</b> (neumáticos, frenos, ayudas electrónicas, casco y equipamiento) "
          "y la <b>vía y la climatología</b>."),
-        ("The exam asks above all about <b>stopping distance</b> (0.75 s, rain ×2, ice ×10), <b>breaks</b> (every 2 hours or 200 km), the <b>alcohol limits</b> (0.25 / 0.15 / 0 mg/l) and the <b>tests</b>, "
+        ("The exam asks above all about <b>stopping distance</b> (reaction 0.75 s; braking: rain ×2, ice ×10), <b>breaks</b> (every 2 hours or 200 km), the <b>alcohol limits</b> (0.25 / 0.15 / 0 mg/l) and the <b>tests</b>, "
          "the <b>helmet</b>, and <b>riding in rain, snow, fog, wind and sun</b>.",
-         "El examen pregunta sobre todo por la <b>distancia de detención</b> (0,75 s, lluvia ×2, hielo ×10), los <b>descansos</b> (cada 2 horas o 200 km), las <b>tasas de alcohol</b> (0,25 / 0,15 / 0 mg/l) y las <b>pruebas</b>, "
+         "El examen pregunta sobre todo por la <b>distancia de detención</b> (reacción 0,75 s; frenado: lluvia ×2, hielo ×10), los <b>descansos</b> (cada 2 horas o 200 km), las <b>tasas de alcohol</b> (0,25 / 0,15 / 0 mg/l) y las <b>pruebas</b>, "
          "el <b>casco</b> y la <b>conducción con lluvia, nieve, niebla, viento y sol</b>."),
         ("The sections follow your A1/A2 course’s Topic 10. The alcohol and drug rules are shared with <b>Category B, Topic 10</b>, which also covers cars, pedestrians, cyclists and e-scooters. "
          "Spanish exam terms are in <i>italics</i>, and a glossary closes the topic.",

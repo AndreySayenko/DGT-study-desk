@@ -59,7 +59,7 @@ TAGS = {
                ("Drunk rider: insurer pays and claims back. Stolen motorcycle: the Consorcio pays.", "Conductor ebrio: paga la aseguradora y repite. Moto robada: paga el Consorcio.")],
         trap=("Thinking a relative riding pillion is not covered.", "Pensar que un familiar que va de pasajero no está cubierto.")),
     "points": dict(sec=3, en="The points balance", es="El saldo de puntos",
-        recap=[("12 points; 8 with a licence of 2 years or less (unless another of more than 2 years) or after regaining it.", "12 puntos; 8 con un permiso de 2 años o menos (salvo otro de más de 2) o tras recuperarlo."),
+        recap=[("12 points; 8 with a licence up to 3 years old (unless another held for 3 years) or after regaining it.", "12 puntos; 8 con un permiso de hasta 3 años (salvo otro con 3 años de antigüedad) o tras recuperarlo."),
                ("Bonus: +2 after 3 clean years, +1 after 3 more: up to 15.", "Bonificación: +2 tras 3 años sin sanción, +1 tras otros 3: hasta 15."),
                ("At most 8 points a day, unless a very serious offence.", "Como máximo 8 puntos al día, salvo infracción muy grave."),
                ("2 years without firm sanctions: back to the full 12.", "2 años sin sanciones firmes: se recuperan los 12.")],

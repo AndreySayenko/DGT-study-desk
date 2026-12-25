@@ -2990,9 +2990,9 @@ window.DGT_DATA = {
    "uk": "Баланс балів",
    "recap": [
     [
-     "12 points; 8 with a licence of 2 years or less (unless another of more than 2 years) or after regaining it.",
-     "12 puntos; 8 con un permiso de 2 años o menos (salvo otro de más de 2) o tras recuperarlo.",
-     "12 балів; 8 з посвідченням 2 роки чи менше (якщо немає іншого понад 2 роки) або після його повернення."
+     "12 points; 8 with a licence up to 3 years old (unless another held for 3 years) or after regaining it.",
+     "12 puntos; 8 con un permiso de hasta 3 años (salvo otro con 3 años de antigüedad) o tras recuperarlo.",
+     "12 балів; 8 з посвідченням до 3 років (хіба що інше ви маєте вже 3 роки) або після його повернення."
     ],
     [
      "Bonus: +2 after 3 clean years, +1 after 3 more: up to 15.",
