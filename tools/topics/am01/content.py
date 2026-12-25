@@ -255,7 +255,7 @@ def blocks():
 # ------------------------------------------------------------------------------------------
 # The PDF self-test reuses twelve questions from the page's question bank, four of them with their picture. The correct
 # option is placed in turn at A, B and C so the answer key is not always the same letter.
-QUIZ_IDS = ["pe2", "vd3", "us2", "am1", "am5", "am8", "mp1", "mp4", "mp9", "nb2", "nb6", "ms2"]
+QUIZ_IDS = ["pe2", "vd3", "us2", "am1", "am6", "am8", "mp1", "mp4", "mp10", "nb2", "nb7", "ms2"]
 
 
 def quiz():
